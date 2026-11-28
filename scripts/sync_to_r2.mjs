@@ -170,12 +170,23 @@ function saveManifest(m) {
 
 function finish(code) { process.exit(code); }
 
+// 整条同步链路不可用（缺凭证/SDK/桶不可达）→ 必须与「部分上传失败」同等严重：
+// 发企微告警 + 非零退出。前端 dataOrigin 已改道 R2，静默跳过会让用户拿到旧数据而无任何信号。
+// pi_run.sh 用 `|| log` 容错，非零退出不阻断 EOD，只让运维可见。
+async function failWholeChain(reason, detail) {
+  console.error(`[r2] ❌ 同步链路不可用：${reason} —— ${detail}`);
+  try {
+    const r = await pushOpsAlerts([{ severity: 'error', kind: 'r2-sync-unavailable', source: 'r2', detail: `${reason}：${detail}。前端已改道 R2，用户可能拿到旧数据。` }]);
+    if (r && r.error) console.error('[r2] 告警推送失败：', r.error);
+  } catch (e) { console.error('[r2] 告警推送异常：', e?.message || e); }
+  return finish(1);
+}
+
 async function main() {
   console.log(`[r2] 同步启动 · bucket=${BUCKET} · account=${ACCOUNT_ID ? ACCOUNT_ID.slice(0, 8) + '…' : '(空)'} · force=${FORCE} · deleteStale=${DELETE_STALE}`);
 
   if (!ACCOUNT_ID || !ACCESS_KEY || !SECRET_KEY || !BUCKET) {
-    console.warn('[r2] 缺少 R2_* 环境变量（ACCOUNT_ID/ACCESS_KEY_ID/SECRET_ACCESS_KEY/BUCKET_NAME），跳过同步（best-effort）。');
-    return finish(0);
+    return failWholeChain('缺 R2_* 环境变量', '需要 ACCOUNT_ID/ACCESS_KEY_ID/SECRET_ACCESS_KEY/BUCKET_NAME');
   }
 
   // 动态加载 SDK：未安装时优雅跳过，不崩 EOD
@@ -187,8 +198,7 @@ async function main() {
     ListObjectsV2Command = s3mod.ListObjectsV2Command;
     DeleteObjectsCommand = s3mod.DeleteObjectsCommand;
   } catch (e) {
-    console.warn('[r2] 未能加载 @aws-sdk/client-s3（未安装？请 npm install @aws-sdk/client-s3），跳过同步。', e.message);
-    return finish(0);
+    return failWholeChain('SDK 未安装', `@aws-sdk/client-s3 加载失败：${e.message}`);
   }
 
   const s3 = new S3Client({
@@ -202,8 +212,7 @@ async function main() {
   try {
     await s3.send(new ListObjectsV2Command({ Bucket: BUCKET, MaxKeys: 1 }));
   } catch (e) {
-    console.warn('[r2] 桶连接失败（凭证/桶名/网络/CORS），跳过同步：', e.message);
-    return finish(0);
+    return failWholeChain('桶连接失败', `凭证/桶名/网络/CORS：${e.message}`);
   }
 
   const sources = collectSources();
@@ -281,6 +290,10 @@ async function main() {
 }
 
 main().catch((e) => {
-  console.warn('[r2] 未预期异常（best-effort，不报错退出）：', (e && e.stack) || e);
-  process.exit(0);
+  const detail = (e && e.stack) || String(e);
+  console.error('[r2] 未预期异常：', detail);
+  // 顶层异常同样是整条链路失败，不能静默 exit 0（否则前端拿旧数据无人知晓）
+  pushOpsAlerts([{ severity: 'error', kind: 'r2-sync-unavailable', source: 'r2', detail: `未预期异常：${detail}` }])
+    .catch((pe) => console.error('[r2] 告警推送异常：', pe?.message || pe))
+    .finally(() => process.exit(1));
 });

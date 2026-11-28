@@ -87,3 +87,12 @@ test('r2: 压缩仅作用于文本档，二进制不得写 CE 头', () => {
   assert.match(syncSrc, /Object\.hasOwn\(CT, extname\(p\)\.toLowerCase\(\)\)/,
     'shouldGzip 应基于 CT 文本扩展名白名单，避免把二进制/已压缩格式写成 gzip');
 });
+
+test('r2: 整条链路不可用必须告警+非零，不得静默 exit 0（2026-11-28）', () => {
+  // 前端 dataOrigin 已改道 R2；缺凭证/SDK/桶不可达时静默跳过 → 用户拿旧数据且运维无信号。
+  assert.match(syncSrc, /async function failWholeChain\(/, '必须有整链路失败的统一处理函数');
+  assert.match(syncSrc, /kind: 'r2-sync-unavailable'/, '整链路失败必须发专门告警类型');
+  assert.match(syncSrc, /return finish\(1\)/, '整链路失败必须非零退出');
+  const earlyExits = [...syncSrc.matchAll(/跳过同步[^']*[\s\S]{0,80}?finish\(0\)/g)];
+  assert.equal(earlyExits.length, 0, '不得再有「跳过同步 + finish(0)」的静默失败路径');
+});

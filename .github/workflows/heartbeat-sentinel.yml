@@ -4,7 +4,11 @@ name: heartbeat-sentinel
 # 鏈鐩?鈫?浼佸井銆岀郴缁熷仠鏇村憡璀︺€嶃€傜嫭绔?workflow锛屼笉鐗垫壇 daily-sentiment 鐨?build/smoke if锛?
 # 鏁呬笉褰卞搷鐩樹腑蹇収閾捐矾锛堢洏涓?cron 瀹屽叏鐙珛锛夈€?
 on:
-  # 自动调度已迁树莓派(pi_run.sh)，保留手动兜底
+  # 只读哨兵：只 checkout + 读 data/ 判停更，不产数据、不 push main，
+  # 与「数据生产迁 Pi」不冲突。它是 Pi 整机掉电/SD 损坏时唯一的外部告警通道
+  # （dead-man's switch）——监控者不能依赖被监控者，故恢复自动调度。
+  schedule:
+    - cron: '0 0 * * 1-5'   # 北京时间 08:00（UTC 00:00），工作日
   workflow_dispatch:
 
 permissions:

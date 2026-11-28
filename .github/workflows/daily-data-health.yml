@@ -15,7 +15,10 @@ name: Daily Data Health
 #   schedule 鎵嶆椿锛涘湪姝や箣鍓嶇敤 workflow_dispatch 鎵嬪姩瑙﹀彂锛堣 docs/cron.md锛夈€?
 
 on:
-  # 自动调度已迁树莓派(pi_run.sh)，保留手动兜底
+  # 只读体检：不拉数据、不写档、不提交、不 push（见文件头），与数据生产迁 Pi 不冲突。
+  # 恢复自动调度，作为 Pi 停更/数据口径漂移的外部独立检查（check job 有 16:00-17:00 当班窗口）。
+  schedule:
+    - cron: '30 8 * * 1-5'   # 北京时间 16:30（UTC 08:30），工作日，落在 gate 当班窗口内
   workflow_dispatch:
 
 permissions:

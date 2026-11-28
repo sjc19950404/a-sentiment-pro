@@ -157,7 +157,12 @@ case "$MODE" in
     # 2026-11-09：supplement（21:00 补抓档）与 eod 共用本分支，重跑推送时抑制 AI 副报文——
     #   AI 情报每次 GLM 现场生成、内容指纹必不同 → 每天双份 AI（实测 40 只/36 只各一份）。
     #   主报文照常重推：数据更全时内容更新（指纹不同会发），未变则被指纹去重拦截。
-    if [ "$MODE" = "supplement" ]; then ASPRO_SUPPRESS_AI_BRIEF=1 node scripts/push_eod.mjs 2>/dev/null || true; else node scripts/push_eod.mjs 2>/dev/null || true; fi
+    # 核心交付物（盘后复盘）失败不再吞错：stderr 入日志 + 企微告警（2026-11-28）。
+    if [ "$MODE" = "supplement" ]; then
+      ASPRO_SUPPRESS_AI_BRIEF=1 node scripts/push_eod.mjs 2>>"$LOG_FILE" || { log "盘后复盘推送失败（$MODE，详见 run.log）"; alert "pi_run: 盘后复盘推送失败（$MODE），数据已生成但报告未送达"; }
+    else
+      node scripts/push_eod.mjs 2>>"$LOG_FILE" || { log "盘后复盘推送失败（详见 run.log）"; alert "pi_run: 盘后复盘推送失败，数据已生成但报告未送达"; }
+    fi
     # 2026-10-27 用户指令：EOD 结束后把本地 ui/kline + 聚合侧车档增量同步到 Cloudflare R2（S3 协议），
     #   供 Pages 终端经 terminal.js durl() 改道 R2 公共地址拉取（config.json dataOrigin 已切到 R2）。
     #   脚本内部容错：缺凭证 / SDK 未装 / 桶连不通 仅告警并 exit 0，绝不破坏 EOD 主流程。
@@ -171,8 +176,8 @@ case "$MODE" in
     ;;
   pre_open)
     node scripts/fetch_global.mjs 2>>"$LOG_FILE" || log "外围抓取失败（best-effort，继续）"
-    node scripts/build_ai_report.mjs --type pre_market 2>/dev/null || true
-    node scripts/push_ai_report.mjs --latest pre_market 2>/dev/null || true
+    node scripts/build_ai_report.mjs --type pre_market 2>>"$LOG_FILE" || { log "盘前报告生成失败（详见 run.log）"; alert "pi_run: 盘前报告生成失败"; }
+    node scripts/push_ai_report.mjs --latest pre_market 2>>"$LOG_FILE" || { log "盘前报告推送失败（详见 run.log）"; alert "pi_run: 盘前报告推送失败"; }
     bash scripts/pi_push.sh
     ;;
   candidates)
@@ -180,8 +185,8 @@ case "$MODE" in
     # 2026-10-28 紧急修复：推送前强制刷新实时盘中快照（涨跌家数/涨停池），争取推送那一刻最新；
     #   即便失败也不阻断推送——freshIntradayMarket 闸门会让陈旧值"暂不可用"而非糊弄老板。
     node scripts/snapshot_intraday.mjs 2>>"$LOG_FILE" || log "盘中实时快照失败（best-effort，按滞后处理）"
-    node scripts/build_ai_report.mjs --type intraday 2>/dev/null || true
-    node scripts/push_ai_report.mjs --latest intraday 2>/dev/null || true
+    node scripts/build_ai_report.mjs --type intraday 2>>"$LOG_FILE" || { log "盘中报告生成失败（详见 run.log）"; alert "pi_run: 盘中报告生成失败"; }
+    node scripts/push_ai_report.mjs --latest intraday 2>>"$LOG_FILE" || { log "盘中报告推送失败（详见 run.log）"; alert "pi_run: 盘中报告推送失败"; }
     bash scripts/pi_push.sh
     ;;
   research_monthly)
