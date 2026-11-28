@@ -60,6 +60,15 @@ const ok = (n, e) => notes.push(`✅ ${n}${e ? '（' + e + '）' : ''}`);
 const bad = (n, d) => problems.push(`❌ ${n}：${d}`);
 const warn = (n, d) => warnings.push(`⚠ ${n}：${d}`);
 
+// 交易日历降级哨兵（2026-11-28）：calendar.json 缺失/坏档时 loadCalendar 会降级到种子，
+// 并把休市日当交易日跑（错误数据/空档），degraded 是运行时内存态不写盘，只能在此显式检查。
+const calRaw = read('data/calendar.json');
+if (!calRaw || !Array.isArray(calRaw.closed)) {
+  bad('交易日历降级', 'data/calendar.json 缺失或坏档（无 closed 数组）：loadCalendar 已回退种子节假日，过期种子会把休市日当交易日；请修复日历档');
+} else if (calRaw.meta && calRaw.meta.degraded === true) {
+  bad('交易日历降级', `日历档带 degraded 标记：${calRaw.meta.degradedReason || '原因未知'}，判定不可信`);
+}
+
 // ═══ B. 档位注册表（新功能在此加一行）═══
 // dateGet: 返回 YYYY-MM-DD 或 YYYYMMDD（缺省用 mtime）；cronKey: 自动纳入 cron 完整性检查
 const REGISTRY = [

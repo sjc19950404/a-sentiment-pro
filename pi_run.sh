@@ -63,13 +63,21 @@ flock -n 9 || { log "已有 pi_run 实例在跑，跳过本次（$MODE）"; exit
 #   （通常是网络抖动或远端锁定），只记安静本地日志 + 一条极简运维提示，绝不以网络
 #   问题 exit 1。网络不行就不拉取远端，直接用本地现有最新版代码跑 build_ai_report
 #   （降级启动原则）；若本地存在未解决冲突（严重污染）也先清理到 HEAD 再继续。
-git fetch origin main 2>>"$LOG_FILE" || log "git fetch 失败：远端不可达，将使用本地代码继续"
+FETCH_OK=1
+git fetch origin main 2>>"$LOG_FILE" || { FETCH_OK=0; log "git fetch 失败：远端不可达，将使用本地代码继续（跳过 restore，避免旧 origin/main 覆盖已上线修复）"; }
 # 干净起点 v2（2026-11-12 根治）：reset 仅限代码路径——data/ 永不被重置、堆积提交
 #   不因 reset 丢分支指针（pathspec 版 reset 不动 HEAD）。此前的「reset 前先推」防护
 #   因 heredoc 展开事故实为死代码（if [ -n "" ]），且 pi_push 失败时仍会吃数据——根治于此。
 # 代码路径重置到远端（git restore：不动 HEAD 分支指针、不碰 data/，堆积提交安全）
-git restore --source=origin/main --worktree --staged -- src scripts test pi_run.sh crontab.example config.json package.json terminal.js index.html >>"$LOG_FILE" 2>&1 \
-  || log "git restore 代码路径失败：使用本地现有代码继续（未拉取远端代码）"
+# ⚠ 2026-11-28：fetch 失败时**跳过** restore —— origin/main 是上次的旧 ref，
+#   用它 restore 会把已推到远端的修复回滚到旧代码（实测本机 502 时发生过）。降级原则：
+#   fetch 不通就用本地现有代码继续，绝不用旧 ref 覆盖。
+if [ "$FETCH_OK" -eq 1 ]; then
+  git restore --source=origin/main --worktree --staged -- src scripts test pi_run.sh crontab.example config.json package.json terminal.js index.html >>"$LOG_FILE" 2>&1 \
+    || log "git restore 代码路径失败：使用本地现有代码继续（未拉取远端代码）"
+else
+  log "fetch 失败，跳过代码路径 restore（保留本地现有代码）"
+fi
 # 执行位自愈：reset --hard 按 git 模式落盘，历史上出现过仓库内脚本执行位丢失
 # （100644）→ cron 直接调用 pi_run.sh 全部 Permission denied → 调度全线停摆的事故。
 # 这里在每次重置后显式补执行位，不依赖仓库里模式是否正确。

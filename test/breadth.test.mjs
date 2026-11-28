@@ -177,6 +177,11 @@ test('computeBreadth：双口径涨跌家数（updownCn=沪深不含北交所 / 
   assert.equal(b.updownCn.down, 50, '沪深不含北交所：50 跌（北交所 10 跌已剔除）');
   assert.equal(b.updownAll.scope, '全市场（含北交所）');
   assert.equal(b.updownCn.scope, '沪深两市（不含北交所，含ST/科创板）');
+  // 主字段 updown 恒等于沪深口径（2026-11-28）：无外部源时不得降级为全市场口径，
+  // 否则历史序列在两条口径间跳变，与面板声称的「沪深」不符。
+  assert.equal(b.updown.up, 70, '主字段 updown 应=沪深口径（70），不是含北交所的 70（此例涨数恰好同，跌数可区分）');
+  assert.equal(b.updown.down, 50, '主字段 updown.down 应=沪深口径 50，不是含北交所的 60');
+  assert.equal(b.updown.scope, '沪深两市（不含北交所，含ST/科创板）');
 });
 
 // ── ③-b boardBreakdown —— 按板块拆分（创业/科创/主板/北交/其他）──────────────

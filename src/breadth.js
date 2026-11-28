@@ -226,10 +226,6 @@ export function computeBreadth(stocks, opts = {}) {
   const allUpdown = updownFromKline(list, th);
   const cnUpdown = updownFromKline(cnList, th);
 
-  let updown = opts.updown || null;     // 外部给的是沪深口径（交易所 summary.up_count，不含北交所）
-  let updownSrc = opts.updown ? 'external' : null;
-  if (!updown && allUpdown.n >= th.MIN_SAMPLE) { updown = allUpdown; updownSrc = 'kline'; }
-
   const mkUp = (u, src, scope) => (u && u.n >= th.MIN_SAMPLE ? { up: u.up, down: u.down, flat: u.flat, n: u.n, src, scope } : null);
   // 副口径：全市场（含北交所）恒由 K 线自算
   const updownAll = mkUp(allUpdown, 'kline', '全市场（含北交所）');
@@ -239,6 +235,12 @@ export function computeBreadth(stocks, opts = {}) {
         n: (opts.updown.up || 0) + (opts.updown.down || 0) + (opts.updown.flat || 0),
         src: 'external', scope: '沪深两市（不含北交所，含ST/科创板）' }
     : mkUp(cnUpdown, 'kline', '沪深两市（不含北交所，含ST/科创板）');
+  // 主字段 updown 恒等于沪深口径（2026-11-28 修正）：
+  //   旧代码在外部源缺失时把 updown 降级成 allUpdown（全市场含北交所），同一字段在
+  //   有/无外部源两种情况下口径不同 → buildBreadthSeries 历史序列在两条口径间跳变，
+  //   与报告/面板声称的「沪深」不符。现在 updown 永远 = updownCn，scope 显式标注，
+  //   无源则 null（不是拿副口径顶替主口径）。
+  const updown = updownCn;
 
   const maRatio = reliable ? ratio(maNum, maDen) : null;
   let maVerdict = null;
@@ -277,8 +279,8 @@ export function computeBreadth(stocks, opts = {}) {
     newLow: { n: loNum, den: hiDen, ratio: reliable ? ratio(loNum, hiDen) : null, missing: hiMiss.length },
     // 破净率（PB 源不可用 → den=0 → ratio=null，绝不填 0）
     brokenPb: { n: pbNum, den: pbDen, ratio: reliable && pbDen >= 1 ? ratio(pbNum, pbDen) : null, missing: pbMiss.length },
-    // 涨跌家数（external 优先；kline 自算为兜底）
-    updown: updown ? { ...updown, src: updownSrc } : null,
+    // 涨跌家数主口径：恒为沪深两市（不含北交所），scope/src 已在对象内标注；无源则 null。
+    updown,
     // 双口径（2026-10-13 拍板）：updownAll=全市场含北交所；updownCn=沪深两市不含北交所。
     // 两套 scope 字段显式标注统计范围，渲染层/报告文案须与数据对应、不得错配。
     updownAll,
