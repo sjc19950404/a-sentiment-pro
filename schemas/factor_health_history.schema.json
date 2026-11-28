@@ -1,0 +1,69 @@
+{
+  "$comment": [
+    "前后端接口契约 · factor_health_history.json（2026-11-28 契约扩面）",
+    "生产方：scripts/factor_health.mjs（周度归因）",
+    "消费方：app.js 因子健康面板 / 研究报告归因段",
+    "★ 缺席=周度分析尚未首次产出（设计态），但一旦存在其归因字段必须齐。"
+  ],
+  "type": "object",
+  "required": ["updatedAt", "status", "headline", "attribution", "metrics", "regimeCheck", "weeks"],
+  "properties": {
+    "updatedAt": { "type": "string" },
+    "status": { "type": "string" },
+    "headline": { "type": "string" },
+    "attribution": {
+      "type": "object",
+      "required": ["type", "label"],
+      "properties": {
+        "type": { "type": "string" },
+        "label": { "type": "string" },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "required": ["alphaWinRate8", "negStreak", "ma4Pct", "sharpe8", "seatAlarm", "divAlarm"],
+      "properties": {
+        "alphaWinRate8": { "type": ["number", "null"] },
+        "negStreak": { "type": ["number", "null"] },
+        "ma4Pct": { "type": ["number", "null"] },
+        "sharpe8": { "type": ["number", "null"] },
+        "seatAlarm": { "type": "boolean" },
+        "divAlarm": { "type": "boolean" }
+      }
+    },
+    "regimeCheck": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["regime", "weeks"],
+        "properties": {
+          "regime": { "type": "string" },
+          "label": { "type": "string" },
+          "weeks": { "type": "number", "minimum": 0 },
+          "avgAlpha": { "type": ["number", "null"] },
+          "winRate": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "weeks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["week", "end", "days", "strat", "mkt", "alpha", "regime", "exposure"],
+        "properties": {
+          "week": { "type": "string" },
+          "end": { "type": "string" },
+          "days": { "type": "number", "minimum": 0 },
+          "strat": { "type": ["number", "null"] },
+          "mkt": { "type": ["number", "null"] },
+          "alpha": { "type": ["number", "null"] },
+          "regime": { "type": "string" },
+          "exposure": { "type": ["number", "null"] },
+          "seatAlpha": { "type": ["number", "null"] },
+          "divergRate": { "type": ["number", "null"] }
+        }
+      }
+    }
+  }
+}

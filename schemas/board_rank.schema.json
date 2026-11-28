@@ -1,0 +1,17 @@
+{
+  "$comment": [
+    "前后端接口契约 · board_rank.json（2026-11-28 契约扩面）",
+    "生产方：scripts/fetch_board_rank.mjs（按交易日增量追加）",
+    "消费方：app.js 板块强度榜 / 题材归因",
+    "★ 动态键=交易日；契约锁每个值为 [板块名, 涨跌幅] 数组，不锁具体日期集合。"
+  ],
+  "type": "object",
+  "additionalProperties": {
+    "type": "array",
+    "items": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": ["string", "number"] }
+    }
+  }
+}

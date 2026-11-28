@@ -42,6 +42,17 @@ const CONTRACTED = [
   'archive-index',
   'global',
   'intraday',
+  // 2026-11-28 契约扩面（A1）：核心中间档此前完全裸奔，字段漂移只能靠人工发现。
+  // 前 4 个是每日生产链必产档 → required；后 4 个是旁路/诊断档 → 缺席打印原因跳过，
+  // 但一旦存在就必须符合 schema（不能把"没跑诊断"与"跑了但写坏了"混为一谈）。
+  'breadth-latest',
+  'pain-latest',
+  'crosscheck-latest',
+  'ztpool_history',
+  { name: 'board_rank', data: 'data/board_rank.json', optionalReason: '板块榜按交易日增量追加，首次建榜前可缺席' },
+  { name: 'manual_review', data: 'data/manual_review.json', optionalReason: '从未人工改判属设计态（云端只读台账）' },
+  { name: 'factor_health_history', data: 'data/factor_health_history.json', optionalReason: '因子周度归因未首次产出属设计态' },
+  { name: 'limit_caliber_compare', data: 'data/limit_caliber_compare.json', optionalReason: '涨跌停口径对比为诊断档，未跑诊断属设计态' },
   { name: 'track-state', data: 'data/paper/track_state.json', optionalReason: '轨道 A 常态（无回滚状态属设计，P2-β 契约）' },
   { name: 'track-fallback-params', data: 'data/paper/track_fallback_params.json', optionalReason: '首次回滚前未提取快照属设计（rollback_track.mjs 运行时自动提取）' },
   { name: 'dual-track-latest', data: 'data/paper/dual_track_latest.json', optionalReason: '首日跑 tools/backtest/paper_dual_track.mjs 前无账本属设计（P2-β 渲染接线契约）' },

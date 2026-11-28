@@ -1,0 +1,78 @@
+{
+  "$comment": [
+    "前后端接口契约 · pain-latest.json（2026-11-28 契约扩面）",
+    "生产方：scripts/fetch_pain.mjs / src/pain.js → data/pain-latest.json",
+    "消费方：app.js renderPain、buildBrief 赚钱效应段、paper.js 仓位参考",
+    "★ 阈值按板段区分（ztThresholdOf）：BIG_LOSS_PCT/AMPLITUDE_PCT 是比例阈值，不得被 null→0 顶替。"
+  ],
+  "type": "object",
+  "required": ["date", "prevZtCount", "perf", "advance", "bigLoss", "skyFloor", "scanned", "verdict", "thresholds", "generatedAt", "curDate"],
+  "properties": {
+    "date": { "type": "string" },
+    "curDate": { "type": "string" },
+    "generatedAt": { "type": "string" },
+    "prevZtCount": { "type": ["number", "null"] },
+    "scanned": { "type": "number", "minimum": 0 },
+    "perf": {
+      "type": "object",
+      "required": ["n", "universe", "reliable"],
+      "properties": {
+        "n": { "type": "number", "minimum": 0 },
+        "universe": { "type": "number", "minimum": 0 },
+        "missing": { "type": "number", "minimum": 0 },
+        "reliable": { "type": "boolean" },
+        "avg": { "type": ["number", "null"] },
+        "median": { "type": ["number", "null"] },
+        "lossRatio": { "type": ["number", "null"] },
+        "worst": { "type": ["number", "null"] },
+        "best": { "type": ["number", "null"] }
+      }
+    },
+    "advance": {
+      "type": "object",
+      "required": ["n", "kept", "failed", "reliable"],
+      "properties": {
+        "n": { "type": "number", "minimum": 0 },
+        "kept": { "type": "number", "minimum": 0 },
+        "failed": { "type": "number", "minimum": 0 },
+        "failRate": { "type": ["number", "null"] },
+        "reliable": { "type": "boolean" },
+        "byTier": { "type": "object" },
+        "detail": { "type": "array" },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "bigLoss": {
+      "type": "object",
+      "required": ["n", "list"],
+      "properties": { "n": { "type": "number", "minimum": 0 }, "list": { "type": "array" } }
+    },
+    "skyFloor": {
+      "type": "object",
+      "required": ["n", "list"],
+      "properties": { "n": { "type": "number", "minimum": 0 }, "list": { "type": "array" } }
+    },
+    "verdict": {
+      "type": "object",
+      "required": ["level", "label"],
+      "properties": {
+        "level": { "type": "string" },
+        "label": { "type": "string" },
+        "reason": { "type": "string" }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "required": ["BIG_LOSS_PCT", "AMPLITUDE_PCT", "BIG_LOSS_DT", "ADVANCE_FAIL", "LOSS_WARN_RATIO", "NEUTRAL_BAND", "MIN_SAMPLE"],
+      "properties": {
+        "BIG_LOSS_PCT": { "type": "number" },
+        "AMPLITUDE_PCT": { "type": "number" },
+        "BIG_LOSS_DT": { "type": "boolean" },
+        "ADVANCE_FAIL": { "type": "boolean" },
+        "LOSS_WARN_RATIO": { "type": "number" },
+        "NEUTRAL_BAND": { "type": "number" },
+        "MIN_SAMPLE": { "type": "number", "minimum": 1 }
+      }
+    }
+  }
+}

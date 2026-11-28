@@ -1,0 +1,31 @@
+{
+  "$comment": [
+    "前后端接口契约 · ztpool_history.json（2026-11-28 契约扩面）",
+    "生产方：scripts/daily_commit_ztpool.mjs（幂等追加，不可回补）",
+    "消费方：app.js 涨停池历史 / 首板链路 / 排雷机样本",
+    "★ 不可回补数据：契约只锁形状与日期字段，不触碰内容；缺档/乱序由生产脚本守卫负责。"
+  ],
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["date", "pool"],
+    "properties": {
+      "date": { "type": "string", "pattern": "^\\d{8}$|^\\d{4}-\\d{2}-\\d{2}$" },
+      "pool": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["c", "n"],
+          "properties": {
+            "c": { "type": "string", "minLength": 1 },
+            "n": { "type": "string", "minLength": 1 },
+            "zdp": { "type": ["number", "null"] },
+            "lbc": { "type": ["number", "null"] },
+            "hybk": { "type": ["string", "null"] }
+          }
+        }
+      }
+    }
+  }
+}

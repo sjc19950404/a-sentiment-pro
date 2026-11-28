@@ -1,0 +1,114 @@
+{
+  "$comment": [
+    "前后端接口契约 · breadth-latest.json（2026-11-28 契约扩面）",
+    "生产方：scripts/fetch_breadth*.mjs / src/breadth.js → data/breadth-latest.json",
+    "消费方：app.js renderBreadth / buildBrief 宽度段、buildBreadthSeries 历史序列",
+    "★ 双口径纪律：updownAll=全市场含北交所；updownCn=沪深两市不含北交所；scope 必须显式。",
+    "★ updown 主字段允许 null（无源）=没检查，不得用副口径顶替；ratio 允许 null（样本不足）。"
+  ],
+  "type": "object",
+  "required": ["meta", "date", "scanned", "reliable", "thresholds", "aboveMa", "newHigh", "newLow", "brokenPb", "updown", "updownAll", "updownCn", "boardBreakdown", "verdict"],
+  "$defs": {
+    "ratioBlock": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["n", "den", "missing"],
+          "properties": {
+            "n": { "type": "number", "minimum": 0 },
+            "den": { "type": "number", "minimum": 0 },
+            "ratio": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+            "missing": { "type": "number", "minimum": 0 },
+            "verdict": { "type": "string" }
+          }
+        }
+      ]
+    },
+    "updownBlock": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["up", "down", "flat", "n", "src"],
+          "properties": {
+            "up": { "type": "number", "minimum": 0 },
+            "down": { "type": "number", "minimum": 0 },
+            "flat": { "type": "number", "minimum": 0 },
+            "n": { "type": "number", "minimum": 0 },
+            "src": { "type": "string" },
+            "scope": { "type": "string" },
+            "byBoard": { "type": "object" }
+          }
+        }
+      ]
+    },
+    "updownScoped": {
+      "anyOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "required": ["up", "down", "flat", "n", "src", "scope"],
+          "properties": {
+            "up": { "type": "number", "minimum": 0 },
+            "down": { "type": "number", "minimum": 0 },
+            "flat": { "type": "number", "minimum": 0 },
+            "n": { "type": "number", "minimum": 0 },
+            "src": { "type": "string" },
+            "scope": { "type": "string", "minLength": 1 }
+          }
+        }
+      ]
+    }
+  },
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["generatedAt", "tradeDate", "source", "scanned", "requested"],
+      "properties": {
+        "generatedAt": { "type": "string" },
+        "tradeDate": { "type": "string" },
+        "source": { "type": "string" },
+        "scanned": { "type": "number", "minimum": 0 },
+        "requested": { "type": "number", "minimum": 0 },
+        "staleExcluded": { "type": "number", "minimum": 0 },
+        "note": { "type": "string" },
+        "eastmoneyUniverse": { "type": "object" },
+        "thresholds": { "type": "object" }
+      }
+    },
+    "date": { "type": "string" },
+    "scanned": { "type": "number", "minimum": 0 },
+    "requested": { "type": "number", "minimum": 0 },
+    "reliable": { "type": "boolean" },
+    "thresholds": {
+      "type": "object",
+      "required": ["MA_WINDOW", "NEW_HIGH_LOOKBACK", "BROKEN_PB", "MIN_SAMPLE"],
+      "properties": {
+        "MA_WINDOW": { "type": "number", "minimum": 1 },
+        "NEW_HIGH_LOOKBACK": { "type": "number", "minimum": 1 },
+        "BROKEN_PB": { "type": "number" },
+        "MIN_SAMPLE": { "type": "number", "minimum": 1 }
+      }
+    },
+    "aboveMa": { "$ref": "#/$defs/ratioBlock" },
+    "newHigh": { "$ref": "#/$defs/ratioBlock" },
+    "newLow": { "$ref": "#/$defs/ratioBlock" },
+    "brokenPb": { "$ref": "#/$defs/ratioBlock" },
+    "updown": { "$ref": "#/$defs/updownBlock" },
+    "updownAll": { "$ref": "#/$defs/updownScoped" },
+    "updownCn": { "$ref": "#/$defs/updownScoped" },
+    "boardBreakdown": { "type": "object" },
+    "divergence": { "type": ["number", "null"] },
+    "note": { "type": "string" },
+    "verdict": {
+      "type": "object",
+      "required": ["level", "label"],
+      "properties": {
+        "level": { "type": "string" },
+        "label": { "type": "string" },
+        "detail": { "type": "string" }
+      }
+    }
+  }
+}

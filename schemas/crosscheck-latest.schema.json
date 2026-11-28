@@ -1,0 +1,55 @@
+{
+  "$comment": [
+    "前后端接口契约 · crosscheck-latest.json（2026-11-28 契约扩面）",
+    "生产方：scripts/fetch_crosscheck.mjs → data/crosscheck-latest.json",
+    "消费方：app.js renderXcheck、buildBrief 跨源对账段",
+    "★ status/debiased/coverage 是三态口径关键字段：缺一个就会把「没检查」画成「没问题」。"
+  ],
+  "type": "object",
+  "required": ["kind", "version", "asOfDate", "fetchedAt", "primaryCount", "secondaryCount", "date", "status", "comparable", "coverage", "divergeCount", "conflictCount", "rows", "flagged"],
+  "$defs": {
+    "row": {
+      "type": "object",
+      "required": ["industry", "level"],
+      "properties": {
+        "industry": { "type": "string", "minLength": 1 },
+        "primaryRaw": { "type": ["string", "null"] },
+        "primary": { "type": ["number", "null"] },
+        "secondary": { "type": ["number", "null"] },
+        "secondarySamples": { "type": ["number", "null"] },
+        "diff": { "type": ["number", "null"] },
+        "dev": { "type": ["number", "null"] },
+        "absDiff": { "type": ["number", "null"] },
+        "rel": { "type": ["number", "null"] },
+        "relMeasurable": { "type": "boolean" },
+        "level": { "type": "string", "minLength": 1 }
+      }
+    }
+  },
+  "properties": {
+    "kind": { "type": "string" },
+    "version": { "type": "number" },
+    "asOfDate": { "type": "string" },
+    "fetchedAt": { "type": "string" },
+    "date": { "type": "string" },
+    "status": { "type": "string", "minLength": 1 },
+    "primaryName": { "type": "string" },
+    "secondaryName": { "type": "string" },
+    "primaryCount": { "type": "number", "minimum": 0 },
+    "secondaryCount": { "type": "number", "minimum": 0 },
+    "comparable": { "type": "number", "minimum": 0 },
+    "coverage": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+    "offset": { "type": ["number", "null"] },
+    "offsetRaw": { "type": ["number", "null"] },
+    "debiased": { "type": "boolean" },
+    "divergeCount": { "type": "number", "minimum": 0 },
+    "conflictCount": { "type": "number", "minimum": 0 },
+    "maxAbsDiff": { "type": ["number", "null"] },
+    "medianAbsDiff": { "type": ["number", "null"] },
+    "rules": { "type": "object" },
+    "rows": { "type": "array", "items": { "$ref": "#/$defs/row" } },
+    "flagged": { "type": "array", "items": { "$ref": "#/$defs/row" } },
+    "staleReason": { "type": ["string", "null"] },
+    "note": { "type": ["string", "null"] }
+  }
+}

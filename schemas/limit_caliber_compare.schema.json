@@ -1,0 +1,38 @@
+{
+  "$comment": [
+    "前后端接口契约 · limit_caliber_compare.json（2026-11-28 契约扩面）",
+    "生产方：scripts/compare_limit_caliber.mjs（涨跌停口径对比诊断）",
+    "消费方：报告口径说明 / 诊断面板",
+    "★ 诊断档，不是每日生产档：缺席=未跑诊断（设计态），一旦存在必须锁 old/fix 口径与摘要。"
+  ],
+  "type": "object",
+  "required": ["kind", "generatedAt", "calibers", "summary", "samples"],
+  "properties": {
+    "kind": { "type": "string" },
+    "generatedAt": { "type": "string" },
+    "calibers": {
+      "type": "object",
+      "required": ["old", "fix"],
+      "properties": {
+        "old": { "type": "string", "minLength": 1 },
+        "fix": { "type": "string", "minLength": 1 }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": ["days", "stocks", "oldZtCount", "newZtCount", "oldOnly", "newOnly", "rule", "byBoard"],
+      "properties": {
+        "days": { "type": "number", "minimum": 0 },
+        "stocks": { "type": "number", "minimum": 0 },
+        "oldZtCount": { "type": "number", "minimum": 0 },
+        "newZtCount": { "type": "number", "minimum": 0 },
+        "oldOnly": { "type": "number", "minimum": 0 },
+        "newOnly": { "type": "number", "minimum": 0 },
+        "rule": { "type": "object" },
+        "byBoard": { "type": "object" }
+      }
+    },
+    "samples": { "type": "object" },
+    "note": { "type": "string" }
+  }
+}

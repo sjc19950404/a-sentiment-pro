@@ -19,7 +19,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.meta ? fileURLToPath(import.
 const load = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 
 // ── ① 磁盘档全绿锚定：与 scripts/check_contract.mjs 同一套契约 ─────────────
-const CONTRACTED = ['signals-latest', 'backtest', 'version-regression', 'archive-index', 'global', 'intraday'];
+const CONTRACTED = [
+  'signals-latest', 'backtest', 'version-regression', 'archive-index', 'global', 'intraday',
+  // 2026-11-28 契约扩面：必产核心中间档，缺席即红
+  'breadth-latest', 'pain-latest', 'crosscheck-latest', 'ztpool_history',
+];
 for (const name of CONTRACTED) {
   test(`契约锚定：data/${name}.json 符合 schemas/${name}.schema.json`, () => {
     assert.ok(existsSync(join(ROOT, `data/${name}.json`)), `data/${name}.json 应存在（intraday 在 CI 本地已生成）`);
@@ -34,6 +38,11 @@ for (const name of CONTRACTED) {
 for (const [name, dataPath] of [
   ['track-state', 'data/paper/track_state.json'],
   ['track-fallback-params', 'data/paper/track_fallback_params.json'],
+  // 2026-11-28 契约扩面：旁路/诊断档，缺席合法，在场必锁
+  ['board_rank', 'data/board_rank.json'],
+  ['manual_review', 'data/manual_review.json'],
+  ['factor_health_history', 'data/factor_health_history.json'],
+  ['limit_caliber_compare', 'data/limit_caliber_compare.json'],
 ]) {
   test(`契约锚定（P2-β）：${dataPath} 存在时须符合 schemas/${name}.schema.json（缺席=设计态）`, () => {
     if (!existsSync(join(ROOT, dataPath))) return; // 缺席 = 轨道 A 常态 / 快照未提取，跳过

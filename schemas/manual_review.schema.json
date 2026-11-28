@@ -1,0 +1,34 @@
+{
+  "$comment": [
+    "前后端接口契约 · manual_review.json（2026-11-28 契约扩面）",
+    "生产方：本机 REVIEW_LOCAL 写服务 / data/manual_review.json（云端只读）",
+    "消费方：app.js renderDirty 人工改判标记、src/engine/recalc.js 因子清洗注入",
+    "★ 台账缺席=从未人工改判（设计态），故 check_contract 标 optional；但一旦存在必须结构完整。"
+  ],
+  "type": "object",
+  "required": ["kind", "version", "entries"],
+  "properties": {
+    "kind": { "type": "string" },
+    "version": { "type": "number" },
+    "note": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "field", "newStatus", "reason"],
+        "properties": {
+          "date": { "type": "string" },
+          "field": { "type": "string", "minLength": 1 },
+          "industry": { "type": ["string", "null"] },
+          "rule": { "type": ["string", "null"] },
+          "originalStatus": { "type": ["string", "null"] },
+          "newStatus": { "type": "string", "minLength": 1 },
+          "reason": { "type": ["string", "null"] },
+          "customReason": { "type": ["string", "null"] },
+          "reviewer": { "type": ["string", "null"] },
+          "ts": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}
