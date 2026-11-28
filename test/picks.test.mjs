@@ -398,6 +398,21 @@ test('主入口：候选充足时默认取 PICK_TOP_N 条，且 topN 可覆盖',
   assert.equal(r99.picks.length, r99.picks.length + r99.overflow.length, 'topN 很大时不应有 overflow');
 });
 
+test('★ zt_count 缺失(null) 不得被当 0 触发「涨停稀少 +8.2」（2026-11-28 修正）', () => {
+  // 旧 finite 用 Number.isFinite(+v)，+null===0 → 数据最缺的一天反而命中 scarcity 因子，
+  // 候选概率凭空 +8.2。修复后 null 保留为 null，predict 的严格 finite 拒绝它，不加分。
+  const baseDay = fullDay();
+  const withNull = { ...baseDay, summary: { ...baseDay.summary, zt_count: null } };
+  const withMany = { ...baseDay, summary: { ...baseDay.summary, zt_count: 100 } };
+  const a = recommendPicks(withNull, { emotionScore: 70 });
+  const b = recommendPicks(withMany, { emotionScore: 70 });
+  assert.deepEqual(
+    a.picks.map((p) => p.prob.score),
+    b.picks.map((p) => p.prob.score),
+    '涨停家数缺失(null) 与涨停家数充足(100) 的候选分数必须一致——缺失不该白拿稀缺加分',
+  );
+});
+
 test('主入口：畸形输入安全，不抛错', () => {
   assert.doesNotThrow(() => recommendPicks(null, {}));
   assert.doesNotThrow(() => recommendPicks({}, { emotionScore: 50 }));

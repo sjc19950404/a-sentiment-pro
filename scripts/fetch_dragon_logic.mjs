@@ -229,6 +229,7 @@ async function main() {
   }
 
   let dragons;
+  let failedBatches = 0;   // 部分批次失败计数（下游据此判 degraded）
   if (MOCK) {
     dragons = buildMockDragons(stocks);
   } else {
@@ -251,7 +252,8 @@ async function main() {
           });
         });
       } catch (e) {
-        console.error(`[dragon] ⚠ 批次失败：${e && e.message ? e.message : e}（继续，不阻塞）`);
+        failedBatches += 1;
+        console.error(`[dragon] ⚠ 批次失败：${e && e.message ? e.message : e}（继续，不阻塞；本轮降级）`);
       }
       await new Promise((r) => setTimeout(r, 300));
     }
@@ -265,15 +267,20 @@ async function main() {
   }
 
   const pureCount = dragons.filter((d) => d.is_pure_sentiment).length;
-  if (!MOCK) saveCache('dragon-logic', tradeDate, ladderHash, { dragons });
+  // 降级显式化（2026-11-28）：任一批次失败 → degraded=true（下游 glm_guard 按 degraded!==true 才采信），
+  // 绝不把部分推演冒充全量；失败档不写缓存，下轮重跑。
+  const dragonDegraded = failedBatches > 0;
+  if (!MOCK && !dragonDegraded) saveCache('dragon-logic', tradeDate, ladderHash, { dragons });
   const payload = {
     kind: 'llm-dragon-logic', version: 1, asOfDate: tradeDate, generatedAt: bjStamp(),
     cachedFrom: null,
-    model: MOCK ? 'mock' : (glmConfig().MODEL || null),
+    model: dragonDegraded ? null : (MOCK ? 'mock' : (glmConfig().MODEL || null)),
     source: MOCK ? 'mock' : (mood ? 'ztpool+macro-sector-sentiment' : 'ztpool'),
-    scanned: stocks.length, limit: LIMIT, dragons,
-    degraded: false,
-    note: '妖股逻辑推演（方向C）：连板股→GLM 推断涨停逻辑/是否纯情绪炒作。纯参考，绝不修改 regime/emotion 原始分数；由下游代码（如 paper.js）决定采不采纳（例：对纯情绪炒作且高连板的票谨慎追高）。',
+    scanned: stocks.length, scannedOk: dragons.length, failedBatches, limit: LIMIT, dragons,
+    degraded: dragonDegraded,
+    note: dragonDegraded
+      ? `⚠ ${failedBatches} 个批次失败：妖股逻辑基于残缺样本（成功 ${dragons.length}/${stocks.length} 只），不可作完整结论；已按 degraded 标记，不写缓存。`
+      : '妖股逻辑推演（方向C）：连板股→GLM 推断涨停逻辑/是否纯情绪炒作。纯参考，绝不修改 regime/emotion 原始分数；由下游代码（如 paper.js）决定采不采纳（例：对纯情绪炒作且高连板的票谨慎追高）。',
   };
   atomicWriteJSON(fileURLToPath(OUT), JSON.stringify(payload, null, 1));
   console.log(`[dragon] 推演 ${dragons.length} 只 | 纯情绪炒作 ${pureCount} 只`);

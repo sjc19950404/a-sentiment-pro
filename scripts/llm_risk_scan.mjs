@@ -240,13 +240,17 @@ async function main() {
 
   const BATCH = MOCK ? 40 : 10;
   const results = [];
+  let failedBatches = 0;
+  let scannedOk = 0;
   for (let i = 0; i < toScan.length; i += BATCH) {
     const batch = toScan.slice(i, i + BATCH);
     try {
       const r = await scanBatch(batch, annMap, tradeDate);
       (Array.isArray(r) ? r : []).forEach((x) => { if (x && x.code) results.push(x); });
+      scannedOk += batch.length;
     } catch (e) {
-      console.error(`[risk-scan] ⚠ 批次失败：${e && e.message ? e.message : e}（继续，不阻塞）`);
+      failedBatches += 1;
+      console.error(`[risk-scan] ⚠ 批次失败：${e && e.message ? e.message : e}（继续，不阻塞；本轮降级）`);
     }
   }
 
@@ -271,7 +275,10 @@ async function main() {
   });
   const blacklist = [...dedup.values()];
 
-  const degraded = false; // 真实模式调用失败已在批次内捕获并继续；此处仅全无候选才 degenerate
+  // 降级显式化（2026-11-28）：任一 GLM 批次失败 → degraded=true，黑名单不完整，
+  // 下游据此知道「空表 ≠ 已清白」，绝不把部分失败冒充扫描完成。
+  // 注意 fail-open 语义不变：degraded 只做标记，blacklist 命中才封禁，空表仍不误伤建仓。
+  const degraded = failedBatches > 0 || (!MOCK && !Object.keys(annMap).length);
   const payload = {
     kind: 'llm-risk-blacklist',
     version: 1,
@@ -280,12 +287,16 @@ async function main() {
     model: MOCK ? 'mock-heuristic' : (glmConfig().MODEL || null),
     source: MOCK ? 'mock-announcements' : (Object.keys(annMap).length ? 'announcements-latest.json' : 'none'),
     scanned: toScan.length,
+    scannedOk,
+    failedBatches,
     universe: UNIVERSE,
     limit: LIMIT,
     blacklist,
     degraded,
-    note: '正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，'
-      + '未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。',
+    note: degraded
+      ? `⚠ 扫描不完整（${failedBatches} 批失败/无公告源）：黑名单可能漏封，空表 ≠ 无风险；建仓守卫 fail-open 不变。`
+      : '正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，'
+        + '未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。',
   };
 
   atomicWriteJSON(fileURLToPath(OUT), JSON.stringify(payload, null, 1));

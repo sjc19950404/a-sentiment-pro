@@ -276,6 +276,9 @@ async function main() {
     details.push({ code: c, name: nameMap.get(c) || c, announcements: arr });
   }
 
+  // 降级显式化（2026-11-28）：真实模式两源皆空 / 单源空 → degraded=true，
+  // 下游排雷机据此知道「空表 ≠ 已清白」，不把抓取失败冒充「今日无公告」。
+  const emptySources = !MOCK && Object.keys(announcements).length === 0;
   const payload = {
     date: tradeDate,
     source: sourceLabel,
@@ -284,6 +287,10 @@ async function main() {
     count: Object.keys(announcements).length,
     announcements,
     details,
+    degraded: emptySources,
+    note: emptySources
+      ? '⚠ 双源（东财/新浪）均未取到公告：空表 ≠ 今日无公告，抓取链路可能失败；排雷判定不可采信。'
+      : undefined,
   };
   atomicWriteJSON(fileURLToPath(OUT), JSON.stringify(payload, null, 1));
   console.log(`[fetch-ann] 候选 ${stocks.length} 只 → 抓取公告覆盖 ${Object.keys(announcements).length} 只`

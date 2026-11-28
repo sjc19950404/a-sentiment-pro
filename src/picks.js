@@ -119,6 +119,11 @@ export const POSITION_TIERS = [
 
 const r2 = (v) => Math.round(v * 100) / 100;
 const finite = (v) => Number.isFinite(+v);
+// 严格数值判据（2026-11-28）：与 predict.js 的 finite 同源，拒绝 null/''/boolean。
+// 仅用于「缺失→null 必须保留」的字段（如 zt_count）：普通 finite 的 +null===0 会把
+// 「涨停家数缺失」变成 0，进而触发 predict 的 scarcity 因子（<40 → +8.2 分），
+// 数据最缺的一天反而拿到最强加分。不能全局替换 finite（其他处依赖宽松语义）。
+const finiteStrict = (v) => v != null && v !== '' && typeof v !== 'boolean' && Number.isFinite(+v);
 
 // ────────────────────────── 一、市场档位 ──────────────────────────
 
@@ -724,7 +729,7 @@ export function recommendPicks(day, ctx = {}) {
   });
 
   // 交给预测引擎：剔除大概率亏的，连板概率高的置顶，其余按上涨概率排序
-  const ztCount = finite(d.summary && d.summary.zt_count) ? +d.summary.zt_count : null;
+  const ztCount = finiteStrict(d.summary && d.summary.zt_count) ? +d.summary.zt_count : null;
   const pred = predictPicks(enriched, {
     topN, ztCount, minProb: ctx.minProb, stopLossPct: ctx.stopLossPct,
     streakTopMin: ctx.streakTopMin, firstBoardBoost: ctx.firstBoardBoost,

@@ -7,7 +7,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  PAIN_THRESHOLDS, ZT_THRESHOLD_PCT,
+  PAIN_THRESHOLDS, ZT_THRESHOLD_PCT, ztThresholdOf,
   median, mean,
   prevZtPerformance, advanceFailure, bigLossStocks, painVerdict, painReport, stalePainReason,
 } from '../src/pain.js';
@@ -73,6 +73,39 @@ test('prevZtPerformance：再涨停/跌停/大面 三分口径互不混淆', () 
   assert.equal(r.limitUpAgain, 2);
   assert.equal(r.limitDown, 1);
   assert.equal(r.bigLoss, 2);
+});
+
+test('ztThresholdOf：按板段返回涨跌停阈值（主板9.8/创业科创19.8/北交所29.8）', () => {
+  assert.equal(ztThresholdOf('600001'), 9.8);  // 沪市主板
+  assert.equal(ztThresholdOf('000001'), 9.8);  // 深市主板
+  assert.equal(ztThresholdOf('300001'), 19.8); // 创业板
+  assert.equal(ztThresholdOf('688001'), 19.8); // 科创板
+  assert.equal(ztThresholdOf('830001'), 29.8); // 北交所
+  assert.equal(ztThresholdOf('A'), 9.8);       // 未知代码回退主板（向后兼容）
+});
+
+test('prevZtPerformance：创业板 +12% 不算再涨停（板段阈值，2026-11-28 修正）', () => {
+  // 统一 9.8% 旧口径会把创业板 +12% 误判为"再涨停"，系统性高估赚钱效应。
+  const q = {
+    '300001': { changePct: 12 },   // 创业板：未涨停
+    '300002': { changePct: 19.9 }, // 创业板：涨停
+    '600001': { changePct: 9.9 },  // 主板：涨停
+    '300003': { changePct: -12 },  // 创业板：未跌停
+    '300004': { changePct: -20 },  // 创业板：跌停
+  };
+  const r = prevZtPerformance(q, Object.keys(q));
+  assert.equal(r.limitUpAgain, 2, '创业板19.9 + 主板9.9 才算再涨停，创业12%不算');
+  assert.equal(r.limitDown, 1, '创业板-20 才算跌停，-12%不算');
+});
+
+test('advanceFailure：创业板 +12% 不算封板成功（板段阈值）', () => {
+  const q = { '300001': { changePct: 12 }, '600001': { changePct: 9.9 } };
+  const lb = { '300001': 2, '600001': 2 };
+  const r = advanceFailure(q, lb);
+  assert.equal(r.n, 2);
+  assert.equal(r.kept, 1, '只有主板9.9算封板，创业12%算失败');
+  assert.equal(r.failed, 1);
+  assert.equal(r.failRate, 0.5);
 });
 
 test('prevZtPerformance：样本过少时 reliable=false 且给出提示（不硬给结论）', () => {

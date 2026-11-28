@@ -260,7 +260,7 @@ function getAsOfDate() {
   return todayBeijing();
 }
 
-function writePayload({ asOfDate, newsDate, model, macro, sectors, events, scanned, source, degraded, blackTalk, cachedFrom }) {
+function writePayload({ asOfDate, newsDate, model, macro, sectors, events, scanned, scannedOk, source, degraded, blackTalk, cachedFrom, note }) {
   const payload = {
     kind: 'macro-sector-sentiment-latest',
     version: 1,
@@ -273,13 +273,14 @@ function writePayload({ asOfDate, newsDate, model, macro, sectors, events, scann
     sectors,
     events,                   // 全量逐条判定（审计用）
     scanned,
+    scannedOk: scannedOk ?? scanned,  // 实际成功分类条数（部分失败时 < scanned）
     source,
     degraded: !!degraded,
     blackTalk: degraded ? null : (blackTalk || null),
-    note: degraded
+    note: note || (degraded
       ? '新闻抓取/GLM 获取失败兜底档（中性占位，不冒充真实情绪）。'
       : '板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；'
-        + 'score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。',
+        + 'score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。'),
   };
   atomicWriteJSON(fileURLToPath(OUT), JSON.stringify(payload, null, 1));
   return payload;
@@ -328,6 +329,7 @@ async function main() {
   }
 
   let events;
+  let failedBatches = 0;   // 部分批次失败计数（下游据此判 degraded，不把部分结果冒充完整）
   if (MOCK) {
     events = rawItems;
   } else {
@@ -356,7 +358,8 @@ async function main() {
           }
         });
       } catch (e) {
-        console.error(`[macro-sent] ⚠ 批次分类失败：${e && e.message ? e.message : e}（继续，不阻塞）`);
+        failedBatches += 1;
+        console.error(`[macro-sent] ⚠ 批次分类失败：${e && e.message ? e.message : e}（继续，不阻塞；本轮降级）`);
       }
       await new Promise((r) => setTimeout(r, 1500)); // 错峰，降低 GLM 免费档限流/超时概率
     }
@@ -384,10 +387,24 @@ async function main() {
       console.error(`[macro-sent] ⚠ 黑话生成失败：${e && e.message ? e.message : e}（沿用模板兜底）`);
     }
   }
-  const payload = writePayload({ asOfDate, newsDate, model: MODEL, macro, sectors, events, scanned: rawItems.length, source, degraded: false, blackTalk });
-  /* 缓存 LLM 结论（同日同快照复读用；degraded 分支不缓存——失败兜底不可固化） */
-  saveCache('macro-sector', asOfDate, newsHash, { events, blackTalk, macro });
-  console.log(`[macro-sent] LLM 结论已缓存（${asOfDate}/${newsHash}）——同日重跑将复读`);
+  // 降级显式化（2026-11-28）：任一分类批次失败 → degraded=true，
+  // 下游按 degraded!==true 才采信，绝不把部分样本冒充全量情绪。缓存亦不固化失败档。
+  const macroDegraded = failedBatches > 0;
+  const payload = writePayload({
+    asOfDate, newsDate, model: MODEL, macro, sectors, events,
+    scanned: rawItems.length, scannedOk: events.length, source,
+    degraded: macroDegraded, blackTalk,
+    note: macroDegraded
+      ? `⚠ ${failedBatches} 个分类批次失败：板块情绪基于残缺样本（成功 ${events.length}/${rawItems.length} 条），不可作完整结论；已按 degraded 标记。`
+      : undefined,
+  });
+  if (!macroDegraded) {
+    /* 缓存 LLM 结论（同日同快照复读用；degraded 分支不缓存——失败兜底不可固化） */
+    saveCache('macro-sector', asOfDate, newsHash, { events, blackTalk, macro });
+    console.log(`[macro-sent] LLM 结论已缓存（${asOfDate}/${newsHash}）——同日重跑将复读`);
+  } else {
+    console.log(`[macro-sent] ⚠ 本轮降级（${failedBatches} 批失败），不写缓存，下轮重跑`);
+  }
   console.log(`[macro-sent] 黑话：${blackTalk || '（模板兜底）'}`);
   console.log(`[macro-sent] ${asOfDate} 宏观情绪=${payload.macro.label}(${payload.macro.sentiment}) | 涉及板块 ${sectors.length} 个`);
   sectors.slice(0, 8).forEach((s) => console.log(`   ${s.sector}: ${s.score} (${s.newsCount}条, 多${s.bullish}/空${s.bearish})`));

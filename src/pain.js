@@ -57,9 +57,20 @@ export const PAIN_THRESHOLDS = {
 };
 
 // 涨停阈值：不同板块制度不同。这里只用于"今天是否仍涨停"的判定。
-// 取 9.8% 作为统一门槛——主板 10%、创业/科创 20% 都覆盖得到，
-// 且 ST 5% 票会被判为"未涨停"，与"接力失败"的直觉一致（ST 本身不参与连板接力）。
-export const ZT_THRESHOLD_PCT = 9.8;
+// ⚠ 2026-11-28 修正：此前用统一 9.8% 门槛，导致创业板/科创板 +12%（未涨停）被误判为
+//   "今日再度涨停"、−10%~−19.9%（未跌停）被误判为跌停——亏钱效应/晋级失败率被系统性高估。
+//   现按 boardOf 的 limitPct 分板段判定，阈值 = 涨跌停幅 − 0.2pp 容差：
+//   主板 9.8 / 创业·科创 19.8 / 北交所 29.8，与 predict.js、research_baseline 口径一致。
+//   ST（5%）不参与连板接力，仍按主板口径判（其 +5% 不会命中 9.8，与直觉一致）。
+export const ZT_THRESHOLD_PCT = 9.8; // 主板阈值（保留常量供外部引用/向后兼容）
+
+/** 按股票代码返回"再涨停"判定阈值（百分数）。主板9.8 / 创业科创19.8 / 北交所29.8；
+ *  未知板块回退主板 9.8（保守，不误判封板）。 */
+export function ztThresholdOf(code) {
+  const bo = boardOf(String(code));
+  const lim = bo && Number.isFinite(bo.limitPct) ? +bo.limitPct : 0.10;
+  return Math.round((lim * 100 - 0.2) * 10) / 10;
+}
 
 /** 安全取数：非有限数一律 null（不把 undefined/NaN 混进统计）
  *
@@ -101,13 +112,15 @@ export function prevZtPerformance(curQuotes, prevZtCodes, opts = {}) {
   const codes = (Array.isArray(prevZtCodes) ? prevZtCodes : []).map(String);
   const quotes = curQuotes && typeof curQuotes === 'object' ? curQuotes : {};
 
-  const chg = [];
+  const chg = [];       // 数值数组（统计均值/中位数/翻绿率用）
+  const chgWithCode = []; // {code, v}（按板段判涨跌停用；2026-11-28）
   let missing = 0;
   for (const c of codes) {
     const q = quotes[c];
     const v = num(q && q.changePct);
     if (v == null) { missing++; continue; }
     chg.push(v);
+    chgWithCode.push({ code: c, v });
   }
   const n = chg.length;
   // 样本不足：不给出方向性结论（避免"3 只样本说翻绿 100%"这种噪音被当信号）
@@ -132,9 +145,9 @@ export function prevZtPerformance(curQuotes, prevZtCodes, opts = {}) {
     lossRatio: r2(neg / n),
     worst: r2(Math.min(...chg)),
     best: r2(Math.max(...chg)),
-    // 今日再度涨停（一字或回封）——接力的"成功"侧
-    limitUpAgain: chg.filter((x) => x >= ZT_THRESHOLD_PCT).length,
-    limitDown: chg.filter((x) => x <= -9.8).length,
+    // 今日再度涨停 / 跌停——按板段阈值判定（2026-11-28，见 ztThresholdOf）
+    limitUpAgain: chgWithCode.filter((x) => x.v >= ztThresholdOf(x.code)).length,
+    limitDown: chgWithCode.filter((x) => x.v <= -ztThresholdOf(x.code)).length,
     // 大面：跌幅超阈值
     bigLoss: chg.filter((x) => x <= th.BIG_LOSS_PCT).length,
     note: reliable ? null : `样本 ${n}/${codes.length} 偏少，结论仅供参考`,
@@ -162,7 +175,7 @@ export function advanceFailure(curQuotes, prevZtLb, opts = {}) {
     const q = quotes[String(code)];
     const c = num(q && q.changePct);
     if (c == null) continue; // 缺行情不计入分母（避免把"没数据"当"失败"）
-    const kept = c >= ZT_THRESHOLD_PCT; // 今日是否仍封板
+    const kept = c >= ztThresholdOf(code); // 今日是否仍封板（按板段阈值，2026-11-28）
     const bucket = n >= 4 ? '4+' : String(n);
     const bo = boardOf(String(code)); // 板块识别（创业板/科创板标签）
     tiers[bucket].push({ code: String(code), lb: n, chg: r2(c), kept, board: bo.board, boardLabel: bo.label });
@@ -207,7 +220,7 @@ export function bigLossStocks(curQuotes, opts = {}) {
   for (const [code, q] of Object.entries(quotes)) {
     const c = num(q && q.changePct);
     if (c == null) continue;
-    const isBig = c <= th.BIG_LOSS_PCT || (th.BIG_LOSS_DT && c <= -9.8);
+    const isBig = c <= th.BIG_LOSS_PCT || (th.BIG_LOSS_DT && c <= -ztThresholdOf(code));
     if (isBig) big.push({ code, name: q.name || '', chg: r2(c) });
     const hi = num(q.high), lo = num(q.low), pc = num(q.prevClose);
     if (hi != null && lo != null && pc != null && pc > 0) {
