@@ -14,15 +14,16 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ROUND_COST } from '../../src/cost_model.js';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const { decodeArchive } = await import(resolve(ROOT, 'src/lhb_codec.js'));
 const { computeAllVersions } = await import(resolve(ROOT, 'src/formula_versions.js'));
 const { tierKey, ABSOLUTE_FALLBACK, BASELINE_TIER_POLICY } = await import(resolve(ROOT, 'src/tier_policy.js'));
 
-const VERDICT = Object.freeze({ minCalmar: 0.5, costBps: 0.0015, segments: [90, 90, 91] });
+const VERDICT = Object.freeze({ minCalmar: 0.5, costBps: ROUND_COST, segments: [90, 90, 91] });
 console.log('[verdict] 判据先落库（跑后不改）：①相对全市场等权基准超额 ②Calmar≥0.5 '
-  + '③前90/中90/后91超额符号一致 ④成本 0.15%/次后仍成立 ⑤样本=271日（19日账本不判成立）');
+  + `③前90/中90/后91超额符号一致 ④成本 ${(ROUND_COST * 100).toFixed(2)}%/次后仍成立 ⑤样本=271日（19日账本不判成立）`);
 
 const arch = decodeArchive(JSON.parse(readFileSync(resolve(ROOT, 'data/archive.json'), 'utf8')));
 const days = (arch.all_days || []).filter((d) => d && d.trade_date);

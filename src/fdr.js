@@ -38,3 +38,31 @@ export function benjaminiHochberg(pValues, alpha = 0.05) {
     note: `BH-FDR：拒绝 ${k}/${n}——控制错误发现率（期望假阳性占比 ≤ α）；探索性筛选用此法，入围者建议再过 Bonferroni 复核`,
   };
 }
+
+/**
+ * 判定链接线（2026-11-28）：把一批带标签的 p 值过 BH-FDR，返回逐项裁决。
+ *
+ * 原先 fdr.js 只有两个纯函数、没有任何调用方——"工具建了但没接线"本身就是短板：
+ * 研究基线同时看十几个分组，单看朴素 5% 会把约 N/20 个纯噪音当成发现。
+ * 本函数让调用方（tools/research/baseline.mjs）把分组 p 值一次性送进来，
+ * 裁决结果写进报告；不改变任何生产推荐/下单行为。
+ *
+ * @param {{label:string, p:number, ...}[]} items 待筛选假设（每项须带 p）
+ * @returns {{method:string, alpha:number, n:number, k:number, threshold:number|null,
+ *            decisions:{label:string, p:number, rejected:boolean, ...}[], note:string}}
+ */
+export function screenPValues(items, alpha = 0.05) {
+  const list = Array.isArray(items)
+    ? items.filter((x) => x && x.p != null && x.p !== '' && Number.isFinite(Number(x.p)))
+    : [];
+  const bh = benjaminiHochberg(list.map((x) => Number(x.p)), alpha);
+  return {
+    method: bh.method,
+    alpha,
+    n: list.length,
+    k: bh.k,
+    threshold: bh.threshold,
+    decisions: list.map((x, i) => ({ ...x, p: Number(x.p), rejected: !!bh.rejected[i] })),
+    note: bh.note,
+  };
+}

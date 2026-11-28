@@ -1,7 +1,10 @@
 // 多重检验校正测试（2026-11-09 外部拍板②）：Bonferroni + Benjamini-Hochberg 经典例
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bonferroni, benjaminiHochberg } from '../src/fdr.js';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { dirname, join } from 'node:path';
+import { bonferroni, benjaminiHochberg, screenPValues } from '../src/fdr.js';
 
 test('Bonferroni：阈值 α/n——4 个同期检验 0.05 → 0.0125', () => {
   const r = bonferroni([0.001, 0.006, 0.02, 0.5], 0.05);
@@ -50,4 +53,26 @@ test('BH-FDR：单检验退化为普通检验', () => {
 test('空输入：两方法都安全返回', () => {
   assert.equal(bonferroni([], 0.05).n, 0);
   assert.equal(benjaminiHochberg([], 0.05).n, 0);
+});
+
+test('判定链接线：screenPValues 把标签与 p 值一起送过 BH，逐项给裁决', () => {
+  const r = screenPValues([
+    { label: '低换手首板', p: 0.001, n: 72 },
+    { label: '高换手', p: 0.9, n: 616 },
+    { label: '坏档', p: null },
+  ], 0.05);
+  assert.equal(r.method, 'benjamini-hochberg');
+  assert.equal(r.n, 2, '非法 p 值不污染检验总数');
+  assert.equal(r.decisions.length, 2);
+  assert.equal(r.decisions[0].label, '低换手首板');
+  assert.equal(r.decisions[0].rejected, true);
+  assert.equal(r.decisions[1].rejected, false);
+});
+
+test('判定链接线：研究基线必须调用 screenPValues 并把裁决写进报告', () => {
+  const src = readFileSync(join(dirname(fileURLToPath(import.meta.url)),
+    '..', 'tools', 'research', 'baseline.mjs'), 'utf8');
+  assert.match(src, /screenPValues\(items, 0\.05\)/, 'FDR 工具仍只是建了没接');
+  assert.match(src, /## 5c\. 多重检验校正/, '报告里没有 FDR 裁决段');
+  assert.match(src, /不进入 predict\.js 下单\/推荐逻辑/, 'FDR 不得越权变成下单信号');
 });

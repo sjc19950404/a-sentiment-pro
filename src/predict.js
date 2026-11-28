@@ -75,6 +75,9 @@ const r2less = null; // 占位：本文件不需要 r2，保留结构清晰
 //    依赖方向是单向的：predict → lhbfilter（lhbfilter 不引 predict），不成环。
 //    放在这里而不是文件顶部 import 区，是为了紧邻使用点、让「为什么有依赖」一眼可见。
 import { isNetOutflow, LHB_NET_OUTFLOW_PENALTY, FLAG_LHB } from './lhbfilter.js';
+// 成本口径（2026-11-28）：历史分组中位是税前值，显式披露往返成本，
+//   避免"正期望"被误读成扣费后仍成立的收益承诺。cost_model 零依赖，浏览器 bundle 安全。
+import { ROUND_COST_PCT } from './cost_model.js';
 
 /**
  * 「有真实数值」判据。**不能用 Number.isFinite(+v)**——`+null === 0`、`+'' === 0`、
@@ -353,7 +356,12 @@ export function expectedReturn(c) {
       ? `该特征分组样本量仅 ${atClose.n} 例，不足以下结论——当作「无实测依据」看待更安全。`
       : '该特征分组实测中位涨幅接近零或为负，没有统计上的买入价值。';
   }
-  return { atClose, atOpen, verdict, warn };
+  // 2026-11-28 口径诚实：历史分组是税前中位，不能让读者当成扣费后的收益承诺；
+  //   研究基线明确"未证明可交易 alpha"，推荐只能是描述性证据，不是建议。
+  const costCaveat = `历史分组中位为税前；按统一成本口径往返约 ${ROUND_COST_PCT.toFixed(2)}%，净额需自行折算。`;
+  const researchCaveat = '研究基线结论：未证明任何可交易的正向 alpha；以下是描述性分组统计，不构成投资建议。';
+  warn = warn ? `${warn} ${costCaveat}` : costCaveat;
+  return { atClose, atOpen, verdict, warn, roundTripCostPct: ROUND_COST_PCT, costCaveat, researchCaveat };
 }
 
 /**

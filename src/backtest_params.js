@@ -9,6 +9,7 @@
 //   2) v1 没有"N 日固定离场"：出场由共享 settleDay 引擎规则驱动（见下方 EXIT_*），
 //      v2 复用同一引擎即可保证离场逐位一致，无需（也不该）单独设 N 日固定。
 import config from './config.js';
+import { COSTS, ROUND_COST } from './cost_model.js';
 
 const LIVE = config.params.live;
 const STOPS = LIVE.stops;
@@ -22,13 +23,10 @@ export const SHARED = {
   MAX_POS: config.backtest.maxPos, // 1：v1 实测单仓位
   SINGLE_STOCK_CAP: 0.20,          // paper.js 单票硬上限（maxPos=1 时冗余但保留）
 
-  // —— 成本（与 config.backtest.costs 逐位相等）——
-  COSTS: {
-    comm: LIVE.costModel.comm,   // 0.0003 双边
-    stamp: LIVE.costModel.stamp, // 0.0005 卖出
-    slip: LIVE.costModel.slip,   // 0.0002 双向滑点
-  },
-  ROUND_COST: LIVE.costModel.comm * 2 + LIVE.costModel.stamp + LIVE.costModel.slip * 2,
+  // —— 成本（运行时常量源=cost_model.js；与 config.backtest.costs 逐位相等由
+  //   test/cost_model.test.mjs 锁死，避免"三处各写一遍"的口径漂移）——
+  COSTS,
+  ROUND_COST,
 
   // —— 出场纪律（v1/v2 共用同一套 settleDay 出场引擎；v2 不设独立 N 日固定）——
   EXIT_HARD_STOP: STOPS.stopLoss,            // -0.08 硬止损（baseHardStopPct 同）

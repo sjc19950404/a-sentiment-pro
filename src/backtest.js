@@ -5,6 +5,7 @@
 //           回撤动态降仓 / 交易成本按仓位变动幅度计提。
 // 本文件供 scripts/backtest.mjs（服务端预生成 data/backtest.json）与单测使用；
 // 浏览器端只渲染预生成结果，因此前端无需打包构建。
+import { COSTS } from './cost_model.js';
 
 export const ANN = 252; // 年化系数
 
@@ -22,7 +23,7 @@ export const BASE_PARAMS = {
 export const V52_PARAMS = {
   ...BASE_PARAMS,
   maxPos: 1.0, stopLoss: -0.08, ddTrigger: -0.15, maxPosChg: 0.2,
-  comm: 0.0003, stamp: 0.0005, slip: 0.0002,
+  ...COSTS,
 };
 
 const clamp = (x, lo, hi) => Math.min(Math.max(x, lo), hi);

@@ -20,10 +20,16 @@
 //   未提交的本地改动会被冲掉（params_changelog.json 即是前车之鉴）。
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { decodeArchive } from '../../src/lhb_codec.js';
 import { atomicWriteJSON } from '../../src/fsutil.js';
+// FDR 接线（2026-11-28）：此前 fdr.js 只是"建了没接"的纯工具；研究基线同时看十几个
+// 分组，朴素 5% 会把约 N/20 个纯噪音误当发现。这里把分组检验一次性送过 BH-FDR。
+import { screenPValues } from '../../src/fdr.js';
 
-const ROOT = resolve(dirname(new URL(import.meta.url).pathname), '../..');
+// Windows 下 new URL(import.meta.url).pathname 是 /C:/...，resolve 会拼出 C:\C:\...
+// 导致 atomicWriteJSON 写临时文件 ENOENT（实测 2026-11-28）；统一用 fileURLToPath。
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const J = (p) => { try { return JSON.parse(readFileSync(resolve(ROOT, p), 'utf8')); } catch (e) { return { __err: e.message }; } };
 const r2 = (v) => (Number.isFinite(v) ? Math.round(v * 100) / 100 : null);
 const pct = (v) => (Number.isFinite(v) ? r2(v * 100) : null);
@@ -286,10 +292,43 @@ try {
   reportHealth = { total: files.length, byKindStatus: c, note: '周报 win_rate=null（剧本绑定缺席）；无月度报告；状态多为 degraded（字段缺失）。' };
 } catch (e) { reportHealth = { error: e.message }; }
 
+// ── 多重检验校正接线（FDR）──────────────────────────────────────────────────
+// 单侧二项检验的正态近似：H0=上涨概率 50%，H1>50%。只用报告里已有的 n/upPct，
+// 不重算收益、不改任何生产档。p 值交给 src/fdr.js 的 BH 步进法统一裁决。
+function normCdf(z) {
+  const t = 1 / (1 + 0.2316419 * Math.abs(z));
+  const d = 0.3989422804014327 * Math.exp(-z * z / 2);
+  const p = d * t * (0.319381530 + t * (-0.356563782
+    + t * (1.781477937 + t * (-1.821255978 + t * 1.330274429))));
+  return z > 0 ? 1 - p : p;
+}
+function upPctPValue(g) {
+  const n = Number(g && g.n);
+  const up = Number(String((g && g.upPct) ?? '').replace('%', ''));
+  if (!Number.isFinite(n) || n < 20 || !Number.isFinite(up)) return null;
+  const phat = Math.max(0, Math.min(1, up / 100));
+  const z = (phat - 0.5) / Math.sqrt(0.25 / n);
+  const p = 1 - normCdf(z);
+  return Number.isFinite(p) ? Math.min(1, Math.max(0, p)) : null;
+}
+function screenGroupFindings(src) {
+  const groups = src && Array.isArray(src.groups) ? src.groups : [];
+  const items = groups.map((g) => ({
+    label: g && g.label ? g.label : '(未命名分组)',
+    n: Number(g && g.n) || 0,
+    upPct: (g && g.upPct) ?? null,
+    p: upPctPValue(g),
+  })).filter((x) => Number.isFinite(x.p));
+  return screenPValues(items, 0.05);
+}
+
 // ════════════════════════════════════════════════════════════════════════════
 // 汇总 + 写盘
 // ════════════════════════════════════════════════════════════════════════════
 const generatedAt = new Date().toISOString().slice(0, 19);
+const predictCalibration = buildPredictCalibration();
+// 优先用无偏的 257 天重校准分组；它缺席时才退到有存活偏差的档案内查表分组。
+const multipleTesting = screenGroupFindings(proper.available ? proper : predictCalibration);
 const baseline = {
   schema: 'research-baseline-v1',
   generatedAt,
@@ -297,8 +336,9 @@ const baseline = {
   indexBacktest: idxBacktest,
   versionRegressionIC: ic,
   strategyBacktests: strategies,
-  predictCalibration257d: buildPredictCalibration(),
+  predictCalibration257d: predictCalibration,
   predictCalibrationProper257d: proper,
+  multipleTesting,
   dualTrackP2: p2,
   paramsGovernance: params,
   reportHealth,
@@ -371,6 +411,21 @@ if (baseline.predictCalibrationProper257d.available) {
   md.push('');
 } else {
   md.push(`- streak_backtest.json 暂缺，退化为 5) 档案内查表（有偏差）。运行 node scripts/backtest_limit_up_streak.mjs 可生成。`);
+  md.push('');
+}
+// 5c) FDR 判定链：同期看十几个分组，必须校正多重检验，不能逐条按朴素 5% 判"有效"。
+{
+  const mt = baseline.multipleTesting;
+  const survived = mt.decisions.filter((d) => d.rejected).map((d) => d.label);
+  md.push(`## 5c. 多重检验校正（BH-FDR，已接入判定链）`);
+  md.push(`- 方法：对上方 ${mt.n} 个分组的上涨占比做单侧二项近似检验（H0=上涨概率 50%），再交给 \`src/fdr.js\` 的 Benjamini-Hochberg 步进法（α=${mt.alpha}）统一裁决。`);
+  md.push(`- 结果：${mt.k}/${mt.n} 个分组通过；${survived.length ? survived.join('、') : '无'}。`);
+  md.push('');
+  md.push('| 分组 | n | 上涨% | p 值 | BH 通过 |');
+  md.push('|---|---|---|---|---|');
+  for (const d of mt.decisions) md.push(`| ${d.label} | ${d.n} | ${d.upPct ?? '—'} | ${d.p.toFixed(4)} | ${d.rejected ? '是' : '否'} |`);
+  md.push('');
+  md.push('- 纪律：通过 FDR 只说明"同期检验里假阳性比例可控"，不等于可交易 alpha；本判定链不进入 predict.js 下单/推荐逻辑。');
   md.push('');
 }
 md.push(`## 6. 双轨 P2 状态`);
