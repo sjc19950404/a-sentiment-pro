@@ -2693,6 +2693,13 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       /addEventListener\(\s*'error'/.test(src) && /noteRuntimeError/.test(src), '缺运行期兜底');
     check('错误边界：app.js 注册了 unhandledrejection 兜底',
       /addEventListener\(\s*'unhandledrejection'/.test(src), '缺 Promise 拒绝兜底');
+    // 2026-11-28：失败可见性补漏。旧实现两处静默都要锁住：
+    //   ① 横幅已挂出时 runtime error 直接 return（错误被吞）；
+    //   ② 排雷黑名单加载失败/降级静默置 null（降级伪装成"没风险"）。
+    check('错误边界：横幅已显示时运行期错误追加而非直接 return',
+      /if \(!box\.hidden\) \{[\s\S]{0,900}list\.appendChild\(row\)/.test(src), '运行期错误仍被横幅早退吞掉');
+    check('排雷黑名单：失败/降级进 LOAD_RESULTS 并重刷横幅（fail-open 不变）',
+      /noteLoad\('排雷黑名单'/.test(src) && /renderOfflineBar\(HEALTH\)/.test(src), '加载失败仍静默');
     check('离线看盘：app.js 监听 SW 的 data-offline/data-online 消息',
       /data-offline/.test(src) && /data-online/.test(src), '');
 

@@ -473,15 +473,38 @@ function noteRuntimeError(err) {
   const m = (E && typeof E.runtimeErrorModel === 'function')
     ? E.runtimeErrorModel(err, frameNow())
     : { title: '页面运行出错', message: String((err && err.message) || err), lines: [] };
-  // 复用横幅容器：这是"有话说"，不是一个新面板（多开容器＝多一处要维护的空态）
+  // 复用横幅容器：这是"有话说"，不是一个新面板（多开容器＝多一处要维护的空态）。
   const box = $('offlineBar');
-  if (!box || !box.hidden) return;
+  if (!box) return;
+  const lines = [m.message || '', ...(Array.isArray(m.lines) ? m.lines : [])].filter(Boolean);
+  // 旧实现 `if (!box || !box.hidden) return`：横幅已因陈旧/降级挂出时，运行期错误
+  // 直接被吞。这里改为**追加**到现有横幅——不清空已渲染内容，也不让新错误无声消失。
+  if (!box.hidden) {
+    const head = box.querySelector('.ob-head');
+    if (head && !/页面运行出错/.test(head.textContent || '')) {
+      const chip = document.createElement('span');
+      chip.className = 'ob-chip degraded';
+      chip.textContent = m.title || '运行出错';
+      head.appendChild(chip);
+    }
+    const list = box.querySelector('.ob-lines');
+    if (list) {
+      for (const line of lines) {
+        const row = document.createElement('div');
+        row.className = 'ob-line';
+        row.textContent = line;
+        list.appendChild(row);
+      }
+    } else {
+      box.insertAdjacentHTML('beforeend', `<div class="ob-lines">${lines.map((l) => `<div class="ob-line">${esc(l)}</div>`).join('')}</div>`);
+    }
+    return;
+  }
   box.hidden = false;
   box.className = 'offline-bar ob-degraded';
   box.innerHTML = `<div class="ob-inner ob-degraded">`
     + `<div class="ob-head"><span class="ob-chip degraded">${esc(m.title || '运行出错')}</span></div>`
-    + `<div class="ob-lines"><div class="ob-line">${esc(m.message || '')}</div>`
-    + (m.lines || []).map((l) => `<div class="ob-line">${esc(l)}</div>`).join('') + `</div>`
+    + `<div class="ob-lines">${lines.map((l) => `<div class="ob-line">${esc(l)}</div>`).join('')}</div>`
     + `<div class="ob-note">数据仅供参考，不构成投资建议。</div></div>`;
 }
 
@@ -2779,12 +2802,29 @@ async function loadHealth() {
       .then((j) => { MANUAL_REVIEW = (j && Array.isArray(j.entries)) ? j : null; renderDirty(DIRTY); })
       .catch(() => {});
     // AI 深度情报·排雷黑名单（方向 A）：盘后由 scripts/llm_risk_scan.mjs 落盘
-    //   data/llm_risk-blacklist.json，前端拉取供「选股池/详情抽屉打标 + 模拟交易台下单预检拦截」。
-    //   fail-open：档缺失/解析失败 → window.__glmBlacklist=null（不打标、不拦截，绝不误伤）。
+    //   data/llm_risk_blacklist.json，前端拉取供「选股池/详情抽屉打标 + 模拟交易台下单预检拦截」。
+    //   fail-open 语义不变：档缺失/解析失败 → window.__glmBlacklist=null（不打标、不拦截，绝不误伤）。
+    //   2026-11-28：旧版静默置 null，用户看到的"没风险"可能其实是"没扫到/没加载"。
+    //   失败与 degraded 一律进 LOAD_RESULTS 并重刷横幅——降级必须可见，但不改变拦截行为。
     dget('./data/llm_risk_blacklist.json?_=' + Date.now(), { cache: 'no-store' })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((j) => { window.__glmBlacklist = (j && Array.isArray(j.blacklist)) ? j : null; })
-      .catch(() => { window.__glmBlacklist = null; });
+      .then((r) => {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.json();
+      })
+      .then((j) => {
+        const okShape = !!(j && Array.isArray(j.blacklist));
+        const degraded = !!(j && (j.degraded === true || j.degraded === 'true'));
+        window.__glmBlacklist = okShape ? j : null;
+        noteLoad('排雷黑名单', okShape && !degraded,
+          degraded ? new Error(String(j.degradedReason || j.note || '排雷扫描降级'))
+            : (okShape ? null : new Error('排雷黑名单结构异常')));
+        renderOfflineBar(HEALTH);
+      })
+      .catch((e) => {
+        window.__glmBlacklist = null;
+        noteLoad('排雷黑名单', false, e);
+        renderOfflineBar(HEALTH);
+      });
     // 跨源一致性互证（#2）同源同次取。
     XCHECK = s && s.crosscheck ? s.crosscheck : null;
     renderXcheck(XCHECK);

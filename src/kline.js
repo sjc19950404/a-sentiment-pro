@@ -100,9 +100,26 @@ export async function getKline(sym, minLen = 20, cacheDir = KLINE_DIR, opts = {}
     }
   }
   if (staleFallback) {
-    // fail-open：刷新失败回落旧缓存，并明示陈旧（不让调用方误以为是最新数据）
+    // fail-open 不变：刷新失败仍回落旧缓存，不抛错。但旧实现只 console.warn，
+    //   返回数组没有任何标记，调用方无法区分"新鲜数据"与"刷新失败后的旧缓存"。
+    //   2026-11-28：加不可枚举标记（不影响数组长度/JSON/既有遍历），供需要时显式降级。
     console.warn(`[kline] ⚠ ${sym} 缓存陈旧且刷新失败（${lastErr && lastErr.message}），回落旧缓存（末根 ${staleFallback[staleFallback.length - 1].date}）`);
-    return staleFallback;
+    return markRefreshFailed(staleFallback, lastErr);
   }
   throw new Error(`${sym} 日K获取失败: ${lastErr ? lastErr.message : 'unknown'}`);
+}
+
+/** 给 fail-open 回落的旧缓存打标；不可枚举，避免改变数组遍历/序列化行为。 */
+function markRefreshFailed(k, err) {
+  Object.defineProperties(k, {
+    refreshFailed: { value: true, enumerable: false },
+    refreshError: { value: String((err && err.message) || err || 'unknown'), enumerable: false },
+    refreshFailedAt: { value: new Date().toISOString(), enumerable: false },
+  });
+  return k;
+}
+
+/** 调用方判定：这条 K 线是否为"刷新失败后回落的旧缓存"。 */
+export function isRefreshFailedFallback(k) {
+  return !!(k && k.refreshFailed === true);
 }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { getKline, isStaleKlineCache } from '../src/kline.js';
+import { getKline, isStaleKlineCache, isRefreshFailedFallback } from '../src/kline.js';
 
 // C10（2026-11-09 审计修复）：K 线缓存时效校验规格
 //   原实现「缓存命中即返回」——实测 1190 个缓存 1147 个最后日期停在 10-30，
@@ -40,6 +40,7 @@ test('C10 getKline：新鲜缓存直接返回（零网络）', async () => {
   const k = await getKline('sh600001', 20, dir);
   assert.equal(k.length, 30);
   assert.equal(k[k.length - 1].date, today());
+  assert.equal(isRefreshFailedFallback(k), false, '新鲜缓存不得被标成刷新失败');
 });
 
 test('C10 getKline：陈旧缓存 + refreshStale:false → 离线只读旧缓存', async () => {
@@ -59,6 +60,9 @@ test('C10 getKline：陈旧缓存 + 刷新失败 → fail-open 回落旧缓存�
     const k = await getKline('sh600003', 20, dir);
     assert.equal(k.length, 30, '回落旧缓存');
     assert.equal(k[k.length - 1].date, daysAgo(40));
+    assert.equal(isRefreshFailedFallback(k), true, '回落值必须显式标记刷新失败，不能伪装成新鲜数据');
+    assert.equal(typeof k.refreshFailedAt, 'string', '失败时刻留痕');
+    assert.match(k.refreshError, /net down\(test\)/, '失败原因留痕');
   } finally {
     globalThis.fetch = origFetch;
   }
