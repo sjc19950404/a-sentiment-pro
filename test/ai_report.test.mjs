@@ -214,6 +214,25 @@ test('周报：win_rate 剧本口径缺席为 null / week_return 复利 / 周内
   assert.match(r.payload.win_rate_note, /不降级/);
   assert.ok(Math.abs(r.payload.profit_trade_ratio - 2 / 3) < 1e-12, '辅助指标 = 日线盈利占比 2/3');
   assert.match(r.payload.trend_switch_effect.shadow_note, /trackC/);
+  // 2026-11-29 拆字段防呆：三个不同源的事实必须独立呈现——
+  // ① 重放累计（克隆保真锚点，≠ 晋升门禁）② P2 实盘影子生效日（真晋升样本量门禁）
+  // ③ promote_params 与本行无关联。不许再出现「门禁 ≥10，仍须走 promote_params」式焊接。
+  const sn = r.payload.trend_switch_effect.shadow_note;
+  assert.match(sn, /克隆保真锚点，非晋升门禁/, '事实①：重放 episodes 语义标注');
+  assert.match(sn, /P2 实盘影子生效日 0\/10/, '事实②：P2 实盘门禁计数独立呈现（fixture 无 P2 字段 → 如实 0）');
+  assert.match(sn, /promote_params/, '事实③：参数晋升通道单独点名');
+  assert.doesNotMatch(sn, /仍须走 promote_params/, '旧焊接文案必须消失');
+  // 翻档质量台账（降级版）：只记不判；fixture 3 天 1 次翻档、无 B 收益 → 完成窗 0，样本不足
+  const sl = r.payload.shift_ledger;
+  assert.ok(sl, '翻档台账应在 payload');
+  assert.equal(sl.total, 1, 'fixture 1 次翻档（ice→recover）');
+  assert.equal(sl.week_turns, 1, '本周翻档 1 次');
+  assert.deepEqual(sl.complete_windows, { 3: 0, 5: 0, 10: 0 }, '窗口未走完/缺 B → 如实 0，不补假数');
+  assert.equal(sl.recent[0].date, '2026-09-29');
+  assert.equal(sl.recent[0].from, 'ice');
+  assert.equal(sl.recent[0].to, 'recover');
+  assert.equal(sl.recent[0].fwd3, null, '窗口未走完 → fwd 如实 null');
+  assert.match(sl.line, /样本不足，不出归属结论/, '状态行必须带样本不足免责');
   assert.equal(r.payload.param_suggestions[0].topic, 'posGap 阈值');
 });
 

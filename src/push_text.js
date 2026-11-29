@@ -65,6 +65,9 @@ const formatBJ = (iso) => {
   return `${bj.getUTCFullYear()}-${pad(bj.getUTCMonth() + 1)}-${pad(bj.getUTCDate())} ${pad(bj.getUTCHours())}:${pad(bj.getUTCMinutes())}`;
 };
 const pct = (v, digits = 2) => (v == null || !Number.isFinite(v) ? '—' : `${v >= 0 ? '+' : ''}${(v * 100).toFixed(digits)}%`);
+// 幅度口径（回撤等按定义非负的量）：不带正负号——pct 的「非负加 +」会把回撤渲染成
+// 「+0.76%」，读起来像收益（2026-11-29 读者误判实证，顺手修渲染）
+const pctMag = (v, digits = 2) => (v == null || !Number.isFinite(v) ? '—' : `${(v * 100).toFixed(digits)}%`);
 const txt = (v) => (v == null ? '—' : String(v));
 const overseas = (p, key) => {
   const it = (p.overseas || []).find((q) => q && q.key === key);
@@ -325,9 +328,12 @@ export function renderPushText(report) {
       break;
     case 'weekly':
       lines.push(`【AI 报告 · 周报】截至 ${report.date}`);
-      lines.push(`周收益 ${pct(p.week_return)} · 周最大回撤 ${pct(p.max_drawdown_week)} · 盈利日占比 ${pct(p.profit_trade_ratio)}`);
+      lines.push(`周收益 ${pct(p.week_return)} · 周最大回撤 ${pctMag(p.max_drawdown_week)} · 盈利日占比 ${pct(p.profit_trade_ratio)}`);
       lines.push(`趋势切换 ${txt(p.trend_switch_hits)} 次 · 胜率 ${p.win_rate != null ? pct(p.win_rate) : '—（剧本口径，绑定缺席则无值）'}`);
       if (p.trend_switch_effect?.shadow_note) lines.push(p.trend_switch_effect.shadow_note);
+      // 翻档质量台账状态行（2026-11-29 拍板，降级版）：一行、带「样本不足」免责，
+      // 绝不把小样本归属渲染成结论字段
+      if (p.shift_ledger?.line) lines.push(p.shift_ledger.line);
       break;
     case 'signal_sync':
       // 实盘跟单指令：极简、独立成条，不附「采集时间 / 完整版见页面」等尾注（已在主流程保证），直接透出 payload.text

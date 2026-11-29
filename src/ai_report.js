@@ -645,6 +645,66 @@ export function generatePostMarket(input, opts = {}) {
   });
 }
 
+// ── 翻档质量台账（2026-11-29 拍板，降级版）：只记不判 ────────────────────────
+// 背景：一整轮「影子线晋升」误读的根因是呈现层把不同源概念焊成一行。本台账避免
+// 重挖同一个坑：样本密度约 1.4 次/月，绝大多数周 n=1~3——带小 n 的「翻档后 k 日
+// 超额」若渲染成固定结论字段，就是第二个假精确字段。故：只落台账 + 状态行，
+// 完成 5 日窗 <10 笔不出归属结论；样本够门槛自动升级（无需二次立项）。
+// 口径：翻档 = dualTrack 账本日 regime 档位变化（账本口径，自包含于 dualTrackDays，
+// 零新数据文件、零管线改动）；超额 = 翻档日 T 的后续 k 日（T+1..T+k，仓位 T+1 才
+// 生效，与影子轨 T→T+1 语义同款）Σ(dayReturns.A − dayReturns.B)——B=披露口径
+// 参考线，与账本 premiumCum（navA−navB）同一基准；窗口未走完或 B 缺失 → 如实 null。
+const LEDGER_WINDOWS = [3, 5, 10];
+const LEDGER_GATE = 10;
+function buildTurnLedger(allDays, weekStart, weekEnd) {
+  const days = (Array.isArray(allDays) ? allDays : [])
+    .filter((d) => d && d.date && (d.regime || {}).key && d.dayReturns);
+  const turns = [];
+  for (let i = 1; i < days.length; i++) {
+    const from = days[i - 1].regime.key;
+    const to = days[i].regime.key;
+    if (from === to) continue;
+    const rec = { date: days[i].date, from, to };
+    for (const k of LEDGER_WINDOWS) {
+      const seg = days.slice(i + 1, i + 1 + k);
+      const ok = seg.length === k && seg.every((d) => Number.isFinite(num(d.dayReturns.A)) && Number.isFinite(num(d.dayReturns.B)));
+      rec[`fwd${k}`] = ok
+        ? Math.round(seg.reduce((s, d) => s + num(d.dayReturns.A) - num(d.dayReturns.B), 0) * 1e6) / 1e6
+        : null; // 窗口未走完 / 口径缺 B：如实 null，不补假数
+    }
+    turns.push(rec);
+  }
+  const complete = (k) => turns.filter((t) => t[`fwd${k}`] != null).length;
+  const c5 = complete(5);
+  const weekTurns = (weekStart && weekEnd)
+    ? turns.filter((t) => t.date >= weekStart && t.date <= weekEnd).length
+    : null;
+  const byRegimeMap = new Map();
+  for (const t of turns) {
+    if (t.fwd5 == null) continue;
+    const m = byRegimeMap.get(t.to) || { to: t.to, n: 0, sum: 0 };
+    m.n += 1;
+    m.sum += t.fwd5;
+    byRegimeMap.set(t.to, m);
+  }
+  const byRegime = [...byRegimeMap.values()]
+    .map((m) => ({ to: m.to, n: m.n, avg_fwd5: Math.round((m.sum / m.n) * 1e6) / 1e6 }))
+    .sort((a, b) => b.n - a.n);
+  const line = c5 >= LEDGER_GATE
+    ? `翻档台账 ${turns.length} 笔（完成 5 日窗 ${c5}≥${LEDGER_GATE}）· 翻档后 5 日平均超额（A−B）按 regime 分段见页面完整版`
+    : `翻档台账 ${turns.length} 笔（完成 5 日窗 ${c5}/${LEDGER_GATE}）· 样本不足，不出归属结论`;
+  return {
+    week_turns: weekTurns,
+    total: turns.length,
+    complete_windows: { 3: complete(3), 5: c5, 10: complete(10) },
+    gate: LEDGER_GATE,
+    by_regime: byRegime,
+    recent: turns.slice(-5),
+    line,
+    note: '翻档质量台账（降级版 2026-11-29）：只记不判；样本够门槛才出归属结论，届时自动升级',
+  };
+}
+
 /** 周报（本周最后交易日）：周净值、回撤、剧本口径胜率（决议 4）、参数建议。 */
 export function generateWeekly(input, opts = {}) {
   const tradeDate = input.tradeDate;
@@ -682,12 +742,37 @@ export function generateWeekly(input, opts = {}) {
   const tc05 = num(input.dualTrack?.summary?.trackC?.['0.5']?.total); // key '0.5' 含点，不能用 pick 路径（split('.') 会断）
   const cumA = num(pick(input, 'dualTrack.summary.trackA.total'));
   const episodes = num(input.dualTrack?.summary?.trackC?.['0.5']?.episodes);
+  // 2026-11-29 拆字段防呆：原 shadow_note 把三个不同源的概念焊成一行
+  // （重放 episodes / P2 实盘门禁 / promote_params），读者必误读成「只差走流程」。
+  // 现拆为三个独立事实，各自标注自己的门槛与状态。P2 触发节奏按历史均值给下限
+  // （shift 档回归时点不可知，当前沉寂月数动态计算——不写死任何日期）。
+  const dt = input.dualTrack || {};
+  const p2Epi = num(dt.gates?.p2Episodes?.['0.5']) ?? num(dt.summary?.p2BitingEpisodes);
+  const p2Start = dt.p2Start ?? null;
+  const dtDaysAll = Array.isArray(input.dualTrackDays) ? input.dualTrackDays : [];
+  const shiftDays = dtDaysAll.filter((d) => d && (d.regime || {}).key === 'shift');
+  const lastShift = shiftDays.length ? shiftDays[shiftDays.length - 1].date : null;
+  let paceNote = null;
+  if (shiftDays.length >= 2 && dtDaysAll.length >= 2 && tradeDate) {
+    const spanMs = Date.parse(tradeDate) - Date.parse(dtDaysAll[0].date);
+    const months = spanMs / (1000 * 86400 * 30.44);
+    if (months > 0) paceNote = `历史触发节奏约 ${(10 / (shiftDays.length / months)).toFixed(1)} 个月攒满 ${10} 个生效日`;
+  }
+  let dormantNote = null;
+  if (lastShift && tradeDate) {
+    const dorm = (Date.parse(tradeDate) - Date.parse(lastShift)) / (1000 * 86400 * 30.44);
+    dormantNote = dorm >= 1 ? `已沉寂约 ${Math.floor(dorm)} 个月` : `未沉寂`;
+  }
   payload.trend_switch_effect = {
     turns,
     shadow_note: tc05 != null && cumA != null
-      ? `trackC 影子线（0.5 档）累计 ${tc05} vs 执行轨 ${cumA}；episodes ${episodes ?? '[未知]'}（晋升门禁 ≥10，仍须走 promote_params）`
+      ? `影子线（trackC 0.5 档）重放累计 ${tc05} vs 执行轨 ${cumA}（T1 窗生效日 ${episodes ?? '[未知]'}，克隆保真锚点，非晋升门禁）`
+        + ` · P2 实盘影子生效日 ${p2Epi ?? 0}/10${p2Start ? `（基期 ${p2Start}）` : ''}${paceNote ? `，${paceNote}` : ''}${dormantNote ? `，${dormantNote}` : ''}，以 regime 转档为前提`
+        + ` · 参数晋升走 promote_params（params.train→live OOS 门禁），与本行无关联`
       : null,
   };
+  // 翻档质量台账（降级版）：只记不判，周报只出一行状态（渲染端取 .line）
+  payload.shift_ledger = buildTurnLedger(input.dualTrackDays, days[0]?.date, tradeDate);
   const div = pick(input, 'dualTrack.summary.divergence');
   payload.param_suggestions = div && Number.isFinite(div.daysGt02)
     ? [{ topic: 'posGap 阈值', fact: `分歧 >0.02 达 ${div.daysGt02}/${pick(input, 'dualTrack.sample.days') ?? '?'} 天，0.02/0.03 告警阈值仍是 [待确认] 状态`, action: '提议进入确认流程，非本模块职责' }]
