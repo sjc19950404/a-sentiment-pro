@@ -2383,6 +2383,10 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('布局再审：工作台 KPI 行按实际卡数铺满（5 卡不留空位）',
       /\.s-grid--kpi:has\(> \.s-card:nth-child\(5\):last-child\)/.test(scss)
       && /repeat\(5, minmax\(0, 1fr\)\)/.test(scss), '');
+    check('布局再审二：KPI 卡纵向空白清除（按内容高度、撤 134px 最小高度、涨跌家数卡跨 2 列）',
+      /\.s-grid--kpi \{ align-items: start/.test(scss)
+      && /\.s-grid--kpi-tall > \.s-card \{ min-height: 0/.test(scss)
+      && /\.s-grid--kpi > \.s-card:has\(#sKpiBreadth\) \{ grid-column: span 2/.test(scss), '');
     check('布局再审：非 KPI 网格卡片按内容高度（不被同行长卡拉出空框）',
       /\.s-grid:not\(\.s-grid--kpi\) \{ align-items: start/.test(scss), '');
     check('布局再审：体检区三卡全宽堆叠（消除左右错配半屏空白）',
