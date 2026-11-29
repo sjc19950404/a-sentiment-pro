@@ -2374,6 +2374,11 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('旧面板：个股明细/滚动样本外两张大表恢复盒内滚动（用户例外指定）',
       /#zone-detail \.table-wrap\.tall \{\s*max-height: 420px/.test(css)
       && /\.card\.roll \.table-wrap \{\s*max-height: 300px/.test(css), '');
+    /* 用户反馈：工作台 KPI 卡窄，分段条三段横排被压扁——镜像容器竖排布局（条 14px 占满卡宽） */
+    const scss = readFileSync(join(ROOT, 's-components.css'), 'utf8');
+    check('工作台镜像：涨跌家数卡内分段条竖排布局（标签/条/数字换行，条 14px 占满）',
+      /#sKpiBwBars \.bw-bar-row \{ flex-wrap: wrap/.test(scss)
+      && /#sKpiBwBars \.bw-bar \{ flex: 1 1 100%; height: 14px/.test(scss), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }
