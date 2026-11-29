@@ -2379,6 +2379,17 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('工作台镜像：涨跌家数卡内分段条竖排布局（标签/条/数字换行，条 14px 占满）',
       /#sKpiBwBars \.bw-bar-row \{ flex-wrap: wrap/.test(scss)
       && /#sKpiBwBars \.bw-bar \{ flex: 1 1 100%; height: 14px/.test(scss), '');
+    /* 布局再审（用户：空位太多）：KPI 5 卡铺满 / 非 KPI 网格按内容高 / 体检三卡全宽 / 旧视图卡不拉伸 */
+    check('布局再审：工作台 KPI 行按实际卡数铺满（5 卡不留空位）',
+      /\.s-grid--kpi:has\(> \.s-card:nth-child\(5\):last-child\)/.test(scss)
+      && /repeat\(5, minmax\(0, 1fr\)\)/.test(scss), '');
+    check('布局再审：非 KPI 网格卡片按内容高度（不被同行长卡拉出空框）',
+      /\.s-grid:not\(\.s-grid--kpi\) \{ align-items: start/.test(scss), '');
+    check('布局再审：体检区三卡全宽堆叠（消除左右错配半屏空白）',
+      /id="sHcXcheck"/.test(readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8'))
+      && /s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本/.test(readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8')), '');
+    check('布局再审：旧视图概览卡按内容高度（综合情绪不再被题材动量拉空）',
+      /\.grid \{ align-items: start/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }

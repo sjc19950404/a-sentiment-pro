@@ -1537,3 +1537,14 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
 #sKpiBwBars .bw-bar-label { flex: 1 1 100%; min-width: 0; font-size: 11px; }
 #sKpiBwBars .bw-bar { flex: 1 1 100%; height: 14px; border-radius: 7px; }
 #sKpiBwBars .bw-bar-nums { flex: 1 1 100%; font-size: 11px; }
+
+/* ── 2026-11-30 布局再审（用户：卡片空位太多，重设长宽高）──
+   ① KPI 行桌面按实际卡片数铺满：alert_only 下「执行仓位」卡不生成（5 张），
+      固定 6 列会空出 1/6；5 卡时切 5 列均匀铺满，6 卡仍 6 列。
+   ② 非 KPI 网格（证据/体检）卡片按内容高度，不再被同行长卡拉出大片空框。 */
+@media (min-width: 1024px) {
+  .s-grid--kpi:has(> .s-card:nth-child(5):last-child) {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+.s-grid:not(.s-grid--kpi) { align-items: start; }

@@ -737,9 +737,11 @@
       '<div class="s-section__head"><h2 class="s-section__title">体检</h2>'
       + '<p class="s-section__note">数据质量 / 交叉校验 / 双轨账本 · 镜像旧面板渲染结果（口径唯一出处不变）</p></div>'
       + '<div class="s-grid">'
+      /* 2026-11-30 布局再审：三卡全宽堆叠——克隆面板（尤其双轨账本）内容很长，
+       * 原来 6+6 两列并排时短卡被拉出半屏空白；全宽后无错配空位且更易读。 */
       + '<div class="s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">数据质量（异常值/脏数据）</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcDirty"></div></div></div>'
-      + '<div class="s-col-6"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">交叉校验</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcXcheck"></div></div></div>'
-      + '<div class="s-col-6"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcDual"></div></div></div>'
+      + '<div class="s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">交叉校验</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcXcheck"></div></div></div>'
+      + '<div class="s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcDual"></div></div></div>'
       + '</div>';
     host.appendChild(sec);
   }
