@@ -241,6 +241,25 @@ test('周报：win_rate 剧本口径缺席为 null / week_return 复利 / 周内
   assert.equal(r.payload.param_suggestions[0].topic, 'posGap 阈值');
 });
 
+// ── 5b. P2 中途检查点机制化（2026-11-29 台账拍板）：生效日 ≥3 → shadow_note 自动长出
+// 中途评估提示；否则 3/10 每周滚过无人会停——被动触发必须可见。判据唯一出处=台账。
+test('周报：P2 生效日 ≥3 触发中途评估提示（机制化，非人工盯守）', () => {
+  const mkDT = (n) => ({ ...DT, gates: { p2Episodes: { '0.5': n } } });
+  const r3 = generateWeekly(mkInput({ dualTrack: mkDT(3), dualTrackDays: DAYS }), { generatedAt: GEN_AT, weekStart: '2026-09-28' });
+  mustPass(r3, 'weekly');
+  const sn3 = r3.payload.trend_switch_effect.shadow_note;
+  assert.match(sn3, /P2 实盘影子生效日 3\/10/, '计数如实呈现');
+  assert.match(sn3, /已达中途评估点（生效日 ≥3）/, '到点必须自动可见，不依赖人工盯守');
+  assert.match(sn3, /只读快照对账/, '提示必须指向台账约定的只读动作');
+  assert.match(sn3, /不改任何参数/, '提示必须自带不调参声明——本行无任何自动调参路径');
+  const r2 = generateWeekly(mkInput({ dualTrack: mkDT(2), dualTrackDays: DAYS }), { generatedAt: GEN_AT, weekStart: '2026-09-28' });
+  mustPass(r2, 'weekly');
+  assert.doesNotMatch(r2.payload.trend_switch_effect.shadow_note, /中途评估点/, '未到 3 → 不出提示（不狼来了）');
+  const r0 = generateWeekly(mkInput(), { generatedAt: GEN_AT, weekStart: '2026-09-28' });
+  mustPass(r0, 'weekly');
+  assert.doesNotMatch(r0.payload.trend_switch_effect.shadow_note, /中途评估点/, 'fixture 无 P2 字段 → 如实 0，不出提示');
+});
+
 // ── 6. 即时轨（决议 1：一等公民）──────────────────────────────────────
 test('即时轨：账本覆盖 pnl_daily/cost_ratio/slippage 实测，来源标 live', () => {
   const input = mkInput({ paperAccount: ACCT });

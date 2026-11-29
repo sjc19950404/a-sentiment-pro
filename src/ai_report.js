@@ -774,11 +774,18 @@ export function generateWeekly(input, opts = {}) {
     const dorm = (Date.parse(tradeDate) - Date.parse(lastShift)) / (1000 * 86400 * 30.44);
     dormantNote = dorm >= 1 ? `已沉寂约 ${Math.floor(dorm)} 个月` : `未沉寂`;
   }
+  // 2026-11-29 中途检查点机制化（docs/experiment_registry.md 拍板）：P2 生效日累计 ≥3 时，
+  // 本行自动长出中途评估提示——否则 3/10 每周滚过去，到点也无人会停。被动触发必须可见：
+  // 判据唯一出处是台账（生效日累计达 3 → 只读快照对账 + 是否等满 10），此处只提示不判。
+  const P2_MID_GATE = 3;
+  const checkpointNote = (p2Epi ?? 0) >= P2_MID_GATE
+    ? `，⚠ 已达中途评估点（生效日 ≥${P2_MID_GATE}）：需出只读快照对账（docs/experiment_registry.md），不改任何参数`
+    : '';
   payload.trend_switch_effect = {
     turns,
     shadow_note: tc05 != null && cumA != null
       ? `影子线（trackC 0.5 档）重放累计 ${tc05} vs 执行轨 ${cumA}（T1 窗生效日 ${episodes ?? '[未知]'}，克隆保真锚点，非晋升门禁）`
-        + ` · P2 实盘影子生效日 ${p2Epi ?? 0}/10${p2Start ? `（基期 ${p2Start}）` : ''}${paceNote ? `，${paceNote}` : ''}${dormantNote ? `，${dormantNote}` : ''}，以 regime 转档为前提`
+        + ` · P2 实盘影子生效日 ${p2Epi ?? 0}/10${p2Start ? `（基期 ${p2Start}）` : ''}${paceNote ? `，${paceNote}` : ''}${dormantNote ? `，${dormantNote}` : ''}，以 regime 转档为前提${checkpointNote}`
         + ` · 参数晋升走 promote_params（params.train→live OOS 门禁），与本行无关联`
       : null,
   };
