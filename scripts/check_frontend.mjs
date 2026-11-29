@@ -2401,6 +2401,9 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('自适应：KPI 最小宽用 clamp 随视口缩放（手机/树莓派/PC 三端自动适配）',
       /--s-kpi-min: clamp\(152px, 13vw, 210px\)/.test(scss)
       && /--s-col-min: clamp\(280px, 26vw, 420px\)/.test(scss), '');
+    check('自适应：窄屏末行涨跌家数卡跨满整行（不留半列空位）',
+      /@media \(max-width: 420px\)/.test(scss)
+      && /#sKpiBreadth\) \{ grid-column: 1 \/ -1/.test(scss), '');
     check('自适应：低高度横屏（树莓派 800x480 / 手机 landscape）专门收紧栅格',
       /@media \(max-height: 620px\) and \(orientation: landscape\)/.test(scss), '');
     check('自适应：旧视图 .grid 也改 auto-fit 流式（不再 1fr 1fr 写死）',

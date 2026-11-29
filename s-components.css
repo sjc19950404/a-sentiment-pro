@@ -1606,8 +1606,9 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
     grid-column: span 2;
     min-width: min(100%, calc(var(--s-kpi-min) * 2));
   }
+  /* 窄屏末行：涨跌家数卡是最后一张，跨满整行——不留半列空位 */
   @media (max-width: 420px) {
-    .s-grid--kpi > .s-card:has(#sKpiBreadth) { grid-column: span 1; min-width: 0; }
+    .s-grid--kpi > .s-card:has(#sKpiBreadth) { grid-column: 1 / -1; min-width: 0; }
   }
   /* s-col-* ：不再按固定 4/6/8/12 列写死；窄屏堆叠、够宽时按比例跨度，
      列数由 auto-fit 自己算——卡片宽度随屏宽连续变化，三端自动适配。 */
