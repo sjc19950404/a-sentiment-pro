@@ -390,7 +390,7 @@
       + ' · 阈值 ' + pctFmt((last.params || {}).chgThreshold) + ' / 一字 ' + pctFmt((last.params || {}).yiziRatioMax)
       + '</p>'
       + '<p class="s-kpi__note">口径：9:25 定格快照 · 三独立信号不合成总分 · sidecar 只读，'
-      + '不注入情绪引擎、不参与仓位决策（2026-11-10 拍板）。</p>';
+      + '不注入情绪引擎、不参与仓位决策。</p>';
   }
 
   function fillData() {
