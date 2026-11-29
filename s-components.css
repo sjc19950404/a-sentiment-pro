@@ -1574,8 +1574,8 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
    树莓派常见 800×480 / 1024×600 落在「平板」档却按 3 列 KPI 排，1366 笔记本又
    卡在 6 列——横向留白、最后一排空半张卡。改为流式：
      · auto-fit + minmax(min(100%, clamped-min), 1fr)：列数随**实际可用宽度**连续
-       变化，任意屏宽下每列等宽，无固定档位空位（末行单卡的补 span 由 s-root.js
-       的 S.fitGrids() 按实测轨道完成，auto-fit 本身不收起「仅末行空」的列）；
+       变化，任意屏宽下每列等宽，无固定档位空位（**每一行**留白的补 span 由 s-root.js
+       的 S.fitGrids() 按实测轨道完成，auto-fit 本身不收起「仅该行空」的列）；
      · --s-kpi-min / --s-col-min 用 clamp(下限, vw, 上限)：小屏不小于可点尺寸、
        大屏不过度拉宽；
      · span 用 min(2, …) 思想：涨跌家数卡跨 2 列，仅当 auto-fit 出的列数 ≥2 时

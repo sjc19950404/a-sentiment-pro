@@ -712,11 +712,12 @@
     });
   })();
 
-  /* ---------- 全屏自适应：按实测轨道补齐网格末行（手机 / 树莓派 / PC） ----------
-   * CSS auto-fit 只会在「整列全空」时收起轨道；最后一行只有一张卡时，
-   * 其余列因上面几行有卡而保留，末行仍留半行空白（390px 175/358、800px 145/758 实测）。
+  /* ---------- 全屏自适应：按实测轨道补齐每一行（手机 / 树莓派 / PC） ----------
+   * CSS auto-fit 只会在「整列全空」时收起轨道；某一行没占满时，其余列因别的行有卡
+   * 而保留，那一整行都留白（390px 第二行「涨停/跌停」175/358、末行 175/358 实测）。
    * 这里只做呈现层补位：按 getComputedStyle 读到的真实轨道数与每张卡覆盖的轨道，
-   * 给最后一行最后一张卡补 grid-column-end: span N；不改任何数据、口径或阈值。
+   * 给**每一行**的最后一张卡补 grid-column-end: span N——不只末行，整页所有网格行
+   * 都铺满；不改任何数据、口径或阈值。
    * 窗口 resize / 横竖屏 / 网格 DOM 变化后重算，只影响布局，失败时静默保留原样。 */
   function fitGrid(grid) {
     try {
@@ -746,15 +747,23 @@
         });
         return { el: el, top: Math.round(r.top), covered: covered };
       });
-      const maxTop = Math.max.apply(null, info.map((i) => i.top));
-      const last = info.filter((i) => i.top === maxTop);
-      const used = Object.create(null);
-      last.forEach((i) => i.covered.forEach((c) => { used[c] = 1; }));
-      const missing = cols - Object.keys(used).length;
-      if (missing <= 0) return;
-      const target = last[last.length - 1];
-      target.el.style.gridColumnEnd = 'span ' + (target.covered.length + missing);
-      target.el.setAttribute('data-s-fit-span', '1');
+      const rows = Object.create(null);
+      info.forEach((i) => { (rows[i.top] = rows[i.top] || []).push(i); });
+      const patches = [];
+      Object.keys(rows).forEach((top) => {
+        const row = rows[top];
+        const used = Object.create(null);
+        row.forEach((i) => i.covered.forEach((c) => { used[c] = 1; }));
+        const missing = cols - Object.keys(used).length;
+        if (missing > 0) {
+          const target = row[row.length - 1];
+          patches.push({ el: target.el, span: target.covered.length + missing });
+        }
+      });
+      patches.forEach((p) => {
+        p.el.style.gridColumnEnd = 'span ' + p.span;
+        p.el.setAttribute('data-s-fit-span', '1');
+      });
     } catch (e) { /* 布局提示，绝不因测量失败中断渲染 */ }
   }
   S.fitGrids = function () {
