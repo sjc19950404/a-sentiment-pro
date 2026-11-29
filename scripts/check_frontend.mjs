@@ -2278,6 +2278,19 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       //   对齐 app 真实产出的双口径标签。
       check('市场宽度：渲染涨跌家数（沪深 + 全市场双口径，自算兜底）',
         /沪深上涨/.test(txt) && /沪深下跌/.test(txt) && /全市场↑含北交/.test(txt) && /全市场↓含北交/.test(txt), '');
+      // 2026-11-29（学 a-stock-watch）：双口径分段条——KPI 数字在场时条也必须在场，
+      //   且每根条恰三段（涨/平/跌）、缺数据整段如实缺席（不得画 0 宽假条）。
+      {
+        const bars = bp.querySelectorAll('.bw-bar');
+        const hasCn = /沪深上涨/.test(txt);
+        if (hasCn) {
+          check('市场宽度：双口径分段条已渲染（条数=2，与 KPI 同在）', bars.length === 2, `bars=${bars.length}`);
+          const segOk = Array.from(bars).every((b) => b.querySelectorAll('.bw-seg').length >= 2);
+          check('市场宽度：分段条段数合法（≥2 段，flat 缺失如实两段）', segOk, '');
+        } else {
+          check('市场宽度：主口径缺席时段条如实缺席（不画 0 宽假条）', bars.length === 0, `bars=${bars.length}`);
+        }
+      }
       // 缺失必须显示"—"，且必须显式说明"未计算"两类情形
       check('市场宽度：缺失值以"—"呈现（不得渲染成 0）',
         /—/.test(txt), '破净率 0% 是"无一家破净"，与"没抓到"含义相反');
@@ -2311,6 +2324,32 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
   //   ⑤ 前端不得自行实现校验规则（第二套口径）
   const dp = $('dirtyPanel');
   check('数据质量：面板元素存在', !!dp, dp ? '' : '未找到 #dirtyPanel');
+  // 2026-11-29（看/操作分层，学 a-stock-watch）：改判入口必须过「操作模式」闸——
+  //   浏览态点改判按钮不得开模态；显式进入操作模式后才可开；退出后 aria 复位。
+  //   harness URL 是 localhost（REVIEW_LOCAL=true），故做行为级断言；云面本无按钮，
+  //   无按钮时跳过（如实跳过，不假绿）。
+  if (dp && dp.querySelector('.dq-review-btn')) {
+    const tog0 = dp.querySelector('.dq-edit-toggle');
+    check('数据质量：REVIEW_LOCAL 下面板头有模式开关', !!tog0, tog0 ? '' : '未找到 .dq-edit-toggle');
+    dp.querySelector('.dq-review-btn').click();
+    check('数据质量：浏览态点改判不开模态（看/改分层）',
+      !window.document.getElementById('reviewModal'), '浏览态模态被打开＝分层失效');
+    tog0.click();
+    // renderDirty 重渲染替换 DOM——闸元素是新建的，必须重取引用再断言
+    const tog1 = dp.querySelector('.dq-edit-toggle');
+    check('数据质量：操作模式开启（aria-pressed + 面板高亮）',
+      tog1 && tog1.getAttribute('aria-pressed') === 'true' && /dq-editing/.test(dp.className || ''),
+      `aria=${tog1 ? tog1.getAttribute('aria-pressed') : 'null'} class=${dp.className}`);
+    dp.querySelector('.dq-review-btn').click();
+    check('数据质量：操作态点改判可开模态', !!window.document.getElementById('reviewModal'),
+      '操作态仍打不开＝闸把操作也挡了');
+    const m = window.document.getElementById('reviewModal');
+    if (m) m.querySelector('[data-act="close"]').click();
+    tog1.click();
+    const tog2 = dp.querySelector('.dq-edit-toggle');
+    check('数据质量：退出操作模式后 aria 复位',
+      tog2 && tog2.getAttribute('aria-pressed') === 'false' && !/dq-editing/.test(dp.className || ''), '');
+  }
   if (dp) {
     const isUnknown = /dq-unknown/.test(dp.className || '');
     const txt = (dp.textContent || '');

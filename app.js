@@ -77,6 +77,23 @@ function cssColor(name) {
 // 数据质量面板（#3 dirty）：两条全局 click 委托，renderDirty 重渲染不重复绑定。
 // ① 点 KPI 瓦片（干净天数 / 已剔除 / 需复核）展开对应明细，手风琴（再点收起，同时只开一个）。
 // ② 点明细里某条 recent 的 head 展开/收起其完整 JSON。
+// ③ 2026-11-29（学 a-stock-watch「浏览/编辑分层」）：改判属操作层，浏览态默认关闭——
+//    必须先点面板头「进入操作模式」才可打开改判模态；操作态只在内存、刷新即回浏览态
+//    （忘记关的代价 = 下次加载自动回到只读，不落 localStorage）。云端 REVIEW_LOCAL=false
+//    本就无按钮无开关，闸不外泄。
+let dirtyEditMode = false;
+
+function flashDqHint(msg) {
+  const box = document.getElementById('dirtyPanel');
+  if (!box) return;
+  let h = box.querySelector('.dq-edit-hint');
+  if (!h) { h = document.createElement('div'); h.className = 'dq-edit-hint'; box.prepend(h); }
+  h.textContent = msg;
+  h.hidden = false;
+  clearTimeout(h._t);
+  h._t = setTimeout(() => { h.hidden = true; }, 4000);
+}
+
 document.addEventListener('click', (e) => {
   const kpi = e.target.closest('.dq-kpi.click');
   if (kpi) {
@@ -100,8 +117,17 @@ document.addEventListener('click', (e) => {
 
 // 人工审核模态：点「人工审核」开模态；模态内 保存/取消/点遮罩关闭；原因选「其他」显文本框。
 document.addEventListener('click', (e) => {
+  const tog = e.target.closest('.dq-edit-toggle');
+  if (tog) {
+    dirtyEditMode = !dirtyEditMode;
+    renderDirty(DIRTY);
+    return;
+  }
   const btn = e.target.closest('.dq-review-btn');
-  if (btn) { openReviewModal(btn); return; }
+  if (btn) {
+    if (!dirtyEditMode) { flashDqHint('浏览模式：改判请先点面板头「进入操作模式」——看与改分层，防误触'); return; }
+    openReviewModal(btn); return;
+  }
   const modal = document.getElementById('reviewModal');
   if (!modal) return;
   if (e.target === modal) { closeReviewModal(); return; } // 点遮罩关闭
@@ -3190,6 +3216,30 @@ function renderBreadth(b, errMsg) {
       + `<table class="bw-table bw-board-table"><thead><tr><th>板块</th><th>站上20日线 n/den</th><th>涨跌家数 ↑/↓</th></tr></thead><tbody>${boardRows}</tbody></table></div>`
     : '';
 
+  // 2026-11-29（学 a-stock-watch 插件）：双口径涨跌家数分段条——红涨/绿跌/灰平，
+  //   一眼可读，不用读数字。数据缺段如实不渲染（无兜底、不画 0）；flat 缺失时该段
+  //   不画，两段按剩余宽度分满。口径标签与 KPI 行完全一致（勿混用声明仍在底注）。
+  const bwBarRow = (label, o) => {
+    if (!o || o.up == null || o.down == null) return '';
+    const up = o.up || 0, down = o.down || 0, flat = o.flat || 0;
+    const total = up + down + flat;
+    if (total <= 0) return '';
+    const w = (x) => (x / total * 100).toFixed(2) + '%';
+    return `<div class="bw-bar-row">`
+      + `<span class="bw-bar-label">${esc(label)}</span>`
+      + `<div class="bw-bar" role="img" aria-label="${esc(label)}：上涨 ${o.up}，平 ${o.flat == null ? '缺' : o.flat}，下跌 ${o.down}">`
+      + `<div class="bw-seg bw-seg-up" style="width:${w(up)}"></div>`
+      + `<div class="bw-seg bw-seg-flat" style="width:${w(flat)}"></div>`
+      + `<div class="bw-seg bw-seg-down" style="width:${w(down)}"></div>`
+      + `</div>`
+      + `<span class="bw-bar-nums"><span class="pos">${o.up}</span><span class="muted">↑/${o.flat == null ? '—' : o.flat}—/</span><span class="neg">${o.down}</span>↓</span>`
+      + `</div>`;
+  };
+  const bwBarsHtml = (() => {
+    const rows = bwBarRow('沪深两市', snap.updownCn) + bwBarRow('全市场含北交', snap.updownAll);
+    return rows ? `<div class="bw-bars">${rows}</div>` : '';
+  })();
+
   box.innerHTML = `<details class="bw-fold" open>`
     + `<summary><b>市场宽度（结构）</b>`
     + `<span class="bw-chip ${esc(tone)}">${esc(v.label || '未评估')}</span>`
@@ -3197,6 +3247,7 @@ function renderBreadth(b, errMsg) {
     + `</summary>`
     + `<div class="bw-body">`
     + `<div class="bw-kpis">${kpis}</div>`
+    + bwBarsHtml
     + bwBoardHtml
     + (rows ? `<table class="bw-table"><thead><tr><th>日期</th><th>站上20日线</th><th>新高</th><th>新低</th><th>破净</th><th>涨/跌</th></tr></thead><tbody>${rows}</tbody></table>` : '')
     + `<div class="bw-note muted">口径：由全市场真实前复权日K计算（前复权是本口径的正确性前提——不复权时除权日的假暴跌会同时打掉均线并伪造新低）。`
@@ -3246,10 +3297,15 @@ function renderDirty(d, errMsg) {
     if (eff === 'dirty') dirtyN++; else if (eff === 'warn') warnN++;
   }
   const tone = dirtyN > 0 ? 'has-dirty' : (warnN > 0 ? 'has-warn' : 'clean');
-  box.className = `dirty-panel dq-${tone}`;
+  box.className = `dirty-panel dq-${tone}${REVIEW_LOCAL && dirtyEditMode ? ' dq-editing' : ''}`;
 
   // KPI 瓦片可点击：点「干净天数 / 已剔除 / 需复核」展开对应明细（涉及字段已移除）。
   // 展开/收起与手风琴由 app.js 顶部全局 click 委托处理。
+  // 2026-11-29：浏览/操作分层——REVIEW_LOCAL 本机渲染模式开关（云端无按钮无开关），
+  //   操作态显式高亮（虚线描边），刷新即回浏览态（闸默认关，符合「可选操作默认零开启」）。
+  const editToggle = REVIEW_LOCAL
+    ? `<button class="dq-edit-toggle${dirtyEditMode ? ' on' : ''}" type="button" data-edit="toggle" aria-pressed="${dirtyEditMode}">${dirtyEditMode ? '✎ 操作模式 · 改判可写' : '🔒 浏览模式 · 点此改判'}</button>`
+    : '';
   const kpi = (key, label, val, c) => `<div class="dq-kpi click ${c}" data-for="${esc(key)}" role="button" tabindex="0" aria-expanded="false">`
     + `<span class="dq-k">${esc(label)}</span>`
     + `<span class="dq-v">${esc(val)}</span>`
@@ -3296,7 +3352,8 @@ function renderDirty(d, errMsg) {
   // 面板默认展开 KPI 行；点 KPI 才展开对应明细（recent 明细默认折叠，符合「默认折叠」）。
   box.innerHTML = `<div class="dq-head"><b>数据质量（异常值/脏数据）</b>`
     + `<span class="dq-chip ${esc(tone)}">${dirtyN > 0 ? '有脏数据' : (warnN > 0 ? '有需复核项' : '干净')}</span>`
-    + `<span class="muted dq-sum">校验 ${esc(totalDays)} 天 · 点 KPI 看明细</span></div>`
+    + `<span class="muted dq-sum">校验 ${esc(totalDays)} 天 · 点 KPI 看明细</span>`
+    + editToggle + `</div>`
     + `<div class="dq-kpis">`
     + kpi('clean', '干净天数', cleanN, '')
     + kpi('dirty', '已剔除（error）', dirtyN, dirtyN > 0 ? 'neg' : '')

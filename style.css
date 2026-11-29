@@ -2088,3 +2088,20 @@ body[data-view="workbench"] > .ls-switch,
 body[data-view="workbench"] > #toTop,
 body[data-view="workbench"] > #drawer,
 body[data-view="workbench"] > #drawerMask { display: none; }
+
+/* ── 2026-11-29（学 a-stock-watch）① 市场宽度双口径分段条：红涨/绿跌/灰平一眼可读 ── */
+.bw-bars{display:flex;flex-direction:column;gap:6px;margin:6px 0 2px}
+.bw-bar-row{display:flex;align-items:center;gap:8px;font-size:12px}
+.bw-bar-label{flex:0 0 auto;min-width:88px;color:var(--muted,#8a8f98)}
+.bw-bar{flex:1 1 auto;height:10px;border-radius:5px;overflow:hidden;display:flex;background:rgba(128,128,128,.25)}
+.bw-seg{height:100%}
+.bw-seg-up{background:var(--up)}
+.bw-seg-down{background:var(--down)}
+.bw-seg-flat{background:#8a8f98}
+.bw-bar-nums{flex:0 0 auto;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+/* ── 2026-11-29 ② 数据质量「浏览/操作」分层：默认浏览态，改判需显式进入操作模式 ── */
+.dq-edit-toggle{margin-left:auto;border:1px solid rgba(138,143,152,.6);background:transparent;color:inherit;border-radius:6px;padding:2px 8px;font-size:12px;cursor:pointer}
+.dq-edit-toggle.on{border-color:var(--warn);color:var(--warn)}
+.dirty-panel.dq-editing{outline:1px dashed var(--warn);outline-offset:2px}
+.dq-edit-hint{margin:4px 0;padding:4px 8px;border-radius:6px;background:rgba(216,164,55,.15);color:var(--warn);font-size:12px}
