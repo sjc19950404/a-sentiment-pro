@@ -2394,6 +2394,17 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       && /s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本/.test(readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8')), '');
     check('布局再审：旧视图概览卡按内容高度（综合情绪不再被题材动量拉空）',
       /\.grid \{ align-items: start/.test(css), '');
+    /* 响应式自适应：手机 / PC / 树莓派屏自动填满——auto-fit 流式列数，不写死断点 */
+    check('自适应：工作台网格 auto-fit 流式列（列数随屏宽连续变化，末行填满）',
+      /@supports \(grid-template-columns: repeat\(auto-fit/.test(scss)
+      && /repeat\(auto-fit, minmax\(min\(100%, var\(--s-col-min\)\), 1fr\)\)/.test(scss), '');
+    check('自适应：KPI 最小宽用 clamp 随视口缩放（手机/树莓派/PC 三端自动适配）',
+      /--s-kpi-min: clamp\(152px, 13vw, 210px\)/.test(scss)
+      && /--s-col-min: clamp\(280px, 26vw, 420px\)/.test(scss), '');
+    check('自适应：低高度横屏（树莓派 800x480 / 手机 landscape）专门收紧栅格',
+      /@media \(max-height: 620px\) and \(orientation: landscape\)/.test(scss), '');
+    check('自适应：旧视图 .grid 也改 auto-fit 流式（不再 1fr 1fr 写死）',
+      /repeat\(auto-fit, minmax\(min\(100%, clamp\(320px, 34vw, 560px\)\), 1fr\)\)/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }

@@ -1566,3 +1566,69 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
 .s-grid--kpi:has(> .s-card:nth-child(5):last-child) {
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
+
+/* ══════════════════════════════════════════════════════════════════════════
+   2026-11-30 全屏自适应（用户令：手机 / PC / 树莓派屏自动填满所有空位）
+   ──────────────────────────────────────────────────────────────────────────
+   旧规则把列数写死在 640/1024/1440 三个断点：手机 1 列、平板 3 列、桌面 6/12 列。
+   树莓派常见 800×480 / 1024×600 落在「平板」档却按 3 列 KPI 排，1366 笔记本又
+   卡在 6 列——横向留白、最后一排空半张卡。改为流式：
+     · auto-fit + minmax(min(100%, clamped-min), 1fr)：列数随**实际可用宽度**连续
+       变化，任意屏宽下每列等宽、末行自动拉伸填满，无固定档位空位；
+     · --s-kpi-min / --s-col-min 用 clamp(下限, vw, 上限)：小屏不小于可点尺寸、
+       大屏不过度拉宽；
+     · span 用 min(2, …) 思想：涨跌家数卡跨 2 列，仅当 auto-fit 出的列数 ≥2 时
+       才跨——窄屏（1 列）自动退化为 1 列，绝不溢出；
+     · .s-col-* 保留语义（窄屏堆叠、宽屏比例），但列的基准改为 auto-fit 12 列网格，
+       用 clamp 让 gap 随屏宽缩放。
+   保留旧规则作为不支持 :has()/min() 的老浏览器回退（下面的覆盖仅在现代浏览器生效）。
+   ══════════════════════════════════════════════════════════════════════════ */
+@supports (grid-template-columns: repeat(auto-fit, minmax(min(100%, 1px), 1fr))) {
+  :root {
+    /* 卡片最小宽：手机 ~152px（2 列）、树莓派 800px ~172px（4 列）、
+       PC 1366 ~180px（6 列）、4K 封顶 210px（不再无限拉宽） */
+    --s-kpi-min: clamp(152px, 13vw, 210px);
+    /* 内容卡最小宽：手机一整行、800px 两列、1366 三列、1920 四列 */
+    --s-col-min: clamp(280px, 26vw, 420px);
+    --s-grid-gap-fluid: clamp(var(--s-space-2), 1.15vw, var(--s-space-6));
+  }
+  .s-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-col-min)), 1fr));
+    gap: var(--s-grid-gap-fluid);
+  }
+  .s-grid--kpi {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-kpi-min)), 1fr));
+    gap: var(--s-grid-gap-fluid);
+    align-items: stretch;       /* 同一行等高，末行不足也拉伸填满，无半截空位 */
+  }
+  /* 涨跌家数卡含双口径分段条：有 2 列以上时跨 2 列，窄屏自动退化为 1 列 */
+  .s-grid--kpi > .s-card:has(#sKpiBreadth) {
+    grid-column: span 2;
+    min-width: min(100%, calc(var(--s-kpi-min) * 2));
+  }
+  @media (max-width: 420px) {
+    .s-grid--kpi > .s-card:has(#sKpiBreadth) { grid-column: span 1; min-width: 0; }
+  }
+  /* s-col-* ：不再按固定 4/6/8/12 列写死；窄屏堆叠、够宽时按比例跨度，
+     列数由 auto-fit 自己算——卡片宽度随屏宽连续变化，三端自动适配。 */
+  .s-col-4, .s-col-6, .s-col-8, .s-col-12 { grid-column: 1 / -1; }
+  @media (min-width: 600px) {
+    .s-col-6, .s-col-12 { grid-column: span 2; }
+    .s-col-4, .s-col-8 { grid-column: span 2; }
+  }
+  @media (min-width: 1000px) {
+    .s-col-4, .s-col-8 { grid-column: span 1; }
+    .s-col-6, .s-col-12 { grid-column: span 2; }
+  }
+  /* 老式固定列覆盖（上一轮写的 6 列 / 5 卡 :has 规则）此档让位于流式 */
+  .s-grid--kpi:has(> .s-card:nth-child(5):last-child) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-kpi-min)), 1fr));
+  }
+  /* 低高度横屏（树莓派 800×480 / 手机 landscape）：压缩卡片内边距，
+     高度不被内容顶破、也不需要用户手动切横屏 */
+  @media (max-height: 620px) and (orientation: landscape) {
+    :root { --s-kpi-min: clamp(140px, 12vw, 180px); --s-col-min: clamp(240px, 24vw, 360px); }
+    .s-grid { gap: var(--s-space-2); }
+    .s-card__body { padding: var(--s-space-2) var(--s-space-3); }
+  }
+}
