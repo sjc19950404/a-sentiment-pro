@@ -1358,6 +1358,16 @@ body:not([data-view="workbench"]) #zone-overview .grid > .card {
 body:not([data-view="workbench"]) .table-wrap {
   max-height: none; overflow: visible;
 }
+/* 2026-11-30 用户令（四）：两张大表例外恢复盒内滚动——完整展开页面太长没法用：
+   ① 个股与题材·明细 #zone-detail .table-wrap.tall（原 420px）
+   ② 策略回测·滚动样本外 .card.roll .table-wrap（原 300px）
+   其余表格维持自然高度。 */
+body:not([data-view="workbench"]) #zone-detail .table-wrap.tall {
+  max-height: 420px; overflow: auto;
+}
+body:not([data-view="workbench"]) .card.roll .table-wrap {
+  max-height: 300px; overflow: auto;
+}
 body:not([data-view="workbench"]) .brief-body {
   max-height: none; overflow-y: visible;
 }

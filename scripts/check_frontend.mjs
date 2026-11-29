@@ -2370,6 +2370,10 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       && /body:not\(\[data-view="workbench"\]\) \.table-wrap \{/.test(css)
       && /body:not\(\[data-view="workbench"\]\) \.brief-body \{/.test(css)
       && /body:not\(\[data-view="workbench"\]\) \.dirty-item-body \{/.test(css), '');
+    /* 用户令（四）：两张大表例外回盒内滚动（完整展开太长）——防回退双向断言 */
+    check('旧面板：个股明细/滚动样本外两张大表恢复盒内滚动（用户例外指定）',
+      /#zone-detail \.table-wrap\.tall \{\s*max-height: 420px/.test(css)
+      && /\.card\.roll \.table-wrap \{\s*max-height: 300px/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }
