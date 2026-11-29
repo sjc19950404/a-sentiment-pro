@@ -2362,6 +2362,9 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       !/\.pre-main-panels > div:not\(#btStrategyPanel\) \{\s*height: 3rem/.test(css), '');
     check('旧面板：容器尺寸恒定锁仍在（CLS 主盾不回退）',
       /height: 30rem; min-height: 30rem; max-height: 30rem/.test(css), '');
+    check('旧面板：研报视图容器/策略回测放开自然高度（零盒内裁剪，默认工作台路由不受影响）',
+      /body:not\(\[data-view="workbench"\]\) > #preMainPanels \{/.test(css)
+      && /#btStrategyPanel \{\s*height: auto/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }

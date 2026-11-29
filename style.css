@@ -1335,6 +1335,18 @@ tr.empty-row td { color: var(--muted); padding: 8px 8px; }
 .pre-main-panels > div:not(#btStrategyPanel) {
   height: auto; min-height: 0; max-height: none; box-sizing: border-box;
 }
+/* 2026-11-30 用户令（续）：研报视图（用户主动切进旧面板）容器彻底自然高度、零盒内裁剪。
+   默认路由是工作台（body[data-view="workbench"] 下 #preMainPanels 整体 display:none），
+   故此放开不影响默认路由的 CLS；?view=report 长文页下 pre 已 hidden 同样无影响。
+   工作台/默认路由仍吃上面 30rem 恒定锁（虽然隐藏，语义/守卫保留）。 */
+body:not([data-view="workbench"]) > #preMainPanels {
+  height: auto; min-height: 0; max-height: none; overflow: visible;
+}
+/* 策略回测面板 18rem 锁（CLS 第四轮）同样只在默认路由有意义；研报视图放开，
+   A/B/C × 沪深300 大表随页面自然滚动，不再框中框。 */
+body:not([data-view="workbench"]) > #preMainPanels #btStrategyPanel {
+  height: auto; min-height: 0; max-height: none; overflow: visible;
+}
 .pre-main-panels > div[hidden] { display: none !important; }
 #alerts { height: auto; min-height: 0; box-sizing: border-box; }
 /* topbar 锁 64px 是为了吸收 meta 区（tradeDate/sourceTag/genTime）异步填充带来的
