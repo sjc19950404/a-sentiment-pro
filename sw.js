@@ -23,7 +23,7 @@
  * 不重新缓存资产 → cache-first 给旧文件（本地源码测试必撞；线上由 deploy-pages.yml
  * sed 注入 GITHUB_SHA 到本变量，部署版每次 commit 都变、天然免疫）。本地开发时
  * 改了资产必须 bump 此值（任何非 v2 旧值即可，线上会被覆盖）。 */
-const CACHE_VERSION = 'v3-dev-20261121';
+const CACHE_VERSION = 'v3-dev-20261128';
 const SHELL_CACHE = `aspro-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `aspro-data-${CACHE_VERSION}`;
 
@@ -118,8 +118,16 @@ function strategyFor(method, rawUrl, opts) {
   const o = opts || {};
   const m = String(method || 'GET').toUpperCase();
   if (m !== 'GET') return { kind: 'other', strategy: 'passthrough', cacheName: null, allowOffline: false };
-  if (o.crossOrigin) return { kind: 'other', strategy: 'passthrough', cacheName: null, allowOffline: false };
   const kind = classifyRequest(rawUrl);
+  // 跨域分两类（与 src/offline.js 同步收窄，修「R2 数据绕过 SW 缓存」）：
+  // ① 跨域数据档（R2 起源镜像 data/*.json）→ network-first + DATA_CACHE：dget() 把
+  //    data/* 改道 R2 后此前一律 passthrough，缓存对实际数据链路失效、断网无回退。
+  //    数据档是不可变快照，network-first 语义不变（先网络后缓存，页面显式标注离线档）。
+  // ② 其余跨域（行情源 qt.gtimg.cn 等）→ passthrough：绝不用缓存价冒充实时价。
+  if (o.crossOrigin) {
+    if (kind === 'data') return { kind, strategy: 'network-first', cacheName: DATA_CACHE, allowOffline: true };
+    return { kind: 'other', strategy: 'passthrough', cacheName: null, allowOffline: false };
+  }
   if (kind === 'data') return { kind, strategy: 'network-first', cacheName: DATA_CACHE, allowOffline: true };
   if (kind === 'shell') return { kind, strategy: 'cache-first', cacheName: SHELL_CACHE, allowOffline: true };
   return { kind, strategy: 'passthrough', cacheName: null, allowOffline: false };

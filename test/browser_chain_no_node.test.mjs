@@ -64,10 +64,12 @@ test('浏览器 ESM 链可达模块禁止静态 import node:（打地鼠守卫�
     const f = queue.shift();
     if (seen.has(f)) continue;
     seen.add(f);
-    // 逐行剥离行注释后再匹配——注释里的示例文本（如 config.js 的守卫说明）不算数
+    // 逐行剥离行注释后再匹配——注释里的示例文本（如 config.js 的守卫说明）不算数。
+    // 先去掉行尾 \r（CRLF 仓库）：JS 的 `.` 不匹配 \r，`$` 也不落在 \r 之前，
+    // 不剥 \r 的话整行注释剥离正则对 CRLF 文件恒失效（Windows 本地必红，2026-11-28 实证）。
     const code = readFileSync(f, 'utf8')
       .split('\n')
-      .map((l) => l.replace(/(^|[^:'"])\/\/.*$/, '$1'))
+      .map((l) => l.replace(/\r$/, '').replace(/(^|[^:'"])\/\/.*$/, '$1'))
       .join('\n');
     // 静态 node: import（from 'node:x' / import 'node:x'）——顶层即失败，禁止
     for (const m of code.matchAll(/from\s+['"]node:[^'"]+['"]|^import\s+['"]node:[^'"]+['"]/gm)) {

@@ -42,7 +42,7 @@ PATH=/usr/local/bin:/usr/bin:/bin
 30  2 * * 1-5  /opt/a-sentiment-pro/pi_run.sh candidates   >>/var/log/aquant/run.log 2>&1
 0   6 * * 1-5  /opt/a-sentiment-pro/pi_run.sh candidates   >>/var/log/aquant/run.log 2>&1
 ```
-> UTC 版（Pi 保持 UTC 时）：把上方「时:分」按 北京−8h 换算（22:30→14:30 / 08:30→00:30 / 09:00→01:00 / 09:35→01:35 / 10:30→02:30 / 14:00→06:00 / 18:30→10:30 / 21:00→13:00 / 04:30→20:30 / 05:20→21:20 / 盘中 01:00~07:30→同值）。
+> UTC 版（Pi 保持 UTC 时；北京−8h，跨日前班标「前日」）：00:30→前日 16:30；盘中 01:00~07:30 每 30 分→前日 17:00~23:30；10:30→02:30；13:00→05:00；20:30→12:30；21:20→13:20；pre_open 01:00→前日 17:00；candidates 01:35 / 02:30 / 06:00→前日 17:35 / 18:30 / 22:00。旧换算表（22:30 / 08:30 / 09:35 / 18:30 / 21:00 / 05:20 等）已随调度表作废。
 
 ## 5. host 安装步骤（树莓派执行一次）
 ```bash
@@ -52,12 +52,24 @@ curl -fsSL https://deb.nodesource.com/setup_22.x | sudo bash - && sudo apt insta
 sudo mkdir -p /opt/a-sentiment-pro && sudo chown $USER /opt/a-sentiment-pro
 git clone --depth 1 https://github.com/sjc19950404/a-sentiment-pro.git /opt/a-sentiment-pro
 cd /opt/a-sentiment-pro
-# 3) repo 写凭据（fine-grained PAT：本仓库 Contents:RW，不含任何其他权限）
-git config --global credential.helper store
+# 3) repo 写凭据（SSH deploy key：规避 Pi GnuTLS recv error -110；只授本仓 Contents:RW）
+#    公钥需在 GitHub 仓库 Settings → Deploy keys → Add deploy key 勾选 Allow write access
+ssh-keygen -t ed25519 -C "pi-sentiment-deploy" -f ~/.ssh/id_ed25519 -N ""
+cat ~/.ssh/id_ed25519.pub
+cat > ~/.ssh/config <<'EOF'
+Host github.com
+  HostName ssh.github.com
+  Port 443
+  User git
+  IdentityFile ~/.ssh/id_ed25519
+  IdentitiesOnly yes
+EOF
+chmod 600 ~/.ssh/config
 git config --global user.name "a-sentiment-pi"
 git config --global user.email "pi@local"
-git remote set-url origin https://<PAT>@github.com/sjc19950404/a-sentiment-pro.git
-git push origin main   # 首次输入即被 store 记住；之后无需再输
+git remote set-url origin git@github.com:sjc19950404/a-sentiment-pro.git
+ssh -T git@github.com    # 应回 Hi sjc19950404/a-sentiment-pro! ...
+git push origin main
 # 4) host 脚本
 sudo cp ensure_time.sh /usr/local/bin/ensure_time.sh && sudo chmod +x /usr/local/bin/ensure_time.sh
 # 5) .env（仅 OPS_WEBHOOK，gitignored）

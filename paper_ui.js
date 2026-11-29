@@ -3305,15 +3305,9 @@ $('btDefaultPct')?.addEventListener('change', (e) => {
   BATCH = { ...BATCH, defaultPct: Math.max(0.1, +e.target.value || 5) };
 });
 
-// 键盘快捷键 6 跳转到模拟交易（与 app.js 的 1-5 互补；app.js 只认 1-5，故不冲突）
-document.addEventListener('keydown', (e) => {
-  const t = e.target;
-  const typing = !!t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
-  if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key === '6') {
-    const z = document.getElementById('zone-paper');
-    if (z) { e.preventDefault(); z.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
-  }
-});
+// 键盘快捷键说明：数字键 1-6（含 6=模拟交易）已由 app.js 的全局 keydown 统一映射到
+// #zoneNav 导航（泛化 1-9，顺序即导航顺序）。本文件不再自带 keydown 监听——
+// 此前两处都监听 '6' 会双触发（app.js click 导航 + 本文件 scrollIntoView 双跳竞争），
+// 已收敛为单一出处：app.js 是分区跳转快捷键的唯一 owner。
 
 boot();

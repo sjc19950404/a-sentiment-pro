@@ -5,11 +5,14 @@ import { TIER_MODE_FLAG } from '../src/tier_policy.js';
 const C_ALERT_ONLY = TIER_MODE_FLAG.mode === 'alert_only';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { buildDailyReport } from '../src/daily_report.js';
 import { assertDailyReport, assertSignalsContract, GUARD_CODE, POINT_KINDS } from '../src/report_guard.mjs';
 
-const ROOT = join(new URL('..', import.meta.url).pathname);
+// Windows 兼容：new URL().pathname 在 Windows 下产生 `/C:/...`，readFileSync 会解析成
+// `C:\C:\...`（2026-11-28 实证）——必须走 fileURLToPath（与 baseline.mjs 同款修法）。
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const diskSignals = () => JSON.parse(readFileSync(join(ROOT, 'data/signals-latest.json'), 'utf8'));
 // 构造一份「结构合法」的报告：只用真实档里已过契约的 sections，避免把
 // 磁盘档回灌渲染器造成的输入形态差异误判成渲染器缺陷（真实输入是 archive 拆出的素材）。

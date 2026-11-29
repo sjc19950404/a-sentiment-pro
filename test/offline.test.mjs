@@ -61,10 +61,37 @@ test('★ 非 GET 一律 passthrough（SW 缓存 POST 会让不同 body 互相�
   }
 });
 
-test('★ 跨域一律 passthrough（绝不用缓存价冒充实时价给模拟盘成交）', () => {
+test('★ 跨域行情源一律 passthrough（绝不用缓存价冒充实时价给模拟盘成交）', () => {
   const st = strategyFor('GET', 'https://qt.gtimg.cn/q=sh600519', { crossOrigin: true });
   assert.equal(st.strategy, 'passthrough');
   assert.equal(st.allowOffline, false);
+});
+
+test('★ 跨域数据档（R2 起源镜像）必须 network-first（修 R2 绕过 SW 缓存）', () => {
+  // app.js 的 dget() 在 github.io 上把 data/* 改道 R2 dataOrigin——此前跨域一律
+  // passthrough，实际在用的数据链路完全不进 DATA_CACHE，断网回退失效。
+  const st = strategyFor('GET',
+    'https://pub-5a2d9fd0ca4547c5b9e561c4c50f6448.r2.dev/data/signals-latest.json?_=1',
+    { crossOrigin: true });
+  assert.equal(st.kind, 'data');
+  assert.equal(st.strategy, 'network-first');
+  assert.equal(st.cacheName, DATA_CACHE);
+  assert.equal(st.allowOffline, true);
+  // 缓存键按 pathname 归一：R2 与 github.io 的同一档共享同一个缓存键
+  assert.equal(cacheKeyOf('https://pub-5a2d9fd0ca4547c5b9e561c4c50f6448.r2.dev/data/signals-latest.json'),
+    cacheKeyOf('./data/signals-latest.json'));
+});
+
+test('★ 跨域外壳/未知路径仍 passthrough（收窄只放行数据档）', () => {
+  for (const u of [
+    'https://pub-5a2d9fd0ca4547c5b9e561c4c50f6448.r2.dev/index.html',
+    'https://evil.example/data/x.json.zip',
+    'https://qt.gtimg.cn/q=sh600519',
+  ]) {
+    const st = strategyFor('GET', u, { crossOrigin: true });
+    assert.equal(st.strategy, 'passthrough', `${u} 必须直通`);
+    assert.equal(st.cacheName, null);
+  }
 });
 
 test('strategyFor: 未知路径直通（不猜、不缓存）', () => {

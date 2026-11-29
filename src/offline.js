@@ -21,7 +21,7 @@
 /* 与 sw.js 的 CACHE_VERSION 同步（deploy_manifest 同源测试强制一致）。线上由
  * deploy-pages.yml sed 注入 GITHUB_SHA 覆盖；本地开发改 shell 资产必须 bump——
  * SW 更新检测是 sw.js 字节 diff，不 bump 则 install 不重跑、cache-first 给旧文件。 */
-export const CACHE_VERSION = 'v3-dev-20261121';
+export const CACHE_VERSION = 'v3-dev-20261128';
 export const SHELL_CACHE = `aspro-shell-${CACHE_VERSION}`;
 export const DATA_CACHE = `aspro-data-${CACHE_VERSION}`;
 
@@ -121,18 +121,27 @@ export function classifyRequest(rawUrl) {
  *
  * ⚠ **只处理 GET**。POST 等一律 passthrough：SW 缓存 POST 响应是错误且危险的
  *   （同一 URL 不同 body 会互相覆盖）。
- * ⚠ 跨域请求（如腾讯行情 qt.gtimg.cn）一律 passthrough：本项目对行情源的态度是
- *   "要么拿到真实价、要么明确说拿不到"，绝不用缓存价冒充实时价去给模拟盘成交。
+ * ⚠ 跨域请求分两类（2026-11-28 收窄，修「R2 数据绕过 SW 缓存」）：
+ *   ① 跨域**数据档**（R2 起源镜像 dataOrigin，data/*.json）→ network-first + DATA_CACHE：
+ *      app.js 的 dget() 在 github.io 上把 data/* 改道 R2 快 CDN，此前一律 passthrough
+ *      导致 R2 数据完全不进缓存，断网回退对「实际在用的数据链路」失效。数据档是
+ *      不可变快照，缓存它不会冒充实时价——network-first 语义不变（先要新的，
+ *      拿不到回退缓存并由页面显式标注离线档）。
+ *   ② 其余跨域（行情源 qt.gtimg.cn 等）→ passthrough：对行情源的态度是
+ *      "要么拿到真实价、要么明确说拿不到"，绝不用缓存价冒充实时价去给模拟盘成交。
  */
 export function strategyFor(method, rawUrl, opts = {}) {
   const m = String(method || 'GET').toUpperCase();
   if (m !== 'GET') {
     return { kind: 'other', strategy: 'passthrough', cacheName: null, allowOffline: false };
   }
+  const kind = classifyRequest(rawUrl);
   if (opts.crossOrigin) {
+    if (kind === 'data') {
+      return { kind, strategy: 'network-first', cacheName: DATA_CACHE, allowOffline: true };
+    }
     return { kind: 'other', strategy: 'passthrough', cacheName: null, allowOffline: false };
   }
-  const kind = classifyRequest(rawUrl);
   if (kind === 'data') {
     return { kind, strategy: 'network-first', cacheName: DATA_CACHE, allowOffline: true };
   }

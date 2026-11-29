@@ -15,7 +15,7 @@
 
 1. 把本仓库推到你 GitHub（或 fork 后改名 `a-sentiment-pro`）。
 2. 仓库 **Settings → Pages → Build and deployment → Source: GitHub Actions**（2026-10-06 部署治理切换：由 branch 直托管切到 Actions 单通道）。**切换是一次性手工一击**——切换前原生分支构建照常触发（任何 push 都构建、慢、且与 Actions 通道互打）；切换后原生停摆，部署只走 `deploy-pages.yml`。
-3. **Actions** 默认开启，交易日多轮自动跑（北京 18:30 首抓 / 21:00 补抓 / 次日 06:00 美股收盘档（冬令 EST 17:00 ET）；盘中每 30 分钟轻量快照不碰档案），`daily.yml` 更新 `data/*.json` 并提交回 main——数据提交命中 `deploy-pages.yml` 的 paths（`data/**`）自动触发页面刷新。
+3. **数据生产已迁移树莓派（2026-10-22 起架构）**：Pi 7×24 按班次跑 `pi_run.sh`（北京 16:30 EOD / 盘中快照 / 次日 06:00 美股收盘档 / pre_open / candidates），经 `scripts/pi_push.sh` 白名单守卫把 `data/*.json` 提交回 main——数据提交命中 `deploy-pages.yml` 的 paths（`data/**`）自动触发页面刷新。GitHub Actions 的定时调度已全部移除（`daily.yml` / `battle-orders-*` 等仅保留 `workflow_dispatch` 手动兜底，派发时同样跑同一套 build 步骤，产出与 Pi 班次一致）。
    - **部署单通道**（`deploy-pages.yml`）：paths 正向白名单 = web 面（`index.html`/`app.js`/`style.css`/`sw.js` + SW 外壳资产 + `data/**`）——纯文档变更（`**.md`、`docs/`、scripts/test 等）**不触发任何部署**。
    - **并发防覆盖**：`concurrency group "pages" + cancel-in-progress`——连续 push 只保留最后一次部署，进行中的旧部署就地取消（旧形态两通道互相覆盖的实录与决策见该文件头注）。
    - 首次会看到 `data/archive.json`（已随仓库附带演示种子数据），之后由 live 模式覆盖为真实数据。
@@ -652,7 +652,7 @@ T+1 均 −0.30%）。所以每只推荐都同时给两种口径的预期，并�
 > - 主线动态阈值（`selectMainLine`）的历史分布窗口里，2026-08-14 之前的样本 `theme_up_count=0`——这些日子**不是「无主线」而是「无数据」**，主线识别与情绪状态（老龙头判定依赖昨日主线）在 2026-08-14 之前不生效；
 > - 任何覆盖该时段的回测/回放（如 `scripts/compare_sigma.mjs`、`data/backtest.json` 的主线段）识别率都会被数据缺失稀释——2026-08-14 之前的识别率**不代表系统真实表现**（σ=0.5 近 120 日回测：全样本口径 24/120=20%，有效样本 33 天口径 24/33=72.7%）。
 
-- **生成链路**：Actions 定时（北京 18:30 / 21:00，周一至五）跑 `MODE=live node src/pipeline.js` →
+- **生成链路**：树莓派班次（北京 16:30 EOD 主班 / 21:20 补抓，周一至五；详见 `docs/raspberry_pi_plan_b.md`）跑 `MODE=live node src/pipeline.js`（由 `pi_run.sh` 调度，`scripts/pi_build.sh` 镜像 build job 的守卫步骤）→
   抓多源数据 → 合并进历史 → 写出 `data/archive.json`。当日**重跑**（如 21:00 补抓）走 `pipeline.js`
   的 `mergeNewDays(history, newDays)`：同日替换、涨跌家数缺失时用旧档回填、席位明细取覆盖率更高的一份。
 ### 新鲜度口径（`meta.freshness`）——「滞后」不是一个粘滞的布尔标记
