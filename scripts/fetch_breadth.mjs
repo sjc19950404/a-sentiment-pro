@@ -123,9 +123,11 @@ async function fetchEastmoneyList() {
 // ── K 线抓取（腾讯前复权；与 backtest_limit_up_streak.mjs 同源）────────────
 function symOf(code) {
   const c = String(code || '');
+  // 北交所必须先于 (6|9) 判定：920 新代码段以 9 开头，会被劫持成 sh 前缀（腾讯 K 线空返回，
+  // 全部缺席 → 副口径「含北交所」名存实亡，2026-11-29 实测根因）。920 与沪 B 900 无重叠。
+  if (/^(4|8|920)/.test(c)) return 'bj' + c;
   if (/^(6|9)/.test(c)) return 'sh' + c;
   if (/^(0|3)/.test(c)) return 'sz' + c;
-  if (/^(4|8|920)/.test(c)) return 'bj' + c;
   return null;
 }
 
