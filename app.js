@@ -98,12 +98,16 @@ document.addEventListener('click', (e) => {
   const kpi = e.target.closest('.dq-kpi.click');
   if (kpi) {
     const key = kpi.getAttribute('data-for');
-    const all = Array.from(document.querySelectorAll('.dq-detail'));
+    /* 【2026-11-30】就近面板作用域：工作台「体检」区镜像了 #dirtyPanel 克隆，
+     * 此前全文档查找 .dq-detail 会开到隐藏的原面板——镜像里点了没反应。
+     * 改为在最近的面板容器内查找，原面板与镜像各自独立展开互不串扰。 */
+    const scope = kpi.closest('.dirty-panel') || document;
+    const all = Array.from(scope.querySelectorAll('.dq-detail'));
     const target = all.find((el) => el.getAttribute('data-for') === key);
     if (target) {
       const willOpen = target.hidden;
       all.forEach((el) => { el.hidden = true; });
-      document.querySelectorAll('.dq-kpi.click').forEach((k) => k.setAttribute('aria-expanded', 'false'));
+      scope.querySelectorAll('.dq-kpi.click').forEach((k) => k.setAttribute('aria-expanded', 'false'));
       if (willOpen) { target.hidden = false; kpi.setAttribute('aria-expanded', 'true'); }
     }
     return;

@@ -696,16 +696,78 @@
       + (hotPage < pages - 1 ? '<button class="s-btn s-btn--ghost" data-ev-page="1">下一页</button>' : '') + '</span>';
   }
 
+  /* ---------- 体检区（2026-11-30 用户拍板迁移）----------
+   * 数据质量 / 交叉校验 / 双轨账本三个旧面板在 workbench 下被 CSS 收起、工作台原本
+   * 没有对应页——此处把 app.js 后台持续渲染的面板结果 **clone 镜像**进工作台：
+   * 唯一口径出处不动（旧节点原位保留，研报视图照常）、克隆剥 id 防重复；
+   * 交互（KPI 展开 / details 折叠）在克隆上同样生效（KPI 委托已改为就近面板作用域）。
+   * 面板未渲染到位（hidden/空）时如实占位「数据未到达」，不编造。 */
+  function mirrorHealthCheck() {
+    if (!enabled() || document.body.dataset.view !== 'workbench') return;
+    const pairs = [
+      ['dirtyPanel', 'sHcDirty', '数据质量面板未渲染（数据未到达）'],
+      ['xcheckPanel', 'sHcXcheck', '交叉校验面板未渲染（数据未到达）'],
+      ['dualTrackPanel', 'sHcDual', '双轨账本面板未渲染（数据未到达）'],
+    ];
+    for (const [srcId, dstId, fallback] of pairs) {
+      const dst = document.getElementById(dstId);
+      if (!dst) continue;
+      const src = document.getElementById(srcId);
+      const ok = !!(src && !src.hidden && (src.textContent || '').trim());
+      const sig = ok ? src.innerHTML : fallback;
+      if (dst.dataset.hcSig === sig) continue;
+      dst.textContent = '';
+      if (!ok) {
+        dst.innerHTML = '<div class="s-empty"><div class="s-empty__title">' + fallback + '</div></div>';
+      } else {
+        const clone = src.cloneNode(true);
+        clone.removeAttribute('id'); clone.removeAttribute('hidden');
+        clone.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
+        dst.appendChild(clone);
+      }
+      dst.dataset.hcSig = sig;
+    }
+  }
+  function buildHealthCheck() {
+    const host = $('.s-page-overview');
+    if (!host || $('#sHcSection', host)) return;
+    const sec = document.createElement('section');
+    sec.className = 's-section'; sec.id = 'sHcSection';
+    sec.innerHTML =
+      '<div class="s-section__head"><h2 class="s-section__title">体检</h2>'
+      + '<p class="s-section__note">数据质量 / 交叉校验 / 双轨账本 · 镜像旧面板渲染结果（口径唯一出处不变）</p></div>'
+      + '<div class="s-grid">'
+      + '<div class="s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">数据质量（异常值/脏数据）</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcDirty"></div></div></div>'
+      + '<div class="s-col-6"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">交叉校验</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcXcheck"></div></div></div>'
+      + '<div class="s-col-6"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本</h3><span class="s-badge s-badge--muted">镜像</span></div><div class="s-card__body" id="sHcDual"></div></div></div>'
+      + '</div>';
+    host.appendChild(sec);
+  }
+  /* 旧面板重渲染（数据到达/改判/重算）→ 重镜像。只监听 #preMainPanels，镜像写入
+   * #sRoot 不经过该 observer（无回环）。 */
+  let hcObserver = null;
+  function armHealthCheck() {
+    if (hcObserver || typeof MutationObserver !== 'function') return;
+    const pre = document.getElementById('preMainPanels');
+    if (!pre) return;
+    hcObserver = new MutationObserver(() => mirrorHealthCheck());
+    hcObserver.observe(pre, { childList: true, subtree: true, characterData: true });
+  }
+
   /* ---------- 触发：结论层渲染后追加证据层 ---------- */
   function ensure() {
     if (!enabled() || document.body.dataset.view !== 'workbench') return;
     const host = $('.s-page-overview'); if (!host) return;
     buildEvidence();
+    buildHealthCheck();
+    mirrorHealthCheck();
+    armHealthCheck();
     // fillData 先跑（填 KPI 真值），drawFactors 依赖 KPI DOM（宽度/龙虎），顺序不能反。
     // KPI 数值由 s-page-overview.js 的 sync() 异步填（MutationObserver），首跑时可能还是占位，
     // 故 1.2s/2.8s 各幂等重试一次（全部为 textContent/innerHTML 重设，无副作用）。
     load().then(() => {
       drawTrend(); fillData(); drawFactors(); drawAuction();
+      mirrorHealthCheck(); // 数据到位后旧面板可能已渲染，补一次镜像
       // KPI 真值依赖 sync() + signals 到达（时序不定），轮询到宽度真值出现（或 10s 超时）
       let tries = 0;
       const timer = setInterval(() => {

@@ -176,6 +176,19 @@
       panel.innerHTML = '';
       panel.appendChild(host);
       built = true;
+      /* 【2026-11-30 迁移·用户拍板】「涨/跌家数」卡内挂分段条镜像容器：
+       * 内容由 syncBwBars() 从旧 #breadthPanel 渲染结果 clone——双口径分段条
+       * 唯一口径出处是 app.js renderBreadth，工作台只镜像、不重建。 */
+      const bwVal = host.querySelector('#sKpiBreadth');
+      if (bwVal) {
+        const bwBody = bwVal.closest('.s-card__body');
+        if (bwBody && !bwBody.querySelector('#sKpiBwBars')) {
+          const bc = document.createElement('div');
+          bc.id = 'sKpiBwBars';
+          bc.style.marginTop = 'var(--s-space-2, 8px)';
+          bwBody.appendChild(bc);
+        }
+      }
     }
     sync();
     armObserver();
@@ -188,6 +201,26 @@
     const nv = v ?? '—';
     if (n.textContent !== nv) n.textContent = nv;
     if (down != null) n.classList.toggle('s-kpi__value--down', !!down);
+  }
+
+  /* 【2026-11-30 迁移】分段条镜像：clone 旧面板 .bw-bars（唯一口径出处 app.js
+   * renderBreadth，前端绝不重建第二套条形）。innerHTML 签名比对幂等，未变不重写；
+   * 克隆剥 id 防重复。旧面板重渲染由 armObserver 的 MutationObserver 驱动 sync() 到此。 */
+  function syncBwBars() {
+    const dst = document.getElementById('sKpiBwBars');
+    if (!dst) return;
+    const src = document.querySelector('#breadthPanel .bw-bars');
+    if (!src) {
+      if (dst.dataset.sig) { dst.textContent = ''; delete dst.dataset.sig; }
+      return;
+    }
+    const sig = src.innerHTML;
+    if (dst.dataset.sig === sig) return;
+    const clone = src.cloneNode(true);
+    clone.querySelectorAll('[id]').forEach((n) => n.removeAttribute('id'));
+    dst.textContent = '';
+    dst.appendChild(clone);
+    dst.dataset.sig = sig;
   }
 
   /* 【25B 原型对齐】涨/跌双色：原型 L110/L116 用 <span class="s-num--up">37</span> / <span class="s-num--down">33</span> */
@@ -210,6 +243,7 @@
     setVal('sKpiPos', k.pos, /冰点|清仓|0~20/.test(k.pos || ''));   // alert_only 下卡未生成，setVal 对缺失元素安全跳过
     setPair('sKpiLimit', k.limit);
     setPair('sKpiBreadth', k.breadth);
+    syncBwBars();
     setVal('sKpiLhb', (k.lhb || '').replace(/^当日龙虎净买\s*/, '').replace(/\s*亿$/, ' 亿') || k.lhb, /^-/.test(k.lhb || '') || /-\d/.test(k.lhb || ''));
     // delta：历史分位挂到情绪分卡
     const dScore = document.querySelector('#sKpiScore')?.closest('.s-card')?.querySelector('.s-kpi__delta');

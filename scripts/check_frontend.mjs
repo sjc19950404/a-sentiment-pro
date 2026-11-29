@@ -2332,6 +2332,26 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       /⇄ 旧版面板/.test(sr) && /⇄ 工作台/.test(sr), '');
   }
 
+  // ── 工作台镜像（2026-11-30 用户拍板迁移）──
+  //   宽度分段条 → 总览「涨/跌家数」卡；数据质量/交叉校验/双轨账本 → 总览「体检」区。
+  //   三处一律 clone 旧面板渲染结果（口径唯一出处 renderBreadth/renderDirty/renderXcheck/
+  //   renderDualTrack），前端不得重建第二套口径；镜像剥 id；未渲染面板如实占位。
+  {
+    const ov = readFileSync(join(ROOT, 's-page-overview.js'), 'utf8');
+    check('工作台镜像：宽度卡挂分段条镜像容器（sKpiBwBars）',
+      /id = 'sKpiBwBars'/.test(ov), '');
+    check('工作台镜像：分段条 clone 旧面板渲染结果（不重建口径）',
+      /querySelector\('#breadthPanel \.bw-bars'\)/.test(ov) && /cloneNode/.test(ov), '');
+    const ev = readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8');
+    check('工作台镜像：体检区三卡锚点齐（sHcDirty / sHcXcheck / sHcDual）',
+      /sHcDirty/.test(ev) && /sHcXcheck/.test(ev) && /sHcDual/.test(ev), '');
+    check('工作台镜像：镜像剥 id + 未渲染面板如实占位（不编造）',
+      /removeAttribute\('id'\)/.test(ev) && /数据未到达/.test(ev), '');
+    const appSrc = readFileSync(join(ROOT, 'app.js'), 'utf8');
+    check('工作台镜像：dq-kpi 委托为就近面板作用域（镜像内点击独立生效，不开到隐藏原面板）',
+      /kpi\.closest\('\.dirty-panel'\)/.test(appSrc), '');
+  }
+
   // ── 数据质量面板（#3 异常值/脏数据）──
   //   ① 面板必须存在并渲染
   //   ② 三态可区分：「已剔除（error）」与「需复核（warn）」**不得同色同词** —— 混为一谈
