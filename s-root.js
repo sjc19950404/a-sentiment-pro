@@ -537,8 +537,10 @@
     b.type = 'button';
     b.id = 'sViewToggle';
     /* 内联样式：两视图共用（style.css 与 s-tokens.css 的 --s-* 变量全站可用），
-     * 不进 CSS 文件避免和旧视图样式表互相干扰；z-index 低于抽屉/遮罩。 */
-    b.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9989;'
+     * 不进 CSS 文件避免和旧视图样式表互相干扰；z-index 低于抽屉/遮罩。
+     * 位置：右下角、回到顶部按钮（right:18/12px bottom:18/12px）上方 64px——
+     * 左下角被旧视图横竖屏开关 .ls-switch（left:12px bottom:14px）占据，曾重叠遮挡。 */
+    b.style.cssText = 'position:fixed;right:14px;bottom:64px;z-index:9989;'
       + 'padding:6px 14px;border-radius:999px;border:1px solid var(--s-border, #444);'
       + 'background:var(--s-surface-2, #1a222b);color:var(--s-text-1, #e8eef5);'
       + 'font:500 12px/1.6 system-ui, sans-serif;cursor:pointer;opacity:.85;'

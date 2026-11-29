@@ -2352,6 +2352,20 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       /kpi\.closest\('\.dirty-panel'\)/.test(appSrc), '');
   }
 
+  // ── 旧面板展开可读性（2026-11-30 用户令）──
+  //   旧规则把每个面板锁 3rem 盒内滚动，details 展开后内容全被裁——用户实测看不了。
+  //   修订为：容器 30rem 恒定（CLS 主盾保留），内部面板高度放开。
+  //   防回退断言：面板 3rem 锁不得回来；容器高度锁仍在。
+  {
+    const css = readFileSync(join(ROOT, 'style.css'), 'utf8');
+    check('旧面板：内部面板高度锁已放开（展开态由容器滚动承载，不再 3rem 裁剪）',
+      !/\.pre-main-panels > div:not\(#btStrategyPanel\) \{\s*height: 3rem/.test(css), '');
+    check('旧面板：容器尺寸恒定锁仍在（CLS 主盾不回退）',
+      /height: 30rem; min-height: 30rem; max-height: 30rem/.test(css), '');
+    check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
+      /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
+  }
+
   // ── 数据质量面板（#3 异常值/脏数据）──
   //   ① 面板必须存在并渲染
   //   ② 三态可区分：「已剔除（error）」与「需复核（warn）」**不得同色同词** —— 混为一谈

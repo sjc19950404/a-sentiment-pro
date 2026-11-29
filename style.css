@@ -1316,16 +1316,27 @@ tr.empty-row td { color: var(--muted); padding: 8px 8px; }
      ③ 首屏 .grid > .card 固定高度 + 盒内滚动：初始 "--" 占位，异步填充因子条、
         题材 chips、lightweight-charts canvas 都会撑开（.lw-chart 原生 200px）。
    残余 0.174 中 0.128 来自 btStrategyPanel 骨架→真实表格的盒内替换、0.046 来自
-   mom-group，属内容替换本身，继续压需要改渲染结构，本轮不做。 */
+   mom-group，属内容替换本身，继续压需要改渲染结构，本轮不做。
+   【2026-11-30 修订·用户令】② 的「每面板锁 3rem」被撤销——展开态内容被遮挡看不了。
+   CLS 主盾是①「容器尺寸恒定」；内部面板放开高度不产生外部位移（容器盒不变），
+   本地语义等价：折叠态只有 summary 行、展开态由容器统一滚动。容器 22→30rem 为
+   静态布局调整，非运行期位移。 */
 .pre-main-panels {
-  height: 22rem; min-height: 22rem; max-height: 22rem; box-sizing: border-box;
+  /* 2026-11-30：22rem → 30rem（用户令：面板展开后内容被遮挡看不了）。
+     这是静态布局高度、不是运行期位移——CLS 语义（加载后的意外跳动）不受影响；
+     CLS 主盾是「容器尺寸恒定、不受内部面板显隐影响」这一点，仍然成立。 */
+  height: 30rem; min-height: 30rem; max-height: 30rem; box-sizing: border-box;
   overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain;
 }
+/* 2026-11-30 用户令：旧规则把每个面板锁 3rem 盒内滚动——面板（details 等）展开后
+   内容全被裁掉，用户实测「展开遮挡看不了内容」。改为内部面板放开高度：
+   折叠态只剩 summary 一行，展开态由 30rem 容器统一滚动承载。
+   容器盒尺寸恒定 → 内部高度变化不产生外部位移，CLS 主盾不回退。 */
 .pre-main-panels > div:not(#btStrategyPanel) {
-  height: 3rem; min-height: 0; max-height: 3rem; box-sizing: border-box; overflow-y: auto;
+  height: auto; min-height: 0; max-height: none; box-sizing: border-box;
 }
 .pre-main-panels > div[hidden] { display: none !important; }
-#alerts { height: 3rem; min-height: 0; max-height: 3rem; box-sizing: border-box; overflow-y: auto; }
+#alerts { height: auto; min-height: 0; box-sizing: border-box; }
 /* topbar 锁 64px 是为了吸收 meta 区（tradeDate/sourceTag/genTime）异步填充带来的
    ~15px 位移，避免推 <main>；但绝不能 overflow:hidden —— 导出下拉菜单 #expMenu 是
    position:absolute 向下展开的，会被裁掉导致导出功能失效。故用 overflow:visible。
