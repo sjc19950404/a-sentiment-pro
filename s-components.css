@@ -1533,10 +1533,12 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
    KPI 卡窄，原 .bw-bar-row 的「标签+条+数字」三段横排会把条压扁到看不清。
    镜像容器内改为竖排：口径标签整行在上、条占满卡宽加高到 14px、数字整行在下。
    只作用于镜像容器（#sKpiBwBars），旧 #breadthPanel 原布局不动。 */
-#sKpiBwBars .bw-bar-row { flex-wrap: wrap; row-gap: 3px; margin: 4px 0 8px; }
-#sKpiBwBars .bw-bar-label { flex: 1 1 100%; min-width: 0; font-size: 11px; }
-#sKpiBwBars .bw-bar { flex: 1 1 100%; height: 14px; border-radius: 7px; }
-#sKpiBwBars .bw-bar-nums { flex: 1 1 100%; font-size: 11px; }
+/* 2026-11-30 高度自适应配套：双口径条形行压成单行（标签 | 条 | 数字），
+   否则两根竖排条会把 KPI 卡内容顶到 250px+，反过来逼高由内容决定。 */
+#sKpiBwBars .bw-bar-row { flex-wrap: nowrap; gap: 6px; margin: 2px 0; }
+#sKpiBwBars .bw-bar-label { flex: 0 0 52px; min-width: 0; font-size: 10px; line-height: 1.2; }
+#sKpiBwBars .bw-bar { flex: 1 1 auto; height: 6px; border-radius: 3px; }
+#sKpiBwBars .bw-bar-nums { flex: 0 0 78px; font-size: 10px; line-height: 1.2; text-align: right; }
 
 /* ── 2026-11-30 布局再审（用户：卡片空位太多，重设长宽高）──
    ① KPI 行桌面按实际卡片数铺满：alert_only 下「执行仓位」卡不生成（5 张），
@@ -1568,70 +1570,61 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   2026-11-30 全屏自适应（用户令：手机 / PC / 树莓派屏自动填满所有空位）
+   2026-11-30 真·全屏自适应（用户令：手机 / PC / 树莓派屏自动填满所有空位）
    ──────────────────────────────────────────────────────────────────────────
-   旧规则把列数写死在 640/1024/1440 三个断点：手机 1 列、平板 3 列、桌面 6/12 列。
-   树莓派常见 800×480 / 1024×600 落在「平板」档却按 3 列 KPI 排，1366 笔记本又
-   卡在 6 列——横向留白、最后一排空半张卡。改为流式：
-     · auto-fit + minmax(min(100%, clamped-min), 1fr)：列数随**实际可用宽度**连续
-       变化，任意屏宽下每列等宽，无固定档位空位（**每一行**留白的补 span 由 s-root.js
-       的 S.fitGrids() 按实测轨道完成，auto-fit 本身不收起「仅该行空」的列）；
-     · --s-kpi-min / --s-col-min 用 clamp(下限, vw, 上限)：小屏不小于可点尺寸、
-       大屏不过度拉宽；
-     · span 用 min(2, …) 思想：涨跌家数卡跨 2 列，仅当 auto-fit 出的列数 ≥2 时
-       才跨——窄屏（1 列）自动退化为 1 列，绝不溢出；
-     · .s-col-* 保留语义（窄屏堆叠、宽屏比例），但列的基准改为 auto-fit 12 列网格，
-       用 clamp 让 gap 随屏宽缩放。
-   保留旧规则作为不支持 :has()/min() 的老浏览器回退（下面的覆盖仅在现代浏览器生效）。
+   上一版用 grid auto-fit + JS 补 span：却没有真正自适应——800px 下把一张卡硬拉到
+   452px、旁边只有 145px，行是满了但比例畸形。真正的自适应是浏览器自己按可用空间
+   分配：flex-wrap 自动换行，同一行 items 按 flex-grow 等比分剩余空间，不需要测屏宽、
+   不需要写断点、不需要 JS 干预。
+     · 卡片最小宽用 clamp(下限, vw, 上限)：手机可点、大屏不过度拉宽；
+     · 涨跌家数卡因含双口径分段条，flex-grow:2（占同行普通卡 2 份空间）；
+     · .s-col-12 整行独占，其余 s-col-* 按 grow 权重分配，语义保留；
+     · align-items:flex-start：卡片按内容高度，不制造「矮卡被拉空」的纵向空白。
    ══════════════════════════════════════════════════════════════════════════ */
-@supports (grid-template-columns: repeat(auto-fit, minmax(min(100%, 1px), 1fr))) {
-  :root {
-    /* 卡片最小宽：手机 ~152px（2 列）、树莓派 800px ~172px（4 列）、
-       PC 1366 ~180px（6 列）、4K 封顶 210px（不再无限拉宽） */
-    --s-kpi-min: clamp(152px, 13vw, 210px);
-    /* 内容卡最小宽：手机一整行、800px 两列、1366 三列、1920 四列 */
-    --s-col-min: clamp(280px, 26vw, 420px);
-    --s-grid-gap-fluid: clamp(var(--s-space-2), 1.15vw, var(--s-space-6));
-  }
-  .s-grid {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-col-min)), 1fr));
-    gap: var(--s-grid-gap-fluid);
-  }
+:root {
+  /* 宽：随视口连续变化；高：同样随视口连续变化（短屏收紧、高屏长高） */
+  --s-kpi-min: clamp(152px, 13vw, 210px);
+  --s-col-min: clamp(280px, 26vw, 420px);
+  --s-kpi-h: clamp(180px, 28vh, 260px);   /* 高度直接由视口给定，不由内容反推 */
+  --s-col-h: clamp(120px, 18vh, 260px);   /* 长度仍随内容自然延展 */
+  --s-grid-gap-fluid: clamp(var(--s-space-2), 1.15vw, var(--s-space-6));
+}
+@supports (flex-wrap: wrap) {
+  .s-grid,
   .s-grid--kpi {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-kpi-min)), 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;   /* 同一行卡片等高，纵向也不留参差空白 */
     gap: var(--s-grid-gap-fluid);
-    align-items: stretch;       /* 同一行等高，末行不足也拉伸填满，无半截空位 */
   }
-  /* 涨跌家数卡含双口径分段条：有 2 列以上时跨 2 列，窄屏自动退化为 1 列 */
+  .s-grid > * {
+    flex: 1 1 var(--s-col-min);
+    min-width: min(100%, var(--s-col-min));
+    min-height: var(--s-col-h);
+    max-width: 100%;
+  }
+  .s-grid--kpi > * {
+    flex-basis: var(--s-kpi-min);
+    min-width: min(100%, var(--s-kpi-min));
+    height: var(--s-kpi-h);   /* 不是 min-height：同行等高完全由视口决定 */
+  }
   .s-grid--kpi > .s-card:has(#sKpiBreadth) {
-    grid-column: span 2;
+    flex-grow: 2;
+    flex-basis: calc(var(--s-kpi-min) * 2);
     min-width: min(100%, calc(var(--s-kpi-min) * 2));
   }
-  /* 末行空位：涨跌家数卡是最后一张，列数不足时跨满整行——
-     手机 390 为 2 列末行 1 卡、树莓派 800 为 5 列末行 1 卡，都会留大片空位；
-     ≥1024 的 PC 上它跨 2 列与分段条并排刚好，故只在 <1024 跨满。 */
-  @media (max-width: 1023px) {
-    .s-grid--kpi > .s-card:has(#sKpiBreadth) { grid-column: 1 / -1; min-width: 0; }
-  }
-  /* s-col-* ：不再按固定 4/6/8/12 列写死；窄屏堆叠、够宽时按比例跨度，
-     列数由 auto-fit 自己算——卡片宽度随屏宽连续变化，三端自动适配。 */
-  .s-col-4, .s-col-6, .s-col-8, .s-col-12 { grid-column: 1 / -1; }
-  @media (min-width: 600px) {
-    .s-col-6, .s-col-12 { grid-column: span 2; }
-    .s-col-4, .s-col-8 { grid-column: span 2; }
-  }
-  @media (min-width: 1000px) {
-    .s-col-4, .s-col-8 { grid-column: span 1; }
-    .s-col-6, .s-col-12 { grid-column: span 2; }
-  }
-  /* 老式固定列覆盖（上一轮写的 6 列 / 5 卡 :has 规则）此档让位于流式 */
-  .s-grid--kpi:has(> .s-card:nth-child(5):last-child) {
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--s-kpi-min)), 1fr));
-  }
-  /* 低高度横屏（树莓派 800×480 / 手机 landscape）：压缩卡片内边距，
-     高度不被内容顶破、也不需要用户手动切横屏 */
+  .s-grid > .s-col-12 { flex: 0 0 100%; min-width: 100%; }
+  .s-grid > .s-col-8 { flex-grow: 2; }
+  .s-grid > .s-col-6 { flex-grow: 1.5; }
+  .s-grid > .s-col-4 { flex-grow: 1; }
+  /* 低高度横屏（树莓派 800×480 / 手机 landscape）：压缩卡片内边距 */
   @media (max-height: 620px) and (orientation: landscape) {
-    :root { --s-kpi-min: clamp(140px, 12vw, 180px); --s-col-min: clamp(240px, 24vw, 360px); }
+    :root {
+      --s-kpi-min: clamp(140px, 12vw, 180px);
+      --s-col-min: clamp(240px, 24vw, 360px);
+      --s-kpi-h: clamp(155px, 32vh, 200px);
+      --s-col-h: clamp(96px, 16vh, 140px);
+    }
     .s-grid { gap: var(--s-space-2); }
     .s-card__body { padding: var(--s-space-2) var(--s-space-3); }
   }

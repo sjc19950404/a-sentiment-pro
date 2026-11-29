@@ -64,8 +64,8 @@ test('CLS②（2026-11-30 新纪律）: 研报视图旧面板全面展开、零�
 test('CLS③（2026-11-30 新纪律）: 首屏卡片按内容高度；两张大表按用户指定保留盒内滚动', () => {
   assert.match(css, /#zone-overview \.grid > \.card \{\s*height: auto/,
     '首屏卡片须按内容高度（用户令：综合情绪/题材动量全面展开）');
-  assert.match(css, /\.grid \{ align-items: start/,
-    '概览网格须按内容高度，矮卡不被同行长卡拉出空框');
+  assert.match(css, /\.grid \{ align-items: stretch/,
+    '概览网格须同行等高（长宽都自适应），且不再用固定 22rem 撑空框');
   // 用户指定例外：个股明细 420px / 滚动样本外 300px，盒内滚动（太长）
   assert.match(css, /#zone-detail \.table-wrap\.tall \{\s*max-height: 420px/,
     '个股明细须恢复 420px 盒内滚动（用户例外指定）');

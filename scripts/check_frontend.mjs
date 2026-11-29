@@ -2376,9 +2376,9 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       && /\.card\.roll \.table-wrap \{\s*max-height: 300px/.test(css), '');
     /* 用户反馈：工作台 KPI 卡窄，分段条三段横排被压扁——镜像容器竖排布局（条 14px 占满卡宽） */
     const scss = readFileSync(join(ROOT, 's-components.css'), 'utf8');
-    check('工作台镜像：涨跌家数卡内分段条竖排布局（标签/条/数字换行，条 14px 占满）',
-      /#sKpiBwBars \.bw-bar-row \{ flex-wrap: wrap/.test(scss)
-      && /#sKpiBwBars \.bw-bar \{ flex: 1 1 100%; height: 14px/.test(scss), '');
+    check('工作台镜像：涨跌家数卡内分段条压成单行（高度由视口决定，不被条形图反推）',
+      /#sKpiBwBars \.bw-bar-row \{ flex-wrap: nowrap/.test(scss)
+      && /#sKpiBwBars \.bw-bar \{ flex: 1 1 auto; height: 6px/.test(scss), '');
     /* 布局再审（用户：空位太多）：KPI 5 卡铺满 / 非 KPI 网格按内容高 / 体检三卡全宽 / 旧视图卡不拉伸 */
     check('布局再审：工作台 KPI 行按实际卡数铺满（5 卡不留空位）',
       /\.s-grid--kpi:has\(> \.s-card:nth-child\(5\):last-child\)/.test(scss)
@@ -2392,27 +2392,36 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('布局再审：体检区三卡全宽堆叠（消除左右错配半屏空白）',
       /id="sHcXcheck"/.test(readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8'))
       && /s-col-12"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">双轨账本/.test(readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8')), '');
-    check('布局再审：旧视图概览卡按内容高度（综合情绪不再被题材动量拉空）',
-      /\.grid \{ align-items: start/.test(css), '');
-    /* 响应式自适应：手机 / PC / 树莓派屏自动填满——auto-fit 流式列数，不写死断点 */
-    check('自适应：工作台网格 auto-fit 流式列（列数随屏宽连续变化，末行填满）',
-      /@supports \(grid-template-columns: repeat\(auto-fit/.test(scss)
-      && /repeat\(auto-fit, minmax\(min\(100%, var\(--s-col-min\)\), 1fr\)\)/.test(scss), '');
+    check('布局再审：旧视图概览卡同行等高（长宽自适应，不再固定 22rem）',
+      /\.grid \{ align-items: stretch/.test(css), '');
+    /* 响应式自适应：真自适应 = flex-wrap 自动换行 + flex-grow 按行等分，不用 JS 猜屏宽 */
+    check('自适应：工作台网格 flex-wrap + flex-grow（按可用空间自动换行、按行等分）',
+      /@supports \(flex-wrap: wrap\)/.test(scss)
+      && /\.s-grid--kpi \{\s*display: flex;\s*flex-wrap: wrap/.test(scss)
+      && /flex: 1 1 var\(--s-col-min\)/.test(scss)
+      && /flex-grow: 2/.test(scss), '');
     check('自适应：KPI 最小宽用 clamp 随视口缩放（手机/树莓派/PC 三端自动适配）',
       /--s-kpi-min: clamp\(152px, 13vw, 210px\)/.test(scss)
       && /--s-col-min: clamp\(280px, 26vw, 420px\)/.test(scss), '');
-    check('自适应：窄屏末行涨跌家数卡跨满整行（不留半列空位）',
-      /@media \(max-width: 1023px\)/.test(scss)
-      && /#sKpiBreadth\) \{ grid-column: 1 \/ -1/.test(scss), '');
-    check('自适应：每一行按实测轨道补 span（不只末行，手机第二行半行空白也填满）',
-      /S\.fitGrids\s*=\s*function/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8'))
-      && /Object\.keys\(rows\)\.forEach/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8'))
-      && /data-s-fit-span/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8'))
-      && /gridColumnEnd/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
+    check('自适应：高也由视口直接给定（height:vh clamp，不由内容反推、不用固定 22rem）',
+      /--s-kpi-h: clamp\(180px, 28vh, 260px\)/.test(scss)
+      && /height: var\(--s-kpi-h\);\s*\/\* 不是 min-height/.test(scss)
+      && /--s-kpi-h: clamp\(155px, 32vh, 200px\)/.test(scss)
+      && /align-items: stretch/.test(scss), '');
+    const shellRules = (scss.match(/\.s-(?:main|page)\s*\{[^}]*\}/g) || []).join(' ');
+    check('自适应：长度随内容自然延展（主容器不锁高/不盒内滚动，仅两张大表例外）',
+      /min-height:\s*100vh/.test(scss)
+      && !/max-height/.test(shellRules)
+      && !/(?:^|[;{]\s*)height:\s*\d/.test(shellRules), '');
+    check('自适应：不再用 JS 补 span（删掉 fitGrids/data-s-fit-span 这套假自适应）',
+      !/fitGrids|data-s-fit-span|gridColumnEnd/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
     check('自适应：低高度横屏（树莓派 800x480 / 手机 landscape）专门收紧栅格',
       /@media \(max-height: 620px\) and \(orientation: landscape\)/.test(scss), '');
-    check('自适应：旧视图 .grid 也改 auto-fit 流式（不再 1fr 1fr 写死）',
-      /repeat\(auto-fit, minmax\(min\(100%, clamp\(320px, 34vw, 560px\)\), 1fr\)\)/.test(css), '');
+    check('自适应：旧视图 .grid 长宽都自适应（flex-wrap + vh clamp，不再 1fr 1fr 写死）',
+      /@supports \(flex-wrap: wrap\)/.test(css)
+      && /\.grid \{\s*display: flex;\s*flex-wrap: wrap;\s*align-items: stretch/.test(css)
+      && /flex: 1 1 clamp\(320px, 34vw, 560px\)/.test(css)
+      && /min-height: clamp\(120px, 18vh, 260px\)/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }
