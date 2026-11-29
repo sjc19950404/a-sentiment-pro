@@ -10,8 +10,15 @@
 //   · 现状   = 控制组：必须复现正式账本 C0.5 的 total/maxDd（克隆保真 1e-6），
 //              复现不出 = 实验装置故障，全部结果作废；
 //   · T=5    = 温和拉长；T=10 = 强拉长。判据只认 OOS 纯净窗（前 80%/后 20%，与
-//              promote_params 同切分）：看相对现状的 OOS 超额差，以及 hold 段拖累变化。
+//              promote_params 同切分）：看相对现状的 OOS 超额差。⚠ OOS 段内无 shift
+//              事件时该列是引擎路径状态残留（非真实对局），不作判据；此时结论只能
+//              由 IS 全样本 total/maxDd/sharpe 三指标方向一致性给出（2026-11-29 修订）。
 //   · n_eff（⌊天数/窗长⌋）只作自由度天花板披露，绝不冒充样本量（2026-11-29 n_eff 拍板）。
+//
+// ⚠ entry/hold 残差列（2026-11-29 拍板修订）：这是各变体**自有绑定日划分**下的残差项，
+//   非 total 的加性分解、行间不可比、与其它口径的持有期拆分不可对账。控制组 hold≈0
+//   来自恒等关系（T=0 无额外持有日），**不构成证据**，不能读作「现状降仓几乎不亏」。
+//   结论绝不停在这两列上——只看 total/maxDd/sharpe 与克隆保真闸。
 //
 // 只读：本脚本不写任何文件、不碰正式账本与 T1 锚点 tripwires（paper_dual_track.mjs 零改动）。
 import { readFileSync } from 'node:fs';
@@ -136,7 +143,7 @@ const rows = [
 const pad = (s, w) => String(s).padEnd(w).slice(0, w);
 const padL = (s, w) => String(s).padStart(w);
 console.log(pad('变体', 24) + padL('total%', 9) + padL('vsA合计pp', 10) + padL('maxDd%', 9)
-  + padL('sharpe', 9) + padL('entrypp', 9) + padL('holdpp', 9) + padL('OOS差pp', 10));
+  + padL('sharpe', 9) + padL('entry残差pp*', 13) + padL('额外持有残差pp*', 16) + padL('OOS差pp†', 10));
 for (const { label, caps, res } of rows) {
   const d = decompose(caps, res);
   const oosDiff = excessSum(res, oosStart, n) - excessSum(base, oosStart, n);
@@ -145,14 +152,18 @@ for (const { label, caps, res } of rows) {
     + padL(((res.perf.total - A.perf.total) * 100).toFixed(3), 10)
     + padL((res.perf.maxDd * 100).toFixed(3), 9)
     + padL(res.perf.sharpe.toFixed(4), 9)
-    + padL((d.entry * 100).toFixed(3), 9)
-    + padL((d.hold * 100).toFixed(3), 9)
+    + padL((d.entry * 100).toFixed(3), 13)
+    + padL((d.hold * 100).toFixed(3), 16)
     + padL((oosDiff * 100).toFixed(3), 10));
 }
+console.log('');
+console.log('  * entry/额外持有残差 = 各变体自有绑定日划分的残差项：非加性、行间不可比、'
+  + '不构成证据（控制组≈0 系恒等关系）。');
+console.log('  † OOS差pp 仅当 OOS 段内确有 shift 事件才可读；否则是路径状态残留，不作判据。');
 console.log('');
 console.log(`A 执行轨(基准): total ${(A.perf.total * 100).toFixed(3)}%  maxDd ${(A.perf.maxDd * 100).toFixed(3)}%  sharpe ${A.perf.sharpe.toFixed(4)}`);
 console.log('');
 console.log('[exit-exp] 判读指引：① 控制组克隆保真已强制（不合规即拒出结论）；'
-  + '② 看 OOS差pp 列（>0=优于现状，<0=劣化）；'
-  + '③ 若拉长组合 hold 拖累收窄的同时 entry 也同步变小（躲跌与保护同源），'
-  + '即「只能这么用」的收口信号——退出参数无自由度，议题关闭。');
+  + '② 结论判据 = IS 全样本 total/maxDd/sharpe 三指标方向一致性 + 「缩短方向物理不存在」'
+  + '（绑定窗已最短、现状持有期为 maxPosChg 回补的涌现结果）；'
+  + '③ OOS差pp 在 OOS 段无 shift 事件时不可作判据；entry/额外持有残差两列任何情况下不作判据。');
