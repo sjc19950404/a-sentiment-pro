@@ -2315,6 +2315,23 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       !/hot[\s\S]{0,50}?(aboveMa|maRatio|newHigh)/.test(code), '');
   }
 
+  // ── 新旧视图切换按钮（2026-11-29 用户拍板）──
+  //   背景：工作台（默认视图）下 #preMainPanels 13 面板、#alerts 停更横幅、#offlineBar、
+  //   页脚指南链接全被 CSS 收起，用户要求一键互切。源码层断言三件事：
+  //   ① s-root.js 必须创建 #sViewToggle 常驻悬浮按钮；
+  //   ② 切换必须改写 ?view= 查询参数——parseView 的优先级是 search > hash，只改 hash
+  //      会被已有深链参数压住（jsdom 实测踩过），且 pushState 软切换不整页刷新；
+  //   ③ 文案随视图态联动（⇄ 旧版面板 / ⇄ 工作台）。
+  {
+    const sr = readFileSync(join(ROOT, 's-root.js'), 'utf8');
+    check('视图切换：s-root.js 创建 #sViewToggle 常驻悬浮按钮',
+      /id = 'sViewToggle'/.test(sr) && /document\.body\.appendChild\(b\)/.test(sr), '');
+    check('视图切换：goView 改写 ?view= 参数 + pushState 软路由（search 优先于 hash）',
+      /q\.set\('view'/.test(sr) && /pushState/.test(sr) && /route\(parseView\(\)\)/.test(sr), '');
+    check('视图切换：文案随视图态联动（⇄ 旧版面板 / ⇄ 工作台）',
+      /⇄ 旧版面板/.test(sr) && /⇄ 工作台/.test(sr), '');
+  }
+
   // ── 数据质量面板（#3 异常值/脏数据）──
   //   ① 面板必须存在并渲染
   //   ② 三态可区分：「已剔除（error）」与「需复核（warn）」**不得同色同词** —— 混为一谈

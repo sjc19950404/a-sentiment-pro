@@ -497,6 +497,57 @@
       // 只恢复「本次由我隐藏」的 tRoot，避免误放终端覆盖层
       if (hidTRoot && tRoot) { tRoot.hidden = false; hidTRoot = false; }
     }
+    syncViewToggle(); // 切换按钮文案随视图态更新（hashchange/popstate/click 都经此）
+  }
+
+  /* ---------- 新旧视图切换悬浮按钮（2026-11-29 用户拍板）----------
+   * 用户实际界面默认是工作台（defaultWorkbench=true），而 #preMainPanels 的 13 个
+   * 旧面板（含 11-29 新加的宽度分段条与数据质量改判闸）、#alerts 停更/滞后横幅、
+   * #offlineBar、页脚新手指南链接只在研报视图可见——工作台下全部被 CSS 收起。
+   * 此按钮两视图常驻：hash 软切换（#workbench ↔ #research，hashchange 幂等重路由，
+   * 不整页刷新）；app.js 在工作台下仍持续渲染旧面板，切回即见、无状态丢失。 */
+  function syncViewToggle() {
+    const b = document.getElementById('sViewToggle');
+    if (!b) return;
+    const inBench = document.body.dataset.view === 'workbench';
+    b.textContent = inBench ? '⇄ 旧版面板' : '⇄ 工作台';
+    b.title = inBench ? '切换到旧版研报视图（全部面板 + 告警横幅）' : '切换到新版工作台视图';
+    b.setAttribute('aria-label', b.title);
+  }
+  /* 视图软切换：改写 ?view= 查询参数（pushState，不整页刷新）后显式幂等重路由。
+   * 为什么不用 hash：parseView() 的优先级是 search 参数 > hash——URL 已带
+   * ?view=workbench 深链时，只改 #research 会被 search 压住、路由纹丝不动。
+   * popstate/back/forward 由既有 popstate 监听接管；pushState 自身不发事件，
+   * 故此处必须显式 route()。 */
+  function goView(target) {
+    try {
+      const q = new URLSearchParams(location.search);
+      q.set('view', target === 'workbench' ? 'workbench' : 'research');
+      history.pushState(history.state, '', location.pathname + '?' + q.toString() + location.hash);
+    } catch (_) {
+      /* file:// 等极端环境回退 hash 深链（无 search 参数时 hash 生效） */
+      location.hash = target === 'workbench' ? '#workbench' : '#research';
+      return;
+    }
+    route(parseView());
+  }
+  function ensureViewToggle() {
+    if (document.getElementById('sViewToggle')) return;
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.id = 'sViewToggle';
+    /* 内联样式：两视图共用（style.css 与 s-tokens.css 的 --s-* 变量全站可用），
+     * 不进 CSS 文件避免和旧视图样式表互相干扰；z-index 低于抽屉/遮罩。 */
+    b.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:9989;'
+      + 'padding:6px 14px;border-radius:999px;border:1px solid var(--s-border, #444);'
+      + 'background:var(--s-surface-2, #1a222b);color:var(--s-text-1, #e8eef5);'
+      + 'font:500 12px/1.6 system-ui, sans-serif;cursor:pointer;opacity:.85;'
+      + 'box-shadow:0 2px 8px rgba(0,0,0,.25)';
+    b.addEventListener('click', () => {
+      goView(document.body.dataset.view === 'workbench' ? 'research' : 'workbench');
+    });
+    document.body.appendChild(b);
+    syncViewToggle();
   }
 
   /* ---------- 启动 ---------- */
@@ -507,6 +558,7 @@
       r.hidden = true;
       document.body.appendChild(r);
     }
+    ensureViewToggle();
     const v = parseView();
     route(v); // 任何值都路由：null→读 defaultWorkbench flag；research→研报；terminal→终端语义
   }
