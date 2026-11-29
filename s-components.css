@@ -1574,7 +1574,8 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
    树莓派常见 800×480 / 1024×600 落在「平板」档却按 3 列 KPI 排，1366 笔记本又
    卡在 6 列——横向留白、最后一排空半张卡。改为流式：
      · auto-fit + minmax(min(100%, clamped-min), 1fr)：列数随**实际可用宽度**连续
-       变化，任意屏宽下每列等宽、末行自动拉伸填满，无固定档位空位；
+       变化，任意屏宽下每列等宽，无固定档位空位（末行单卡的补 span 由 s-root.js
+       的 S.fitGrids() 按实测轨道完成，auto-fit 本身不收起「仅末行空」的列）；
      · --s-kpi-min / --s-col-min 用 clamp(下限, vw, 上限)：小屏不小于可点尺寸、
        大屏不过度拉宽；
      · span 用 min(2, …) 思想：涨跌家数卡跨 2 列，仅当 auto-fit 出的列数 ≥2 时
@@ -1606,8 +1607,10 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
     grid-column: span 2;
     min-width: min(100%, calc(var(--s-kpi-min) * 2));
   }
-  /* 窄屏末行：涨跌家数卡是最后一张，跨满整行——不留半列空位 */
-  @media (max-width: 420px) {
+  /* 末行空位：涨跌家数卡是最后一张，列数不足时跨满整行——
+     手机 390 为 2 列末行 1 卡、树莓派 800 为 5 列末行 1 卡，都会留大片空位；
+     ≥1024 的 PC 上它跨 2 列与分段条并排刚好，故只在 <1024 跨满。 */
+  @media (max-width: 1023px) {
     .s-grid--kpi > .s-card:has(#sKpiBreadth) { grid-column: 1 / -1; min-width: 0; }
   }
   /* s-col-* ：不再按固定 4/6/8/12 列写死；窄屏堆叠、够宽时按比例跨度，

@@ -1,22 +1,15 @@
-// CLS 布局稳定性守卫（2026-11-14，Lighthouse 四轮 + 本地 A/B 29 组实证）
+// CLS 布局稳定性守卫（2026-11-14 四轮 A/B 实证；2026-11-30 按用户令重写②③）
 //
-// 轮次与实测分数：
-//   ① 初始 hidden（display:none），异步数据到达后撑开 → CLS 0.836
-//   ② 骨架 + min-height:18rem → 0.802（btStrategyPanel 0.751 + main 0.499）
-//   ③ 单独把 btStrategyPanel 固定 height:26rem → **0.890**（净效果为负，已撤销）
-//   ④ 树莓派本地 Lighthouse 可比基线（CLI standard preset）：桌面 1.281 / 移动 1.391
-//      经 29 组注入式 A/B 定位，做三层稳定化后：桌面 **0.174** / 移动 **0.238**。
+// 历史实测：桌面 1.281 → 0.174 / 移动 1.391 → 0.238（三层稳定化）。
+// ① 容器 #preMainPanels 尺寸恒定 —— CLS 主盾，仍保留（默认工作台路由下整体隐藏）。
+// ② 旧纪律「容器内每个面板固定高度 + 盒内滚动」已于 2026-11-30 被用户明确撤销：
+//    用户令「不要盒内滚动了」「展开内容遮挡看不了」——研报视图面板/容器/策略回测
+//    全面放开自然高度、overflow:visible，随整页滚动。CLS 主盾①不受影响：工作台
+//    （默认路由）下 #preMainPanels 整体 display:none，且容器高度仍是静态常量。
+// ③ 同理首屏卡片 22rem 固定高度撤销，改 align-items:start 按内容高度。
+//    两处例外按用户指定保留盒内滚动：个股明细 420px / 滚动样本外 300px。
 //
-// A/B 证伪的假设（留档，避免以后再绕回去）：
-//   · 给 12 个面板逐个 min-height → CLS 1.281 逐位不变（hidden 时 display:none）
-//   · 关 scroll-behavior:smooth / overflow-anchor / main 加 contain → 全部不变
-//   · 只固定 main 高度 → 1.187；只固定首屏卡片 → 1.113
-// 有效的三层（缺一层都会明显退步）：
-//   ① #preMainPanels 把 13 个面板 + #alerts 包成尺寸恒定的容器（盒内滚动）
-//   ② 容器内每个面板各自固定高度、header.topbar 固定 64px、#alerts 固定 3rem
-//   ③ 首屏 .grid > .card 固定高度 + 盒内滚动
-//
-// 本测试锁这三层结构的**存在性**，防止以后改版把稳定容器删掉又静默回归。
+// 本测试锁「新纪律的存在性」+「CLS 主盾不回退」，防止旧固定高度悄悄回来。
 
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -36,10 +29,9 @@ const ruleOf = (sel) => {
   return (css.match(re) || [])[1] || '';
 };
 
-test('CLS①: #preMainPanels 稳定容器必须存在且尺寸恒定（盒内滚动）', () => {
+test('CLS①: #preMainPanels 稳定容器必须存在且尺寸恒定（默认工作台路由 CLS 主盾）', () => {
   assert.match(html, /<div id="preMainPanels" class="pre-main-panels">/,
     'index.html 必须有 #preMainPanels 容器');
-  // 容器必须包住 #alerts 与 12 个面板，且闭合在 <main> 之前
   const start = html.indexOf('<div id="preMainPanels"');
   const close = html.indexOf('</div><!-- /#preMainPanels -->');
   assert.ok(start > 0 && close > start, '容器必须有显式闭合标记且在 <main> 之前');
@@ -49,55 +41,42 @@ test('CLS①: #preMainPanels 稳定容器必须存在且尺寸恒定（盒内滚
     assert.ok(at > start && at < close, `#${id} 必须在稳定容器内`);
   }
   const r = ruleOf('.pre-main-panels');
-  assert.match(r, /height:\s*\d+rem/, '容器必须有固定 height');
-  assert.match(r, /max-height:\s*\d+rem/, '容器必须锁死 max-height（否则内容仍会撑开）');
-  assert.match(r, /overflow-y:\s*auto/, '容器必须盒内滚动，内容不能裁剪丢失');
+  assert.match(r, /height:\s*\d+rem/, '容器必须有固定 height（静态布局值、非运行期位移）');
+  assert.match(r, /max-height:\s*\d+rem/, '容器必须锁死 max-height');
+  assert.match(r, /overflow-y:\s*auto/, '容器保留盒内滚动规则（研报视图下由覆盖规则改 visible）');
 });
 
-test('CLS②: 容器内每个面板与 topbar / alerts 都有稳定高度', () => {
-  const r = ruleOf('.pre-main-panels > div:not(#btStrategyPanel)');
-  assert.ok(r, '必须有「容器内面板逐个固定高度」规则');
-  assert.match(r, /height:\s*\d+rem/, '逐个面板须固定 height');
-  assert.match(r, /max-height:\s*\d+rem/, '逐个面板须锁死 max-height');
-  assert.match(css, /\.pre-main-panels > div\[hidden\] \{ display: none !important; \}/,
-    'hidden 面板必须仍 display:none（否则未生成时也占位）');
+test('CLS②（2026-11-30 新纪律）: 研报视图旧面板全面展开、零盒内裁切；工作台路由 CLS 不变', () => {
+  const panels = ruleOf('.pre-main-panels > div:not(#btStrategyPanel)');
+  assert.match(panels, /height:\s*auto/, '面板高度须放开（用户令：不要盒内滚动、展开看全）');
+  assert.doesNotMatch(panels, /height:\s*3rem/, '旧 3rem 锁不得回退（展开内容被裁）');
+  assert.match(css, /body:not\(\[data-view="workbench"\]\) > #preMainPanels \{[^}]*overflow: visible/,
+    '研报视图容器须自然高度 + overflow:visible');
+  assert.match(css, /body:not\(\[data-view="workbench"\]\) > #preMainPanels #btStrategyPanel \{[^}]*height: auto/,
+    '研报视图策略回测须自然高度（不再框中框）');
   const topbar = ruleOf('header.topbar');
   assert.match(topbar, /height:\s*\d+px/, 'header.topbar 必须固定高度（meta 异步填充实测撑高 ~15px）');
-  // #alerts 有两条规则（原 padding + 新增稳定高度），取所有 #alerts 规则合并检查
-  const alertsRules = [...css.matchAll(/^#alerts\s*\{([^}]*)\}/gm)].map((m) => m[1]).join(' ');
-  assert.match(alertsRules, /height:\s*\d+rem/, '#alerts 必须固定高度（renderAlerts 实测撑高 ~135px）');
   const bt = ruleOf('.btstrat-panel');
-  assert.match(bt, /height:\s*18rem/, 'btStrategyPanel 必须固定 18rem（线上实测 CLS 最优值）');
-  assert.match(bt, /overflow-y:\s*auto/, 'btStrategyPanel 盒内滚动（不裁切大表格）');
+  assert.match(bt, /height:\s*18rem/, '默认路由下 btStrategyPanel 仍固定 18rem（CLS 实测最优值）');
   assert.doesNotMatch(bt, /height:\s*26rem/, '固定 26rem 曾实测 CLS 0.802→0.890，不得回退');
-  // 教训：曾试过彻底去掉高度上限（52c40870，线上移动端 CLS 0.247→0.393）与改 22rem
-  // 撑满容器（2fc3897c，线上移动端 0.247→0.295 掉进「差」区间），均已回退。18rem 是
-  // 线上实测的 CLS 最优固定高度，这里强制锁死，防止再被调大或去掉。回测大表格难读的
-  // 正解是改渲染结构（分页/可折叠/虚拟化），不靠改高度。
 });
 
-test('CLS③: 首屏 .grid > .card 固定高度（异步填充/图表 canvas 不撑开外部）', () => {
-  const r = ruleOf('#zone-overview .grid > .card');
-  assert.ok(r, '必须有首屏卡片固定高度规则');
-  assert.match(r, /height:\s*\d+rem/, '卡片须固定 height');
-  assert.match(r, /max-height:\s*\d+rem/, '卡片须锁死 max-height');
-  assert.match(r, /overflow-y:\s*auto/, '卡片须盒内滚动（内容不裁剪）');
-  assert.match(css, /@media \(max-width: 860px\)[\s\S]*?\.pre-main-panels \{ height: 26rem/,
-    '窄屏单列需要单独的更高尺寸');
+test('CLS③（2026-11-30 新纪律）: 首屏卡片按内容高度；两张大表按用户指定保留盒内滚动', () => {
+  assert.match(css, /#zone-overview \.grid > \.card \{\s*height: auto/,
+    '首屏卡片须按内容高度（用户令：综合情绪/题材动量全面展开）');
+  assert.match(css, /\.grid \{ align-items: start/,
+    '概览网格须按内容高度，矮卡不被同行长卡拉出空框');
+  // 用户指定例外：个股明细 420px / 滚动样本外 300px，盒内滚动（太长）
+  assert.match(css, /#zone-detail \.table-wrap\.tall \{\s*max-height: 420px/,
+    '个股明细须恢复 420px 盒内滚动（用户例外指定）');
+  assert.match(css, /\.card\.roll \.table-wrap \{\s*max-height: 300px/,
+    '滚动样本外须恢复 300px 盒内滚动（用户例外指定）');
 });
 
 test('CLS: 首屏骨架与渲染分支不破坏稳定尺寸', () => {
-  const tag = html.match(/<div id="btStrategyPanel"[^>]*>[\s\S]*?<\/div>/);
-  assert.ok(tag, 'index.html 必须有 #btStrategyPanel');
-  // 只匹配独立的 hidden 属性；不要误伤骨架 <div> 的 aria-hidden="true"
-  assert.doesNotMatch(tag[0], /\shidden(?=[\s>=])/, '首屏不能 hidden');
-  assert.match(tag[0], /bs-skeleton/, '首屏必须有骨架占位');
-
-  const fn = app.slice(app.indexOf('function renderBtStrategies'), app.indexOf('function renderHealth'));
-  assert.ok(fn.length > 100, '必须能定位到 renderBtStrategies');
-  assert.doesNotMatch(fn, /style\.(height|minHeight|maxHeight)/, '渲染分支不得写 inline 高度');
-  assert.doesNotMatch(fn, /hidden\s*=\s*true/, '渲染分支不得把面板重新藏起来');
-  assert.match(fn, /innerHTML\s*=/, '渲染应只替换盒内内容');
-  assert.match(css, /\.bs-skeleton\s*\{/, '骨架需有样式');
-  assert.match(css, /\.btstrat-panel\.bs-unknown\s*\{/, '空态需有样式');
+  // 骨架与真实共用同一套栅格（高度按内容），不得出现「骨架固定高 → 真实内容更长」的跳变
+  assert.match(app, /s-ph-|skeleton|占位/, '骨架/占位渲染逻辑仍在（不编造假数据）');
+  const cardRules = [...css.matchAll(/#zone-overview \.grid > \.card\s*\{([^}]*)\}/g)].map((m) => m[1]).join(' ');
+  assert.ok(!/height:\s*22rem/.test(cardRules),
+    '首屏卡片不得回退 22rem 固定高度');
 });

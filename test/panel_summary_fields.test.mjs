@@ -12,7 +12,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -28,8 +28,8 @@ const SKIP = !HAS_LOCAL && '需本地 data/archive.json（未入库），CI 无�
 let tpKeys = new Set(), tpSummaryKeys = new Set();
 if (HAS_LOCAL) {
   const raw = JSON.parse(readFileSync(path.join(ROOT, 'data/archive.json'), 'utf8'));
-  const { decodeArchive, encodeArchive } = await import(path.join(ROOT, 'src/lhb_codec.js'));
-  const { buildRecent } = await import(path.join(ROOT, 'src/archive_split.js'));
+  const { decodeArchive, encodeArchive } = await import(pathToFileURL(path.join(ROOT, 'src/lhb_codec.js')).href);
+  const { buildRecent } = await import(pathToFileURL(path.join(ROOT, 'src/archive_split.js')).href);
   const arc = decodeArchive(raw);
   const packed = encodeArchive(arc, raw.meta.reasonCodes, { deflate: true, seats: false });
   const rec = buildRecent(packed, 30, { aggregateFn: () => [] });

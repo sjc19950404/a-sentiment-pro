@@ -712,5 +712,84 @@
     });
   })();
 
-  S.routeWorkbench = route;
+  /* ---------- 全屏自适应：按实测轨道补齐网格末行（手机 / 树莓派 / PC） ----------
+   * CSS auto-fit 只会在「整列全空」时收起轨道；最后一行只有一张卡时，
+   * 其余列因上面几行有卡而保留，末行仍留半行空白（390px 175/358、800px 145/758 实测）。
+   * 这里只做呈现层补位：按 getComputedStyle 读到的真实轨道数与每张卡覆盖的轨道，
+   * 给最后一行最后一张卡补 grid-column-end: span N；不改任何数据、口径或阈值。
+   * 窗口 resize / 横竖屏 / 网格 DOM 变化后重算，只影响布局，失败时静默保留原样。 */
+  function fitGrid(grid) {
+    try {
+      grid.querySelectorAll('[data-s-fit-span]').forEach((el) => {
+        el.style.gridColumnEnd = '';
+        el.removeAttribute('data-s-fit-span');
+      });
+      const cs = getComputedStyle(grid);
+      if (cs.display !== 'grid') return;
+      const gr = grid.getBoundingClientRect();
+      if (!gr.width || !gr.height) return;
+      const tracks = cs.gridTemplateColumns.split(/\s+/).filter(Boolean).map(parseFloat);
+      const cols = tracks.length;
+      if (cols < 2) return;
+      const gap = parseFloat(cs.columnGap) || 0;
+      const bounds = [];
+      let x = gr.left;
+      tracks.forEach((w) => { bounds.push([x, x + w]); x += w + gap; });
+      const items = Array.prototype.slice.call(grid.children)
+        .filter((el) => getComputedStyle(el).display !== 'none');
+      if (!items.length) return;
+      const info = items.map((el) => {
+        const r = el.getBoundingClientRect();
+        const covered = [];
+        bounds.forEach((b, i) => {
+          if (r.right > b[0] + 1 && r.left < b[1] - 1) covered.push(i);
+        });
+        return { el: el, top: Math.round(r.top), covered: covered };
+      });
+      const maxTop = Math.max.apply(null, info.map((i) => i.top));
+      const last = info.filter((i) => i.top === maxTop);
+      const used = Object.create(null);
+      last.forEach((i) => i.covered.forEach((c) => { used[c] = 1; }));
+      const missing = cols - Object.keys(used).length;
+      if (missing <= 0) return;
+      const target = last[last.length - 1];
+      target.el.style.gridColumnEnd = 'span ' + (target.covered.length + missing);
+      target.el.setAttribute('data-s-fit-span', '1');
+    } catch (e) { /* 布局提示，绝不因测量失败中断渲染 */ }
+  }
+  S.fitGrids = function () {
+    document.querySelectorAll('.s-grid').forEach(fitGrid);
+  };
+  let fitQueued = false;
+  function scheduleFit() {
+    if (fitQueued) return;
+    fitQueued = true;
+    requestAnimationFrame(function () {
+      fitQueued = false;
+      S.fitGrids();
+    });
+  }
+  S.fitGridsSoon = scheduleFit;
+  window.addEventListener('resize', scheduleFit, { passive: true });
+  window.addEventListener('orientationchange', scheduleFit, { passive: true });
+  document.addEventListener('DOMContentLoaded', scheduleFit, { once: true });
+  if (typeof MutationObserver === 'function') {
+    const mo = new MutationObserver(function (records) {
+      for (let i = 0; i < records.length; i++) {
+        const nodes = Array.prototype.slice.call(records[i].addedNodes || []);
+        const hit = nodes.some((n) => n.nodeType === 1
+          && (n.classList.contains('s-grid') || (n.querySelector && n.querySelector('.s-grid'))));
+        if (hit) { scheduleFit(); return; }
+      }
+    });
+    mo.observe(document.documentElement, { childList: true, subtree: true });
+  }
+  scheduleFit();
+
+  const routeWorkbench = route;
+  S.routeWorkbench = function () {
+    const result = routeWorkbench.apply(null, arguments);
+    scheduleFit();
+    return result;
+  };
 })(window.S = window.S || {});

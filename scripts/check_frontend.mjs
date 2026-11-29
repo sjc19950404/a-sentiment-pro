@@ -2402,8 +2402,12 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       /--s-kpi-min: clamp\(152px, 13vw, 210px\)/.test(scss)
       && /--s-col-min: clamp\(280px, 26vw, 420px\)/.test(scss), '');
     check('自适应：窄屏末行涨跌家数卡跨满整行（不留半列空位）',
-      /@media \(max-width: 420px\)/.test(scss)
+      /@media \(max-width: 1023px\)/.test(scss)
       && /#sKpiBreadth\) \{ grid-column: 1 \/ -1/.test(scss), '');
+    check('自适应：末行按实测轨道补 span（手机/树莓派最后一张卡不再留半行）',
+      /S\.fitGrids\s*=\s*function/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8'))
+      && /data-s-fit-span/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8'))
+      && /gridColumnEnd/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
     check('自适应：低高度横屏（树莓派 800x480 / 手机 landscape）专门收紧栅格',
       /@media \(max-height: 620px\) and \(orientation: landscape\)/.test(scss), '');
     check('自适应：旧视图 .grid 也改 auto-fit 流式（不再 1fr 1fr 写死）',
