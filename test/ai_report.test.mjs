@@ -228,11 +228,16 @@ test('周报：win_rate 剧本口径缺席为 null / week_return 复利 / 周内
   assert.equal(sl.total, 1, 'fixture 1 次翻档（ice→recover）');
   assert.equal(sl.week_turns, 1, '本周翻档 1 次');
   assert.deepEqual(sl.complete_windows, { 3: 0, 5: 0, 10: 0 }, '窗口未走完/缺 B → 如实 0，不补假数');
+  // 2026-11-29 n_eff 修正：事件计数≠样本量（275 天 211 笔翻档的 5 日窗独立上界只有 55），
+  // 归属门槛按 n_eff=⌊天数/窗长⌋ 判定；fixture 3 天 → n_eff_5=0
+  assert.deepEqual(sl.n_eff_windows, { 3: 1, 5: 0, 10: 0 }, 'n_eff = ⌊账本天数/窗长⌋（独立观测上界）');
   assert.equal(sl.recent[0].date, '2026-09-29');
   assert.equal(sl.recent[0].from, 'ice');
   assert.equal(sl.recent[0].to, 'recover');
   assert.equal(sl.recent[0].fwd3, null, '窗口未走完 → fwd 如实 null');
+  assert.match(sl.line, /n_eff 0\/10/, '状态行报独立样本上界，不报事件数');
   assert.match(sl.line, /样本不足，不出归属结论/, '状态行必须带样本不足免责');
+  assert.doesNotMatch(sl.line, /206|完成 5 日窗 \d+≥/, '事件计数不得冒充自由度');
   assert.equal(r.payload.param_suggestions[0].topic, 'posGap 阈值');
 });
 

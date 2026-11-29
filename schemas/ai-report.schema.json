@@ -205,13 +205,14 @@
         },
         "shift_ledger": {
           "type": ["object", "null"],
-          "required": ["total", "complete_windows", "gate", "line", "note"],
+          "required": ["total", "complete_windows", "n_eff_windows", "gate", "line", "note"],
           "properties": {
             "week_turns": { "type": ["number", "null"], "description": "本周翻档次数（账本口径，与 trend_switch_hits 的 signals 口径并存，互不冒充）" },
             "total": { "type": "number", "description": "全史翻档笔数（账本 regime 档位变化）" },
-            "complete_windows": { "type": "object", "description": "各前瞻窗口已完成统计的笔数（3/5/10 日）；窗口未走完或日收益缺 B → 不计入" },
-            "gate": { "type": "number", "const": 10, "description": "归属结论门槛：完成 5 日窗 ≥10 才出按 regime 分段的归属结论（降级版 2026-11-29 拍板，防小样本假精确）" },
-            "by_regime": { "type": "array", "description": "按翻档后目标 regime 分段的 5 日平均超额（A−B，B=披露口径参考线，与 premiumCum 同基准）" },
+            "complete_windows": { "type": "object", "description": "各前瞻窗口已完成统计的笔数（3/5/10 日）；窗口未走完或日收益缺 B → 不计入。事件计数≠样本量：窗高重叠，仅作台账完整性参考" },
+            "n_eff_windows": { "type": "object", "description": "各前瞻窗口独立观测上界 n_eff=⌊账本天数/窗长⌋（2026-11-29 拍板：归属结论一律按 n_eff 折算自由度，事件计数不冒充样本量）" },
+            "gate": { "type": "number", "const": 10, "description": "归属结论门槛：n_eff(5 日窗) ≥10 才出按 regime 分段的归属结论（降级版 2026-11-29 拍板，防小样本假精确）" },
+            "by_regime": { "type": "array", "description": "按翻档后目标 regime 分段的 5 日平均超额（A−B，B=披露口径参考线，与 premiumCum 同基准）；解读时须按 n_eff 折算自由度" },
             "recent": { "type": "array", "description": "最近 5 笔翻档明细（date/from/to/fwd3/fwd5/fwd10），窗口未完成如实 null" },
             "line": { "type": "string", "description": "推送状态行（一行，渲染端直接取用；未过门槛必须带「样本不足，不出归属结论」）" },
             "note": { "type": "string", "description": "台账口径说明" }

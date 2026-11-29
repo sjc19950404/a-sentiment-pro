@@ -235,7 +235,7 @@ test('renderPushText：四类各成版式；null → — 不冒充 0；工程告
 
   const week = renderPushText(mkReport({
     report_type: 'weekly',
-    payload: { date: '2026-09-30', week_return: -0.011, max_drawdown_week: 0.02, profit_trade_ratio: 0.4, win_rate: null, trend_switch_hits: 2, trend_switch_effect: { shadow_note: 'trackC 影子线累计 -0.9 vs 执行轨 -1.5' }, shift_ledger: { line: '翻档台账 1 笔（完成 5 日窗 0/10）· 样本不足，不出归属结论' } },
+    payload: { date: '2026-09-30', week_return: -0.011, max_drawdown_week: 0.02, profit_trade_ratio: 0.4, win_rate: null, trend_switch_hits: 2, trend_switch_effect: { shadow_note: 'trackC 影子线累计 -0.9 vs 执行轨 -1.5' }, shift_ledger: { line: '翻档台账 1 笔 · 5 日窗独立样本上界 n_eff 0/10 · 样本不足，不出归属结论' } },
     missing_notes: [],
   }));
   assert.match(week, /【AI 报告 · 周报】截至 2026-09-30/);
@@ -243,7 +243,7 @@ test('renderPushText：四类各成版式；null → — 不冒充 0；工程告
   assert.match(week, /周收益 -1\.10% · 周最大回撤 2\.00% · 盈利日占比 \+40\.00%/);
   assert.match(week, /胜率 —（剧本口径，绑定缺席则无值）/, '胜率 null 口径如实披露（全中文）');
   assert.match(week, /趋势切换 2 次/);
-  assert.match(week, /翻档台账 1 笔（完成 5 日窗 0\/10）· 样本不足，不出归属结论/, '翻档台账状态行：一行、带样本不足免责');
+  assert.match(week, /翻档台账 1 笔 · 5 日窗独立样本上界 n_eff 0\/10 · 样本不足，不出归属结论/, '翻档台账状态行：报 n_eff 不报事件数，带样本不足免责');
 
   // 超长截断：候选池塞爆（30 只 + 超长理由）→ Top 10 截取 + 不超企微上限
   const fatPool = Array.from({ length: 30 }, (_, i) => ({

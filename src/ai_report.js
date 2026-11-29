@@ -647,9 +647,11 @@ export function generatePostMarket(input, opts = {}) {
 
 // ── 翻档质量台账（2026-11-29 拍板，降级版）：只记不判 ────────────────────────
 // 背景：一整轮「影子线晋升」误读的根因是呈现层把不同源概念焊成一行。本台账避免
-// 重挖同一个坑：样本密度约 1.4 次/月，绝大多数周 n=1~3——带小 n 的「翻档后 k 日
-// 超额」若渲染成固定结论字段，就是第二个假精确字段。故：只落台账 + 状态行，
-// 完成 5 日窗 <10 笔不出归属结论；样本够门槛自动升级（无需二次立项）。
+// 重挖同一个坑：样本密度约 1.4 次/月（翻档档位平均停留仅 ~1.3 天，3.8 次/周是全史
+// 常态而非单周异常——2026-11-29 n_eff 复核实证），绝大多数周 n=1~3——带小 n 的
+// 「翻档后 k 日超额」若渲染成固定结论字段，就是第二个假精确字段。故：只落台账 +
+// 状态行，且**归属门槛按 n_eff（独立观测上界 ⌊天数/窗长⌋）判定**，事件计数不冒充
+// 自由度；样本够门槛自动升级（无需二次立项）。
 // 口径：翻档 = dualTrack 账本日 regime 档位变化（账本口径，自包含于 dualTrackDays，
 // 零新数据文件、零管线改动）；超额 = 翻档日 T 的后续 k 日（T+1..T+k，仓位 T+1 才
 // 生效，与影子轨 T→T+1 语义同款）Σ(dayReturns.A − dayReturns.B)——B=披露口径
@@ -676,6 +678,13 @@ function buildTurnLedger(allDays, weekStart, weekEnd) {
   }
   const complete = (k) => turns.filter((t) => t[`fwd${k}`] != null).length;
   const c5 = complete(5);
+  // 2026-11-29 n_eff 修正（拍板）：翻档事件窗高度重叠，事件计数 ≠ 样本量——
+  // 275 天账本里 211 笔翻档的 5 日窗独立观测上界只有 ⌊275/5⌋=55（10 日窗 27）。
+  // 归属门槛一律按 n_eff（⌊账本天数/窗长⌋）判定，绝不拿 206 这种事件数冒充自由度
+  // ——那是拆掉 shadow_note 焊接想避免的假精确换个字段重演。
+  const span = days.length;
+  const nEff = (k) => (span > 0 ? Math.floor(span / k) : 0);
+  const n5 = nEff(5);
   const weekTurns = (weekStart && weekEnd)
     ? turns.filter((t) => t.date >= weekStart && t.date <= weekEnd).length
     : null;
@@ -690,18 +699,20 @@ function buildTurnLedger(allDays, weekStart, weekEnd) {
   const byRegime = [...byRegimeMap.values()]
     .map((m) => ({ to: m.to, n: m.n, avg_fwd5: Math.round((m.sum / m.n) * 1e6) / 1e6 }))
     .sort((a, b) => b.n - a.n);
-  const line = c5 >= LEDGER_GATE
-    ? `翻档台账 ${turns.length} 笔（完成 5 日窗 ${c5}≥${LEDGER_GATE}）· 翻档后 5 日平均超额（A−B）按 regime 分段见页面完整版`
-    : `翻档台账 ${turns.length} 笔（完成 5 日窗 ${c5}/${LEDGER_GATE}）· 样本不足，不出归属结论`;
+  const line = n5 >= LEDGER_GATE
+    ? `翻档台账 ${turns.length} 笔 · 5 日窗独立样本上界 n_eff ${n5}≥${LEDGER_GATE} · 归属结论按 regime 分段（自由度按 n_eff 折算）见页面完整版`
+    : `翻档台账 ${turns.length} 笔 · 5 日窗独立样本上界 n_eff ${n5}/${LEDGER_GATE} · 样本不足，不出归属结论`;
   return {
     week_turns: weekTurns,
     total: turns.length,
     complete_windows: { 3: complete(3), 5: c5, 10: complete(10) },
+    n_eff_windows: { 3: nEff(3), 5: n5, 10: nEff(10) },
     gate: LEDGER_GATE,
     by_regime: byRegime,
     recent: turns.slice(-5),
     line,
-    note: '翻档质量台账（降级版 2026-11-29）：只记不判；样本够门槛才出归属结论，届时自动升级',
+    note: '翻档质量台账（降级版 2026-11-29，n_eff 修正同日）：只记不判；翻档事件窗高度重叠，事件计数≠样本量，'
+      + '归属结论一律按 n_eff（⌊账本天数/窗长⌋）折算自由度，样本够门槛才出结论并自动升级',
   };
 }
 
