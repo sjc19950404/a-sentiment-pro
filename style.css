@@ -1347,6 +1347,23 @@ body:not([data-view="workbench"]) > #preMainPanels {
 body:not([data-view="workbench"]) > #preMainPanels #btStrategyPanel {
   height: auto; min-height: 0; max-height: none; overflow: visible;
 }
+/* 2026-11-30 用户令（三）：研报视图剩余盒内滚动全部放开——
+   概览卡片 22rem 锁、表格 .table-wrap 300px 锁、简报 .brief-body 560px 锁、
+   脏数据 JSON 明细 .dirty-item-body 240px 锁，全部随页面自然滚动。
+   抽屉 .dw-body / 导出菜单 .exp-menu 是浮层，保留盒内滚动（浮层语义、非内容裁剪）。
+   默认工作台路由下 <main> 整体隐藏，此块对其零影响。 */
+body:not([data-view="workbench"]) #zone-overview .grid > .card {
+  height: auto; min-height: 0; max-height: none; overflow: visible;
+}
+body:not([data-view="workbench"]) .table-wrap {
+  max-height: none; overflow: visible;
+}
+body:not([data-view="workbench"]) .brief-body {
+  max-height: none; overflow-y: visible;
+}
+body:not([data-view="workbench"]) .dirty-item-body {
+  max-height: none; overflow: visible;
+}
 .pre-main-panels > div[hidden] { display: none !important; }
 #alerts { height: auto; min-height: 0; box-sizing: border-box; }
 /* topbar 锁 64px 是为了吸收 meta 区（tradeDate/sourceTag/genTime）异步填充带来的

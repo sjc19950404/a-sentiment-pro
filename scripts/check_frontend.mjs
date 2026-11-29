@@ -2365,6 +2365,11 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('旧面板：研报视图容器/策略回测放开自然高度（零盒内裁剪，默认工作台路由不受影响）',
       /body:not\(\[data-view="workbench"\]\) > #preMainPanels \{/.test(css)
       && /#btStrategyPanel \{\s*height: auto/.test(css), '');
+    check('旧面板：研报视图剩余盒内滚动全部放开（概览卡/表格/简报/JSON 明细）',
+      /body:not\(\[data-view="workbench"\]\) #zone-overview \.grid > \.card \{/.test(css)
+      && /body:not\(\[data-view="workbench"\]\) \.table-wrap \{/.test(css)
+      && /body:not\(\[data-view="workbench"\]\) \.brief-body \{/.test(css)
+      && /body:not\(\[data-view="workbench"\]\) \.dirty-item-body \{/.test(css), '');
     check('视图切换：按钮在右下角回到顶部上方（不与 ls-switch 左下角重叠）',
       /right:14px;bottom:64px/.test(readFileSync(join(ROOT, 's-root.js'), 'utf8')), '');
   }
