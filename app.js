@@ -1383,7 +1383,7 @@ function buildBrief(days, arc) {
      * 资金净流入是东财大单分类自算的厂商指标（非交易所口径），本系统未接入该源时
      * 必须显式输出 [未获取]，禁止静默、禁止用龙虎榜口径顶替。探源获批（腾讯/备用
      * 域名，限时），接入后此行自动替换为真值。 */
-    dAmt > 0 ? li(`<span class="muted">全市场主力资金净流入: <b>[未获取]</b>（厂商自算指标，本系统未接入该源——下方净买率只描述「上榜 49 只」内部结构，占全市场成交约 ${(dAmt / (s.amount_yi || 0) * 100 || 0).toFixed(1)}%，不可互相替代或校验）</span>`) : '',
+    dAmt > 0 ? li(`<span class="muted">全市场主力资金净流入: <b>[未获取]</b>（厂商自算指标，本系统未接入该源——下方净买率只描述「当日榜 ${nf(s.lhb_daily_stocks)} 只」内部结构，占全市场成交约 ${(dAmt / (s.amount_yi || 0) * 100 || 0).toFixed(1)}%，不可互相替代或校验）</span>`) : '',
     s.lhb_range_count > 0 ? li(`<span class="muted">口径说明：另有 ${s.lhb_range_count} 条「连续 N 个交易日累计」榜记录，其买卖额与净额都是区间累计值（非当日），已单列——不计入上方总成交与净买率，也不计入情绪因子 s_net、近5日净额序列与新股扰动占比（全站日度口径只有「当日榜」一个来源）。</span>`) : '',
     netVerdict ? li(netVerdict + `（结构 ${s.net_pos ?? '—'} 买 / ${s.net_neg ?? '—'} 卖）`) : '',
     (newStocks.length && totNetDaily != null && totNetDaily > 0) ? li(`新股/独立标的（${newStocks.map((l) => l.name).join('、')}）净买 +${num(newNet, 2)} 亿，占当日龙虎净买 <b>${(newNet / totNetDaily * 100).toFixed(0)}%</b>${disturb ? '，<span class="bf-warn">超 25% 扰动线</span>' : ''}；剔除后主线净买 ${mainNet >= 0 ? '+' : ''}${num(mainNet, 2)} 亿`) : '',

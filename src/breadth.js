@@ -221,7 +221,8 @@ export function computeBreadth(stocks, opts = {}) {
   // 涨跌家数：双口径（2026-10-13 拍板）
   //   主口径 沪深两市（不含北交所，含ST/科创板/创业板）——国内行情软件最通用口径；
   //   副口径 全市场（含北交所）——与 fetch_breadth 东财全市场清单同源。
-  //   两套都由同一批前复权日K 按代码前缀拆分，保证口径自洽（同一样本、同一前复权）。
+  //   主口径优先取 opts.updown（交易所汇总 external），缺失才回退 K 线自算；
+  //   副口径恒由 K 线自算。两套来源可能不同，note 文案须按 src 动态生成、不得写死"同批"。
   const cnList = list.filter((s) => !(s && s.code && isBJCode(s.code)));
   const allUpdown = updownFromKline(list, th);
   const cnUpdown = updownFromKline(cnList, th);
@@ -291,9 +292,14 @@ export function computeBreadth(stocks, opts = {}) {
     // 分化的直观量化：新高与新低同时高企 → 结构市。
     divergence: (reliable && hiDen >= 1)
       ? Math.round(((hiNum + loNum) / hiDen) * 10000) / 10000 : null,
+    // 口径文案按实际 src 生成（2026-12-01 修复）：旧版静态写"两者均取自同批前复权日K"，
+    // 但主口径在 opts.updown 存在时取交易所 summary（external），注释与实现相反且被报告
+    // 直接引用。按 src 分两套，external 缺失降级为 kline 时文案随之切换，不会说反。
     note: reliable
-      ? '涨跌家数双口径：①沪深两市（不含北交所，含ST/科创板/创业板）②全市场（含北交所）；'
-        + '两者均取自同批前复权日K、仅按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）。'
+      ? '涨跌家数双口径：①沪深两市（不含北交所，含ST/科创板/创业板）②全市场（含北交所，K线自算样本）；'
+        + (updownCn && updownCn.src === 'external'
+          ? '主口径①取交易所汇总（external），副口径②为前复权日K自算（仅含取到序列的票、按 8/4/92 前缀剔除北交所）；'
+          : '两者取自同批前复权日K、仅按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）；')
         + '样本 < MIN_SAMPLE 时该口径置"未计算"而非 0。'
       : `有效样本 ${scanned} < ${th.MIN_SAMPLE}，比例不予计算（显示"未计算"而非 0）`,
   };
