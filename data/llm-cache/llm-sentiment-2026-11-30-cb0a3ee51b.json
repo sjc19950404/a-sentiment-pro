@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-11-30",
+ "hash": "cb0a3ee51b",
+ "cachedAt": "2026-11-30T12:45:50.965Z",
+ "parsed": {
+  "sentiment": 1,
+  "confidence": 0.9,
+  "reason": "市场整体情绪高涨，涨停家数远超跌停家数，成交额大幅增加，强势股表现活跃，多只股票涨幅超过10%，市场整体呈现极度正面情绪。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "德尔未来",
+    "tone": "positive",
+    "note": "半导体设备+石墨烯+家居板块表现强劲，带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI漫剧",
+    "tone": "positive",
+    "note": "AI漫剧题材持续活跃，丝路视觉等多股涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "烽火通信等多股因商业航天概念涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "斯菱智驱等多股因机器人概念涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "盛合晶微等多股因半导体相关概念涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "光通信",
+    "tone": "positive",
+    "note": "烽火通信等多股因光通信概念涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "服务器",
+    "tone": "positive",
+    "note": "莲花控股等多股因服务器概念涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "回购",
+    "tone": "positive",
+    "note": "*ST高科等多股因回购概念涨停。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

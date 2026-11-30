@@ -1,45 +1,32 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "marketTierVersion": "marketTier/v5.3-alert_only",
-  "generated_at": "2026-11-27T13:17:14.207Z",
-  "emotionScore": 94,
+  "generated_at": "2026-11-30T12:55:07.095Z",
+  "emotionScore": 93.9,
   "ztpoolLoaded": true,
   "picks": [
     {
-      "code": "603030",
-      "name": "全筑股份",
-      "buyPoint": "正常换手涨停，竞价/开盘分歧转一致可参与",
+      "code": "002298",
+      "name": "中电鑫龙",
+      "buyPoint": "弱转强：今日放量烂板，明日早盘低开/回踩均线可低吸",
       "weakToStrong": false,
       "probText": "中等（历史同特征组上涨占比 57%~65%）",
       "probScore": 60,
-      "changePct": 10.1,
-      "streakText": "大概率连板 50%",
+      "changePct": 10.05,
+      "streakText": "大概率连板 54.2%",
       "streakTop": true,
       "gateTags": [
         "核心龙头"
       ],
       "suggestWeight": 0.2
-    },
-    {
-      "code": "002242",
-      "name": "九阳股份",
-      "buyPoint": "非涨停池标的（龙虎榜驱动），按常规买点",
-      "weakToStrong": false,
-      "probText": "中等（历史同特征组上涨占比 57%~65%）",
-      "probScore": 65,
-      "changePct": 0.6,
-      "streakText": null,
-      "streakTop": false,
-      "gateTags": null,
-      "suggestWeight": 0.2
     }
   ],
   "observe": [
     {
-      "code": "000158",
-      "name": "常山北明",
-      "changePct": 10.01,
-      "probScore": 55,
+      "code": "002081",
+      "name": "金螳螂",
+      "changePct": 9.96,
+      "probScore": 56,
       "streakText": null,
       "gateTags": null,
       "isZt": true,
@@ -47,8 +34,8 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "000603",
-      "name": "盛达资源",
+      "code": "000026",
+      "name": "飞亚达",
       "changePct": 10.02,
       "probScore": 55,
       "streakText": null,
@@ -58,19 +45,8 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "000889",
-      "name": "中嘉博创",
-      "changePct": 9.97,
-      "probScore": 55,
-      "streakText": null,
-      "gateTags": null,
-      "isZt": true,
-      "suggestWeight": 0,
-      "observeTier": "below_zt"
-    },
-    {
-      "code": "002261",
-      "name": "拓维信息",
+      "code": "000034",
+      "name": "神州数码",
       "changePct": 10.02,
       "probScore": 55,
       "streakText": null,
@@ -80,19 +56,8 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "002298",
-      "name": "中电鑫龙",
-      "changePct": 10.07,
-      "probScore": 55,
-      "streakText": null,
-      "gateTags": null,
-      "isZt": true,
-      "suggestWeight": 0,
-      "observeTier": "below_zt"
-    },
-    {
-      "code": "002713",
-      "name": "东易日盛",
+      "code": "000062",
+      "name": "深圳华强",
       "changePct": 10,
       "probScore": 55,
       "streakText": null,
@@ -102,9 +67,9 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "003040",
-      "name": "楚天龙",
-      "changePct": 10.03,
+      "code": "000409",
+      "name": "云鼎科技",
+      "changePct": 9.98,
       "probScore": 55,
       "streakText": null,
       "gateTags": null,
@@ -113,9 +78,9 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "600520",
-      "name": "三佳科技",
-      "changePct": 10.02,
+      "code": "000700",
+      "name": "模塑科技",
+      "changePct": 9.97,
       "probScore": 55,
       "streakText": null,
       "gateTags": null,
@@ -124,9 +89,9 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "600567",
-      "name": "山鹰国际",
-      "changePct": 9.9,
+      "code": "000766",
+      "name": "通化金马",
+      "changePct": 9.99,
       "probScore": 55,
       "streakText": null,
       "gateTags": null,
@@ -135,9 +100,9 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "603051",
-      "name": "鹿山新材",
-      "changePct": 10.01,
+      "code": "000962",
+      "name": "东方钽业",
+      "changePct": 9.99,
       "probScore": 55,
       "streakText": null,
       "gateTags": null,
@@ -146,9 +111,9 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "603203",
-      "name": "快克智能",
-      "changePct": 10.02,
+      "code": "000988",
+      "name": "华工科技",
+      "changePct": 10,
       "probScore": 55,
       "streakText": null,
       "gateTags": null,
@@ -157,8 +122,30 @@
       "observeTier": "below_zt"
     },
     {
-      "code": "603373",
-      "name": "安邦护卫",
+      "code": "001306",
+      "name": "夏厦精密",
+      "changePct": 10,
+      "probScore": 55,
+      "streakText": null,
+      "gateTags": null,
+      "isZt": true,
+      "suggestWeight": 0,
+      "observeTier": "below_zt"
+    },
+    {
+      "code": "001339",
+      "name": "智微智能",
+      "changePct": 10,
+      "probScore": 55,
+      "streakText": null,
+      "gateTags": null,
+      "isZt": true,
+      "suggestWeight": 0,
+      "observeTier": "below_zt"
+    },
+    {
+      "code": "002008",
+      "name": "大族激光",
       "changePct": 10,
       "probScore": 55,
       "streakText": null,
@@ -169,49 +156,38 @@
     }
   ],
   "stats": {
-    "universe": 322,
-    "removed": 11,
-    "kept": 3,
-    "below": 308,
+    "universe": 196,
+    "removed": 12,
+    "kept": 11,
+    "below": 172,
     "minProb": 57,
     "observeCount": 12
   },
   "rejected": [
     {
-      "code": "002771",
-      "name": "真视通",
+      "code": "000889",
+      "name": "中嘉博创",
+      "reasons": []
+    },
+    {
+      "code": "002086",
+      "name": "东方海洋",
       "reasons": [
         "换手过高",
         "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
       ]
     },
     {
-      "code": "601091",
-      "name": "沈鼓集团",
+      "code": "605488",
+      "name": "福莱新材",
       "reasons": [
-        "换手过高",
-        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
+        "仅小额外资金、无涨停",
+        "龙虎榜净买为正但不足 2 亿（且当日未涨停）：实测净买>0 组 T+1 仅 +0.81%、T+3 −0.41%，弱于「全部涨停股」基准（+1.59% / +0.69%）。净买金额不够大时，上榜本身不构成买入理由。"
       ]
     },
     {
-      "code": "001358",
-      "name": "兴欣新材",
-      "reasons": [
-        "换手过高",
-        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
-      ]
-    },
-    {
-      "code": "002148",
-      "name": "北纬科技",
-      "reasons": [
-        "换手过高",
-        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
-      ]
-    },
-    {
-      "code": "601188",
-      "name": "龙江交通",
+      "code": "600127",
+      "name": "金健米业",
       "reasons": [
         "换手过高",
         "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
@@ -226,16 +202,48 @@
       ]
     },
     {
-      "code": "603706",
-      "name": "东方环宇",
+      "code": "002148",
+      "name": "北纬科技",
+      "reasons": [
+        "换手过高",
+        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
+      ]
+    },
+    {
+      "code": "600280",
+      "name": "中央商场",
       "reasons": [
         "仅小额外资金、无涨停",
         "龙虎榜净买为正但不足 2 亿（且当日未涨停）：实测净买>0 组 T+1 仅 +0.81%、T+3 −0.41%，弱于「全部涨停股」基准（+1.59% / +0.69%）。净买金额不够大时，上榜本身不构成买入理由。"
       ]
     },
     {
-      "code": "002872",
-      "name": "天圣制药",
+      "code": "603030",
+      "name": "全筑股份",
+      "reasons": [
+        "连板过高",
+        "5 连板及以上样本极少（全档仅 10 例）且离散度极大，T+1 表现无法与「随机」区分；高位断板当日回撤可达 −20%，单笔止损 −8% 无法覆盖跳空缺口。样本不足即不可依赖。"
+      ]
+    },
+    {
+      "code": "601091",
+      "name": "沈鼓集团",
+      "reasons": [
+        "换手过高",
+        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
+      ]
+    },
+    {
+      "code": "001400",
+      "name": "江顺科技",
+      "reasons": [
+        "仅小额外资金、无涨停",
+        "龙虎榜净买为正但不足 2 亿（且当日未涨停）：实测净买>0 组 T+1 仅 +0.81%、T+3 −0.41%，弱于「全部涨停股」基准（+1.59% / +0.69%）。净买金额不够大时，上榜本身不构成买入理由。"
+      ]
+    },
+    {
+      "code": "002685",
+      "name": "华东重机",
       "reasons": [
         "换手过高",
         "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
@@ -244,22 +252,6 @@
     {
       "code": "002144",
       "name": "宏达高科",
-      "reasons": [
-        "换手过高",
-        "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
-      ]
-    },
-    {
-      "code": "603960",
-      "name": "克来机电",
-      "reasons": [
-        "连板过高",
-        "5 连板及以上样本极少（全档仅 10 例）且离散度极大，T+1 表现无法与「随机」区分；高位断板当日回撤可达 −20%，单笔止损 −8% 无法覆盖跳空缺口。样本不足即不可依赖。"
-      ]
-    },
-    {
-      "code": "002815",
-      "name": "崇达技术",
       "reasons": [
         "换手过高",
         "换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。"
