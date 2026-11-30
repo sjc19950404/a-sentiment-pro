@@ -26,5 +26,5 @@ jobs:
       - name: test（CI 逻辑套件 + skip 清单）
         run: |
           echo "CI 边界：merge_ui.test.mjs 需本地 archive.json（未入库）→ 本轮排除；本地 hook 全量覆盖"
-          node --test $(find test -name '*.mjs' ! -name 'merge_ui.test.mjs') > /tmp/ci.tap 2>&1 || { tail -30 /tmp/ci.tap; exit 1; }
+          node --test --test-concurrency=1 $(find test -name '*.mjs' ! -name 'merge_ui.test.mjs') > /tmp/ci.tap 2>&1 || { tail -30 /tmp/ci.tap; exit 1; }
           grep -E "^# (tests|pass|fail|skipped)|# SKIP" /tmp/ci.tap | head -30

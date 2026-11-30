@@ -36,8 +36,11 @@ jobs:
           node-version: '22'
 
       # 门禁① 单元测试（含口径锁 / 幂等锁 / 决策锁 / 契约单测）
+      # 排除 merge_ui.test.mjs——需 data/archive.json（gitignore 未入库，CI checkout 无此
+      # 文件必 ENOENT 红）。与 test-gate（test.yml）的 CI 边界对齐：该测试由本地 hook 全量
+      # 覆盖；2026-11-30 实证：11-12/16/23/30 四连每周一假红皆因此行未排除。
       - name: 单元测试
-        run: node --test
+        run: node --test --test-concurrency=1 $(find test -name '*.mjs' ! -name 'merge_ui.test.mjs')
 
       - name: 前后端接口契约守卫
         run: node scripts/check_contract.mjs

@@ -83,8 +83,10 @@ jobs:
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       # ---- 门禁 ① 单元测试（含 Python↔JS 一致性夹具、口径锁、幂等锁、决策锁）----
+      # 排除 merge_ui.test.mjs——需 data/archive.json（gitignore 未入库，CI 必 ENOENT 红）；
+      # 与 test-gate（test.yml）的 CI 边界对齐（该测试由本地 hook 全量覆盖）。
       - name: 门禁① 单元测试
-        run: node --test test/*.test.mjs
+        run: node --test --test-concurrency=1 $(find test -name '*.mjs' ! -name 'merge_ui.test.mjs')
 
       # ---- 门禁 ② 龙虎榜口径守卫（双口径不混用 + 存档可重现 + run 行先后）----
       - name: 门禁② 龙虎榜口径守卫
