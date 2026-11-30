@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-27T13:18:37.341Z",
-  "status": "watch",
-  "headline": "⚠️ 观察：单周超额转负",
+  "updatedAt": "2026-11-30T12:56:38.053Z",
+  "status": "alarm",
+  "headline": "❌ 告警：连续 2 周负超额",
   "attribution": {
     "type": "unclassified",
     "label": "未归类",
     "note": "劣化信号存在但不足以归入三分类——样本不足或形态混合，继续观察积累（如实标注，不强行归类）。"
   },
   "metrics": {
-    "alphaWinRate8": 0.75,
-    "negStreak": 1,
-    "ma4Pct": 0.5535714285714286,
-    "sharpe8": -0.897,
+    "alphaWinRate8": 0.625,
+    "negStreak": 2,
+    "ma4Pct": 0.7192982456140351,
+    "sharpe8": -0.373,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -26,9 +26,9 @@
     {
       "regime": "climax",
       "label": "climax",
-      "weeks": 14,
-      "avgAlpha": -0.006026,
-      "winRate": 0.286
+      "weeks": 15,
+      "avgAlpha": -0.006706,
+      "winRate": 0.267
     },
     {
       "regime": "ebb",
@@ -1246,6 +1246,19 @@
         "rateBase": 0.4
       },
       "divergRate": 0.2
+    },
+    {
+      "week": "2026-11-30",
+      "end": "2026-11-30",
+      "days": 1,
+      "strat": 0.013932,
+      "mkt": 0.030167,
+      "alpha": -0.016235,
+      "regime": "climax",
+      "exposure": 0.5,
+      "seatAlpha": null,
+      "seatPool": null,
+      "divergRate": 0
     }
   ]
 }
