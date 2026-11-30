@@ -73,7 +73,7 @@ git fetch origin main 2>>"$LOG_FILE" || { FETCH_OK=0; log "git fetch 失败：�
 #   用它 restore 会把已推到远端的修复回滚到旧代码（实测本机 502 时发生过）。降级原则：
 #   fetch 不通就用本地现有代码继续，绝不用旧 ref 覆盖。
 if [ "$FETCH_OK" -eq 1 ]; then
-  git restore --source=origin/main --worktree --staged -- src scripts test pi_run.sh crontab.example config.json package.json terminal.js index.html >>"$LOG_FILE" 2>&1 \
+  git restore --source=origin/main --worktree --staged -- src scripts test pi_run.sh crontab.example config.json package.json terminal.js index.html .gitattributes .githooks >>"$LOG_FILE" 2>&1 \
     || log "git restore 代码路径失败：使用本地现有代码继续（未拉取远端代码）"
 else
   log "fetch 失败，跳过代码路径 restore（保留本地现有代码）"
@@ -82,6 +82,33 @@ fi
 # （100644）→ cron 直接调用 pi_run.sh 全部 Permission denied → 调度全线停摆的事故。
 # 这里在每次重置后显式补执行位，不依赖仓库里模式是否正确。
 chmod +x "$REPO_DIR/pi_run.sh" "$REPO_DIR/scripts/pi_build.sh" "$REPO_DIR/scripts/pi_push.sh" 2>/dev/null || true
+
+# 钩子自愈（2026-11-30 根治）：git reset/restore 只更新仓库跟踪文件，**不更新 .git/hooks/**。
+# 11-13 装的旧 pre-commit 不认识新增 schema → 每轮 data commit 被拒（11-27~30 断供根因之一）。
+# 每轮把仓库 .githooks/ 同步到 .git/hooks/（仅当内容不同才覆盖，保留人工定制可能）。
+if [ -d "$REPO_DIR/.githooks" ]; then
+  for h in "$REPO_DIR"/.githooks/*; do
+    [ -f "$h" ] || continue
+    name=$(basename "$h")
+    if [ ! -f "$REPO_DIR/.git/hooks/$name" ] || ! cmp -s "$h" "$REPO_DIR/.git/hooks/$name"; then
+      cp "$h" "$REPO_DIR/.git/hooks/$name" && chmod +x "$REPO_DIR/.git/hooks/$name"
+      log "git hook 已同步：$name（仓库版→.git/hooks/）"
+    fi
+  done
+fi
+
+# Node 版本兜底（2026-11-30）：cron 的 PATH 指向 nvm v22，但 SSH 手动执行/其他入口
+# 可能落到系统 v20 → runtime_preflight 假红、pre-push 拒推。若当前 node < 22 且 nvm v22
+# 存在，自动把其 bin 前置到 PATH，保证任何入口跑的都是受支持的版本。
+NODE_MAJOR=$(node -v 2>/dev/null | sed -n 's/^v\([0-9]*\).*/\1/p')
+if [ -z "$NODE_MAJOR" ] || [ "$NODE_MAJOR" -lt 22 ]; then
+  for d in /home/*/.nvm/versions/node/v22*/bin; do
+    [ -x "$d/node" ] || continue
+    export PATH="$d:$PATH"
+    log "Node 版本兜底：current=v${NODE_MAJOR:-none} → $(node -v)"
+    break
+  done
+fi
 
 TODAY=$(date +%F)
 

@@ -1,0 +1,5 @@
+# Shell 脚本必须 LF——Windows 侧 core.autocrlf=true 曾把 pi_run.sh 写成 CRLF，
+# shebang 变 `bash\r`，Pi 上 cron 直接执行全部 env: 'bash\r' 失败（2026-11-30 断供根因之一）。
+# 本文件强制所有 shell 脚本在仓库与工作树都用 LF，杜绝复发。
+*.sh text eol=lf
+*.bash text eol=lf
