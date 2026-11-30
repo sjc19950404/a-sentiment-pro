@@ -216,7 +216,7 @@
       + '<option value="pct">涨跌幅</option><option value="lbc">连板</option><option value="net">净买</option></select>'
       + '<button type="button" id="sEvHotSortDir" class="s-btn s-btn--ghost only-sm" title="切换升降序">⇅</button>'
       + '<span class="s-badge s-badge--muted hide-sm">运行时行数 · 分页 50/页</span></div></div>'
-      + '<div class="s-card__body s-card__body--flush"><div class="s-table-wrap"><div class="s-table__viewport" id="sEvHotView">' + HOT_TABLE
+      + '<div class="s-card__body s-card__body--flush s-roll-tall"><div class="s-table-wrap"><div class="s-table__viewport" id="sEvHotView">' + HOT_TABLE
       + '<div id="sEvHotEmpty" class="s-empty" hidden>'
       + '<div style="font-size:24px;color:var(--s-text-3)">◇</div>'
       + '<div class="s-empty__title">当日个股明细暂无数据</div>'
@@ -226,7 +226,7 @@
       + '<div class="s-col-12"><div class="s-card"><div class="s-card__head">'
       + '<h3 class="s-card__title">外围市场 · 隔夜与节后预案</h3>'
       + '<span class="s-badge s-badge--muted" id="sEvGlobMeta">载入中…</span></div>'
-      + '<div class="s-card__body" id="sEvGlobHost"></div></div></div>'
+      + '<div class="s-card__body s-roll-mid" id="sEvGlobHost"></div></div></div>'
       /* 【2026-11-27 竞价 sidecar】v1 三独立信号，只读展示；不进主引擎/不改仓位。 */
       + '<div class="s-col-12"><div class="s-card"><div class="s-card__head">'
       + '<h3 class="s-card__title">竞价观察 · 9:25 定格（sidecar）</h3>'

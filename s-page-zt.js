@@ -49,7 +49,7 @@
       + `<div class="s-section"><h2 class="s-section__title">涨停池明细</h2>`
       + `<div class="s-card__tools"><span class="s-badge s-badge--muted" id="sZtRowCount">加载中…</span>`
       + `<span class="s-badge s-badge--muted" id="sZtMode">分页</span></div>`
-      + `<div id="sZtTableHost" aria-busy="false"></div></div>`;
+      + `<div id="sZtTableHost" class="s-roll-tall" aria-busy="false"></div></div>`;
     return host;
   }
 

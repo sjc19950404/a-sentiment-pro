@@ -1022,8 +1022,8 @@
         <div class="t-sec-hl" title="${esc(rs)}">${esc(hl || '—')}</div>`;
       }).join('');
       g.appendChild(panel('AI 板块情绪榜', `${secs.length} 个板块 · 多 ${pos} / 空 ${neg} · 左=看空 · 右=看多`,
-        `<div>${templated ? `<div class="t-sec-warn">⚠ 本日 ${maxHlRepeat} 个板块头条完全一致，情绪数据疑似模板化 · 右侧数值仅供参考</div>` : ''}${bars}</div>
-        ${mc.reason ? `<div class="t-dnote" style="margin-top:10px">${esc(String(mc.reason))}</div>` : ''}`, 't-c12'));
+        `<div class="t-scroll-ai"><div>${templated ? `<div class="t-sec-warn">⚠ 本日 ${maxHlRepeat} 个板块头条完全一致，情绪数据疑似模板化 · 右侧数值仅供参考</div>` : ''}${bars}</div>
+        ${mc.reason ? `<div class="t-dnote" style="margin-top:10px">${esc(String(mc.reason))}</div>` : ''}</div>`, 't-c12 t-roll-ai'));
     }
 
     // 游资黑话（GLM 生成，锚定当日快照；缺则不显示，不套模板冒充）

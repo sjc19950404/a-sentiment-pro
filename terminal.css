@@ -208,6 +208,13 @@
 .t-panel-h .t-pt { font-weight: 600; color: var(--t-ink); font-size: 12.5px; }
 .t-panel-h .t-pk { margin-left: auto; font-size: 11px; color: var(--t-ink-3); }
 
+/* 2026-11-30 新面板「AI 板块情绪榜」盒内滚动：标题固定在面板头，榜单体独立滚动。
+   高度随视口 clamp，不写死像素。 */
+.t-roll-ai > .t-scroll-ai { max-height: clamp(260px, 42vh, 560px); overflow-y: auto; overscroll-behavior: contain; }
+@media (max-height: 620px) and (orientation: landscape) {
+  .t-roll-ai > .t-scroll-ai { max-height: clamp(200px, 56vh, 300px); }
+}
+
 /* ── 大数字指标 ─────────────────────────────────────────────────────────── */
 .t-stats { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); }
 .t-stat { min-width: 0; }

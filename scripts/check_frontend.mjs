@@ -2345,6 +2345,18 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     const ev = readFileSync(join(ROOT, 's-page-overview-evidence.js'), 'utf8');
     check('工作台镜像：体检区三卡锚点齐（sHcDirty / sHcXcheck / sHcDual）',
       /sHcDirty/.test(ev) && /sHcXcheck/.test(ev) && /sHcDual/.test(ev), '');
+    const scssRoll = readFileSync(join(ROOT, 's-components.css'), 'utf8');
+    const termCss = readFileSync(join(ROOT, 'terminal.css'), 'utf8');
+    const ztSrc = readFileSync(join(ROOT, 's-page-zt.js'), 'utf8');
+    const termSrc = readFileSync(join(ROOT, 'terminal.js'), 'utf8');
+    check('新面板：个股明细 / 外围市场 / 涨停池明细 / AI 板块情绪榜四处盒内滚动（高度随视口 clamp）',
+      /s-card__body--flush s-roll-tall/.test(ev)
+      && /s-card__body s-roll-mid" id="sEvGlobHost"/.test(ev)
+      && /id="sZtTableHost" class="s-roll-tall"/.test(ztSrc)
+      && /t-scroll-ai/.test(termSrc) && /t-roll-ai/.test(termSrc)
+      && /\.s-roll-tall \{ max-height: clamp\(320px, 52vh, 680px\)/.test(scssRoll)
+      && /\.s-roll-mid \{ max-height: clamp\(240px, 38vh, 500px\)/.test(scssRoll)
+      && /\.t-roll-ai > \.t-scroll-ai \{ max-height: clamp\(260px, 42vh, 560px\)/.test(termCss), '');
     check('工作台镜像：镜像剥 id + 未渲染面板如实占位（不编造）',
       /removeAttribute\('id'\)/.test(ev) && /数据未到达/.test(ev), '');
     const appSrc = readFileSync(join(ROOT, 'app.js'), 'utf8');

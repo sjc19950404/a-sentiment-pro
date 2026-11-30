@@ -1629,3 +1629,15 @@ body[data-view="report"] .topbar .scope-switch { display: none !important; }
     .s-card__body { padding: var(--s-space-2) var(--s-space-3); }
   }
 }
+
+/* 2026-11-30 新面板长内容卡盒内滚动（用户点名：个股明细 / 外围市场 / 涨停池明细）。
+   高度仍由视口 clamp 决定，不写死像素；只滚点名的卡，其余新面板卡片不裁切。
+   AI 板块情绪榜的同类规则在 terminal.css（.t-roll-ai > .t-scroll-ai）。 */
+.s-roll-tall,
+.s-roll-mid { overflow-y: auto; overscroll-behavior: contain; }
+.s-roll-tall { max-height: clamp(320px, 52vh, 680px); }
+.s-roll-mid { max-height: clamp(240px, 38vh, 500px); }
+@media (max-height: 620px) and (orientation: landscape) {
+  .s-roll-tall { max-height: clamp(220px, 60vh, 320px); }
+  .s-roll-mid { max-height: clamp(160px, 46vh, 260px); }
+}
