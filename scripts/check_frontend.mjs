@@ -367,6 +367,17 @@ check('研判报告·因子分解已降级（标注不参与档位判定）',
     /未定盘/.test(appSrc3) && /不参与情绪因子与分位/.test(appSrc3) && /未重算/.test(appSrc3), '');
   check('样式：盘中快照卡有独立强调样式（与收盘口径卡片可区分）',
     /\.card\.intraday/.test(readFileSync(join(ROOT, 'style.css'), 'utf8')), '');
+  // 竞价观察卡（2026-11-30 拍板接入经典视图；口径 docs/auction_v1_caliber.md）
+  const appSrcAuc = readFileSync(join(ROOT, 'app.js'), 'utf8');
+  const idxSrcAuc = readFileSync(join(ROOT, 'index.html'), 'utf8');
+  check('页面：竞价观察卡已挂载（#auctionCard + #auctionBody，默认 hidden）',
+    /id="auctionCard" hidden/.test(idxSrcAuc) && /id="auctionBody"/.test(idxSrcAuc),
+    '');
+  check('页面：竞价观察卡缺失即隐藏 + 显著标注「不参与仓位打分」（不显示 0）',
+    /function loadAuctionCard\(/.test(appSrcAuc) && /auction_score\.json/.test(appSrcAuc)
+      && /function loadAuctionCard\([\s\S]{0,700}card\.hidden = true/.test(appSrcAuc)
+      && /不影响仓位打分/.test(appSrcAuc),
+    '');
 
   // CI 分离守卫：盘中 job 必须存在，且**只**提交 intraday.json
   const wf = readFileSync(join(ROOT, '.github', 'workflows', 'daily.yml'), 'utf8');

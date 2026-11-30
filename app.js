@@ -4662,6 +4662,7 @@ function renderAll(arc) {
   loadFactorHealth(); // 因子健康度仪表（独立数据文件 factor_health_history.json；缺失时卡片保持隐藏）
   loadIntraday(meta); // 盘中快照（独立数据文件；仅盘中相位且有文件时显示）
   loadAiReportCard(meta); // S3-4 AI 盘中报告卡（归档基座 + live 相位实时替换）
+  loadAuctionCard(); // 竞价观察卡（独立数据文件 auction_score.json；缺失时整卡隐藏，不参与打分）
 }
 
 // ── 盘中快照卡 ──────────────────────────────────────────────────────────────
@@ -4713,6 +4714,62 @@ async function loadIntraday(meta) {
     + (snap.sourcesFailed && snap.sourcesFailed.length
       ? `<br>本次未取到的源：${esc(snap.sourcesFailed.join('；'))}` : '')
     + `</div>`;
+  card.hidden = false;
+}
+
+// ── 竞价观察卡（2026-11-30 用户拍板接入经典视图）────────────────────────────
+// 数据源 data/auction_score.json（竞价打分 v1 三信号 sidecar；口径唯一出处
+// docs/auction_v1_caliber.md，2026-11-10 拍板定稿，已满 7 天样本后接入）。
+// 纪律与盘中快照卡同款：
+//   ① 只读证据展示——不注入情绪引擎、不影响仓位打分（拍板原话）；
+//   ② 文件缺失 / 当日无样本 → 整卡隐藏（不显示 0，0 会被读成「强势 0 只」）；
+//   ③ 占比缺失如实标注「—」，绝不造数。
+async function loadAuctionCard() {
+  const card = $('auctionCard'), body = $('auctionBody');
+  if (!card || !body) return;
+  let rec = null;
+  try {
+    const res = await dget('./data/auction_score.json');
+    if (!res.ok) { card.hidden = true; return; }
+    const days = await res.json();
+    rec = Array.isArray(days) ? days[days.length - 1] : null;
+  } catch { card.hidden = true; return; }
+  if (!rec || !Array.isArray(rec.items) || !rec.items.length) { card.hidden = true; return; }
+
+  const sig = rec.signals || {};
+  const n0 = (v) => (Number.isFinite(+v) ? +v : 0);
+  const amt = (v) => (Number.isFinite(+v) && +v > 0)
+    ? (+v >= 1e8 ? (+v / 1e8).toFixed(2) + ' 亿' : (+v / 1e4).toFixed(0) + ' 万') : '—';
+  const ratio = (v) => (Number.isFinite(+v) ? (+v * 100).toFixed(2) + '%' : '—');
+  const pctv = (v) => (Number.isFinite(+v) ? (+v).toFixed(2) + '%' : '—');
+  const yiziTag = (y) => (!y || !y.is) ? ''
+    : (y.shrink === true ? ' <span class="idu-up">缩量强封</span>'
+      : y.shrink === false ? ' <span class="idu-dn">一字放量</span>'
+        : ' <span class="muted">一字·占比缺失</span>');
+  const rows = [
+    ['竞价强势 &gt;+3%', `<b>${n0(sig.strong)}</b> 只`, '竞价走弱 &lt;-3%', `<b>${n0(sig.weak)}</b> 只`],
+    ['中性区间', `${n0(sig.neutral)} 只`, '一字缩量强封', `<b>${n0(sig.yiziShrink)}</b> 只`],
+    ['一字放量（分歧）', `<b>${n0(sig.yiziHeavy)}</b> 只`, '占比缺失（不猜）', `${n0(sig.amtRatioMissing)} 只`],
+  ];
+  const top = rec.items.slice()
+    .sort((a, b) => ((Number.isFinite(+b.jjPct) ? +b.jjPct : -999) - (Number.isFinite(+a.jjPct) ? +a.jjPct : -999)))
+    .slice(0, 10);
+  body.innerHTML =
+    `<div class="idu-head">交易日 <b>${esc(rec.trade_date || '—')}</b>`
+    + ` · 采集窗口 ${esc(rec.window || '—')}`
+    + ` · 样本 <b>${rec.items.length}</b> 只`
+    + `<span class="idu-warn">sidecar 证据档：不参与情绪因子与分位，不影响仓位打分</span></div>`
+    + `<table class="idu-tbl"><tbody>${rows.map((r) =>
+      `<tr><th>${r[0]}</th><td>${r[1]}</td><th>${r[2]}</th><td>${r[3]}</td></tr>`).join('')}</tbody></table>`
+    + `<table class="idu-tbl"><thead><tr><th>竞价涨幅榜 TOP${top.length}</th><th>涨幅</th><th>竞价额</th><th>占昨日额</th><th>一字</th></tr></thead><tbody>`
+    + top.map((it) =>
+      `<tr><td>${esc(it.n || it.c)}${Number.isFinite(+it.lb) && +it.lb > 1 ? ` <span class="muted">${+it.lb}板</span>` : ''}</td>`
+      + `<td><b>${pctv(it.jjPct)}</b></td><td>${amt(it.jjAmt)}</td>`
+      + `<td>${it.amtRatio == null ? '—' : ratio(it.amtRatio)}</td><td>${yiziTag(it.yizi) || '—'}</td></tr>`).join('')
+    + `</tbody></table>`
+    + `<div class="idu-note">口径（竞价打分 v1，2026-11-10 拍板）：① 涨幅 ±3% 分档 strong/weak（含边界属中性）；`
+    + `② 占比 = 9:25 竞价成交额 ÷ 昨日全天成交额（ztpool 池口径，缺失不造数）；`
+    + `③ 一字缩量 = 一字板且占比 &lt;2% → 缩量强封，反之 → 一字放量。三信号独立展示，不合成总分。</div>`;
   card.hidden = false;
 }
 

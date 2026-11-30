@@ -13,9 +13,9 @@
 
 ## 配套约束（拍板原话固化）
 
-1. **只采集 9:25 定格快照**——9:15~9:20 可撤单段一概丢弃，不进任何计算（采集侧窗口 09:25~09:31 强制拦截，窗口外拒绝落库）；
+1. **只采集 9:25 定格快照**——9:15~9:20 可撤单段一概丢弃，不进任何计算（采集侧窗口 09:25~09:29 强制拦截，窗口外拒绝落库）；
 2. **只产标记/统计值/原始读数**，sidecar 证据档；**不注入主情绪引擎、不自动影响仓位打分**；
-3. **样本积累稳定后再接 UI** 竞价涨幅榜卡片（当前只落盘、计算、存档）；
+3. **竞价 UI 卡已接入（2026-11-30 用户拍板，样本满 7 天后）**：工作台证据层卡（`s-page-overview-evidence.js` drawAuction）+ 经典研报视图「竞价观察」卡（`app.js loadAuctionCard`，读 `data/auction_score.json`）。仍为只读 sidecar 展示，不改变约束 2；
 4. **阈值全部参数化**（`config.paper.auctionScore.chgThreshold / yiziRatioMax`），留对照回测入口 `scripts/auction_sensitivity.mjs`（阈值网格重算矩阵），后续做敏感性测试。
 
 ## 边界备注
@@ -29,6 +29,8 @@ v1 **不合成综合竞价信号**——三个信号分开保留，人工对照�
 | 采集 | `scripts/fetch_auction.mjs` | crontab **9:26** 工作日；窗口内 ulist 快照（竞价价/量/额）；窗口外拒绝落库（`--force` 仅形态验证） |
 | 计分 | `src/auction_score.js`（纯函数）+ `scripts/auction_score.mjs` | crontab **9:27** 工作日；按日幂等 |
 | 存储 | `data/auction_history.json` / `data/auction_score.json` | 独立档，fail-open；任何异常不触碰主链 |
+| UI | `s-page-overview-evidence.js`（工作台）+ `app.js loadAuctionCard`（经典视图） | 2026-11-30 拍板接入；只读证据卡 |
+| paper 层 | `src/slippage_model.js dynamicSlip`（r0=0.25）→ `src/paper.js impactSlip` → `scripts/paper_daily.mjs` | 动态滑点 v2 已启用（2026-11-30 拍板；容量项分母=9:25 真实竞价额，`PAPER_AUCTION_SLIP=0` 可回退 flat 基线） |
 | 敏感性 | `scripts/auction_sensitivity.mjs` | 只读、不落库；样本 <5 天时输出仅供参考提示 |
 | 测试 | `test/auction_score.test.mjs`（6 条） | 边界 3.00 中性、缺失不猜、创业板 20cm 走分板块阈值、不合成总分字段断言 |
 

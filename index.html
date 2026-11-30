@@ -1065,6 +1065,14 @@
           <h2>AI 盘中报告 <span class="bf-auto">四类报告 · 盘中实时 / 盘后归档</span></h2>
           <div id="aiReportCardBody"></div>
         </section>
+        <!-- 竞价观察卡（2026-11-30 用户拍板接入经典视图）：读 data/auction_score.json
+             （竞价打分 v1 三信号 sidecar，9:25 定格快照口径；docs/auction_v1_caliber.md
+             为唯一权威出处）。纪律与盘中快照卡同款：只读证据展示，不注入情绪引擎、
+             不影响仓位打分；文件缺失 / 当日无样本 → 整卡隐藏（不显示 0）。 -->
+        <section class="card intraday" id="auctionCard" hidden>
+          <h2>竞价观察 <span class="bf-auto">9:25 定格 · sidecar 证据 · 不参与打分</span></h2>
+          <div id="auctionBody"></div>
+        </section>
       </div>
     </section>
 

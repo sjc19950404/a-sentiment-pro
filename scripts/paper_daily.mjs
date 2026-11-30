@@ -99,10 +99,17 @@ const EXEC_ENV = process.env.PAPER_EXEC || '';
 let EXEC_CFG = {};
 try { EXEC_CFG = EXEC_ENV.trim().startsWith('{') ? JSON.parse(EXEC_ENV) : (EXEC_ENV ? { mode: EXEC_ENV } : {}); } catch { EXEC_CFG = {}; }
 if (process.env.PAPER_SECTOR_LIMIT) EXEC_CFG.sectorLimitRatio = Number(process.env.PAPER_SECTOR_LIMIT) || 0;
-/* 竞价额动态滑点 v2（拍板 B）：默认关=线上行为零变动；PAPER_AUCTION_SLIP=1 显式开启。
- * 注意 impactSlip 仅在 slipModel='profile' 下调用——开启时需同时设 PAPER_EXEC='{"slipModel":"profile"}'。 */
-if (process.env.PAPER_AUCTION_SLIP === '1') EXEC_CFG.auctionSlip = true;
+/* 竞价额动态滑点 v2 正式启用（2026-11-30 用户拍板「接线，实施 v2」；此前拍板 B
+ * 已实现但默认关）。容量项分母改用 9:25 真实竞价额（r0=0.25，7 天/1125 样本敏感性
+ * 对照选定）。impactSlip 仅在 slipModel='profile' 下调用，故默认同时启用 profile；
+ * PAPER_AUCTION_SLIP=0 可显式回退 flat 基线（旧线上行为零变动）。竞价额缺失的标的
+ * impactSlip 自动降级旧线性口径，绝不造数。 */
+if (process.env.PAPER_AUCTION_SLIP !== '0') {
+  if (!EXEC_CFG.slipModel) EXEC_CFG.slipModel = 'profile';
+  EXEC_CFG.auctionSlip = true;
+}
 const exec = normalizeExec(EXEC_CFG);
+if (exec.auctionSlip) console.log(`[paper-daily] 竞价额滑点 v2 启用（slipModel=${exec.slipModel}, r0=0.25；PAPER_AUCTION_SLIP=0 可回退 flat 基线）`);
 // 实盘跟单「建议买入价」的含滑点缓冲：strict 模式用其悲观滑点，否则用固定万五（万5）作保守挂单参考
 const BUY_SLIP = exec.mode === 'strict' ? exec.slipNonLimit : 0.0005;
 // 出场纪律 v1 开关（默认关闭；PAPER_EXIT=strict_v1 启用「隔日强制了结(连板)+移动止盈+硬止损-5%+亏损不过三」）
