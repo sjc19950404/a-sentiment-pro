@@ -18,7 +18,7 @@
 // 「翻译出来的东西是否还符合用户给定的模板契约」。两者都不重算指标。
 
 /** 审计引擎版本（审计规则变了要能一眼看出是哪一版判的） */
-export const AUDIT_VERSION = 'report-audit-v2';
+export const AUDIT_VERSION = 'report-audit-v3';
 
 /**
  * 用户给定的模板契约里「固定几大章节」。
@@ -249,6 +249,18 @@ export const RULES = [
     run: (c) => {
       const hasAt = (s) => /导出时间：\s*\d{4}-\d{2}-\d{2}/.test(s || '');
       return (hasAt(c.md) && hasAt(c.txt)) ? true : 'Markdown/纯文本未同时带导出时间';
+    },
+  },
+  {
+    id: 'no-uninterpolated-template',
+    msg: '导出文本含未插值模板占位符（${...} 原样漏进报告）',
+    run: (c) => {
+      for (const [kind, s] of [['md', c.md], ['txt', c.txt], ['html', c.html]]) {
+        if (!s) continue;
+        const m = String(s).match(/\$\{[A-Za-z_][A-Za-z0-9_.]*\}/);
+        if (m) return `${kind} 出现未插值占位符 ${m[0]}`;
+      }
+      return true;
     },
   },
   {

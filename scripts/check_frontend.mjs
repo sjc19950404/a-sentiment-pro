@@ -1466,6 +1466,9 @@ escClose();
     const md = Report.toMarkdown(rep, opts);
     check('报告导出：Markdown 层级正确（# 标题 / ## 段落 / - 列表）',
       md.startsWith('# ') && /^## /m.test(md) && /^- /m.test(md), '');
+    check('报告导出：三种形态无未插值模板占位符（${name} 原样漏进报告）',
+      !/\$\{[A-Za-z_]/.test(md + txt + html),
+      (md + txt + html).match(/\$\{[A-Za-z_][A-Za-z0-9_.]*\}/)?.[0] || '');
 
     check('报告导出：文件名带数据日期',
       Report.reportFileName('2026-09-30', 'html') === 'A股研判报告_2026-09-30.html', '');

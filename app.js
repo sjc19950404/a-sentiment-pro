@@ -1531,6 +1531,12 @@ function buildBrief(days, arc) {
   // tanh 示例锚点按引擎留痕的同一公式算，不在文案里另写一套 50/86/97。
   const amtScoreAt = (cal, r) => (cal && cal.tanhK != null && cal.mid != null && cal.scale != null)
     ? Math.round(Math.tanh((r - 1) * cal.tanhK) * cal.scale + cal.mid) : null;
+  // 量能口径必须在 §四两条成交额分支里都出现：旧档/导出档可能没有 pamt → amtChg=null，
+  // 只挂在 amtChg!=null 分支上会让 md 导出静默丢掉 ratio/window/ma20。
+  const amtCal = s.amountCaliber;
+  const amtCaliberLine = (amtCal && amtCal.ratio != null)
+    ? `（当日成交额 ÷ ${amtCal.window} 日均额 = ${amtCal.ratio.toFixed(2)} 倍，ma20=${amtCal.ma20 ?? '—'} 亿，tanh 平滑：平量=${amtScoreAt(amtCal, 1)}、1.5 倍≈${amtScoreAt(amtCal, 1.5)}、2 倍≈${amtScoreAt(amtCal, 2)}；缩量对称压低，非历史分位）`
+    : '<span class="muted">（量能基线未落盘，待引擎重算）</span>';
 
   // 板块相对强弱（超额进攻 / 超额防御）
   // ── 口径全在 src/relative.js，此处**只渲染不重算**（本项目铁律：规则唯一出处）。
@@ -1591,12 +1597,12 @@ function buildBrief(days, arc) {
       if (amt == null) return li('<span class="muted">两市成交额: <b>[未获取]</b>（量能因子缺该输入时 s_amt 降权）</span>');
       const chg = prevAmt != null ? (amt / prevAmt - 1) * 100 : null;
       const tag = chg == null ? '' : Math.abs(chg) < 10 ? '，量能平稳' : chg > 0 ? `，<b>放量 ${chg > 0 ? '+' : ''}${chg.toFixed(1)}%</b>` : `，缩量 ${chg.toFixed(1)}%`;
-      return li(`两市成交额 <b>${amt >= 10000 ? (amt / 10000).toFixed(2) + ' 万亿' : num(amt, 0) + ' 亿'}</b>${chg != null ? `（较上日 ${chg >= 0 ? '+' : ''}${chg.toFixed(0)} 亿${tag}）` : ''}——量能因子 s_amt 权重 15%，放量下跌与缩量阴跌的解读方向不同（前者偏出清、后者偏阴跌），结合 §③ 涨跌停结构读`);
+      return li(`两市成交额 <b>${amt >= 10000 ? (amt / 10000).toFixed(2) + ' 万亿' : num(amt, 0) + ' 亿'}</b>${chg != null ? `（较上日 ${chg >= 0 ? '+' : ''}${chg.toFixed(0)} 亿${tag}）` : ''}——量能因子 s_amt 权重 15%，放量下跌与缩量阴跌的解读方向不同（前者偏出清、后者偏阴跌），结合 §③ 涨跌停结构读${amtCaliberLine}`);
     })(),
     indPct != null ? li(`行业红盘 ${s.ind_up ?? '—'}/${s.ind_count}（${indPct.toFixed(0)}%）——${indPct >= 70 ? '板块扩散良好' : indPct >= 50 ? '结构性扩散' : '抱团行情，扩散不足'}；最强 ${s.top_industry || '—'} / 跌幅最大 ${s.bottom_industry || '—'}`) : '',
-    amtChg != null ? li(`两市成交额 ${num(amt, 0)} 亿，环比 ${amtChg >= 0 ? '+' : ''}${amtChg.toFixed(1)}%${amt === pamt ? '' : `（${amt >= pamt ? '放量' : '缩量'} ${num(Math.abs(amt - pamt), 0)} 亿）`}——${amtChg >= 10 ? '放量' : amtChg <= -10 ? '缩量' : '量能平稳'}；量能因子 ${f.s_amt ?? '—'}（${f.s_amt >= 40 ? '高量能' : f.s_amt >= 20 ? '中等量能' : '低量能'}）${s.amountCaliber && s.amountCaliber.ratio != null ? `（当日成交额 ÷ ${s.amountCaliber.window} 日均额 = ${s.amountCaliber.ratio.toFixed(2)} 倍，tanh 平滑：平量=${amtScoreAt(s.amountCaliber, 1)}、1.5 倍≈${amtScoreAt(s.amountCaliber, 1.5)}、2 倍≈${amtScoreAt(s.amountCaliber, 2)}；缩量对称压低，非历史分位）` : '<span class="muted">（量能基线未落盘，待引擎重算）</span>'}`) : '',
+    amtChg != null ? li(`两市成交额 ${num(amt, 0)} 亿，环比 ${amtChg >= 0 ? '+' : ''}${amtChg.toFixed(1)}%${amt === pamt ? '' : `（${amt >= pamt ? '放量' : '缩量'} ${num(Math.abs(amt - pamt), 0)} 亿）`}——${amtChg >= 10 ? '放量' : amtChg <= -10 ? '缩量' : '量能平稳'}；量能因子 ${f.s_amt ?? '—'}（${f.s_amt >= 40 ? '高量能' : f.s_amt >= 20 ? '中等量能' : '低量能'}）${amtCaliberLine}`) : '',
     relTbl,
-  ].join('') + cal('涨跌家数双口径：主口径「沪深两市（不含北交所，含ST/科创板/创业板）」取自交易所涨跌家数（summary.up_count/down_count）；副口径「全市场（含北交所）」由 breadth-latest 前复权日K 自算，仅含能取到前复权序列的票、按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）。两者同源但范围不同，勿混用。${sec4CalDual}红盘占比＝上涨家数 ÷（上涨+下跌），优先按主口径计算；主口径缺失时如实降级为副口径（全市场含北交所）并在§四/因子分解标注来源。阈值：红盘占比≥65 普涨／55~65 结构性／45~55 震荡分化／<45 普跌；行业红盘≥70 扩散良好／50~70 结构性扩散／<50 抱团；成交额环比 ±10% 为放量/缩量的分界（区间内视为平稳）。'
+  ].join('') + cal(`涨跌家数双口径：主口径「沪深两市（不含北交所，含ST/科创板/创业板）」取自交易所涨跌家数（summary.up_count/down_count）；副口径「全市场（含北交所）」由 breadth-latest 前复权日K 自算，仅含能取到前复权序列的票、按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）。两者同源但范围不同，勿混用。${sec4CalDual}红盘占比＝上涨家数 ÷（上涨+下跌），优先按主口径计算；主口径缺失时如实降级为副口径（全市场含北交所）并在§四/因子分解标注来源。阈值：红盘占比≥65 普涨／55~65 结构性／45~55 震荡分化／<45 普跌；行业红盘≥70 扩散良好／50~70 结构性扩散／<50 抱团；成交额环比 ±10% 为放量/缩量的分界（区间内视为平稳）。`
     + '<br><b>板块相对强弱口径</b>：超额 ＝ 行业当日涨跌幅 − 基准当日涨跌幅，基准取<b>同日同源</b>（上证指数取当日收盘涨跌幅，行业中位数取同日全部行业涨跌幅的中位数）。排序键是<b>超额</b>而非绝对涨幅——普跌日里"跌得最少"的才是最强，按绝对涨幅排会让普跌日的进攻榜全是负数、含义混乱。两基准并存的原因：vs 上证回答"跑赢大盘了吗"（体感最贴近持仓），但上证含大量低波权重股，题材行情里它常躺平，会让几乎所有题材行业显示正超额；vs 行业中位数回答"在板块里排前还是排后"（中位数基准下攻防榜天然均衡，必有强弱）。报告主榜优先取上证，上证缺失时降级为中位数并显式标注。'
     + '<br>行业数不足 30 个（残缺列表）或无行业明细时返回「未计算」——不用可疑数据凑一个榜。历史回填天（共 208 天）无行业明细，其超额榜一律显示「未计算」，与 0 严格区分（0＝与基准完全同步，是确定结论；未计算＝不知道）。');
 

@@ -176,6 +176,13 @@ test('负向⑩：结尾缺导出时间 → generated-at 拦下', () => {
   }, 'generated-at');
 });
 
+test('负向⑬：导出文本含未插值占位符 → no-uninterpolated-template 拦下', () => {
+  const hit = mustFail((rep, opts) => {
+    opts.md += '\n${sec4CalDual}';
+  }, 'no-uninterpolated-template');
+  assert.match(hit.reason, /未插值占位符 \$\{sec4CalDual\}/);
+});
+
 test('负向⑪：三档配色标记丢失（🔴/🟢 都没有）→ markers 拦下', () => {
   mustFail((rep, opts) => {
     opts.md = opts.md.replace(/🔴|🟢/g, '');
