@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "marketTierVersion": "marketTier/v5.3-alert_only",
-  "generated_at": "2026-12-01T18:23:37.111Z",
+  "generated_at": "2026-12-01T18:34:00.778Z",
   "emotionScore": 53.7,
   "ztpoolLoaded": true,
   "picks": [
@@ -29,6 +29,26 @@
         "chgLevel": "strong",
         "yizi": null,
         "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      },
+      "overnight": {
+        "verdict": "❌禁止隔夜",
+        "label": "❌禁止隔夜（烂板（炸板 6 次） / 封单弱（1.57 亿，占流通市值 0.19% ≤ 5%） / 换手高（7.48% ≥ 5%））",
+        "reasons": [
+          "烂板（炸板 6 次）",
+          "封单弱（1.57 亿，占流通市值 0.19% ≤ 5%）",
+          "换手高（7.48% ≥ 5%）"
+        ],
+        "checks": {
+          "ztInPool": true,
+          "firstSeal": "09:36:39",
+          "breakCount": 6,
+          "sealFundYi": 1.57,
+          "sealRatioPct": 0.19,
+          "turnoverPct": 7.48,
+          "forceNetWan": 55168,
+          "leaderTag": true
+        },
+        "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"
       }
     },
     {
@@ -55,6 +75,26 @@
         "chgLevel": "neutral",
         "yizi": null,
         "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      },
+      "overnight": {
+        "verdict": "❌禁止隔夜",
+        "label": "❌禁止隔夜（烂板（炸板 52 次） / 封单弱（0.05 亿，占流通市值 0.03% ≤ 5%） / 换手高（6.22% ≥ 5%））",
+        "reasons": [
+          "烂板（炸板 52 次）",
+          "封单弱（0.05 亿，占流通市值 0.03% ≤ 5%）",
+          "换手高（6.22% ≥ 5%）"
+        ],
+        "checks": {
+          "ztInPool": true,
+          "firstSeal": "09:31:23",
+          "breakCount": 52,
+          "sealFundYi": 0.05,
+          "sealRatioPct": 0.03,
+          "turnoverPct": 6.22,
+          "forceNetWan": 20424,
+          "leaderTag": true
+        },
+        "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"
       }
     },
     {
@@ -81,6 +121,26 @@
         "chgLevel": "strong",
         "yizi": null,
         "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      },
+      "overnight": {
+        "verdict": "❌禁止隔夜",
+        "label": "❌禁止隔夜（烂板（炸板 10 次） / 封单弱（0 亿，占流通市值 0% ≤ 5%） / 换手高（8.37% ≥ 5%））",
+        "reasons": [
+          "烂板（炸板 10 次）",
+          "封单弱（0 亿，占流通市值 0% ≤ 5%）",
+          "换手高（8.37% ≥ 5%）"
+        ],
+        "checks": {
+          "ztInPool": true,
+          "firstSeal": "09:32:55",
+          "breakCount": 10,
+          "sealFundYi": 0,
+          "sealRatioPct": 0,
+          "turnoverPct": 8.37,
+          "forceNetWan": 1204,
+          "leaderTag": true
+        },
+        "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"
       }
     }
   ],
@@ -96,7 +156,29 @@
       "suggestWeight": 0,
       "observeTier": "below_zt",
       "note": "封单 4.11 亿；换手 5.49%；首封 13:54:33；非缩量硬板；合力（买/卖·万）机构 5224/18816 北向 10929/18725 游资 15976/4807；净买（万）机构 -13592 北向 -7796 游资 11169；当日主线 机器人",
-      "auction": null
+      "auction": null,
+      "overnight": {
+        "verdict": "❌禁止隔夜",
+        "label": "❌禁止隔夜（封板晚（首封 13:54:33 ≥ 10:00） / 封单弱（4.11 亿，占流通市值 0.89% ≤ 5%） / 换手高（5.49% ≥ 5%） / 合力不足（机构/北向/游资净买合计 -10219 万 ≤ 0） / 无核心龙头落档标签（前排支线无落档口径，不猜））",
+        "reasons": [
+          "封板晚（首封 13:54:33 ≥ 10:00）",
+          "封单弱（4.11 亿，占流通市值 0.89% ≤ 5%）",
+          "换手高（5.49% ≥ 5%）",
+          "合力不足（机构/北向/游资净买合计 -10219 万 ≤ 0）",
+          "无核心龙头落档标签（前排支线无落档口径，不猜）"
+        ],
+        "checks": {
+          "ztInPool": true,
+          "firstSeal": "13:54:33",
+          "breakCount": 0,
+          "sealFundYi": 4.11,
+          "sealRatioPct": 0.89,
+          "turnoverPct": 5.49,
+          "forceNetWan": -10219,
+          "leaderTag": false
+        },
+        "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"
+      }
     }
   ],
   "stats": {
