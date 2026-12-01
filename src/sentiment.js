@@ -1,6 +1,15 @@
 // 七因子情绪模型 v5（透明、可审计、缺失走代理而非静默填50）
 import { clamp } from './util.js';
 
+// ── s_amt 量能口径常量（唯一出处）───────────────────────────────────────────
+// 这里输出的是「当日成交额 ÷ 过去 N 日均额」的 tanh 平滑相对倍数，
+// 不是历史分位映射。窗口/系数/中点/幅度全部由本常量表产出并随分数留痕，
+// 报告层只读留痕、不得自行重写公式。
+export const AMOUNT_MA_WINDOW = 20;
+export const AMOUNT_TANH_K = 1.8;
+export const AMOUNT_TANH_MID = 50;
+export const AMOUNT_TANH_SCALE = 50;
+
 // ── s_net 归一器（可插拔接缝）──────────────────────────────────────────────
 //
 // 为什么要把「归一方式」抽成参数：
@@ -138,9 +147,13 @@ export function computeSentiment(raw = {}, weights) {
     zblDen > 0 ? (limitUp / zblDen) * 100 : null,
     () => (ldDen > 0 ? (limitUp / ldDen) * 100 : null)
   );
-  // s_amt15: 量能 vs 20日均（tanh 平滑：平量50，1.2倍≈67，1.5倍≈86，2倍≈97 不硬封顶；缩量对称压低）
+  // s_amt15: 量能 vs 移动均额——tanh 平滑的**相对倍数**，不是历史分位映射。
+  // 平量=AMOUNT_TANH_MID，1.5 倍≈86、2 倍≈97 只是按同一公式的示例锚点，不硬封顶；缩量对称压低。
+  const amountRatio = (amount != null && amountMA20) ? amount / amountMA20 : null;
   const f_amt = factor(
-    (amount != null && amountMA20) ? Math.tanh((amount / amountMA20 - 1) * 1.8) * 50 + 50 : null
+    amountRatio != null
+      ? Math.tanh((amountRatio - 1) * AMOUNT_TANH_K) * AMOUNT_TANH_SCALE + AMOUNT_TANH_MID
+      : null
   );
 
   const factors = { s_net20: f_net, s_pos10: f_pos, s_brd20: f_brd, s_hot10: f_hot, s_zdt15: f_zdt, s_zbl10: f_zbl, s_amt15: f_amt };
@@ -186,6 +199,19 @@ export function computeSentiment(raw = {}, weights) {
         : netNormalizer === NET_NORMALIZER_TANH5 ? 'tanh5' : 'custom',
       histLen: netNormalizerCtx && Array.isArray(netNormalizerCtx.netHistory)
         ? netNormalizerCtx.netHistory.length : null,
+    },
+    // 量能口径留痕：报告只读这里渲染「当日额 ÷ N 日均额 = X 倍 + tanh 平滑」，
+    // 不得在 UI 里反推 s_amt 或用分位措辞替换——那是第二套口径实现，会静默漂移。
+    amountCaliber: {
+      amount: amount != null ? Math.round(amount * 1000) / 1000 : null,
+      amountMA20: amountMA20 != null ? Math.round(amountMA20 * 1000) / 1000 : null,
+      ma20: amountMA20 != null ? Math.round(amountMA20 * 100) / 100 : null,
+      ratio: amountRatio != null ? Math.round(amountRatio * 1000) / 1000 : null,
+      window: AMOUNT_MA_WINDOW,
+      tanhK: AMOUNT_TANH_K,
+      mid: AMOUNT_TANH_MID,
+      scale: AMOUNT_TANH_SCALE,
+      normalizer: 'tanh-ratio',
     },
   };
 }

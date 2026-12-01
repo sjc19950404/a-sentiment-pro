@@ -37,6 +37,9 @@
         "up_count": { "type": ["number", "null"] },
         "down_count": { "type": ["number", "null"] },
         "seal_pct": { "type": ["number", "null"] },
+        "amountMA20": { "type": ["number", "null"] },
+        "amountRatio": { "type": ["number", "null"] },
+        "amountCaliber": { "type": ["object", "null"] },
         "factors": { "type": ["object", "null"] }
       }
     },

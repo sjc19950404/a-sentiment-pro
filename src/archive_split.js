@@ -155,6 +155,9 @@ export function latestBrief(d) {
     // 指数涨跌幅（对象 {上证指数:0.31,...}，仅数键）。日报市场背景行直读。
     indexes: d.indexes ?? null,
     amount_yi: s.amount_yi ?? null,
+    amountMA20: s.amountMA20 ?? null,
+    amountRatio: s.amountRatio ?? null,
+    amountCaliber: e.amountCaliber ?? s.amountCaliber ?? null,
     ind_count: s.ind_count ?? null,
     // 板块相对强弱：与 index 档同源同字段名（前端一轮渲染可同时读两档）。
     // null 表示该日无行业明细 → 渲染成「未计算」，不得当成 0。
@@ -323,6 +326,9 @@ export function trendPoint(d, { keepDetail = true } = {}) {
       ? s.zt_codes
       : (s.zt_lb && typeof s.zt_lb === 'object' ? Object.keys(s.zt_lb) : null),
     amount_yi: s.amount_yi ?? null,
+    amountMA20: s.amountMA20 ?? null,
+    amountRatio: s.amountRatio ?? null,
+    amountCaliber: e.amountCaliber ?? s.amountCaliber ?? null,
     lhb_daily_net: s.lhb_daily_net ?? null,
     // 板块相对强弱：走势点也带上——否则「回看更早交易日」时超额榜会整块消失
     // （同 seats 的教训：该带的字段裁掉，报告那段就静默不见了）。

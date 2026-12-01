@@ -828,6 +828,11 @@ function buildDay(date, lhbRaw, hotRaw, industry, indexes, pools, amountYi, amou
   const factorMissing = sent.missing;
 
   const summary = {
+    // 量能口径留痕：报告据此渲染「当日额 ÷ N 日均额 = X 倍（tanh 平滑）」，
+    // 前端只读，不得从 s_amt 反推或改称历史分位。
+    amountMA20: sent.amountCaliber.amountMA20,
+    amountRatio: sent.amountCaliber.ratio,
+    amountCaliber: sent.amountCaliber,
     // lhb_count 是**合并后**的记录条数（下游恒等式 `区间条数 = lhb_count − 当日榜记录数` 依赖它）
     lhb_count: lhb.length, lhb_stocks: lhb_aggr.length,
     // 东财原始披露条数与被合并掉的重复条数（同票多榜会重复披露，留痕供审计核对）
@@ -880,6 +885,7 @@ function buildDay(date, lhbRaw, hotRaw, industry, indexes, pools, amountYi, amou
     // （口径守卫会按它反算校验 s_net，并核对 netRaw − newStockNet == netExNew）
     lhb_daily_net: daily_net_yi, pos_ratio: pos_ratio_v != null ? r1(pos_ratio_v * 100) : null,
     newStock: sent.newStock,
+    amountCaliber: sent.amountCaliber,
     up_ratio: industry.length ? r1((ind_up / industry.length) * 100) : null,
     hot_count: hot.length,
     topic_conc: r1(topics.length ? (topics[0].count / (hot.length || 1)) * 100 : 0),

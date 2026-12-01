@@ -1507,6 +1507,26 @@ function buildBrief(days, arc) {
   }
   const indPct = (s.ind_count && s.ind_up != null) ? s.ind_up / s.ind_count * 100 : null;
   const amtChg = (amt != null && pamt != null && pamt > 0) ? (amt - pamt) / pamt * 100 : null;
+  // 口径披露用的派生量全部由档内字段算出：maWin 来自 breadth.thresholds。
+  // ⚠ requested 只是「能取到前复权日K的候选列表长度」（11-30=3814），已比全市场少约 1/4，
+  //   拿 den/requested 算的是列表内完整度，会把市场覆盖缺口藏成 0.1%——禁止当覆盖率。
+  //   市场分母取同一行交易所汇总的「当日有涨跌个股」up+down（11-30=5190），不含平盘。
+  const maWin = (bwSnap && bwSnap.thresholds && bwSnap.thresholds.MA_WINDOW != null) ? bwSnap.thresholds.MA_WINDOW : null;
+  const maBars = maWin != null ? maWin + 1 : null;
+  const mktN = (up != null && dn != null && up + dn > 0) ? up + dn : null;
+  const maCoverPct = (mktN > 0 && bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.den > 0)
+    ? (bwSnap.aboveMa.den / mktN * 100).toFixed(1) : null;
+  // 沪深涨跌家数两源留痕：本行主口径取交易所 summary；breadth.updownCn 可能降级为 kline 自算。
+  const cnSnap = (bwSnap && bwSnap.updownCn) ? bwSnap.updownCn : null;
+  const cnDiff = (mktN > 0 && cnSnap && cnSnap.n != null) ? mktN - cnSnap.n : null;
+  const cnCrossNote = (redScope === '沪深两市' && cnDiff != null && cnDiff !== 0)
+    ? `<span class="muted">（本行 ${up}/${dn} 取交易所汇总；breadth.updownCn 取 ${esc(cnSnap.src || '未标注')} 样本 ${cnSnap.n}，差 ${Math.abs(cnDiff)} 只，两源不互校）</span>` : '';
+  const sec4CalDual = (mktN > 0 && cnSnap && cnSnap.n != null)
+    ? `本节主口径 ${up}/${dn} 取交易所汇总（当日有涨跌 ${mktN} 只）；breadth.updownCn 取 ${esc(cnSnap.src || '未标注')} 样本 ${cnSnap.n}${cnDiff !== 0 ? `，差 ${Math.abs(cnDiff)} 只` : ''}，两源不互校；站上均线覆盖率分母取 ${mktN}，不是 requested=${bwSnap && bwSnap.requested != null ? bwSnap.requested : '—'}（K 线候选列表长度，已剔除取不到前复权的票）。`
+    : '';
+  // tanh 示例锚点按引擎留痕的同一公式算，不在文案里另写一套 50/86/97。
+  const amtScoreAt = (cal, r) => (cal && cal.tanhK != null && cal.mid != null && cal.scale != null)
+    ? Math.round(Math.tanh((r - 1) * cal.tanhK) * cal.scale + cal.mid) : null;
 
   // 板块相对强弱（超额进攻 / 超额防御）
   // ── 口径全在 src/relative.js，此处**只渲染不重算**（本项目铁律：规则唯一出处）。
@@ -1555,10 +1575,10 @@ function buildBrief(days, arc) {
   })();
 
   const sec4 = [
-    redPct != null ? li(`涨跌家数 ${redScope === '沪深两市' ? `沪深两市 ${up} / ${dn}${bwAllLine}` : `${redScope} ${bwSnap.updownAll.up} / ${bwSnap.updownAll.down}`}，红盘占比 ${redPct.toFixed(0)}%——${redPct >= 65 ? '普涨' : redPct >= 55 ? '结构性行情' : redPct >= 45 ? '震荡分化' : '普跌'}`) : '',
+    redPct != null ? li(`涨跌家数 ${redScope === '沪深两市' ? `沪深两市 ${up} / ${dn}${bwAllLine}${cnCrossNote}` : `${redScope} ${bwSnap.updownAll.up} / ${bwSnap.updownAll.down}`}，红盘占比 ${redPct.toFixed(0)}%——${redPct >= 65 ? '普涨' : redPct >= 55 ? '结构性行情' : redPct >= 45 ? '震荡分化' : '普跌'}`) : '',
     // P1⑤ 宽度双口径：个股「站上20日线占比」必须与行业红盘并列（失真清单指控5——行业红盘
     //   但大量个股没站上均线＝板块内部分化，单看行业红盘会高估扩散）。
-    (bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.ratio != null) ? li(`个股趋势宽度：站上20日线 <b>${(bwSnap.aboveMa.ratio * 100).toFixed(1)}%</b>（${bwSnap.aboveMa.n}/${bwSnap.aboveMa.den}，全市场前复权日K自算）——${bwSnap.aboveMa.ratio >= 0.6 ? '趋势参与度高' : bwSnap.aboveMa.ratio >= 0.4 ? '趋势参与度中等' : '趋势参与度低，多数个股未走强'}${(indPct != null && indPct >= 50 && bwSnap.aboveMa.ratio < 0.4) ? '<span class="bf-warn">（行业红盘但个股站上均线不足四成＝板块指数行情、内部分化，慎言"扩散良好"）</span>' : ''}`) : '',
+    (bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.ratio != null) ? li(`个股趋势宽度：站上${maWin != null ? maWin : 'N'}日线 <b>${(bwSnap.aboveMa.ratio * 100).toFixed(1)}%</b>（${bwSnap.aboveMa.n}/${bwSnap.aboveMa.den}，分母为可取到 ${maBars != null ? '≥' + maBars : '足够长度'} 根前复权K线的样本${maCoverPct != null ? `，占当日沪深有涨跌个股 ${bwSnap.aboveMa.den}/${mktN} ≈ ${maCoverPct}%` : ''}）——${bwSnap.aboveMa.ratio >= 0.6 ? '趋势参与度高' : bwSnap.aboveMa.ratio >= 0.4 ? '趋势参与度中等' : '趋势参与度低，多数个股未走强'}${(indPct != null && indPct >= 50 && bwSnap.aboveMa.ratio < 0.4) ? '<span class="bf-warn">（行业红盘但个股站上均线不足四成＝板块指数行情、内部分化，慎言"扩散良好"）</span>' : ''}`) : '',
     /* 【2026-11-20 A4 成交额进正文（豆包评审）】因子名叫"广度与量能"、量能权重 15%、
      * 阈值 ±10% 有定义，正文却不输出成交额数值——因子有名字没数值。档里
      * summary.amount_yi 全史在档（11-20=14222 亿），补正文首行 + 环比自动比对。 */
@@ -1570,9 +1590,9 @@ function buildBrief(days, arc) {
       return li(`两市成交额 <b>${amt >= 10000 ? (amt / 10000).toFixed(2) + ' 万亿' : num(amt, 0) + ' 亿'}</b>${chg != null ? `（较上日 ${chg >= 0 ? '+' : ''}${chg.toFixed(0)} 亿${tag}）` : ''}——量能因子 s_amt 权重 15%，放量下跌与缩量阴跌的解读方向不同（前者偏出清、后者偏阴跌），结合 §③ 涨跌停结构读`);
     })(),
     indPct != null ? li(`行业红盘 ${s.ind_up ?? '—'}/${s.ind_count}（${indPct.toFixed(0)}%）——${indPct >= 70 ? '板块扩散良好' : indPct >= 50 ? '结构性扩散' : '抱团行情，扩散不足'}；最强 ${s.top_industry || '—'} / 跌幅最大 ${s.bottom_industry || '—'}`) : '',
-    amtChg != null ? li(`两市成交额 ${num(amt, 0)} 亿，环比 ${amtChg >= 0 ? '+' : ''}${amtChg.toFixed(1)}%${amt === pamt ? '' : `（${amt >= pamt ? '放量' : '缩量'} ${num(Math.abs(amt - pamt), 0)} 亿）`}——${amtChg >= 10 ? '放量' : amtChg <= -10 ? '缩量' : '量能平稳'}；量能因子 ${f.s_amt ?? '—'}（${f.s_amt >= 40 ? '高量能' : f.s_amt >= 20 ? '中等量能' : '低量能'}）`) : '',
+    amtChg != null ? li(`两市成交额 ${num(amt, 0)} 亿，环比 ${amtChg >= 0 ? '+' : ''}${amtChg.toFixed(1)}%${amt === pamt ? '' : `（${amt >= pamt ? '放量' : '缩量'} ${num(Math.abs(amt - pamt), 0)} 亿）`}——${amtChg >= 10 ? '放量' : amtChg <= -10 ? '缩量' : '量能平稳'}；量能因子 ${f.s_amt ?? '—'}（${f.s_amt >= 40 ? '高量能' : f.s_amt >= 20 ? '中等量能' : '低量能'}）${s.amountCaliber && s.amountCaliber.ratio != null ? `（当日成交额 ÷ ${s.amountCaliber.window} 日均额 = ${s.amountCaliber.ratio.toFixed(2)} 倍，tanh 平滑：平量=${amtScoreAt(s.amountCaliber, 1)}、1.5 倍≈${amtScoreAt(s.amountCaliber, 1.5)}、2 倍≈${amtScoreAt(s.amountCaliber, 2)}；缩量对称压低，非历史分位）` : '<span class="muted">（量能基线未落盘，待引擎重算）</span>'}`) : '',
     relTbl,
-  ].join('') + cal('涨跌家数双口径：主口径「沪深两市（不含北交所，含ST/科创板/创业板）」取自交易所涨跌家数（summary.up_count/down_count）；副口径「全市场（含北交所）」由 breadth-latest 前复权日K 自算，仅含能取到前复权序列的票、按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）。两者同源但范围不同，勿混用。红盘占比＝上涨家数 ÷（上涨+下跌），优先按主口径计算；主口径缺失时如实降级为副口径（全市场含北交所）并在§四/因子分解标注来源。阈值：红盘占比≥65 普涨／55~65 结构性／45~55 震荡分化／<45 普跌；行业红盘≥70 扩散良好／50~70 结构性扩散／<50 抱团；成交额环比 ±10% 为放量/缩量的分界（区间内视为平稳）。'
+  ].join('') + cal('涨跌家数双口径：主口径「沪深两市（不含北交所，含ST/科创板/创业板）」取自交易所涨跌家数（summary.up_count/down_count）；副口径「全市场（含北交所）」由 breadth-latest 前复权日K 自算，仅含能取到前复权序列的票、按代码前缀拆分（北交所/新三板 8/4/92 开头剔除出沪深口径）。两者同源但范围不同，勿混用。${sec4CalDual}红盘占比＝上涨家数 ÷（上涨+下跌），优先按主口径计算；主口径缺失时如实降级为副口径（全市场含北交所）并在§四/因子分解标注来源。阈值：红盘占比≥65 普涨／55~65 结构性／45~55 震荡分化／<45 普跌；行业红盘≥70 扩散良好／50~70 结构性扩散／<50 抱团；成交额环比 ±10% 为放量/缩量的分界（区间内视为平稳）。'
     + '<br><b>板块相对强弱口径</b>：超额 ＝ 行业当日涨跌幅 − 基准当日涨跌幅，基准取<b>同日同源</b>（上证指数取当日收盘涨跌幅，行业中位数取同日全部行业涨跌幅的中位数）。排序键是<b>超额</b>而非绝对涨幅——普跌日里"跌得最少"的才是最强，按绝对涨幅排会让普跌日的进攻榜全是负数、含义混乱。两基准并存的原因：vs 上证回答"跑赢大盘了吗"（体感最贴近持仓），但上证含大量低波权重股，题材行情里它常躺平，会让几乎所有题材行业显示正超额；vs 行业中位数回答"在板块里排前还是排后"（中位数基准下攻防榜天然均衡，必有强弱）。报告主榜优先取上证，上证缺失时降级为中位数并显式标注。'
     + '<br>行业数不足 30 个（残缺列表）或无行业明细时返回「未计算」——不用可疑数据凑一个榜。历史回填天（共 208 天）无行业明细，其超额榜一律显示「未计算」，与 0 严格区分（0＝与基准完全同步，是确定结论；未计算＝不知道）。');
 
@@ -1590,6 +1610,9 @@ function buildBrief(days, arc) {
   const themeTotal = Object.values(th).reduce((a, b) => a + b, 0) || 1;
   const mainDensity = topTheme ? topTheme[1] / themeTotal : null;
   const mainScore = topTheme ? Math.round(topTheme[1] * mainDensity * 100) / 100 : null;
+  // 「标签/只」的分母是当日全市场涨停家数，不是主线题材的涨停数。
+  const ztLimitUp = s.zt_count ?? null;
+  const labelsPerStock = (ztLimitUp > 0) ? (themeTotal / ztLimitUp).toFixed(2) : null;
   let focus = '';
   if (contN && freshN) focus = contN > freshN * 1.5 ? '延续远多于新晋——资金聚焦而非轮动，题材成色足' :
     freshN > contN ? '新晋多于延续——题材轮动发散，追首板胜率低' : '新晋延续均衡——题材消化中';
@@ -1615,7 +1638,7 @@ function buildBrief(days, arc) {
   const sec5 = [
     li(`新晋 ${freshN} / 延续 ${contN} / 退潮 ${fadeN}。<span class="muted">（引擎自定义标签：题材在近5日窗口内覆盖个股数≥2 视为「存在」，与前一5日窗口比对定新晋/延续/退潮；交易所无官方题材标准，平台间题材划分不同会改变此三数）</span>${focus}`),
     topTheme ? li(`今日最强题材: ${topTheme[0]}（${mainZt} 只涨停）——题材涨停强度${mainZt >= 6 ? '强势' : mainZt >= 3 ? '中等' : '弱化'}<span class="muted">（归属为引擎自动归类，需人工核对当日涨停股，无官方唯一标准。此处只述当日题材涨停强度的相对水平；是否列为「主线」由「主线自动选股」卡的动态阈值单独判定——两判据口径不同：最强题材可以不达主线阈值（如 10-08 新能源 8 只 < 阈值 10.7 只），不构成矛盾）</span>`) : '',
-    (topTheme && mainDensity != null) ? li(`主线强度分 <b>${mainScore}</b>（涨停 ${mainZt} × 密集度 ${(mainDensity * 100).toFixed(1)}%，与引擎 selectMainLine 同式）——标的清单见「主线自动选股」卡`) : '',
+    (topTheme && mainDensity != null) ? li(`主线强度分 <b>${mainScore}</b>（涨停 ${mainZt} × 密集度 ${(mainDensity * 100).toFixed(1)}%；分母=当日全部题材涨停计数 ${themeTotal}，一股多题材重复计${labelsPerStock != null ? `，约 ${labelsPerStock} 个标签/只` : ''}，与引擎 selectMainLine 同式）——标的清单见「主线自动选股」卡`) : '',
     surv ? li(`昨日新晋题材存活 ${surv.alive}/${surv.n}（${surv.pct}%）——${surv.pct >= 50 ? '题材延续性强' : surv.pct >= 30 ? '延续性中等' : '题材一日游风险高'}<span class="muted">（分子＝昨日新晋名单，分母＝该名单今日仍在题材覆盖表内的只数；两侧同一动量口径，可逐题材核对）</span>`) : '',
   ].join('') + cal('<b>题材标签（新晋/延续/退潮、主线归属、涨停题材归类）为引擎自定义分类，沪深交易所无官方题材标准</b>，标签由「近 5 日窗口内覆盖个股数≥2」的存在性比对自动生成，不同平台的题材划分会影响该口径下的数字，仅供参考。主线强度分＝涨停家数 × 密集度（该题材涨停数 ÷ 当日全题材涨停数），与引擎 selectMainLine 同式。昨日新晋题材存活率＝昨日视角新晋名单（引擎用截至昨日数据重算动量所得）中今日仍存在的只数 ÷ 该名单只数，两侧同一口径；阈值：≥50% 延续性强／30~50% 中等／<30% 一日游风险高。');
 
@@ -5286,7 +5309,7 @@ function themeDetail(theme) {
     ['题材', `<b>${esc(theme)}</b>`],
     ['当日涨停', cnt == null ? '—' : `${cnt} 只`],
     ['密集度', density == null ? '—' : `${(density * 100).toFixed(2)}%（该题材涨停 ÷ 当日全题材涨停）`],
-    ['主线强度分', mainScore == null ? '—' : `<b>${mainScore}</b>（涨停家数 × 密集度，与引擎 selectMainLine 同式）`],
+    ['主线强度分', mainScore == null ? '—' : `<b>${mainScore}</b>（涨停 ${cnt} × 密度 ${(density * 100).toFixed(2)}%，密度分母 ${total}，与引擎 selectMainLine 同式）`],
     ['是否当日主线', ml ? `是（引擎自动选出标的 ${ml.stockCount} 只）` : '否（未进入引擎主线名单）'],
     ['数据日期', esc(last.trade_date || '—')],
   ]);
