@@ -4,13 +4,13 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-01",
- "generated_at": "2026-12-01T10:47:32.873Z",
+ "generated_at": "2026-12-01T13:16:18.869Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
  "data_health": {
   "sources": {
-   "dual_track": "stale",
+   "dual_track": "fresh",
    "signals": "fresh",
    "global": "fresh",
    "backtest": "fresh",
@@ -61,8 +61,8 @@
    "confidence": "measured"
   },
   "regime": {
-   "source": "missing",
-   "confidence": "missing"
+   "source": "archived",
+   "confidence": "measured"
   },
   "circuit_breaker": {
    "source": "archived",
@@ -97,8 +97,8 @@
    "confidence": "missing"
   },
   "backtest_deviation": {
-   "source": "missing",
-   "confidence": "missing"
+   "source": "derived",
+   "confidence": "measured"
   },
   "market_context": {
    "source": "archived",
@@ -128,7 +128,19 @@
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
-  "regime": null,
+  "regime": {
+   "key": "ebb",
+   "label": "退潮",
+   "score": 53.69,
+   "cap": null,
+   "position_range": null,
+   "positionReconcile": null,
+   "marketTierVersion": "marketTier/v5.3-alert_only",
+   "alertOnly": true,
+   "clustering_bubble": false,
+   "sentiment_penalty": 0,
+   "score_adjusted": 53.69
+  },
   "circuit_breaker": {
    "dd_tier": 0,
    "hard_stop_triggered": false,
@@ -160,9 +172,14 @@
   "max_drawdown_intraday": null,
   "grid_trigger_detail": null,
   "counter_trend_loss_ratio": null,
-  "backtest_deviation": null,
+  "backtest_deviation": {
+   "live_cum": -0.041406,
+   "backtest_v52": -0.0414,
+   "delta": -0.000006,
+   "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
+  },
   "market_context": {
-   "emotion": 55.9,
+   "emotion": 53.7,
    "pct_rank": 39,
    "indexes": {
     "上证指数": -0.58,
@@ -170,9 +187,9 @@
     "创业板指": -2.88
    },
    "up_down": null,
-   "amount_yi": 18995.6,
+   "amount_yi": 15540.2,
    "zt_dt": "65/16",
-   "breadth": "站上20日线仅 34.7%",
+   "breadth": "站上20日线仅 34.8%",
    "pain": "多空拉锯",
    "seats": "沪深股通（北向）主导"
   },

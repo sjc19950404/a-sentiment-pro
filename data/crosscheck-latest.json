@@ -2,8 +2,8 @@
   "kind": "crosscheck-latest",
   "version": 1,
   "asOfDate": "2026-12-01",
-  "fetchedAt": "2026-12-01T10:44:06.095Z",
-  "primaryCount": 80,
+  "fetchedAt": "2026-12-01T13:12:59.619Z",
+  "primaryCount": 74,
   "secondaryCount": 120,
   "rules": {
     "ABS_DIVERGE": 2.5,
@@ -17,15 +17,15 @@
   "status": "diverge",
   "primaryName": "同花顺行业(881xxx)",
   "secondaryName": "申万二级(腾讯)",
-  "comparable": 65,
-  "coverage": 0.8125,
+  "comparable": 55,
+  "coverage": 0.7432,
   "offset": -0.27,
   "offsetRaw": -0.27,
   "debiased": true,
   "divergeCount": 1,
   "conflictCount": 0,
   "maxAbsDiff": 2.85,
-  "medianAbsDiff": 0.36,
+  "medianAbsDiff": 0.35,
   "flagged": [
     {
       "industry": "通信设备",
@@ -56,6 +56,19 @@
       "level": "ok"
     },
     {
+      "industry": "白酒",
+      "primaryRaw": "白酒",
+      "primary": 1.24,
+      "secondary": 0.86,
+      "secondarySamples": 1,
+      "diff": 0.38,
+      "dev": 0.65,
+      "absDiff": 0.65,
+      "rel": 0.76,
+      "relMeasurable": false,
+      "level": "ok"
+    },
+    {
       "industry": "房地产",
       "primaryRaw": "房地产",
       "primary": 1.03,
@@ -82,6 +95,19 @@
       "level": "ok"
     },
     {
+      "industry": "能源金属",
+      "primaryRaw": "能源金属",
+      "primary": 0.83,
+      "secondary": 0.9,
+      "secondarySamples": 1,
+      "diff": -0.07,
+      "dev": 0.2,
+      "absDiff": 0.2,
+      "rel": 0.24,
+      "relMeasurable": false,
+      "level": "ok"
+    },
+    {
       "industry": "油气开采及服务",
       "primaryRaw": "油气开采及服务",
       "primary": 0.6,
@@ -91,19 +117,6 @@
       "dev": -0.02,
       "absDiff": 0.02,
       "rel": 0.03,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
-      "industry": "轨交设备",
-      "primaryRaw": "轨交设备",
-      "primary": 0.37,
-      "secondary": 0.17,
-      "secondarySamples": 1,
-      "diff": 0.2,
-      "dev": 0.47,
-      "absDiff": 0.47,
-      "rel": 2.76,
       "relMeasurable": false,
       "level": "ok"
     },
@@ -160,19 +173,6 @@
       "level": "ok"
     },
     {
-      "industry": "银行",
-      "primaryRaw": "银行",
-      "primary": 0.1,
-      "secondary": 0.52,
-      "secondarySamples": 4,
-      "diff": -0.42,
-      "dev": -0.15,
-      "absDiff": 0.15,
-      "rel": 1.5,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
       "industry": "饮料制造",
       "primaryRaw": "饮料制造",
       "primary": 0.09,
@@ -186,6 +186,19 @@
       "level": "ok"
     },
     {
+      "industry": "环境治理",
+      "primaryRaw": "环境治理",
+      "primary": 0.07,
+      "secondary": 0.56,
+      "secondarySamples": 1,
+      "diff": -0.49,
+      "dev": -0.22,
+      "absDiff": 0.22,
+      "rel": 3.14,
+      "relMeasurable": false,
+      "level": "ok"
+    },
+    {
       "industry": "生物制品",
       "primaryRaw": "生物制品",
       "primary": 0.06,
@@ -195,19 +208,6 @@
       "dev": 0.88,
       "absDiff": 0.88,
       "rel": 14.67,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
-      "industry": "化学纤维",
-      "primaryRaw": "化学纤维",
-      "primary": 0.03,
-      "secondary": -0.37,
-      "secondarySamples": 1,
-      "diff": 0.4,
-      "dev": 0.67,
-      "absDiff": 0.67,
-      "rel": 22.33,
       "relMeasurable": false,
       "level": "ok"
     },
@@ -316,19 +316,6 @@
       "level": "ok"
     },
     {
-      "industry": "公路铁路运输",
-      "primaryRaw": "公路铁路运输",
-      "primary": -0.39,
-      "secondary": 0.24,
-      "secondarySamples": 1,
-      "diff": -0.63,
-      "dev": -0.36,
-      "absDiff": 0.36,
-      "rel": 1.5,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
       "industry": "汽车整车",
       "primaryRaw": "汽车整车",
       "primary": -0.39,
@@ -368,19 +355,6 @@
       "level": "ok"
     },
     {
-      "industry": "美容护理",
-      "primaryRaw": "美容护理",
-      "primary": -0.5,
-      "secondary": -0.79,
-      "secondarySamples": 3,
-      "diff": 0.29,
-      "dev": 0.56,
-      "absDiff": 0.56,
-      "rel": 1.12,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
       "industry": "石油加工贸易",
       "primaryRaw": "石油加工贸易",
       "primary": -0.51,
@@ -390,19 +364,6 @@
       "dev": -0.89,
       "absDiff": 0.89,
       "rel": 1.75,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
-      "industry": "电池",
-      "primaryRaw": "电池",
-      "primary": -0.54,
-      "secondary": 0.06,
-      "secondarySamples": 1,
-      "diff": -0.6,
-      "dev": -0.33,
-      "absDiff": 0.33,
-      "rel": 5.5,
       "relMeasurable": false,
       "level": "ok"
     },
@@ -420,15 +381,15 @@
       "level": "ok"
     },
     {
-      "industry": "建筑材料",
-      "primaryRaw": "建筑材料",
-      "primary": -0.66,
-      "secondary": -0.23,
-      "secondarySamples": 2,
-      "diff": -0.43,
-      "dev": -0.16,
-      "absDiff": 0.16,
-      "rel": 0.68,
+      "industry": "其他社会服务",
+      "primaryRaw": "其他社会服务",
+      "primary": -0.62,
+      "secondary": -0.37,
+      "secondarySamples": 1,
+      "diff": -0.25,
+      "dev": 0.02,
+      "absDiff": 0.02,
+      "rel": 0.05,
       "relMeasurable": false,
       "level": "ok"
     },
@@ -472,32 +433,6 @@
       "level": "ok"
     },
     {
-      "industry": "化学制药",
-      "primaryRaw": "化学制药",
-      "primary": -0.83,
-      "secondary": -0.64,
-      "secondarySamples": 2,
-      "diff": -0.19,
-      "dev": 0.08,
-      "absDiff": 0.08,
-      "rel": 0.13,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
-      "industry": "中药",
-      "primaryRaw": "中药",
-      "primary": -0.84,
-      "secondary": -0.53,
-      "secondarySamples": 1,
-      "diff": -0.31,
-      "dev": -0.04,
-      "absDiff": 0.04,
-      "rel": 0.08,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
       "industry": "种植业与林业",
       "primaryRaw": "种植业与林业",
       "primary": -0.86,
@@ -533,19 +468,6 @@
       "dev": -0.08,
       "absDiff": 0.08,
       "rel": 0.14,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
-      "industry": "养殖业",
-      "primaryRaw": "养殖业",
-      "primary": -0.92,
-      "secondary": 0.2,
-      "secondarySamples": 1,
-      "diff": -1.12,
-      "dev": -0.85,
-      "absDiff": 0.85,
-      "rel": 4.25,
       "relMeasurable": false,
       "level": "ok"
     },
@@ -641,19 +563,6 @@
       "level": "ok"
     },
     {
-      "industry": "风电设备",
-      "primaryRaw": "风电设备",
-      "primary": -1.25,
-      "secondary": -1.31,
-      "secondarySamples": 1,
-      "diff": 0.06,
-      "dev": 0.33,
-      "absDiff": 0.33,
-      "rel": 0.26,
-      "relMeasurable": true,
-      "level": "ok"
-    },
-    {
       "industry": "工程机械",
       "primaryRaw": "工程机械",
       "primary": -1.26,
@@ -745,15 +654,15 @@
       "level": "diverge"
     },
     {
-      "industry": "军工装备",
-      "primaryRaw": "军工装备",
-      "primary": -1.74,
-      "secondary": -1.71,
-      "secondarySamples": 4,
-      "diff": -0.02,
-      "dev": 0.25,
-      "absDiff": 0.25,
-      "rel": 0.15,
+      "industry": "厨卫电器",
+      "primaryRaw": "厨卫电器",
+      "primary": -1.71,
+      "secondary": -1.39,
+      "secondarySamples": 1,
+      "diff": -0.32,
+      "dev": -0.05,
+      "absDiff": 0.05,
+      "rel": 0.04,
       "relMeasurable": true,
       "level": "ok"
     },
@@ -767,19 +676,6 @@
       "dev": 0.9,
       "absDiff": 0.9,
       "rel": 0.5,
-      "relMeasurable": true,
-      "level": "ok"
-    },
-    {
-      "industry": "零售",
-      "primaryRaw": "零售",
-      "primary": -1.79,
-      "secondary": -2.37,
-      "secondarySamples": 2,
-      "diff": 0.58,
-      "dev": 0.85,
-      "absDiff": 0.85,
-      "rel": 0.47,
       "relMeasurable": true,
       "level": "ok"
     },
@@ -806,19 +702,6 @@
       "dev": 0.43,
       "absDiff": 0.43,
       "rel": 0.21,
-      "relMeasurable": true,
-      "level": "ok"
-    },
-    {
-      "industry": "光伏设备",
-      "primaryRaw": "光伏设备",
-      "primary": -2.38,
-      "secondary": -2.53,
-      "secondarySamples": 1,
-      "diff": 0.15,
-      "dev": 0.42,
-      "absDiff": 0.42,
-      "rel": 0.18,
       "relMeasurable": true,
       "level": "ok"
     },
@@ -862,19 +745,6 @@
       "level": "ok"
     },
     {
-      "industry": "游戏",
-      "primaryRaw": "游戏",
-      "primary": -3.49,
-      "secondary": -2.86,
-      "secondarySamples": 1,
-      "diff": -0.63,
-      "dev": -0.36,
-      "absDiff": 0.36,
-      "rel": 0.13,
-      "relMeasurable": true,
-      "level": "ok"
-    },
-    {
       "industry": "文化传媒",
       "primaryRaw": "文化传媒",
       "primary": -3.78,
@@ -889,5 +759,5 @@
     }
   ],
   "staleReason": "cross-source: 1 条超阈值差异（通信设备(-1.58% vs -4.16%)）",
-  "note": "可比的 65 个行业中发现偏离常态关系的离群（覆盖率 81.3%；当日两源常态偏移 -0.27pp（已扣除））——需人工复核是否源侧失真"
+  "note": "可比的 55 个行业中发现偏离常态关系的离群（覆盖率 74.3%；当日两源常态偏移 -0.27pp（已扣除））——需人工复核是否源侧失真"
 }
