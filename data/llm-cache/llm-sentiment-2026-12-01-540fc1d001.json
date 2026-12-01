@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-01",
+ "hash": "540fc1d001",
+ "cachedAt": "2026-12-01T10:34:02.017Z",
+ "parsed": {
+  "sentiment": 0.1,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，强势股多数因行业热点和业绩驱动。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "闽东电力",
+    "tone": "positive",
+    "note": "水电和绿电交易业绩增长带动股价上涨。"
+   },
+   {
+    "type": "政策",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁行业政策支持，多股涨停。"
+   },
+   {
+    "type": "行业催化",
+    "target": "医药",
+    "tone": "positive",
+    "note": "医药板块新晋热点，带动相关个股上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力概念持续发酵，相关个股表现活跃。"
+   },
+   {
+    "type": "回购",
+    "target": "宁波韵升",
+    "tone": "positive",
+    "note": "回购完成提升市场信心，股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念持续受到市场关注，相关个股表现强劲。"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁需求增加，带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "新能源汽车零部件",
+    "tone": "positive",
+    "note": "新能源汽车零部件需求旺盛，相关个股上涨。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

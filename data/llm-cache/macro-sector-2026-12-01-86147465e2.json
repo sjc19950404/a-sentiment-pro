@@ -1,0 +1,716 @@
+{
+ "kind": "llm-cache",
+ "name": "macro-sector",
+ "asOfDate": "2026-12-01",
+ "hash": "86147465e2",
+ "cachedAt": "2026-12-01T10:37:48.078Z",
+ "events": [
+  {
+   "headline": "招商银行连续三年居“中国年度最佳雇主”榜首",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "提升银行品牌形象，吸引人才"
+  },
+  {
+   "headline": "东方证券致客户、股东及社会各界的一封信",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "公司内部信，对市场影响有限"
+  },
+  {
+   "headline": "5连板证通电子：公司未与华为合作",
+   "date": "2026-12-01",
+   "sectors": [
+    "消费电子"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "未合作消息可能影响相关产业链预期"
+  },
+  {
+   "headline": "英伟达盘前直线拉升3%，AI巨头跌近3%，国际油价短线下挫，比特币涨破6.1万美元，加密货币超11万人爆仓",
+   "date": "2026-12-01",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片",
+    "航运"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "多因素影响，市场情绪复杂"
+  },
+  {
+   "headline": "建设银行成功落地全国首批银行间外汇市场货币桥结算业务",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "提升银行业务能力，增强市场竞争力"
+  },
+  {
+   "headline": "ATFX Connect伦敦新办公室正式迁址 机构业务深化全球金融核心区布局",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "机构业务布局，对A股影响有限"
+  },
+  {
+   "headline": "英伟达GeoNeMo助力开发者打造智能体，加快从地面到太空的地理空间情报处理",
+   "date": "2026-12-01",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片",
+    "消费电子"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "AI技术进步，利好相关产业链"
+  },
+  {
+   "headline": "12月资金面展望：季节性规律支持DR001下行，预计运行于1.25%-1.30%",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "资金面宽松，利好相关板块"
+  },
+  {
+   "headline": "ATFX 12.01午评:欧元区11月CPI年率初值欧盘公布 预期值3.9%",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "国际经济数据，对A股影响有限"
+  },
+  {
+   "headline": "11月车企销量陆续出炉：头部新势力冲高，大盘进入“淘汰赛”",
+   "date": "2026-12-01",
+   "sectors": [
+    "汽车",
+    "新能源汽车",
+    "智能驾驶"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "汽车行业竞争加剧，市场情绪复杂"
+  },
+  {
+   "headline": "酒吧界蜜雪冰城”联席行政总裁辞任，公司股价只剩0.77港元，市值较巅峰已蒸发近97%",
+   "date": "2026-12-01",
+   "sectors": [
+    "食品饮料"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "公司股价大跌，影响食品饮料板块"
+  },
+  {
+   "headline": "周鸿祎提名，360换了一位“90后”董秘！还迎来一位“95后”证券事务代表",
+   "date": "2026-12-01",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司人事变动，对相关板块影响有限"
+  },
+  {
+   "headline": "10天8板翻倍大牛股，突发停牌核查！",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个股停牌，对A股板块无直接影响"
+  },
+  {
+   "headline": "ATFX午评:关注晚间23:00 JOLTs职位空缺与ISM就业指数",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "国际经济数据关注，对A股板块无直接影响"
+  },
+  {
+   "headline": "水井坊频繁换帅背后：总经理薪酬远超同行 业绩持续承压",
+   "date": "2026-12-01",
+   "sectors": [
+    "白酒"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "公司业绩承压，影响白酒板块"
+  },
+  {
+   "headline": "42家上市银行信披评级出炉，24家获A，两大行被降级",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "银行评级下降，影响银行板块"
+  },
+  {
+   "headline": "再现“村并村”：中银富登旗下8家村镇银行获批解散 相关债权债务由遵义中银富登村镇银行承继",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行行业内部调整，对板块影响有限"
+  },
+  {
+   "headline": "股份行旗下村镇银行“村改支”进入收尾阶段",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行行业内部调整，对板块影响有限"
+  },
+  {
+   "headline": "ATFX晚评:美元指数触及104.56 再创年内新高",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "国际汇率变动，对A股板块无直接影响"
+  },
+  {
+   "headline": "蚂蚁旗下OceanBase首轮融资有望超40亿",
+   "date": "2026-12-01",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "蚂蚁集团融资，利好相关板块"
+  },
+  {
+   "headline": "ATFX技术前瞻:强势美元下黄金原油EURUSD 日线趋势均偏空",
+   "date": "2026-12-01",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "金价大跌，石油价格偏空"
+  },
+  {
+   "headline": "11月银行理财或缩水近万亿，理财经理遭遇“话术失效”，机构判断12月市场偏向修复",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行",
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "理财缩水，市场修复预期"
+  },
+  {
+   "headline": "新华保险：拟每股派现0.73元，12月10日除权除息",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "派息利好，提振投资者信心"
+  },
+  {
+   "headline": "超6万亿现金类理财“上新”设限：季度新发分两档上限5只、3只，无过渡期安排",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行",
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "理财新规，市场影响尚不确定"
+  },
+  {
+   "headline": "ATFX本周前瞻:11月非农来袭 关注ADP数据和ISM制造PMI",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "关注经济数据，影响尚不确定"
+  },
+  {
+   "headline": "最大城商行股价历史新高！市净率排名入围板块前五，当前板块估值什么水平？",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行",
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "股价新高，提振板块信心"
+  },
+  {
+   "headline": "大别山下稳收护航：大商所岳西生猪收入险项目落地见效",
+   "date": "2026-12-01",
+   "sectors": [
+    "农业",
+    "种业",
+    "猪周期"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "农业保险项目落地，提振相关板块"
+  },
+  {
+   "headline": "四问贝壳三季度财报",
+   "date": "2026-12-01",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "财报分析，影响尚不确定"
+  },
+  {
+   "headline": "筑牢防非“安全网” 传递金融“暖力量”——徽商期货走进裕安区邵冲村",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "金融支持，影响尚不确定"
+  },
+  {
+   "headline": "转转B站发公开信：为广告打扰和“显卡回收”等争议道歉",
+   "date": "2026-12-01",
+   "sectors": [
+    "传媒",
+    "游戏"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公开道歉，影响尚不确定"
+  },
+  {
+   "headline": "威海银行：全额赎回11亿元无固定期限资本债券",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行赎回债券，对板块影响中性"
+  },
+  {
+   "headline": "欧元区11月制造业PMI创四年半新高，AI投资与国防支出推动复苏",
+   "date": "2026-12-01",
+   "sectors": [
+    "AI",
+    "算力"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI投资和国防支出增加，利好相关板块"
+  },
+  {
+   "headline": "中国银行：赎回200亿元减记型无固定期限资本债券",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行赎回债券，对板块影响中性"
+  },
+  {
+   "headline": "英国11月制造业PMI创六个月新高，AI基建与国防支出带动生产增长",
+   "date": "2026-12-01",
+   "sectors": [
+    "AI",
+    "算力"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI基建和国防支出增加，利好相关板块"
+  },
+  {
+   "headline": "国常会稳市信号推动市场反转，如何稳健参与成长行情？",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行",
+    "地产",
+    "基建"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "稳市信号利好金融和地产板块"
+  },
+  {
+   "headline": "渣打下调黄金至中性配置，短期承压长期仍看涨",
+   "date": "2026-12-01",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "黄金配置调整，短期影响中性"
+  },
+  {
+   "headline": "上海嘉定民生村镇银行获批解散 全部资产负债等由民生银行承接",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行并购，对板块影响中性"
+  },
+  {
+   "headline": "核心宽基指数年末调样落地，新质生产力含量再上台阶",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "指数调整，利好相关投资板块"
+  },
+  {
+   "headline": "上汽集团：1-11月销量突破400万辆，自主品牌占总销量比重达74.3%",
+   "date": "2026-12-01",
+   "sectors": [
+    "汽车",
+    "新能源汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "汽车销量增长，利好相关板块"
+  },
+  {
+   "headline": "央行这两部新规，将如何影响你的“钱袋子”",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "新规影响尚不确定，对板块影响中性"
+  },
+  {
+   "headline": "早晨6点抢题，月入仅几十元” 真人录题老师正被AI“清场”：夸克已全面叫停，家长呼吁“AI和真人共存”",
+   "date": "2026-12-01",
+   "sectors": [
+    "AI",
+    "算力",
+    "软件"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "AI应用变化，对相关板块影响有限"
+  },
+  {
+   "headline": "明年1月，美股可以周末交易了",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "美股交易时间调整，对A股影响有限"
+  },
+  {
+   "headline": "李洁婷获批担任施罗德交银理财首席合规官",
+   "date": "2026-12-01",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "高管变动，对相关板块影响有限"
+  },
+  {
+   "headline": "LV中国或换帅？ 知情人士：他本人有意调任日本，内部仍在讨论尚未决定",
+   "date": "2026-12-01",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司人事变动，对相关板块影响有限"
+  },
+  {
+   "headline": "肖宏获批担任重庆三峡银行首席合规官",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "高管变动，对相关板块影响有限"
+  },
+  {
+   "headline": "去“恒大人寿承接方”标签，海港人寿借居家养老突围",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司战略调整，对相关板块影响有限"
+  },
+  {
+   "headline": "保险代理人，正在成为“高危职业”",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "行业风险增加，对保险板块不利"
+  },
+  {
+   "headline": "为她量身修规？欧洲央行行长拉加德周五或“锁定”达沃斯帅位！",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "国际政治经济事件，对A股影响有限"
+  },
+  {
+   "headline": "河北银行天津两家支行被罚55万元：银行承兑汇票业务授信管理不尽职等",
+   "date": "2026-12-01",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "银行违规被罚，对银行板块不利"
+  },
+  {
+   "headline": "人保财险万州龙宝支公司被罚15万元：虚假承保政策性农业保险等",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "保险公司违规被罚，对保险板块不利"
+  },
+  {
+   "headline": "孙宏斌的新算盘，藏不住了",
+   "date": "2026-12-01",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "新闻涉及地产大佬孙宏斌的新计划，但对地产板块影响尚不确定"
+  },
+  {
+   "headline": "平安人寿胡嫣：人才菁英导师的育优心法",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及保险行业人才培养，但对板块影响有限"
+  },
+  {
+   "headline": "每日互动个推SDK：以安全合规为底座，筑牢移动开发者的“连接基础设施”",
+   "date": "2026-12-01",
+   "sectors": [
+    "软件",
+    "信创",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "新闻涉及移动开发者基础设施，利好相关软件和网络安全板块"
+  },
+  {
+   "headline": "上月270余张罚单环比增超三成！保险业监管高压延续",
+   "date": "2026-12-01",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "保险业监管加强，对保险板块构成利空"
+  },
+  {
+   "headline": "每日互动发数站深耕华中，数智绿波释放数据要素新动能",
+   "date": "2026-12-01",
+   "sectors": [
+    "软件",
+    "信创",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "新闻涉及数据要素新动能，利好相关软件和网络安全板块"
+  },
+  {
+   "headline": "1.85%至3.0%收益区间，标品信托兑付潮检验信托净值化转型",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "信托行业收益区间变动，但对板块影响有限"
+  },
+  {
+   "headline": "光大期货1201热点追踪：库存高、仓单少，棉花这波涨，你还敢追吗？",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及棉花市场，但对相关板块影响有限"
+  },
+  {
+   "headline": "长城基金汪立：看好科技超跌反弹机会",
+   "date": "2026-12-01",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "消费电子",
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB",
+    "数据中心",
+    "服务器",
+    "机器人",
+    "工业母机",
+    "低空经济",
+    "商业航天",
+    "卫星互联网",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "看好科技超跌反弹，利好众多科技相关板块"
+  },
+  {
+   "headline": "中天期货:沪锌震荡修复 焦煤偏强整理",
+   "date": "2026-12-01",
+   "sectors": [
+    "化工",
+    "煤炭"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "新闻涉及金属和煤炭市场，但对相关板块影响有限"
+  },
+  {
+   "headline": "连续涨停后！这家公司将被ST！涉嫌财务虚假",
+   "date": "2026-12-01",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "公司涉嫌财务虚假，对相关个股或板块构成利空"
+  }
+ ],
+ "blackTalk": "多头热闹，但食品饮料这边凉风习习，别光顾着追涨，小心分化啊，兄弟们~",
+ "macro": {
+  "sentiment": 0.06,
+  "score100": 53,
+  "label": "中性",
+  "confidence": 0.46,
+  "reason": "利好板块：半导体(+0.7)、CPO(+0.7)、光模块(+0.7)、PCB(+0.7)、数据中心(+0.7)；利空板块：食品饮料(-0.5)、白酒(-0.5)"
+ }
+}

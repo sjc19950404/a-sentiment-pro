@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-11-30",
- "generatedAt": "2026-11-30T20:45:50.966+08:00",
+ "asOfDate": "2026-12-01",
+ "generatedAt": "2026-12-01T18:34:02.018+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 1,
- "confidence": 0.9,
- "reason": "市场整体情绪高涨，涨停家数远超跌停家数，成交额大幅增加，强势股表现活跃，多只股票涨幅超过10%，市场整体呈现极度正面情绪。",
+ "sentiment": 0.1,
+ "confidence": 0.8,
+ "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，强势股多数因行业热点和业绩驱动。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "德尔未来",
+   "target": "闽东电力",
    "tone": "positive",
-   "note": "半导体设备+石墨烯+家居板块表现强劲，带动股价上涨。"
+   "note": "水电和绿电交易业绩增长带动股价上涨。"
+  },
+  {
+   "type": "政策",
+   "target": "稀土永磁",
+   "tone": "positive",
+   "note": "稀土永磁行业政策支持，多股涨停。"
   },
   {
    "type": "行业催化",
-   "target": "AI漫剧",
+   "target": "医药",
    "tone": "positive",
-   "note": "AI漫剧题材持续活跃，丝路视觉等多股涨停。"
+   "note": "医药板块新晋热点，带动相关个股上涨。"
   },
   {
    "type": "行业催化",
-   "target": "商业航天",
+   "target": "AI算力",
    "tone": "positive",
-   "note": "烽火通信等多股因商业航天概念涨停。"
+   "note": "AI算力概念持续发酵，相关个股表现活跃。"
+  },
+  {
+   "type": "回购",
+   "target": "宁波韵升",
+   "tone": "positive",
+   "note": "回购完成提升市场信心，股价上涨。"
   },
   {
    "type": "行业催化",
    "target": "机器人",
    "tone": "positive",
-   "note": "斯菱智驱等多股因机器人概念涨停。"
+   "note": "机器人概念持续受到市场关注，相关个股表现强劲。"
   },
   {
    "type": "行业催化",
-   "target": "半导体",
+   "target": "稀土永磁",
    "tone": "positive",
-   "note": "盛合晶微等多股因半导体相关概念涨停。"
+   "note": "稀土永磁需求增加，带动股价上涨。"
   },
   {
    "type": "行业催化",
-   "target": "光通信",
+   "target": "新能源汽车零部件",
    "tone": "positive",
-   "note": "烽火通信等多股因光通信概念涨停。"
-  },
-  {
-   "type": "行业催化",
-   "target": "服务器",
-   "tone": "positive",
-   "note": "莲花控股等多股因服务器概念涨停。"
-  },
-  {
-   "type": "行业催化",
-   "target": "回购",
-   "tone": "positive",
-   "note": "*ST高科等多股因回购概念涨停。"
+   "note": "新能源汽车零部件需求旺盛，相关个股上涨。"
   }
  ],
  "inputDigest": {
-  "themes": 193,
+  "themes": 75,
   "hotListed": 15,
-  "ztCount": 226,
-  "emotionValue": 94.1,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 1%、高位板晋级失败 52%，赚钱效应占优）"
+  "ztCount": 65,
+  "emotionValue": 56.2,
+  "painVerdict": "多空拉锯（昨涨停今日翻绿 51%、高位板晋级失败 90%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }
