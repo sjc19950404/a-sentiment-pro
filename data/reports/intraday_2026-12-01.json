@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-01",
- "generated_at": "2026-12-01T02:35:33.103Z",
+ "generated_at": "2026-12-01T06:05:34.948Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -123,7 +123,7 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": -0.002859,
+    "chgPct": -0.0013189999999999999,
     "state": "ok",
     "stale": false,
     "cacheNote": null
@@ -147,18 +147,14 @@
     "深证成指": 3.14,
     "创业板指": 4.02
    },
-   "up_down": "1658/3458/177",
+   "up_down": "1430/3723/140",
    "amount_yi": 23237.4,
-   "zt_dt": "54/5",
+   "zt_dt": "58/17",
    "breadth": "站上20日线 42.6%",
    "pain": "接力顺畅",
    "seats": "游资/其他（营业部·分公司·自营）主导",
    "highest_chain": 6,
-   "breadth_stale": false,
-   "fallbackUsed": [
-    "hot"
-   ],
-   "fallbackFromAt": "2026-12-01T02:30:09.294Z"
+   "breadth_stale": false
   },
   "approx": false,
   "drawdown_vs_threshold": {
@@ -214,8 +210,8 @@
  "disclaimer": "本报告只描述系统状态与风险特征，不构成投资建议；缺失项标注未知而非补 0。",
  "marketTierVersion": "marketTier/v5.3-alert_only",
  "push_verification": {
-  "checkedAtBJ": "10:35",
-  "snapshotAtBJ": "2026-12-01 10:30",
+  "checkedAtBJ": "14:05",
+  "snapshotAtBJ": "2026-12-01 14:05",
   "tradeDate": "2026-12-01",
   "trend_pool_mode": "trend",
   "minutes_to_close": null,
