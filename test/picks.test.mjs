@@ -380,19 +380,21 @@ test('主入口：情绪分缺失时标记 unknown，且不给出仓位', { skip
 });
 
 test('主入口：候选充足时默认取 PICK_TOP_N 条，且 topN 可覆盖', () => {
-  // 造 12 只净买递减的候选，验证默认截断到 5
+  // 造 12 只净买递减的候选，验证默认截断到 5。
+  // （2026-12-01 v2：这批是非涨停 LHB 候选，实测仅涨 44.4%，默认 minProb 57 会把它们
+  //   全部拦进 belowThreshold——本用例验证的是截断管道，故显式放低门槛让候选进桶。）
   const many = day({
     lhb: Array.from({ length: 12 }, (_, i) => lhbRow(`6002${String(i).padStart(2, '0')}`, `票${i}`, 60000 - i * 4000)),
   });
-  const rDef = recommendPicks(many, { emotionScore: 70 });
+  const rDef = recommendPicks(many, { emotionScore: 70, minProb: 40 });
   assert.equal(rDef.pool, 12);
   assert.equal(rDef.picks.length, PICK_TOP_N, `默认应取 ${PICK_TOP_N} 条`);
   // 超出 topN 的进 overflow（不被静默丢弃）
   assert.ok(rDef.picks.length + rDef.overflow.length + rDef.rejected.length + rDef.belowThreshold.length === 12,
     '进池的票必须出现在四个桶之一');
-  const r2 = recommendPicks(many, { emotionScore: 70, topN: 2 });
+  const r2 = recommendPicks(many, { emotionScore: 70, topN: 2, minProb: 40 });
   assert.equal(r2.picks.length, 2);
-  const r99 = recommendPicks(many, { emotionScore: 70, topN: 99 });
+  const r99 = recommendPicks(many, { emotionScore: 70, topN: 99, minProb: 40 });
   // 不得超过来自预测筛选后的可用数（剔除了净买最小、不达门槛的那些）
   assert.ok(r99.picks.length <= 12, '不得超过实际候选数');
   assert.equal(r99.picks.length, r99.picks.length + r99.overflow.length, 'topN 很大时不应有 overflow');
@@ -552,7 +554,7 @@ test('openGap：非涨停但快照涨幅≥阈值的急拉股仍被剔除并计�
     themes: { 固态电池: 4, 铝塑膜: 2 },
     summary: { main_theme: { name: '固态电池' }, zt_codes: [], zt_lb: {} },
   });
-  const r = recommendPicks(d, { emotionScore: 70, openGapFilterPct: 8 });
+  const r = recommendPicks(d, { emotionScore: 70, openGapFilterPct: 8, minProb: 40 });
   assert.equal(r.picks.length, 0, '非涨停急拉候选涨幅均≥阈值，应被过滤空');
   const gap = r.rejected.filter((x) => x.reason === 'open_gap_filter');
   assert.equal(gap.length, 1, 'open_gap_filter 应聚合为一条台账');

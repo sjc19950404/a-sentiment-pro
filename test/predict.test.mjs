@@ -137,9 +137,10 @@ test('剔除：畸形输入不抛错（规则内部抛错不得影响其它规�
 
 // ────────────────────── 三、概率打分（必须可核验、不虚假精确） ──────────────────────
 
-test('概率：基准值等于实测的全涨停股上涨占比（不是拍脑袋的 50）', () => {
-  assert.equal(BASELINE_UP, 55.3);
-  assert.equal(BASELINE_N, 975);
+test('概率：基准值等于实测的涨停股上涨占比（不是拍脑袋的 50）', () => {
+  // 2026-12-01 v2：基准改为涨停股基准（上榜/未上榜/净流出三组合计），见 predict.js 文件头
+  assert.equal(BASELINE_UP, 58.9);
+  assert.equal(BASELINE_N, 18118);
   // 无任何因子命中时，分数应恰好是基准
   const r = predictUpProb(cand({ streak: 1, turnoverPct: 15, netWan: 100 }), {});
   assert.equal(r.score, BASELINE_UP);
@@ -152,22 +153,32 @@ test('概率：命中因子越多分越高，且 2 连板 > 首板', () => {
   assert.ok(s2 > s1, `2 连板 ${s2} 应 > 首板 ${s1}`);
 });
 
-test('概率：低换手、大额净买、稀缺环境各自都抬高概率（实测正向因子）', () => {
+test('概率：低换手、大额净买各自都抬高概率（实测正向因子）', () => {
   const base = predictUpProb(cand({ streak: 1, turnoverPct: 15, netWan: 100 }), { ztCount: 100 });
   const lowTurn = predictUpProb(cand({ streak: 1, turnoverPct: 8, netWan: 100 }), { ztCount: 100 });
   const bigFund = predictUpProb(cand({ streak: 1, turnoverPct: 15, netWan: 30000 }), { ztCount: 100 });
-  const scarce = predictUpProb(cand({ streak: 1, turnoverPct: 15, netWan: 100 }), { ztCount: 30 });
   assert.ok(lowTurn.score > base.score, `低换手 ${lowTurn.score} 应 > 基准 ${base.score}`);
   assert.ok(bigFund.score > base.score, `大额净买 ${bigFund.score} 应 > 基准 ${base.score}`);
-  assert.ok(scarce.score > base.score, `稀缺 ${scarce.score} 应 > 基准 ${base.score}`);
 });
 
-test('概率：修正量饱和封顶，多个因子叠加也不会吹出不可能的「90% 上涨」', () => {
-  // 同时命中 2 连板 + 低换手 + 大额净买 + 稀缺 + 20% 品种
+test('概率：未涨停的候选必须拿到负向修正（non_zt 因子，2026-12-01 v2）', () => {
+  // 旧基准组口径下，未涨停仅上榜票拿基准分却实际只涨 44.4%——虚高 +12pp，
+  // 是分档上涨率凹陷的主力。v2 用负向因子如实修正。
+  const nz = PREDICT_FACTORS.find((f) => f.key === 'non_zt');
+  assert.ok(nz && nz.adj < 0, 'non_zt 必须是负向因子');
+  const base = predictUpProb(cand({ streak: 1, turnoverPct: 15, netWan: 100 }), {});
+  const nonZt = predictUpProb({ code: '600001', isZt: false, streak: null, turnoverPct: 15, netWan: 5000 }, {});
+  assert.ok(nonZt.score < base.score, `未涨停 ${nonZt.score} 应 < 涨停基准 ${base.score}`);
+  assert.equal(nonZt.factors.length, 1, '未涨停且无其他特征时只应命中 non_zt');
+  assert.equal(nonZt.rawScore, Math.round((BASELINE_UP + nz.adj) * 10) / 10);
+});
+
+test('概率：修正量封顶保险丝，多个因子叠加也不会吹出不可能的「90% 上涨」', () => {
+  // 当前可同时命中：2 连板 + 低换手 + 大额净买（scarcity/gem_star 已于 v2 移除）
   const r = predictUpProb(cand({ streak: 2, turnoverPct: 5, netWan: 50000, code: '300001' }), { ztCount: 20 });
-  assert.ok(r.factors.length >= 5, `应命中多个因子，实际 ${r.factors.length}`);
+  assert.ok(r.factors.length >= 3, `应命中多个因子，实际 ${r.factors.length}`);
   assert.ok(r.score <= 95, `分数 ${r.score} 不应超过 95（累计修正必须封顶）`);
-  // 实测最乐观的分组是 72.2%，封顶 18pt 后上限 73.3——不能突破这个量级
+  // 实测最乐观分组 3~4 连板+低换手 73.6%；当前最大原始累加 12.1 < 18 封顶
   assert.ok(r.score <= 74, `分数 ${r.score} 超出实测可达范围`);
 });
 
@@ -175,7 +186,7 @@ test('概率：样本量取命中因子里最小者（木桶原理，最弱证�
   const r = predictUpProb(cand({ streak: 2, turnoverPct: 8, netWan: 30000, code: '300001' }), { ztCount: 30 });
   const mins = r.factors.map((f) => f.n);
   assert.equal(r.sample, Math.min(...mins));
-  assert.ok(r.sample <= 130, `样本应为最弱的那个（2 连板 n=130），实际 ${r.sample}`);
+  assert.ok(r.sample <= 740, `样本应为最弱的那个（净买 ≥2 亿 n=740），实际 ${r.sample}`);
 });
 
 test('概率：streak 缺失时不参与连板因子（不得用 +null=0 误判）', () => {
@@ -200,22 +211,29 @@ test('概率：每个因子的 adj 与 note 一致（note 里写的上涨占比 
   }
 });
 
-test('概率：畸形输入返回基准分而非 NaN', () => {
-  // 注意：`{}`（无 netWan 字段）现在会被判为"无净买记录"→ 触发龙虎净流出降级扣分，
-  // 因而**低于基准**。这是刻意行为，不是回归：null 净买 = 没有资金进场证据，
-  // 与净流出同档处理（判据唯一出处 src/lhbfilter.js::isNetOutflow）。
-  // 本用例只守两件事：① 分数必须是有限数（不 NaN）；② 扣分必须是那个固定值、且算得出来。
+test('概率：畸形输入返回有限分数而非 NaN（2026-12-01 v2：无净买记录不再扣概率分）', () => {
+  // v2 口径：isZt 缺失 → non_zt 负向因子命中（保守方向：按未涨停处理，少加分）；
+  // netWan 缺失 → 「无净买记录」，不再扣概率分（与 lhbfilter.js 的 hasAnyRecord 对齐，
+  // 实测该组 ≈ 涨停基准）。本用例只守：① 分数有限（不 NaN）；② 无记录不扣分；
+  // ③ 真实净流出（有记录且 ≤0）仍扣那个固定值。
+  const nz = PREDICT_FACTORS.find((f) => f.key === 'non_zt');
   for (const bad of [null, undefined, {}, { streak: 'x' }, { turnoverPct: {} }]) {
     const r = predictUpProb(bad, {});
     assert.ok(Number.isFinite(r.score), `${JSON.stringify(bad)} → ${r.score}`);
-    assert.equal(r.netOutflow, true, `${JSON.stringify(bad)} 无净买记录应判为净流出`);
-    assert.equal(r.penalty, LHB_NET_OUTFLOW_PENALTY.PROB);
-    assert.equal(r.rawScore, BASELINE_UP, '畸形输入不该命中任何加/减因子，基准分应保持不变');
-    assert.equal(r.score, BASELINE_UP - LHB_NET_OUTFLOW_PENALTY.PROB);
+    assert.equal(r.netOutflow, true, `${JSON.stringify(bad)} 无净买记录应判为无记录`);
+    assert.equal(r.outflowKind, 'null');
+    assert.equal(r.penalty, 0, '无净买记录不得扣概率分');
+    assert.equal(r.rawScore, Math.round((BASELINE_UP + nz.adj) * 10) / 10,
+      '畸形输入只应命中 non_zt 负向因子');
+    assert.equal(r.penaltyNote, null, '未扣分不得产出扣分说明');
   }
-  // 有正向净买、不命中任何加分的畸形输入 → 必须**不低于**基准（确保扣分不误伤）
-  const ok = predictUpProb({ netWan: 5000, streak: 'x' }, {});
-  assert.ok(ok.score >= BASELINE_UP, `净买为正不应被扣分：${ok.score}`);
+  // 真实净流出（有记录且 ≤0）仍必须扣固定分
+  const neg = predictUpProb(cand({ netWan: -1 }), {});
+  assert.equal(neg.penalty, LHB_NET_OUTFLOW_PENALTY.PROB);
+  assert.ok(neg.penaltyNote, '真实净流出必须带扣分说明');
+  // 有正向净买的涨停票、无任何因子命中 → 恰好基准（扣分不得误伤）
+  const ok = predictUpProb({ isZt: true, netWan: 5000, streak: 'x' }, {});
+  assert.equal(ok.score, BASELINE_UP, `净买为正的涨停票不应被扣分：${ok.score}`);
   assert.equal(ok.penalty, 0);
 });
 
@@ -247,7 +265,7 @@ test('涨概率：龙虎净买入 ≤ 0 → 扣固定分值，且**不剔除**�
 });
 
 test('涨概率：扣分不得把分数压成负数（0 分下限）', () => {
-  // 基准 55.3 − 8 = 47.3；构造一个扣分后仍 >0 的情形，再验证极端输入不出现负分
+  // 基准 58.9（缺 isZt 再命中 non_zt −14.5）− 8 仍 >0；极端输入不得出现负分
   const r = predictUpProb({ netWan: -1, streak: 1, turnoverPct: 30 }, {});
   assert.ok(r.score >= 0, `分数不得为负：${r.score}`);
 });
@@ -370,11 +388,11 @@ test('主入口：按概率降序排列（高概率在前）', () => {
 
 test('主入口：低于 minProb 的不进推荐，但列入 belowThreshold（不被静默丢弃）', () => {
   const list = [cand({ code: '600101', name: '低分', streak: 1, turnoverPct: 15, netWan: 100 })];
-  const r = predictPicks(list, { topN: 5, minProb: 57 });
+  const r = predictPicks(list, { topN: 5, minProb: 60 });
   assert.equal(r.picks.length, 0);
   assert.equal(r.belowThreshold.length, 1);
   assert.equal(r.belowThreshold[0].code, '600101');
-  // minProb 放低到基准即进推荐
+  // minProb 放低到基准以下即进推荐
   const r2 = predictPicks(list, { topN: 5, minProb: 50 });
   assert.equal(r2.picks.length, 1);
 });
@@ -396,13 +414,14 @@ test('主入口：stats 如实汇报各桶数量与门槛', () => {
     cand({ code: '600102', streak: 1, turnoverPct: 30 }),
     cand({ code: '600103', streak: 1, turnoverPct: 15, netWan: 100 }),
   ];
-  const r = predictPicks(list, { topN: 5, minProb: 57 });
+  const r = predictPicks(list, { topN: 5, minProb: 60 });
   assert.equal(r.stats.pool, 3);
   assert.equal(r.stats.rejected, 1);
   assert.equal(r.stats.below, 1);
   assert.equal(r.stats.kept, 1);
-  assert.equal(r.stats.minProb, 57);
+  assert.equal(r.stats.minProb, 60);
   assert.equal(r.stats.baselineUp, BASELINE_UP);
+  assert.equal(r.stats.baselineN, BASELINE_N);
 });
 
 test('主入口：每条推荐都带 prob / exp / stop 三件套（UI 缺一不可）', () => {
@@ -451,11 +470,12 @@ test('守卫：把 finite 判据退回 Number.isFinite(+v) 时，缺换手的票
   assert.ok(!r.factors.some((f) => f.key === 'low_turnover'), '实现必须挡住 null');
 });
 
-test('守卫：把封顶去掉时，多因子叠加会突破实测可达上限', () => {
+test('守卫：封顶保险丝在位——未触发时分数=基准+累加，膨胀时不得突破基准+18', () => {
   const r = predictUpProb(cand({ streak: 2, turnoverPct: 5, netWan: 50000, code: '300001' }), { ztCount: 20 });
   const raw = r.factors.reduce((a, f) => a + f.adj, 0);
-  assert.ok(raw > 18, `原始累加 ${raw} 应超过封顶值 18（否则这个用例没意义）`);
-  assert.ok(r.score < BASELINE_UP + raw, '实现必须封顶，不能把原始累加直接加上去');
+  assert.ok(raw < 18, `当前实测累加 ${raw} 应低于封顶值 18（若超出需先复核因子实测值）`);
+  assert.equal(r.score, Math.round((BASELINE_UP + raw) * 10) / 10, '未触发封顶时分数 = 基准 + 原始累加');
+  assert.ok(r.score <= BASELINE_UP + 18, '分数不得突破 基准+18 保险丝');
 });
 
 test('守卫：把扣非净利润式的「正向净买」判据改成「任何净买」时，弱资金票会混进推荐', () => {
@@ -483,9 +503,9 @@ test('回归：概率分语义是「历史上涨占比」，故必须 ≤100 且
   }
 });
 
-test('回归：基线常量与实测样本量一致（975 个涨停样本）', () => {
-  assert.equal(BASELINE_N, 975);
-  assert.equal(BASELINE_UP, 55.3);
+test('回归：基线常量与实测样本量一致（18118 个涨停样本，2026-12-01 v2）', () => {
+  assert.equal(BASELINE_N, 18118);
+  assert.equal(BASELINE_UP, 58.9);
 });
 
 // ══════════════════════════════════════════════════════════════════════════
@@ -667,7 +687,7 @@ test('连板·bandText：无依据时给可读文案而非 undefined', () => {
 // ────────────────────── 9.4 主入口：连板候选必须置顶 ──────────────────────
 
 const manyCand = () => [
-  // 首板低换手：上涨概率高（+4.0 +4.7），但连板概率只有 18.2% → 不应置顶
+  // 首板低换手：上涨概率偏高（低换手 +1.7、净买≥2亿 +3.7），但连板概率只有 18.2% → 不应置顶
   cand({ code: '300001', streak: 1, turnoverPct: 5, netWan: 60000 }),
   // 2 板低换手：连板 43.3% → 必须置顶，且排在 3 板之后
   cand({ code: '600002', streak: 2, turnoverPct: 5, netWan: 60000 }),

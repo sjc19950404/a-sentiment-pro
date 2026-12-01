@@ -1965,7 +1965,7 @@ function renderPicks() {
     note.innerHTML = `<span class="${n.level === 'blocked' ? 'bf-warn' : 'muted'}">${esc(n.text)}</span>`
       // 权重一律从引擎常量取，避免 UI 文案与引擎权重悄悄漂移
       + ` 排序依据：<b>连板概率达门槛的置顶打标签</b>，其余按预测上涨概率降序`
-      + `（基于 ${(r.pred && r.pred.baselineN) || 975} 个涨停样本，基准上涨占比 ${(r.pred && r.pred.baselineUp) || 55.3}%；`
+      + `（基于 ${(r.pred && r.pred.baselineN) || 18118} 个涨停样本，基准上涨占比 ${(r.pred && r.pred.baselineUp) || 58.9}%；`
       + `连板概率基于同批样本的 ${(r.pred && r.pred.streakBaselineN) || 976} 例分层统计，基准再涨停率 ${r.streakBaseline == null ? 21.8 : r.streakBaseline}%）。`
       + `剔除规则：换手≥25%、连板≥5、北交所、ST、仅小额外资金且无涨停。`
       + `数据取自当日榜（区间累计榜与新股已剔除）。<b>概率是历史统计，不是收益承诺</b>，`
