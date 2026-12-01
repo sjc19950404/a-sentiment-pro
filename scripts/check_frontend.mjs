@@ -1469,6 +1469,16 @@ escClose();
     check('报告导出：三种形态无未插值模板占位符（${name} 原样漏进报告）',
       !/\$\{[A-Za-z_]/.test(md + txt + html),
       (md + txt + html).match(/\$\{[A-Za-z_][A-Za-z0-9_.]*\}/)?.[0] || '');
+    // 量能口径与屏幕同源：amountCaliber 落在 latest 顶层、s=summary 取不到时会静默降级成
+    // 「量能基线未落盘」，屏幕和导出都丢掉 ratio/ma20。只要屏幕有该行，三种形态都必须带上。
+    const sec4 = rep.sections.find((x) => x.title.includes('广度与量能'));
+    const amtLine = (sec4?.lines || []).map((x) => x.text || '').find((x) => x.includes('日均额') && x.includes('ma20='));
+    const hasCaliber = !!amtLine;
+    check('报告导出：量能口径与屏幕同源（有 amountCaliber 时不得静默降级）',
+      !hasCaliber || (md.includes('日均额') && md.includes('ma20=') && !/量能基线未落盘/.test(md)
+        && txt.includes('日均额') && txt.includes('ma20=') && !/量能基线未落盘/.test(txt)
+        && html.includes('日均额') && html.includes('ma20=') && !/量能基线未落盘/.test(html)),
+      hasCaliber ? '屏幕已渲染量能口径，导出必须同源' : '屏幕上无量能口径行（数据档缺 amountCaliber，合法降级）');
 
     check('报告导出：文件名带数据日期',
       Report.reportFileName('2026-09-30', 'html') === 'A股研判报告_2026-09-30.html', '');

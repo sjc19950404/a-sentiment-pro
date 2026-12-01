@@ -1533,7 +1533,9 @@ function buildBrief(days, arc) {
     ? Math.round(Math.tanh((r - 1) * cal.tanhK) * cal.scale + cal.mid) : null;
   // 量能口径必须在 §四两条成交额分支里都出现：旧档/导出档可能没有 pamt → amtChg=null，
   // 只挂在 amtChg!=null 分支上会让 md 导出静默丢掉 ratio/window/ma20。
-  const amtCal = s.amountCaliber;
+  // amountCaliber 由引擎落在 latest 顶层（与 summary.amount_yi 不同层）；旧档可能只在 summary，
+  // 故两层都取——只取 s 会把已落盘的 ratio/ma20 漏掉，误导读者以为「量能基线未落盘」。
+  const amtCal = d.amountCaliber ?? s.amountCaliber ?? null;
   const amtCaliberLine = (amtCal && amtCal.ratio != null)
     ? `（当日成交额 ÷ ${amtCal.window} 日均额 = ${amtCal.ratio.toFixed(2)} 倍，ma20=${amtCal.ma20 ?? '—'} 亿，tanh 平滑：平量=${amtScoreAt(amtCal, 1)}、1.5 倍≈${amtScoreAt(amtCal, 1.5)}、2 倍≈${amtScoreAt(amtCal, 2)}；缩量对称压低，非历史分位）`
     : '<span class="muted">（量能基线未落盘，待引擎重算）</span>';
