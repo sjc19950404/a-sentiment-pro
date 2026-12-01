@@ -707,7 +707,7 @@ __export(report_audit_exports, {
   auditSummary: () => auditSummary,
   isAuditPass: () => isAuditPass
 });
-var AUDIT_VERSION = "report-audit-v2";
+var AUDIT_VERSION = "report-audit-v3";
 var EXPECTED_SECTIONS = 10;
 var MASTHEAD = "A\u80A1\u5E02\u573A\u60C5\u7EEA\u7814\u5224\u7B80\u62A5";
 var CALIBER_SUMMARY2 = "\u{1F50D} \u70B9\u51FB\u5C55\u5F00\u67E5\u770B\u53E3\u5F84";
@@ -883,6 +883,18 @@ var RULES = [
     run: (c) => {
       const hasAt = (s) => /导出时间：\s*\d{4}-\d{2}-\d{2}/.test(s || "");
       return hasAt(c.md) && hasAt(c.txt) ? true : "Markdown/\u7EAF\u6587\u672C\u672A\u540C\u65F6\u5E26\u5BFC\u51FA\u65F6\u95F4";
+    }
+  },
+  {
+    id: "no-uninterpolated-template",
+    msg: "\u5BFC\u51FA\u6587\u672C\u542B\u672A\u63D2\u503C\u6A21\u677F\u5360\u4F4D\u7B26\uFF08${...} \u539F\u6837\u6F0F\u8FDB\u62A5\u544A\uFF09",
+    run: (c) => {
+      for (const [kind, s] of [["md", c.md], ["txt", c.txt], ["html", c.html]]) {
+        if (!s) continue;
+        const m = String(s).match(/\$\{[A-Za-z_][A-Za-z0-9_.]*\}/);
+        if (m) return `${kind} \u51FA\u73B0\u672A\u63D2\u503C\u5360\u4F4D\u7B26 ${m[0]}`;
+      }
+      return true;
     }
   },
   {
@@ -1459,6 +1471,55 @@ __export(paper_review_exports, {
   reviewTrades: () => reviewTrades
 });
 
+// src/seat_norm.js
+function normalizeSeatName(raw) {
+  let s = String(raw == null ? "" : raw);
+  s = s.replace(/[\uFF01-\uFF5E]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 65248));
+  s = s.replace(/[（(][^）)]*[）)]/g, "");
+  for (const suffix of ["\u8BC1\u5238\u8425\u4E1A\u90E8", "\u8425\u4E1A\u90E8", "\u80A1\u4EFD\u6709\u9650\u516C\u53F8", "\u6709\u9650\u8D23\u4EFB\u516C\u53F8", "\u6709\u9650\u516C\u53F8", "\u5206\u516C\u53F8"]) {
+    s = s.split(suffix).join("");
+  }
+  s = s.replace(/\s+/g, "").trim();
+  return s;
+}
+function seatMatchesPatterns(rawName, patterns) {
+  const name = normalizeSeatName(rawName);
+  if (!name) return false;
+  return (Array.isArray(patterns) ? patterns : []).some((p) => {
+    const pat = normalizeSeatName(p);
+    return !!pat && name.includes(pat);
+  });
+}
+
+// src/tier_policy.js
+var ABSOLUTE_FALLBACK = Object.freeze({ overheat: 80, full: 65, half: 24 });
+var BASELINE_TIER_POLICY = Object.freeze({
+  id: "scale-baseline",
+  window: 250,
+  quantiles: Object.freeze({ overheat: 0.82, full: 0.49, half: 0.02 }),
+  note: "P82/P49/P2 expanding250\u2014\u2014\u951A\u70B9=\u65E7\u6863\u4F4D\u5929\u6570\u5360\u6BD4\uFF08\u975E\u65E7\u5206\u4F4D\u503C\uFF09\uFF0C\u5C3A\u5EA6\u4FEE\u6B63\u57FA\u7EBF\uFF0C\u5355\u53D8\u91CF\u5B9E\u9A8C"
+});
+var SHADOW_TIER_POLICY = Object.freeze({
+  id: "shadow-p90",
+  window: 250,
+  quantiles: Object.freeze({ overheat: 0.9, full: 0.75, half: 0.1 }),
+  note: "P90/P75/P10 trailing250\u2014\u2014\u5F71\u5B50\u8F68\uFF0C\u53EA\u51FA\u5BF9\u6BD4\u8868\u4E0D\u5207"
+});
+var TIER_MODE_FLAG = Object.freeze({
+  mode: "alert_only",
+  // 终态；'absolute' 仅版本审计回滚，择时模式永久禁用
+  switchedAt: "2026-11-24",
+  terminal: true,
+  archived: Object.freeze({
+    modes: ["p82_confirm3_band3", "regime_gated"],
+    detail: "data/tier_archive.json",
+    reason: "\u4E09\u79CD\u5F62\u6001\u5728\u4E2D\u671F/\u524D\u6BB5\u5747\u5931\u8D25\u2014\u2014\u505C\u6B62\u53C2\u6570\u641C\u7D22\uFF0C\u89C1\u5F52\u6863\u6863\u4E09\u6761\u4EF6"
+  })
+});
+function marketTierVersion(flag = TIER_MODE_FLAG) {
+  return "marketTier/" + (flag.mode === "absolute" ? "v5.2-absolute-80_65_24" : "v5.3-" + flag.mode);
+}
+
 // src/limit_caliber.js
 var LIMIT_CALIBER = Object.freeze({
   OLD: "v5.2-pro-old-limit",
@@ -1767,8 +1828,21 @@ function filterOne(code, day, opts = {}) {
   };
 }
 
+// src/cost_model.js
+var COSTS = Object.freeze({
+  comm: 3e-4,
+  // 佣金，双边，按成交额
+  stamp: 5e-4,
+  // 印花税，仅卖出
+  slip: 2e-4
+  // 滑点，双向
+});
+var rawRoundTrip = COSTS.comm * 2 + COSTS.stamp + COSTS.slip * 2;
+var ROUND_COST = Math.round(rawRoundTrip * 1e10) / 1e10;
+var ROUND_COST_PCT = Math.round(ROUND_COST * 1e4) / 100;
+
 // src/predict.js
-var PREDICT_VERSION = "predict-v2";
+var PREDICT_VERSION = "v5.3";
 var finite2 = (v) => v != null && v !== "" && typeof v !== "boolean" && Number.isFinite(+v);
 var PROB_BANDS = [
   { min: 65, key: "high", label: "\u8F83\u9AD8", desc: "\u5386\u53F2\u540C\u7279\u5F81\u7EC4\u4E0A\u6DA8\u5360\u6BD4 \u226565%" },
@@ -1782,13 +1856,19 @@ function probBand(score) {
   for (const b of PROB_BANDS) if (s >= b.min) return b;
   return PROB_BANDS[PROB_BANDS.length - 1];
 }
+var STAT_WINDOW = "2025-10-09~2026-12-01\uFF08277 \u4EA4\u6613\u65E5\uFF09";
+var pctS = (x, d = 2) => x == null ? "\u2014" : (x > 0 ? "+" : "") + Number(x).toFixed(d) + "%";
+var turnWhy = (s) => `\u6362\u624B \u226525% \u7684\u6DA8\u505C\u80A1\uFF08${STAT_WINDOW} \u5B9E\u6D4B n=${s.n}\uFF09T+1 \u5747\u6536\u76CA ${pctS(s.t1)}\u3001\u4E0A\u6DA8\u5360\u6BD4 ${s.up.toFixed(1)}%\uFF0C\u663E\u8457\u5F31\u4E8E\u5168\u90E8\u6DA8\u505C\u57FA\u51C6\uFF08+1.84% / 57.3%\uFF09\u3002\u7B79\u7801\u9AD8\u5EA6\u6DA3\u6563\uFF0C\u5151\u73B0\u538B\u529B\u5927\u3002`;
+var weakFundWhy = (s) => `\u9F99\u864E\u699C\u51C0\u4E70\u4E3A\u6B63\u4F46\u4E0D\u8DB3 2 \u4EBF\uFF08\u4E14\u5F53\u65E5\u672A\u6DA8\u505C\uFF09\uFF1A\u5B9E\u6D4B\uFF08${STAT_WINDOW}\uFF09\u51C0\u4E70>0 \u7EC4 n=${s.n}\uFF0CT+1 ${pctS(s.t1)}\u3001T+3 ${pctS(s.t3)}\uFF0C\u5F31\u4E8E\u300C\u5168\u90E8\u6DA8\u505C\u80A1\u300D\u57FA\u51C6\uFF08+1.84% / 57.3%\uFF09\u3002\u51C0\u4E70\u91D1\u989D\u4E0D\u591F\u5927\u65F6\uFF0C\u4E0A\u699C\u672C\u8EAB\u4E0D\u6784\u6210\u4E70\u5165\u7406\u7531\u3002`;
 var REJECT_RULES = [
   {
     key: "high_turnover",
     label: "\u6362\u624B\u8FC7\u9AD8",
     test: (c) => finite2(c && c.turnoverPct) && +c.turnoverPct >= 25,
-    why: "\u6362\u624B \u226525% \u7684\u6DA8\u505C\u80A1 T+1 \u5747\u6536\u76CA\u4EC5 +0.65%\u3001\u4E0A\u6DA8\u5360\u6BD4 46.2%\uFF0CT+3 \u8F6C\u4E3A \u22122.65%\uFF1B3 \u65E5\u5185\u5E73\u5747\u6700\u5927\u56DE\u64A4 \u22128.40%\uFF08\u662F\u4F4E\u6362\u624B\u7EC4\u7684 2 \u500D\uFF09\u3002\u7B79\u7801\u9AD8\u5EA6\u6DA3\u6563\uFF0C\u5151\u73B0\u538B\u529B\u5927\u3002",
-    stat: { n: 78, t1: 0.65, t3: -2.65, up: 46.2, dd: -8.4 }
+    get why() {
+      return turnWhy(this.stat);
+    },
+    stat: { n: 172, t1: -0.29, t3: null, up: 43, dd: null }
   },
   {
     key: "high_streak",
@@ -1822,7 +1902,9 @@ var REJECT_RULES = [
     key: "weak_fund_only",
     label: "\u4EC5\u5C0F\u989D\u5916\u8D44\u91D1\u3001\u65E0\u6DA8\u505C",
     test: (c) => !!c && !c.isZt && finite2(c.netWan) && +c.netWan > 0 && +c.netWan < 2e4,
-    why: "\u9F99\u864E\u699C\u51C0\u4E70\u4E3A\u6B63\u4F46\u4E0D\u8DB3 2 \u4EBF\uFF08\u4E14\u5F53\u65E5\u672A\u6DA8\u505C\uFF09\uFF1A\u5B9E\u6D4B\u51C0\u4E70>0 \u7EC4 T+1 \u4EC5 +0.81%\u3001T+3 \u22120.41%\uFF0C\u5F31\u4E8E\u300C\u5168\u90E8\u6DA8\u505C\u80A1\u300D\u57FA\u51C6\uFF08+1.59% / +0.69%\uFF09\u3002\u51C0\u4E70\u91D1\u989D\u4E0D\u591F\u5927\u65F6\uFF0C\u4E0A\u699C\u672C\u8EAB\u4E0D\u6784\u6210\u4E70\u5165\u7406\u7531\u3002",
+    get why() {
+      return weakFundWhy(this.stat);
+    },
     stat: { n: 764, t1: 0.81, t3: -0.41, up: 50.5, dd: null }
   }
 ];
@@ -1839,62 +1921,60 @@ function screenCandidate(c) {
   }
   return { rejected: hits.length > 0, hits };
 }
-var BASELINE_UP = 55.3;
-var BASELINE_N = 975;
+var BASELINE_UP = 58.9;
+var BASELINE_N = 18118;
 var PREDICT_FACTORS = [
+  // 【2026-12-01 结构性重校准 v2】adj/n/note 全部为候选池 277 交易日（21331 样本）
+  // 独立实测：基准=涨停股基准 58.9%（n=18118）。v1（仅改 adj、基准 56.7）复验仍不
+  // 单调——55-58 分档实际上涨率凹陷到 48.7%；v2 改基准组口径后七档严格递增
+  // （44.2→44.8→49.7→55.1→57.8→63.4→69.3%）。scarcity（−3.0 反转）/gem_star（+0.2
+  // 无信息量）已按「无实测正期望不给加分」纪律移除。
   {
     key: "streak2",
     label: "2 \u8FDE\u677F",
     test: (c) => +c.streak === 2,
-    adj: 3.9,
-    // 59.2% − 55.3%
-    n: 130,
-    note: "2 \u8FDE\u677F T+1 \u4E0A\u6DA8\u5360\u6BD4 59.2%\u3001\u5747\u6DA8 +2.73%\uFF08\u57FA\u51C6 +1.59%\uFF09"
+    adj: 1.7,
+    // 60.6% − 58.9%（涨停组内实测 60.567%）
+    n: 2503,
+    note: "2 \u8FDE\u677F T+1 \u4E0A\u6DA8\u5360\u6BD4 60.6%\uFF08\u6DA8\u505C\u80A1\u57FA\u51C6 58.9%\uFF09"
   },
   {
     key: "streak34",
     label: "3~4 \u8FDE\u677F",
     test: (c) => +c.streak >= 3 && +c.streak <= 4,
-    adj: 8.3,
-    // 63.6% − 55.3%
-    n: 77,
-    note: "3 \u8FDE\u677F\u53CA\u4EE5\u4E0A T+1 \u4E0A\u6DA8\u5360\u6BD4 63.6%\u3001\u4E2D\u4F4D\u6DA8\u5E45 +4.77%"
+    adj: 6.7,
+    // 65.5% − 58.9%（涨停组内实测 65.533%）
+    n: 1117,
+    note: "3~4 \u8FDE\u677F T+1 \u4E0A\u6DA8\u5360\u6BD4 65.5%\uFF08\u6DA8\u505C\u80A1\u57FA\u51C6 58.9%\uFF09"
   },
   {
     key: "low_turnover",
     label: "\u6362\u624B\u4F4E\uFF08<10%\uFF09",
     test: (c) => finite2(c.turnoverPct) && +c.turnoverPct < 10,
-    adj: 4,
-    // 59.3% − 55.3%
-    n: 622,
-    note: "\u6DA8\u505C\u4E14\u6362\u624B <10% \u7684\u7968 T+1 \u4E0A\u6DA8\u5360\u6BD4 59.3%\uFF0C3 \u65E5\u5E73\u5747\u6700\u5927\u56DE\u64A4\u4EC5 \u22124.19%\uFF08\u4F4E\u98CE\u9669\uFF09"
+    adj: 1.7,
+    // 60.6% − 58.9%（涨停组内实测 60.565%）
+    n: 4425,
+    note: "\u6DA8\u505C\u4E14\u6362\u624B <10% \u7684\u7968 T+1 \u4E0A\u6DA8\u5360\u6BD4 60.6%\uFF08\u6DA8\u505C\u80A1\u57FA\u51C6 58.9%\uFF09"
   },
   {
     key: "big_fund",
     label: "\u51C0\u4E70 \u22652 \u4EBF",
     test: (c) => finite2(c.netWan) && +c.netWan >= 2e4,
-    adj: 9.5,
-    // 64.8% − 55.3%
-    n: 108,
-    note: "\u9F99\u864E\u699C\u51C0\u4E70 \u22652 \u4EBF\u7684\u7968 T+1 \u4E0A\u6DA8\u5360\u6BD4 64.8%\u3001\u5747\u6DA8 +1.96%\uFF08\u51C0\u4E70 5000 \u4E07~2 \u4EBF\u7EC4\u4EC5 53.9%\uFF09"
+    adj: 3.7,
+    // 62.6% − 58.9%（涨停组内实测 62.568%）
+    n: 740,
+    note: "\u6DA8\u505C\u4E14\u9F99\u864E\u699C\u51C0\u4E70 \u22652 \u4EBF\u7684\u7968 T+1 \u4E0A\u6DA8\u5360\u6BD4 62.6%\uFF08\u6DA8\u505C\u80A1\u57FA\u51C6 58.9%\uFF09"
   },
   {
-    key: "scarcity",
-    label: "\u5E02\u573A\u6DA8\u505C\u7A00\u5C11",
-    test: (c, ctx) => finite2(ctx && ctx.ztCount) && +ctx.ztCount < 40,
-    adj: 8.2,
-    // 63.5% − 55.3%
-    n: 137,
-    note: "\u5168\u573A\u6DA8\u505C <40 \u5BB6\uFF08\u7A00\u7F3A\uFF09\u65F6\uFF0C\u6DA8\u505C\u80A1 T+1 \u4E0A\u6DA8\u5360\u6BD4 63.5%\u3001\u5747\u6DA8 +2.85%"
-  },
-  {
-    key: "gem_star",
-    label: "20% \u6DA8\u8DCC\u5E45\u54C1\u79CD",
-    test: (c) => /^(30|688)/.test(String(c.code || "")),
-    adj: 4.7,
-    // 60.0% − 55.3%
-    n: 65,
-    note: "\u521B\u4E1A\u677F/\u79D1\u521B\u677F\u6DA8\u505C\u80A1 T+1 \u4E0A\u6DA8\u5360\u6BD4 60.0%\u3001\u5747\u6DA8 +2.79%\uFF0C\u4F46\u6CE2\u52A8\u4E5F\u66F4\u5927\uFF08\u8DCC>3% \u5360 26.2%\uFF09"
+    key: "non_zt",
+    label: "\u5F53\u65E5\u672A\u6DA8\u505C\uFF08\u4EC5\u9F99\u864E\u699C\u8D44\u91D1\u7968\uFF09",
+    // buildCandidates 口径：isZt 只在涨停分支置位，未涨停候选该字段缺失 → falsy。
+    // isZt 缺失的畸形输入按未涨停处理（保守方向：少加分）。
+    test: (c) => !c.isZt,
+    adj: -14.5,
+    // 44.4% − 58.9%（全池实测 44.382%）
+    n: 3213,
+    note: "\u672A\u6DA8\u505C\u3001\u4EC5\u9760\u9F99\u864E\u699C\u51C0\u4E70\u8FDB\u6C60\u7684\u7968 T+1 \u4E0A\u6DA8\u5360\u6BD4\u4EC5 44.4%\uFF0C\u6BD4\u6DA8\u505C\u80A1\u57FA\u51C6\u4F4E 14.5 \u4E2A\u767E\u5206\u70B9"
   }
 ];
 function predictUpProb(c, ctx = {}) {
@@ -1916,7 +1996,7 @@ function predictUpProb(c, ctx = {}) {
   const adj = Math.min(rawAdj, 18);
   const base = Math.max(0, Math.min(95, Math.round((BASELINE_UP + adj) * 10) / 10));
   const outflow = isNetOutflow(c1.netWan);
-  const penalty = outflow.hit ? LHB_NET_OUTFLOW_PENALTY.PROB : 0;
+  const penalty = outflow.hit && outflow.kind !== "null" ? LHB_NET_OUTFLOW_PENALTY.PROB : 0;
   const score = Math.max(0, Math.round((base - penalty) * 10) / 10);
   const sample = hits.length ? Math.min(...hits.map((f) => f.n)) : BASELINE_N;
   return {
@@ -1930,7 +2010,7 @@ function predictUpProb(c, ctx = {}) {
     penalty,
     netOutflow: outflow.hit,
     outflowKind: outflow.hit ? outflow.kind : null,
-    penaltyNote: outflow.hit ? `\u9F99\u864E\u699C\u51C0\u4E70\u5165 \u2264 0\uFF08${outflow.kind === "zero" ? "\u51C0\u4E70\u4E3A 0" : outflow.kind === "null" ? "\u65E0\u51C0\u4E70\u8BB0\u5F55" : "\u51C0\u4E70\u4E3A\u8D1F"}\uFF09 \u2192 \u4E0A\u6DA8\u6982\u7387\u6263 ${penalty} \u4E2A\u767E\u5206\u70B9\uFF08${base} \u2192 ${score}\uFF09\uFF1B${FLAG_LHB.NET_OUTFLOW}` : null
+    penaltyNote: penalty ? `\u9F99\u864E\u699C\u51C0\u4E70\u5165 \u2264 0\uFF08${outflow.kind === "zero" ? "\u51C0\u4E70\u4E3A 0" : "\u51C0\u4E70\u4E3A\u8D1F"}\uFF09 \u2192 \u4E0A\u6DA8\u6982\u7387\u6263 ${penalty} \u4E2A\u767E\u5206\u70B9\uFF08${base} \u2192 ${score}\uFF09\uFF1B${FLAG_LHB.NET_OUTFLOW}` : null
   };
 }
 function expectedReturn(c) {
@@ -1938,30 +2018,37 @@ function expectedReturn(c) {
   const streak = +c1.streak || 0;
   const turn = finite2(c1.turnoverPct) ? +c1.turnoverPct : null;
   const lowTurn = turn != null && turn < 10;
-  let atClose = { median: 0, n: 0, group: "\u672A\u77E5" };
-  if (streak === 2 && lowTurn) atClose = { median: 4.99, n: 72, group: "2 \u8FDE\u677F + \u4F4E\u6362\u624B" };
-  else if (streak >= 3 && lowTurn) atClose = { median: 4.77, n: 77, group: "3 \u8FDE\u677F\u4EE5\u4E0A + \u4F4E\u6362\u624B" };
-  else if (streak === 1 && lowTurn) atClose = { median: 0.97, n: 515, group: "\u9996\u677F + \u4F4E\u6362\u624B" };
-  else if (streak === 2) atClose = { median: 2.54, n: 130, group: "2 \u8FDE\u677F" };
-  else if (streak >= 3) atClose = { median: 4.77, n: 77, group: "3 \u8FDE\u677F\u4EE5\u4E0A" };
-  else if (streak === 1) atClose = { median: 0.64, n: 768, group: "\u9996\u677F" };
-  else if (finite2(c1.netWan) && +c1.netWan >= 2e4) atClose = { median: 1.74, n: 108, group: "\u51C0\u4E70 \u22652 \u4EBF\uFF08\u672A\u6DA8\u505C\uFF09" };
-  const atOpenMedian = streak === 2 && lowTurn ? 0 : streak === 1 && lowTurn ? -0.34 : lowTurn ? -0.28 : -0.28;
-  const atOpen = { median: atOpenMedian, n: 975, group: "\u5168\u90E8\u6DA8\u505C\u80A1\uFF08T+1 \u5F00\u76D8\u4E70\u5165\uFF09" };
+  const ER_GROUPS = [
+    { group: "2 \u8FDE\u677F + \u4F4E\u6362\u624B", hit: (s, lt) => s === 2 && lt, median: 2.22, n: 570, openMedian: 0 },
+    { group: "3 \u8FDE\u677F\u4EE5\u4E0A + \u4F4E\u6362\u624B", hit: (s, lt) => s >= 3 && lt, median: 9.97, n: 231, openMedian: 0 },
+    { group: "\u9996\u677F + \u4F4E\u6362\u624B", hit: (s, lt) => s === 1 && lt, median: 1.7, n: 3794, openMedian: 0 },
+    { group: "2 \u8FDE\u677F", hit: (s) => s === 2, median: 2.24, n: 2189, openMedian: 0 },
+    { group: "3 \u8FDE\u677F\u4EE5\u4E0A", hit: (s) => s >= 3, median: 4.97, n: 1348, openMedian: 0 },
+    { group: "\u9996\u677F", hit: (s) => s === 1, median: 0.9, n: 12391, openMedian: 0 },
+    // 净买 ≥2 亿但未涨停：无连板证据，靠资金金额单独成组
+    { group: "\u51C0\u4E70 \u22652 \u4EBF\uFF08\u672A\u6DA8\u505C\uFF09", hit: null, median: 1.05, n: 246, openMedian: 0.66 }
+  ];
+  const hit = ER_GROUPS.find((g) => g.hit ? g.hit(streak, lowTurn) : finite2(c1.netWan) && +c1.netWan >= 2e4);
+  const atClose = hit ? { median: hit.median, n: hit.n, group: hit.group } : { median: 0, n: 0, group: "\u672A\u77E5" };
+  const atOpen = hit ? { median: hit.openMedian, n: hit.n, group: `${hit.group}\uFF08T+1 \u5F00\u76D8\u4E70\u5165\uFF09` } : { median: null, n: 0, group: "\u65E0\u5339\u914D\u5206\u7EC4\uFF08T+1 \u5F00\u76D8\u4E70\u5165\uFF09" };
   let verdict;
   let warn = null;
-  const openDesc = atOpenMedian < 0 ? `${atOpenMedian.toFixed(2)}%\uFF08\u8D1F\u671F\u671B\uFF09` : atOpenMedian === 0 ? "0.00%\uFF08\u65E0\u6B63\u671F\u671B\uFF0C\u5C5E\u7EAF\u7CB9\u7684\u6CE2\u52A8\u8D4C\u6CE8\uFF09" : `${atOpenMedian.toFixed(2)}%\uFF08\u5F31\u6B63\u671F\u671B\uFF09`;
+  const om = atOpen.median;
+  const openDesc = om == null ? "\u65E0\u540C\u7EC4\u5B9E\u6D4B" : om < 0 ? `${om.toFixed(2)}%\uFF08\u8D1F\u671F\u671B\uFF09` : om === 0 ? "0.00%\uFF08\u65E0\u6B63\u671F\u671B\uFF0C\u5C5E\u7EAF\u7CB9\u7684\u6CE2\u52A8\u8D4C\u6CE8\uFF09" : `${om.toFixed(2)}%\uFF08\u5F31\u6B63\u671F\u671B\uFF09`;
   if (atClose.median > 2 && atClose.n >= 50) {
     verdict = "positive";
-    warn = `\u26A0 \u8FD9\u4E2A\u6B63\u671F\u671B**\u53EA\u5728\u300CT \u65E5\u6536\u76D8\u4EF7\u300D\u53E3\u5F84\u4E0B\u6210\u7ACB**\u3002\u5B9E\u6D4B T+1 \u5F00\u76D8\u4EF7\u4E70\u5165\u3001\u5F53\u65E5\u6536\u76D8\u5356\u51FA\u7684\u5747\u6536\u76CA\u662F ${openDesc}\u2014\u2014\u6DA8\u505C\u80A1\u6B21\u65E5\u666E\u904D\u9AD8\u5F00\uFF0C\u5F00\u76D8\u8FFD\u8FDB\u53BB\u7684\u80DC\u7387\u660E\u663E\u4F4E\u4E8E\u6536\u76D8\u4EF7\u4E70\u5165\u3002\u52A1\u5FC5\u7B49\u56DE\u843D\u3001\u522B\u5728\u5F00\u76D8\u4EF7\u9644\u8FD1\u76F4\u63A5\u4E70\u5165\u3002`;
+    warn = `\u26A0 \u8FD9\u4E2A\u6B63\u671F\u671B**\u53EA\u5728\u300CT \u65E5\u6536\u76D8\u4EF7\u300D\u53E3\u5F84\u4E0B\u6210\u7ACB**\u3002\u5B9E\u6D4B T+1 \u5F00\u76D8\u4EF7\u4E70\u5165\u3001\u5F53\u65E5\u6536\u76D8\u5356\u51FA\u7684\u4E2D\u4F4D\u662F ${openDesc}\u2014\u2014\u6DA8\u505C\u80A1\u6B21\u65E5\u666E\u904D\u9AD8\u5F00\uFF0C\u5F00\u76D8\u8FFD\u8FDB\u53BB\u7684\u80DC\u7387\u660E\u663E\u4F4E\u4E8E\u6536\u76D8\u4EF7\u4E70\u5165\u3002\u52A1\u5FC5\u7B49\u56DE\u843D\u3001\u522B\u5728\u5F00\u76D8\u4EF7\u9644\u8FD1\u76F4\u63A5\u4E70\u5165\u3002`;
   } else if (atClose.median >= 0.5 && atClose.n >= 50) {
     verdict = "weak";
-    warn = "\u671F\u671B\u4E3A\u6B63\u4F46\u5E45\u5EA6\u4E0D\u5927\uFF08\u4E2D\u4F4D\u6DA8\u5E45\u4E0D\u5230 1%\uFF09\uFF0C\u6263\u6389\u53CC\u8FB9\u8D39\u7528\u4E0E\u6ED1\u70B9\u540E\u6240\u5269\u6709\u9650\uFF1B\u540C\u6837\u4E0D\u8981\u5F00\u76D8\u8FFD\u9AD8\u3002";
+    warn = `\u671F\u671B\u4E3A\u6B63\u4F46\u5E45\u5EA6\u4E0D\u5927\uFF08\u540C\u7EC4\u4E2D\u4F4D\u6DA8\u5E45 ${atClose.median.toFixed(2)}%\uFF09\uFF0C\u6263\u6389\u53CC\u8FB9\u8D39\u7528\u4E0E\u6ED1\u70B9\u540E\u6240\u5269\u6709\u9650\uFF1B\u540C\u6837\u4E0D\u8981\u5F00\u76D8\u8FFD\u9AD8\u3002`;
   } else {
     verdict = "flat";
     warn = atClose.n < 50 ? `\u8BE5\u7279\u5F81\u5206\u7EC4\u6837\u672C\u91CF\u4EC5 ${atClose.n} \u4F8B\uFF0C\u4E0D\u8DB3\u4EE5\u4E0B\u7ED3\u8BBA\u2014\u2014\u5F53\u4F5C\u300C\u65E0\u5B9E\u6D4B\u4F9D\u636E\u300D\u770B\u5F85\u66F4\u5B89\u5168\u3002` : "\u8BE5\u7279\u5F81\u5206\u7EC4\u5B9E\u6D4B\u4E2D\u4F4D\u6DA8\u5E45\u63A5\u8FD1\u96F6\u6216\u4E3A\u8D1F\uFF0C\u6CA1\u6709\u7EDF\u8BA1\u4E0A\u7684\u4E70\u5165\u4EF7\u503C\u3002";
   }
-  return { atClose, atOpen, verdict, warn };
+  const costCaveat = `\u5386\u53F2\u5206\u7EC4\u4E2D\u4F4D\u4E3A\u7A0E\u524D\uFF1B\u6309\u7EDF\u4E00\u6210\u672C\u53E3\u5F84\u5F80\u8FD4\u7EA6 ${ROUND_COST_PCT.toFixed(2)}%\uFF0C\u51C0\u989D\u9700\u81EA\u884C\u6298\u7B97\u3002`;
+  const researchCaveat = "\u7814\u7A76\u57FA\u7EBF\u7ED3\u8BBA\uFF1A\u672A\u8BC1\u660E\u4EFB\u4F55\u53EF\u4EA4\u6613\u7684\u6B63\u5411 alpha\uFF1B\u4EE5\u4E0B\u662F\u63CF\u8FF0\u6027\u5206\u7EC4\u7EDF\u8BA1\uFF0C\u4E0D\u6784\u6210\u6295\u8D44\u5EFA\u8BAE\u3002";
+  warn = warn ? `${warn} ${costCaveat}` : costCaveat;
+  return { atClose, atOpen, verdict, warn, roundTripCostPct: ROUND_COST_PCT, costCaveat, researchCaveat };
 }
 function suggestStop(c, opts = {}) {
   const c1 = c || {};
@@ -2201,7 +2288,7 @@ function hotMoneyNetWanOf(detailMap, code, patterns) {
   for (const row of b) {
     const name = String(row && row[0] != null ? row[0] : "");
     const wan = Number(row && row[1] != null ? row[1] : 0) || 0;
-    if (patterns.some((pat) => name.includes(pat))) net += wan;
+    if (seatMatchesPatterns(name, patterns)) net += wan;
   }
   return net;
 }
@@ -2244,15 +2331,27 @@ var POSITION_TIERS = [
 ];
 var r22 = (v) => Math.round(v * 100) / 100;
 var finite3 = (v) => Number.isFinite(+v);
-function marketTier(score) {
+var finiteStrict = (v) => v != null && v !== "" && typeof v !== "boolean" && Number.isFinite(+v);
+function marketTier(score, _researchThresholds) {
   if (score == null || score === "" || typeof score === "boolean") return null;
   if (!finite3(score)) return null;
   const s = +score;
-  const t = TIER_THRESHOLDS;
-  if (s >= t.overheat) return POSITION_TIERS[0];
-  if (s >= t.full) return POSITION_TIERS[1];
-  if (s > t.half) return POSITION_TIERS[2];
-  return POSITION_TIERS[3];
+  const t = _researchThresholds || TIER_THRESHOLDS;
+  const tier = s >= t.overheat ? POSITION_TIERS[0] : s >= t.full ? POSITION_TIERS[1] : s > t.half ? POSITION_TIERS[2] : POSITION_TIERS[3];
+  if (TIER_MODE_FLAG.mode === "alert_only") {
+    return {
+      tier,
+      key: tier.key,
+      label: tier.label,
+      pos: null,
+      allowNew: null,
+      alert: {
+        level: tier.key === "overheat" || tier.key === "clear" ? "high" : "low",
+        text: "\u60C5\u7EEA" + ({ overheat: "\u8FC7\u70ED", full: "\u6EE1\u4ED3", half: "\u534A\u4ED3", clear: "\u51B0\u70B9" }[tier.key] || tier.key) + "\u63D0\u793A\u2014\u2014\u4EC5\u544A\u8B66\uFF0C\u4E0D\u53C2\u4E0E\u4ED3\u4F4D\u51B3\u7B56"
+      }
+    };
+  }
+  return tier;
 }
 function buildCandidates(day, opts = {}) {
   const d = day || {};
@@ -2373,16 +2472,16 @@ function scoreCandidate(c, ctx = {}) {
   };
   const raw = Object.entries(SCORE_WEIGHTS).reduce((a, [k, w]) => a + w * (parts[k] || 0), 0);
   const outflow = isNetOutflow(c.netWan);
-  const penalty = outflow.hit ? LHB_NET_OUTFLOW_PENALTY.SCORE : 0;
+  const penalty = outflow.hit && outflow.kind !== "null" ? LHB_NET_OUTFLOW_PENALTY.SCORE : 0;
   const score = Math.max(0, Math.min(100, Math.round(raw * 1e3 / 10) - penalty));
   return {
     score,
     parts,
     penalty,
-    netOutflow: outflow.hit,
+    netOutflow: outflow.hit && outflow.kind !== "null",
     // 保留扣分前的原始分，便于页面上说清「这一分是怎么被扣掉的」（可核验性）
     rawScore: Math.round(raw * 1e3) / 10,
-    outflowText: outflow.hit ? `\u9F99\u864E\u699C\u51C0\u4E70\u5165 \u2264 0 \u2192 \u7EFC\u5408\u5206\u6263 ${penalty} \u5206\uFF08${Math.round(raw * 1e3) / 10} \u2192 ${score}\uFF09` : null
+    outflowText: penalty ? `\u9F99\u864E\u699C\u51C0\u4E70\u5165 \u2264 0 \u2192 \u7EFC\u5408\u5206\u6263 ${penalty} \u5206\uFF08${Math.round(raw * 1e3) / 10} \u2192 ${score}\uFF09` : null
   };
 }
 var yi = (wan) => finite3(wan) ? (Math.abs(+wan) / 1e4).toFixed(2) : "\u2014";
@@ -2430,8 +2529,13 @@ function risksOf(c) {
   return out2;
 }
 function suggestWeight(tier, n, opts = {}) {
-  if (!tier || !tier.allowNew || !(n > 0)) return 0;
+  if (!(n > 0)) return 0;
   const cap = finite3(opts.perStockCap) ? +opts.perStockCap : 0.2;
+  if (TIER_MODE_FLAG.mode === "alert_only") {
+    const target = Number.isFinite(+opts.riskWeight) ? Math.max(0, Math.min(1, +opts.riskWeight)) : 1;
+    return Math.round(Math.min(cap, target / n) * 1e4) / 1e4;
+  }
+  if (!tier || !tier.allowNew) return 0;
   const avg = tier.pos / n;
   return Math.round(Math.min(cap, avg) * 1e4) / 1e4;
 }
@@ -2625,12 +2729,12 @@ function recommendPicks(day, ctx = {}) {
       // 扣分链路透出（页面要能说清「这一分是怎么被扣的」，不能只给一个变小了的数）
       scorePenalty: sc.penalty,
       scoreRaw: sc.rawScore,
-      scoreOutflow: sc.netOutflow,
+      scoreOutflow: sc.outflowText,
       reasons: reasonsOf(c),
       risks: risksOf(c)
     };
   });
-  const ztCount = finite3(d.summary && d.summary.zt_count) ? +d.summary.zt_count : null;
+  const ztCount = finiteStrict(d.summary && d.summary.zt_count) ? +d.summary.zt_count : null;
   const pred = predictPicks(enriched, {
     topN,
     ztCount,
@@ -2693,9 +2797,9 @@ function recommendPicks(day, ctx = {}) {
     p.streakText = streakTagText(p.limitUp);
     p.streakBandText = p.limitUp && p.limitUp.prob != null ? streakBandText(p.limitUp.prob) : null;
   }
-  const hmCfg = ctx && ctx.hotmoney || { seatPatterns: DEFAULT_HOTMONEY_SEAT_PATTERNS, doubleWeight: 2 };
+  const hmCfg = ctx && ctx.hotmoney || { seatPatterns: DEFAULT_HOTMONEY_SEAT_PATTERNS, bonus: 0 };
   const hmPatterns = Array.isArray(hmCfg.seatPatterns) && hmCfg.seatPatterns.length ? hmCfg.seatPatterns : DEFAULT_HOTMONEY_SEAT_PATTERNS;
-  const hmDbl = Number.isFinite(+hmCfg.doubleWeight) && +hmCfg.doubleWeight > 0 ? +hmCfg.doubleWeight : 2;
+  const hmBonus = Math.min(5, Number.isFinite(+hmCfg.bonus) && +hmCfg.bonus > 0 ? +hmCfg.bonus : 0);
   if (ctx && ctx.seatsDetail) {
     for (const p of picks) {
       const net = hotMoneyNetWanOf(ctx.seatsDetail, p.code, hmPatterns);
@@ -2703,7 +2807,7 @@ function recommendPicks(day, ctx = {}) {
         p.hotMoney = true;
         p.hotMoneyNetWan = net;
         const base = Number.isFinite(p.prob?.score) ? p.prob.score : Number.isFinite(p.score) ? p.score : 0;
-        p.score = Math.round(Math.min(100, base * hmDbl) * 100) / 100;
+        if (hmBonus > 0) p.score = Math.round(Math.min(100, base + hmBonus) * 100) / 100;
         if (!Array.isArray(p.tags)) p.tags = [];
         if (!p.tags.includes("\u6E38\u8D44\u51C0\u4E70")) p.tags.push("\u6E38\u8D44\u51C0\u4E70");
       }
@@ -2741,12 +2845,12 @@ function recommendPicks(day, ctx = {}) {
   } else if (tier && !tier.allowNew) {
     note = {
       level: "blocked",
-      text: `\u5F53\u524D\u5E02\u573A\u6863\u4F4D\u4E3A\u300C${tier.label}\u300D\uFF0C\u7CFB\u7EDF\u5EFA\u8BAE\u603B\u4ED3\u4F4D ${Math.round(tier.pos * 100)}%\u3001\u4E0D\u65B0\u5EFA\u4ED3\u3002\u4E0B\u5217\u6807\u7684\u4EC5\u4F9B\u89C2\u5BDF\uFF0C\u4E0D\u5EFA\u8BAE\u6B64\u65F6\u5EFA\u4ED3\u3002`
+      text: `\u3010\u6765\u6E90\u5DF2\u505C\u7528\xB7\u4EC5\u544A\u8B66\u3011\u60C5\u7EEA\u5206\u300C${tier.label}\u300D\u4E0D\u518D\u9650\u5236\u65B0\u5EFA\u4ED3\uFF1B\u5386\u53F2\u6587\u6848\u66FE\u5EFA\u8BAE\u603B\u4ED3\u4F4D ${Math.round(tier.pos * 100)}%\u3001\u4E0D\u65B0\u5EFA\u4ED3\u3002\u4E0B\u5217\u6807\u7684\u4EC5\u4F9B\u89C2\u5BDF\uFF0C\u4E0D\u5EFA\u8BAE\u6B64\u65F6\u5EFA\u4ED3\u3002`
     };
   } else if (tier) {
     note = {
       level: "ok",
-      text: `\u5F53\u524D\u5E02\u573A\u6863\u4F4D\u300C${tier.label}\u300D\uFF0C\u5EFA\u8BAE\u603B\u4ED3\u4F4D ${Math.round(tier.pos * 100)}%\uFF0C\u6309 ${picks.length} \u53EA\u5747\u5206\u5373\u6BCF\u53EA\u7EA6 ${(weight * 100).toFixed(1)}%\uFF08\u5355\u53EA\u4E0A\u9650 20%\uFF09\u3002` + (pred.stats.streakTop ? `\u5176\u4E2D ${pred.stats.streakTop} \u53EA T+1 \u8FDE\u677F\u6982\u7387 \u2265${pred.stats.streakTopMin}%\uFF0C\u5DF2\u7F6E\u9876\u5E76\u6253\u6807\u7B7E\u3002` : "\u5F53\u65E5\u65E0\u8FDE\u677F\u6982\u7387\u8FBE\u95E8\u69DB\u7684\u6807\u7684\u3002")
+      text: `\u3010\u6765\u6E90\u5DF2\u505C\u7528\xB7\u4EC5\u544A\u8B66\u3011\u60C5\u7EEA\u5206\u300C${tier.label}\u300D\u4E0D\u53C2\u4E0E\u4ED3\u4F4D\u51B3\u7B56\uFF1B\u5386\u53F2\u6587\u6848\u66FE\u5EFA\u8BAE\u603B\u4ED3\u4F4D ${Math.round(tier.pos * 100)}%\uFF0C\u6309 ${picks.length} \u53EA\u5747\u5206\u5373\u6BCF\u53EA\u7EA6 ${(weight * 100).toFixed(1)}%\uFF08\u5355\u53EA\u4E0A\u9650 20%\uFF09\u3002` + (pred.stats.streakTop ? `\u5176\u4E2D ${pred.stats.streakTop} \u53EA T+1 \u8FDE\u677F\u6982\u7387 \u2265${pred.stats.streakTopMin}%\uFF0C\u5DF2\u7F6E\u9876\u5E76\u6253\u6807\u7B7E\u3002` : "\u5F53\u65E5\u65E0\u8FDE\u677F\u6982\u7387\u8FBE\u95E8\u69DB\u7684\u6807\u7684\u3002")
     };
   } else {
     note = { level: "unknown", text: "\u5E02\u573A\u60C5\u7EEA\u5206\u7F3A\u5931\uFF0C\u65E0\u6CD5\u7ED9\u51FA\u4ED3\u4F4D\u5EFA\u8BAE\uFF1B\u4E0B\u5217\u6807\u7684\u4EC5\u6309\u9884\u6D4B\u4E0A\u6DA8\u6982\u7387\u6392\u5E8F\u3002" };
@@ -2761,7 +2865,10 @@ function recommendPicks(day, ctx = {}) {
     //   overflow       —— 达门槛但被 topN 截断（够格，只是名额有限）
     // 可交易性剔除（买不进的票）优先透出，再接预测引擎的剔除（总计 ≤12）
     rejected: trad.rejected.concat(pred.rejected).concat(clusterFilterNote ? [clusterFilterNote] : []).slice(0, 12),
-    belowThreshold: pred.belowThreshold.slice(0, 8),
+    /* belowThreshold 默认截断 8（前端卡不需要更多）；ctx.fullBelow=true（Pi 落档侧
+     * report_reco_picks）返回全量——观察档要"当日涨停但引擎不推"的票（可能在 below
+     * 100 名开外），截断会让它们从卡上消失（2026-11-24 B3 验收线）。 */
+    belowThreshold: ctx.fullBelow ? pred.belowThreshold : pred.belowThreshold.slice(0, 8),
     overflow: pred.overflow.slice(0, 8),
     note,
     pool: candidates.length,
@@ -2977,7 +3084,7 @@ function marketAlerts({ emotionScore, total, marketValue } = {}) {
       type: "market-unknown",
       action: "watch",
       text: "\u5E02\u573A\u60C5\u7EEA\u5206\u7F3A\u5931\uFF0C\u65E0\u6CD5\u5224\u5B9A\u6863\u4F4D\uFF0C\u672C\u65E5\u4E0D\u7ED9\u5927\u76D8\u4ED3\u4F4D\u5EFA\u8BAE\uFF08\u4E0D\u731C\u6863\uFF09\u3002",
-      why: "\u6863\u4F4D\u7531\u4E03\u56E0\u5B50\u60C5\u7EEA\u5206\u6309 \u226580 \u8FC7\u70ED / \u226565 \u6EE1\u4ED3 / 24~65 \u534A\u4ED3 / \u226424 \u6E05\u4ED3 \u5212\u6863\uFF1B\u60C5\u7EEA\u5206\u672A\u7B97\u51FA\u65F6\u4EFB\u4F55\u4ED3\u4F4D\u5EFA\u8BAE\u90FD\u662F\u65E0\u4F9D\u636E\u7684\u3002"
+      why: '\u6863\u4F4D\u7531\u4E03\u56E0\u5B50\u60C5\u7EEA\u5206\u6309 \u226580 \u8FC7\u70ED / \u226565 \u6EE1\u4ED3 / 24~65 \u534A\u4ED3 / \u226424 \u6E05\u4ED3 \u5212\u6863\uFF1B\u60C5\u7EEA\u5206\u672A\u7B97\u51FA\u65F6\u4EFB\u4F55\u4ED3\u4F4D\u5EFA\u8BAE\u90FD\u662F\u65E0\u4F9D\u636E\u7684\u3002\u3010v5.3 \u53E3\u5F84\u6CE8\u3011\u8FC7\u70ED 80 \u5206\u5728\u5F53\u524D s_net \u590D\u6D3B\u540E\u7684\u5206\u5E03\u4E0B\u7B49\u4EF7 P81.5\uFF08\u5BF9\u5E94 18.15% \u5929\u6570\uFF09\uFF0C80 \u4E0D\u662F\u7EDD\u5BF9\u786C\u9608\u503C\u2014\u2014\u4E0B\u6B21\u53E3\u5F84\u53D8\u52A8\u987B\u6309"\u65E7\u6863\u4F4D\u5929\u6570\u5360\u6BD4\u2192\u65B0\u5206\u5E03\u5206\u4F4D"\u91CD\u65B0\u53CD\u89E3\uFF08\u89C1 src/tier_policy.js\uFF09\u3002'
     });
     return out2;
   }
@@ -3236,6 +3343,91 @@ function accountStatsLite(acct) {
   return { cash, freeze, marketValue, total: cash + freeze + marketValue };
 }
 
+// src/risk_budget.js
+var BUDGET_GATES = { DAILY_CHANGE: 0.2, DEFAULT_SINGLE_PCT: 0.1 };
+function allocateBudget({ totalEquity, usedTodayPct = 0, slots, signals }) {
+  const gated = [];
+  const conflicts = [];
+  const slotBudget = /* @__PURE__ */ new Map();
+  for (const s of Array.isArray(slots) ? slots : []) {
+    if (s && s.id != null) slotBudget.set(s.id, { budget: s.pct, used: 0, priority: s.priority ?? 0 });
+  }
+  const byCode = /* @__PURE__ */ new Map();
+  for (const sig of Array.isArray(signals) ? signals : []) {
+    if (!sig || !sig.slotId || !sig.code) continue;
+    const prev = byCode.get(sig.code);
+    const curP = slotBudget.get(sig.slotId)?.priority ?? 0;
+    if (prev && (slotBudget.get(prev.slotId)?.priority ?? 0) >= curP) {
+      conflicts.push({ code: sig.code, winner: prev.slotId, loser: sig.slotId, rule: "priority" });
+      continue;
+    }
+    if (prev) conflicts.push({ code: sig.code, winner: sig.slotId, loser: prev.slotId, rule: "priority" });
+    byCode.set(sig.code, sig);
+  }
+  let globalUsed = usedTodayPct;
+  const allocations = [];
+  for (const sig of byCode.values()) {
+    const slot = slotBudget.get(sig.slotId);
+    if (!slot) {
+      gated.push({ ...sig, approvedPct: 0, cappedBy: "no-slot" });
+      continue;
+    }
+    let pct2 = Number.isFinite(+sig.targetPct) ? +sig.targetPct : 0;
+    let cappedBy = null;
+    if (pct2 > BUDGET_GATES.DEFAULT_SINGLE_PCT) {
+      pct2 = BUDGET_GATES.DEFAULT_SINGLE_PCT;
+      cappedBy = "single";
+    }
+    if (globalUsed + pct2 > BUDGET_GATES.DAILY_CHANGE) {
+      const room = Math.max(0, BUDGET_GATES.DAILY_CHANGE - globalUsed);
+      if (room <= 0) {
+        gated.push({ ...sig, approvedPct: 0, cappedBy: "daily" });
+        continue;
+      }
+      pct2 = room;
+      cappedBy = "daily";
+    }
+    if (slot.used + pct2 > slot.budget) {
+      const room = Math.max(0, slot.budget - slot.used);
+      if (room <= 0) {
+        gated.push({ ...sig, approvedPct: 0, cappedBy: "slot" });
+        continue;
+      }
+      pct2 = Math.min(pct2, room);
+      cappedBy = cappedBy || "slot";
+    }
+    slot.used += pct2;
+    globalUsed += pct2;
+    allocations.push({ slotId: sig.slotId, code: sig.code, approvedPct: +pct2.toFixed(4), cappedBy, estAmt: +(totalEquity * pct2).toFixed(0) });
+  }
+  return {
+    allocations,
+    conflicts,
+    gated,
+    usedPct: +globalUsed.toFixed(4),
+    remainingPct: +(BUDGET_GATES.DAILY_CHANGE - globalUsed).toFixed(4)
+  };
+}
+
+// src/slippage_model.js
+function dynamicSlip({ buyAmt, turnover, sealWeak = false, reopen = false, r0 = 0.25 } = {}) {
+  const r0v = Number.isFinite(+r0) && +r0 > 0 ? +r0 : 0.25;
+  const base = 2e-4;
+  let hasCapacity = false;
+  let slip = base;
+  if (Number.isFinite(+buyAmt) && +buyAmt > 0 && Number.isFinite(+turnover) && +turnover > 0) {
+    const r = +buyAmt / +turnover;
+    if (r > 0) {
+      slip += 1e-3 * Math.sqrt(r / r0v);
+      hasCapacity = true;
+    }
+  }
+  if (sealWeak) slip *= 1.5;
+  if (reopen) slip *= 1.2;
+  if (!hasCapacity && !sealWeak && !reopen) return null;
+  return Math.min(slip, 5e-3);
+}
+
 // src/paper.js
 var PAPER_VERSION = "paper-v1";
 var LOT = 100;
@@ -3282,6 +3474,9 @@ var EXEC_DEFAULTS = {
   // ── 动态成交量冲击滑点 + 单笔成交量上限（执行层·随 --slip-model profile 生效）──
   volImpactCoef: 0.02,
   // 冲击系数：名义额达到参考成交额时附加的滑点比例
+  /* 【2026-11-27 拍板 B】竞价额动态滑点开关：默认关（flat 基线零变动）；显式开 +
+   * quote.jjAmt 到位时，impactSlip 改用 dynamicSlip（分母=9:25 竞价额，r0=0.25）。 */
+  auctionSlip: false,
   volCapRatio: 0.03,
   // 单笔上限=当日成交额的该比例（有 amount 时硬拒超量）
   maxOrderNotional: 2e6,
@@ -3339,7 +3534,11 @@ function effectiveRefAmount(exec, { amount = null, huanshou = null, freeFloatCap
   }
   return { amt: ref, src: "fallback" };
 }
-function impactSlip(exec, { side, notional = 0, amount = null, huanshou = null, freeFloatCap = null, profile = "trend" } = {}) {
+function impactSlip(exec, { side, notional = 0, amount = null, huanshou = null, freeFloatCap = null, profile = "trend", auctionAmt = null } = {}) {
+  if (exec.auctionSlip === true && Number.isFinite(+auctionAmt) && +auctionAmt > 0 && side === "buy") {
+    const dyn = dynamicSlip({ buyAmt: notional, turnover: auctionAmt });
+    if (dyn != null) return Math.max(0, dyn - 2e-4);
+  }
   const coef = exec.volImpactCoef || 0;
   if (!(coef > 0)) return 0;
   const { amt } = effectiveRefAmount(exec, { amount, huanshou, freeFloatCap, profile });
@@ -3617,7 +3816,8 @@ var RISK_REJECT = {
   DAILY_CHANGE: "\u5355\u65E5\u8D26\u6237\u4ED3\u4F4D\u53D8\u52A8\u8D85\u8FC7 20% \u603B\u8D44\u4EA7\u4E0A\u9650",
   DD_CAP: "\u8D26\u6237\u56DE\u64A4\u89E6\u53D1\u52A8\u6001\u964D\u4ED3\uFF0C\u672C\u6B21\u59D4\u6258\u5C06\u7A81\u7834\u5F53\u524D\u4ED3\u4F4D\u4E0A\u9650",
   SECTOR_LIMIT: "\u677F\u5757\u66B4\u9732\u8D85\u8FC7\u4E0A\u9650\uFF0C\u5F3A\u884C\u62D2\u7EDD\u4E70\u5165\uFF08\u7CFB\u7EDF\u6027\u98CE\u9669\uFF09",
-  SINGLE_STOCK_CAP: "\u5355\u7968\u6301\u4ED3\u5360\u6BD4\u8D85\u8FC7\u786C\u4E0A\u9650\uFF08\u540C\u7968\u591A\u5355/\u8DE8\u65E5\u5408\u5E76\u4E0D\u5F97\u7A81\u7834\uFF09"
+  SINGLE_STOCK_CAP: "\u5355\u7968\u6301\u4ED3\u5360\u6BD4\u8D85\u8FC7\u786C\u4E0A\u9650\uFF08\u540C\u7968\u591A\u5355/\u8DE8\u65E5\u5408\u5E76\u4E0D\u5F97\u7A81\u7834\uFF09",
+  BUDGET: "\u98CE\u9669\u9884\u7B97\u95F8\uFF1A\u672C\u7968\u672A\u83B7\u69FD\u4F4D\u9884\u7B97\u6279\u51C6\uFF08\u69FD\u4F4D\u8017\u5C3D/\u88AB\u66F4\u9AD8\u4F18\u5148\u7EA7\u69FD\u4F4D\u6324\u5360/\u5168\u5C40\u65E5\u989D\u5EA6\u7528\u5C3D\uFF09"
 };
 function riskGuard(acct, order, quote, ctx = {}) {
   const stats = accountStats(acct);
@@ -3626,6 +3826,16 @@ function riskGuard(acct, order, quote, ctx = {}) {
   if (!(total > 0)) return { ok: false, reason: "BAD_ACCOUNT", detail: "\u8D26\u6237\u603B\u8D44\u4EA7 \u2264 0\uFF0C\u65E0\u6CD5\u505A\u98CE\u63A7\u6821\u9A8C" };
   if (order?.side === "sell") {
     return { ok: true, cap: 1, drawdown: stats.drawdown, note: "\u5356\u51FA\u65B9\u5411\u4E0D\u53D7\u4ED3\u4F4D\u53D8\u52A8\u4E0E\u964D\u4ED3\u4E0A\u9650\u7EA6\u675F" };
+  }
+  const budget = ctx.budget;
+  if (budget && budget.ok === false) {
+    return {
+      ok: false,
+      reason: RISK_REJECT.BUDGET,
+      detail: `\u9884\u7B97\u95F8\uFF08\u69FD\u4F4D ${budget.slotId || "mainline"}\uFF09\uFF1A${budget.detail || "\u672A\u83B7\u69FD\u4F4D\u9884\u7B97\u6279\u51C6"}`,
+      drawdown: stats.drawdown,
+      budget
+    };
   }
   const px = fillPrice(+(quote || {}).price, "buy", order?.slip ?? DEFAULT_SLIP);
   const qty = Math.max(0, Math.floor(+order?.qty || 0));
@@ -3809,7 +4019,7 @@ function submitOrder(acct, order, quote, ctx = {}) {
   }
   let slipImpact = 0;
   if (profileMode) {
-    slipImpact = impactSlip(_execCtx, { side: order.side, notional: v.gross, amount: quote && quote.amount != null ? +quote.amount : null, huanshou: quote && quote.huanshou != null ? +quote.huanshou : null, freeFloatCap: quote && quote.freeFloatCap != null ? +quote.freeFloatCap : null, profile: prof });
+    slipImpact = impactSlip(_execCtx, { side: order.side, notional: v.gross, amount: quote && quote.amount != null ? +quote.amount : null, huanshou: quote && quote.huanshou != null ? +quote.huanshou : null, freeFloatCap: quote && quote.freeFloatCap != null ? +quote.freeFloatCap : null, profile: prof, auctionAmt: quote && quote.jjAmt != null ? +quote.jjAmt : null });
   }
   const baseSlip = slipBase != null ? slipBase : order.slip ?? null;
   const slip = Math.min(EXEC_SLIP_MAX, (baseSlip != null ? baseSlip : DEFAULT_SLIP) + slipImpact);
@@ -3912,6 +4122,54 @@ function batchSubmit(acct, items, day, opts = {}) {
   const results = [];
   let todayBuy = (acct.pending || []).filter((p) => p.side === "buy" && p.submitDate === date).reduce((a, p) => a + (p.estGross || 0) + (p.estFee || 0), 0);
   const doneCodes = /* @__PURE__ */ new Set();
+  let budgetByCode = null;
+  if (Array.isArray(opts.budgetSlots) && opts.budgetSlots.length) {
+    const stats0 = accountStats(cur);
+    if (stats0.total > 0) {
+      const sigs = [];
+      const seenSig = /* @__PURE__ */ new Set();
+      for (const raw of Array.isArray(items) ? items : []) {
+        const c = String(raw?.code || raw?.symbol || "").trim();
+        if (!c || seenSig.has(c)) continue;
+        seenSig.add(c);
+        sigs.push({
+          slotId: raw?.slotId || "mainline",
+          code: c,
+          targetPct: Number.isFinite(+raw?.pct) ? +raw.pct : BUDGET_GATES.DEFAULT_SINGLE_PCT
+        });
+      }
+      const plan = allocateBudget({ totalEquity: stats0.total, usedTodayPct: 0, slots: opts.budgetSlots, signals: sigs });
+      const byCode = /* @__PURE__ */ new Map();
+      for (const a of plan.allocations) {
+        byCode.set(String(a.code), {
+          ok: true,
+          slotId: a.slotId,
+          approvedPct: a.approvedPct,
+          cappedBy: a.cappedBy || null,
+          detail: `\u9884\u7B97\u6279\u51C6 ${(a.approvedPct * 100).toFixed(1)}% \u51C0\u503C${a.cappedBy ? `\uFF08\u88AB ${a.cappedBy} \u5C42\u622A\u77ED\uFF09` : ""}`
+        });
+      }
+      for (const g of plan.gated) {
+        byCode.set(String(g.code), {
+          ok: false,
+          slotId: g.slotId,
+          cappedBy: g.cappedBy,
+          detail: { slot: "\u69FD\u4F4D\u9884\u7B97\u5DF2\u7528\u5C3D", daily: "\u5168\u5C40\u5355\u65E5\u989D\u5EA6\uFF0820%\uFF09\u5DF2\u7528\u5C3D", "no-slot": "\u65E0\u5BF9\u5E94\u9884\u7B97\u69FD\u4F4D\uFF08\u69FD\u4F4D\u672A\u914D\u7F6E\uFF09" }[g.cappedBy] || "\u672A\u83B7\u69FD\u4F4D\u9884\u7B97\u6279\u51C6"
+        });
+      }
+      for (const c of plan.conflicts) {
+        if (!byCode.has(String(c.code))) {
+          byCode.set(String(c.code), {
+            ok: false,
+            slotId: c.loser,
+            cappedBy: "conflict",
+            detail: `\u540C\u7968\u8DE8\u69FD\u51B2\u7A81\uFF1A\u88AB\u66F4\u9AD8\u4F18\u5148\u7EA7\u69FD\u4F4D\u300C${c.winner}\u300D\u5360\u7528\uFF08\u672C\u69FD ${c.loser} \u8BA9\u4F4D\uFF09`
+          });
+        }
+      }
+      budgetByCode = byCode;
+    }
+  }
   const lhbCache = /* @__PURE__ */ new Map();
   for (const raw of Array.isArray(items) ? items : []) {
     const code = String(raw?.code || raw?.symbol || "").trim();
@@ -3964,9 +4222,11 @@ function batchSubmit(acct, items, day, opts = {}) {
       const stats = accountStats(cur);
       const sizingSlip = exec.mode === "strict" ? exec.slipNonLimit : DEFAULT_SLIP;
       const px = fillPrice(+quote.price, "buy", sizingSlip);
-      const r = qtyByAssetPct(stats.total, +raw.pct, px, { cash: cur.cash });
+      const bPct = budgetByCode ? budgetByCode.get(code) : null;
+      const effPct = bPct && bPct.ok && Number.isFinite(+bPct.approvedPct) ? Math.min(+raw.pct, +bPct.approvedPct) : +raw.pct;
+      const r = qtyByAssetPct(stats.total, effPct, px, { cash: cur.cash });
       qty = r.qty;
-      row.capped = r.capped;
+      row.capped = r.capped || (bPct && bPct.ok && bPct.cappedBy ? `slot:${bPct.cappedBy}` : null);
     }
     if (exec.slipModel === "profile" && (exec.volCapRatio > 0 || exec.maxOrderNotional > 0) && qty != null && qty > 0 && quote && quote.price > 0) {
       const p0 = +quote.price;
@@ -3999,7 +4259,7 @@ function batchSubmit(acct, items, day, opts = {}) {
     }
     if (checkRisk) {
       const sizingSlip = exec.mode === "strict" ? exec.slipNonLimit : DEFAULT_SLIP;
-      const g = riskGuard(cur, { side: "buy", qty, slip: sizingSlip, sector: raw?.sector || raw?.hybk || null }, quote, { todayBuyAmount: todayBuy, exec, regimeCap: opts.regimeCap, singleStockCap: opts.singleStockCap != null ? opts.singleStockCap : opts.perStockCap != null ? opts.perStockCap : 0.2 });
+      const g = riskGuard(cur, { side: "buy", qty, slip: sizingSlip, sector: raw?.sector || raw?.hybk || null }, quote, { todayBuyAmount: todayBuy, exec, regimeCap: opts.regimeCap, singleStockCap: opts.singleStockCap != null ? opts.singleStockCap : opts.perStockCap != null ? opts.perStockCap : 0.2, budget: budgetByCode ? budgetByCode.get(code) : void 0 });
       if (!g.ok) {
         row.status = "blocked";
         row.stage = "risk";
@@ -4823,7 +5083,7 @@ function quotesFromDay(day) {
   const out2 = {};
   for (const h of day?.hot || []) {
     if (h?.code && h.close != null && Number.isFinite(+h.close)) {
-      out2[h.code] = { code: h.code, name: h.name || "", price: +h.close, changePct: h.change_pct ?? null, huanshou: h.huanshou ?? null, src: "hot" };
+      out2[h.code] = { code: h.code, name: h.name || "", price: +h.close, changePct: h.change_pct ?? null, huanshou: h.huanshou ?? null, jjAmt: h.jjAmt ?? null, src: "hot" };
     }
   }
   for (const l of day?.lhb || []) {
@@ -4839,6 +5099,8 @@ function quotesFromDay(day) {
       price: +q.price,
       changePct: q.changePct ?? null,
       prevClose: q.prevClose ?? null,
+      jjAmt: q.jjAmt ?? null,
+      // 2026-11-27 竞价额（auctionSlip 容量项分母）
       src: q.src || "live"
     };
   }
@@ -6181,15 +6443,18 @@ function buildRegime(input) {
   if (!day) return null;
   const range = (pick2(input, "signals.dailyReport.sections") || []).find((x) => x && x.id === "regime" && x.position && x.position.range);
   const capKey = pick2(input, "signals.dailyReport.tag.key") || day.regime?.key || null;
-  const posRec = reconcilePosition({ score: day.score, regimeKey: capKey });
+  const ALERT_ONLY = TIER_MODE_FLAG.mode === "alert_only";
+  const posRec = ALERT_ONLY ? null : reconcilePosition({ score: day.score, regimeKey: capKey });
   const regime = {
     key: capKey ?? day.regime?.key ?? null,
     label: posRec && posRec.cap && posRec.cap.label || day.regime?.label || null,
     score: day && Number.isFinite(day.score) ? day.score : null,
     // 大盘情绪分（0-100，任务一·盘中温度计播报用）
-    cap: posRec && posRec.cap && Number.isFinite(posRec.cap.maxPos) ? posRec.cap.maxPos : Number.isFinite(day.regime?.cap) ? day.regime.cap : null,
-    position_range: posRec ? posRec.finalRange : range ? range.position.range : null,
-    positionReconcile: posRec
+    cap: ALERT_ONLY ? null : posRec && posRec.cap && Number.isFinite(posRec.cap.maxPos) ? posRec.cap.maxPos : Number.isFinite(day.regime?.cap) ? day.regime.cap : null,
+    position_range: ALERT_ONLY ? null : posRec ? posRec.finalRange : range ? range.position.range : null,
+    positionReconcile: ALERT_ONLY ? null : posRec,
+    marketTierVersion: marketTierVersion(),
+    alertOnly: ALERT_ONLY
   };
   return applyClusteringBubbleOverride(regime, input);
 }
@@ -7443,6 +7708,8 @@ function readExecSettings() {
   const trancheCapLimit = capRaw != null && String(capRaw).trim() !== "" ? Math.max(1, Math.floor(rd("execTrancheCapLimit", 12))) : null;
   const exec = {
     slipModel: profile ? "profile" : "flat",
+    auctionSlip: !!profile,
+    // 2026-11-27 拍板启用：profile 剖面开启即启用竞价额容量项（r0=0.25）
     limitFillProb: !!limitFill,
     limitUpFillRatio: Math.min(1, Math.max(0, rd("execUpRatio", 0.5))),
     limitDownFillProb: Math.min(1, Math.max(0, rd("execDownProb", 0.5))),
@@ -7502,6 +7769,7 @@ var UNI = null;
 var UNI_META = {};
 var QMAP = {};
 var LIVEQ = {};
+var AUCTION_AMT = /* @__PURE__ */ new Map();
 var LIVE_AT = null;
 var LIVE_FAIL = [];
 var LIVE_BUSY = false;
@@ -7724,12 +7992,20 @@ function loadUniverseStaged() {
   return { liteP };
 }
 var SYS = null;
+var BUDGET_LEDGER = null;
 async function loadSysAccount() {
   try {
     const r = await dget("./data/paper/account.json?_=" + Date.now(), { cache: "no-store" });
     SYS = r.ok ? await r.json() : null;
   } catch {
     SYS = null;
+  }
+  try {
+    const rb = await dget("./data/risk_budget_preview.json?_=" + Date.now(), { cache: "no-store" });
+    const list = rb.ok ? await rb.json() : [];
+    BUDGET_LEDGER = Array.isArray(list) && list.length ? list[list.length - 1] : null;
+  } catch {
+    BUDGET_LEDGER = null;
   }
   renderSysPanel();
 }
@@ -7778,7 +8054,19 @@ function renderSysPanel() {
       <td class="num">${num2(t.price, 3)}</td><td class="num">${num2(t.net)}</td></tr>`).join("")}
     </tbody></table></div>` : ""}
     ${logs.length ? `<div class="bf-foot" style="margin-top:8px">\u5F15\u64CE\u65E5\u5FD7\uFF08\u672B 3 \u6761\uFF09\uFF1A</div>${logs.map((l) => `<div class="dw-note">${esc(l.date || "")} ${esc(l.text || "")}</div>`).join("")}` : ""}
+    ${budgetLine()}
   `;
+}
+function budgetLine() {
+  const b = BUDGET_LEDGER;
+  if (!b || !b.slots || !b.slots.length) return "";
+  const eq = Number.isFinite(+b.equity) ? (+b.equity).toLocaleString() : "\u2014";
+  const slotTxt = b.slots.map((s) => `${esc(s.id)}\uFF08pct ${((s.pct || 0) * 100).toFixed(0)}%\uFF09`).join(" \uFF0F ");
+  const sigIn = Number.isFinite(+b.signalsIn) ? +b.signalsIn : 0;
+  const pct2 = (x) => Number.isFinite(+x) ? (+x * 100).toFixed(1) + "%" : "\u2014";
+  const state = sigIn > 0 ? `\u5F53\u65E5\u4FE1\u53F7 <b>${sigIn}</b> \u6761 \uFF5C \u5DF2\u7528 <b>${pct2(b.usedPct)}</b> \uFF5C \u5269\u4F59 <b>${pct2(b.remainingPct)}</b>\uFF08\u5168\u5C40\u65E5\u989D\u5EA6 20% \u53E3\u5F84\uFF09` : "\u5F53\u65E5\u65E0\u4FE1\u53F7\u5206\u914D\uFF08\u96F6\u6210\u4EA4/\u51B0\u70B9\u671F\uFF0C\u9884\u7B97\u95F8\u672A\u89E6\u53D1\uFF09";
+  const dateTxt = esc(b.date || b.trade_date || "");
+  return `<div class="bf-foot" style="margin-top:8px">\u98CE\u9669\u9884\u7B97\uFF08${dateTxt} \u53F0\u8D26\xB7\u4E0E\u51B3\u7B56\u95F8\u540C\u53E3\u5F84\uFF09\uFF1A${state}\uFF5C\u69FD\u4F4D: ${slotTxt}\uFF5C\u51C0\u503C ${esc(eq)}${b.equity === 0 ? ' <span class="warn">\u26A0 \u53F0\u8D26 equity=0\uFF08\u53D6\u6570\u5F02\u5E38\uFF09</span>' : ""}</div>`;
 }
 async function boot() {
   try {
@@ -7808,6 +8096,19 @@ async function boot() {
     const last = days[days.length - 1] || {};
     LAST_DATE = last.trade_date || null;
     QMAP = quotesFromDay(last);
+    try {
+      const aRes = await dget("./data/auction_score.json?_=" + Date.now(), { cache: "no-store" });
+      if (aRes.ok) {
+        const aDays = await aRes.json();
+        const hit = (Array.isArray(aDays) ? aDays : []).find((x) => x && x.trade_date === LAST_DATE);
+        AUCTION_AMT = /* @__PURE__ */ new Map();
+        for (const it of hit && hit.items || []) {
+          if (it && it.c && Number.isFinite(+it.jjAmt) && +it.jjAmt > 0) AUCTION_AMT.set(String(it.c), +it.jjAmt);
+        }
+      }
+    } catch {
+      AUCTION_AMT = /* @__PURE__ */ new Map();
+    }
     try {
       const ztRes = await dget("./data/ztpool_history.json?_=" + Date.now(), { cache: "no-store" });
       if (ztRes.ok) {
@@ -8717,11 +9018,13 @@ function currentPicks() {
   const score = day.emotion && day.emotion.value != null ? day.emotion.value : null;
   if (!PICKS || PICKS.asOf !== (day.trade_date || null)) {
     const ztpool = ZT_POOL_MAP && day.trade_date ? ZT_POOL_MAP.get(String(day.trade_date).replace(/\D/g, "")) || [] : [];
+    const seatsDetail = day.summary && day.summary.seats && day.summary.seats.detail || null;
     PICKS = recommendPicks(day, {
       emotionScore: score,
       topN: PICK_TOP_N,
       stopLossPct: POS_CFG.stopLoss,
-      ztpool
+      ztpool,
+      seatsDetail
     });
   }
   return PICKS;
@@ -8823,7 +9126,7 @@ function renderPicks() {
   }
   if (note) {
     const n = r.note;
-    note.innerHTML = `<span class="${n.level === "blocked" ? "bf-warn" : "muted"}">${esc(n.text)}</span> \u6392\u5E8F\u4F9D\u636E\uFF1A<b>\u8FDE\u677F\u6982\u7387\u8FBE\u95E8\u69DB\u7684\u7F6E\u9876\u6253\u6807\u7B7E</b>\uFF0C\u5176\u4F59\u6309\u9884\u6D4B\u4E0A\u6DA8\u6982\u7387\u964D\u5E8F\uFF08\u57FA\u4E8E ${r.pred && r.pred.baselineN || 975} \u4E2A\u6DA8\u505C\u6837\u672C\uFF0C\u57FA\u51C6\u4E0A\u6DA8\u5360\u6BD4 ${r.pred && r.pred.baselineUp || 55.3}%\uFF1B\u8FDE\u677F\u6982\u7387\u57FA\u4E8E\u540C\u6279\u6837\u672C\u7684 ${r.pred && r.pred.streakBaselineN || 976} \u4F8B\u5206\u5C42\u7EDF\u8BA1\uFF0C\u57FA\u51C6\u518D\u6DA8\u505C\u7387 ${r.streakBaseline == null ? 21.8 : r.streakBaseline}%\uFF09\u3002\u5254\u9664\u89C4\u5219\uFF1A\u6362\u624B\u226525%\u3001\u8FDE\u677F\u22655\u3001\u5317\u4EA4\u6240\u3001ST\u3001\u4EC5\u5C0F\u989D\u5916\u8D44\u91D1\u4E14\u65E0\u6DA8\u505C\u3002\u6570\u636E\u53D6\u81EA\u5F53\u65E5\u699C\uFF08\u533A\u95F4\u7D2F\u8BA1\u699C\u4E0E\u65B0\u80A1\u5DF2\u5254\u9664\uFF09\u3002<b>\u6982\u7387\u662F\u5386\u53F2\u7EDF\u8BA1\uFF0C\u4E0D\u662F\u6536\u76CA\u627F\u8BFA</b>\uFF0C\u4E14<b>\u4E0D\u6784\u6210\u6295\u8D44\u5EFA\u8BAE</b>\uFF0C\u4EC5\u4F9B\u6A21\u62DF\u76D8\u7EC3\u4E60\u53C2\u8003\uFF1B\u4E70\u5356\u7531\u4F60\u81EA\u884C\u5224\u65AD\u3002`;
+    note.innerHTML = `<span class="${n.level === "blocked" ? "bf-warn" : "muted"}">${esc(n.text)}</span> \u6392\u5E8F\u4F9D\u636E\uFF1A<b>\u8FDE\u677F\u6982\u7387\u8FBE\u95E8\u69DB\u7684\u7F6E\u9876\u6253\u6807\u7B7E</b>\uFF0C\u5176\u4F59\u6309\u9884\u6D4B\u4E0A\u6DA8\u6982\u7387\u964D\u5E8F\uFF08\u57FA\u4E8E ${r.pred && r.pred.baselineN || 18118} \u4E2A\u6DA8\u505C\u6837\u672C\uFF0C\u57FA\u51C6\u4E0A\u6DA8\u5360\u6BD4 ${r.pred && r.pred.baselineUp || 58.9}%\uFF1B\u8FDE\u677F\u6982\u7387\u57FA\u4E8E\u540C\u6279\u6837\u672C\u7684 ${r.pred && r.pred.streakBaselineN || 976} \u4F8B\u5206\u5C42\u7EDF\u8BA1\uFF0C\u57FA\u51C6\u518D\u6DA8\u505C\u7387 ${r.streakBaseline == null ? 21.8 : r.streakBaseline}%\uFF09\u3002\u5254\u9664\u89C4\u5219\uFF1A\u6362\u624B\u226525%\u3001\u8FDE\u677F\u22655\u3001\u5317\u4EA4\u6240\u3001ST\u3001\u4EC5\u5C0F\u989D\u5916\u8D44\u91D1\u4E14\u65E0\u6DA8\u505C\u3002\u6570\u636E\u53D6\u81EA\u5F53\u65E5\u699C\uFF08\u533A\u95F4\u7D2F\u8BA1\u699C\u4E0E\u65B0\u80A1\u5DF2\u5254\u9664\uFF09\u3002<b>\u6982\u7387\u662F\u5386\u53F2\u7EDF\u8BA1\uFF0C\u4E0D\u662F\u6536\u76CA\u627F\u8BFA</b>\uFF0C\u4E14<b>\u4E0D\u6784\u6210\u6295\u8D44\u5EFA\u8BAE</b>\uFF0C\u4EC5\u4F9B\u6A21\u62DF\u76D8\u7EC3\u4E60\u53C2\u8003\uFF1B\u4E70\u5356\u7531\u4F60\u81EA\u884C\u5224\u65AD\u3002`;
   }
 }
 function qtyBySuggestWeight(code) {
@@ -9149,7 +9452,7 @@ function batchDay() {
   for (const code of Object.keys(LIVEQ)) {
     const q = LIVEQ[code];
     if (!q || !Number.isFinite(+q.price)) continue;
-    quotes[code] = { code, name: q.name, price: +q.price, changePct: q.changePct ?? null, prevClose: q.prevClose ?? null, src: "live" };
+    quotes[code] = { code, name: q.name, price: +q.price, changePct: q.changePct ?? null, prevClose: q.prevClose ?? null, jjAmt: AUCTION_AMT.get(String(code)) ?? null, src: "live" };
   }
   return { ...day, quotes: { ...day.quotes || {}, ...quotes } };
 }
@@ -9640,7 +9943,7 @@ async function settleByLive(date) {
   const quotes = {};
   for (const c of codes) {
     const q = LIVEQ[c];
-    if (q && Number.isFinite(+q.price)) quotes[c] = { code: c, name: q.name, price: +q.price, changePct: q.changePct ?? null, prevClose: q.prevClose ?? null, tickDate: q.tickDate ?? null, src: "live" };
+    if (q && Number.isFinite(+q.price)) quotes[c] = { code: c, name: q.name, price: +q.price, changePct: q.changePct ?? null, jjAmt: AUCTION_AMT.get(String(c)) ?? null, prevClose: q.prevClose ?? null, tickDate: q.tickDate ?? null, src: "live" };
   }
   const stale = Object.values(quotes).filter((q) => q.tickDate && q.tickDate !== today);
   if (stale.length) {
@@ -9934,18 +10237,6 @@ $("logCopy")?.addEventListener("click", doLogCopy);
 $("logClear")?.addEventListener("click", doLogClear);
 $("btDefaultPct")?.addEventListener("change", (e) => {
   BATCH = { ...BATCH, defaultPct: Math.max(0.1, +e.target.value || 5) };
-});
-document.addEventListener("keydown", (e) => {
-  const t = e.target;
-  const typing = !!t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.isContentEditable);
-  if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key === "6") {
-    const z = document.getElementById("zone-paper");
-    if (z) {
-      e.preventDefault();
-      z.scrollIntoView({ block: "start", behavior: "smooth" });
-    }
-  }
 });
 boot();
 
