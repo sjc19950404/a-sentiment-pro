@@ -282,7 +282,7 @@ test('预期收益：同时给出「收盘价买入」与「开盘价买入」�
   assert.ok(e.atClose && Number.isFinite(e.atClose.median));
   assert.ok(e.atOpen && Number.isFinite(e.atOpen.median));
   assert.equal(e.atClose.group, '2 连板 + 低换手');
-  assert.equal(e.atClose.n, 72);
+  assert.equal(e.atClose.n, 570);
 });
 
 test('预期收益：正期望必须附「别开盘追高」的警告（实测开盘口径是负期望）', () => {

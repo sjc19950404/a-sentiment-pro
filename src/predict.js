@@ -341,10 +341,17 @@ export function predictUpProb(c, ctx = {}) {
 /**
  * 期望收益区间（**分组统计的中位数**，不是预测）。
  *
- * 两个口径都必须给出，因为实测差异巨大且方向相反：
- *   buyAtClose：T 日收盘价买入 → T+1 收盘（实测正期望）
- *   buyAtOpen ：T+1 开盘价买入 → T+1 收盘（实测**负期望**）
+ * 两个口径都必须给出：
+ *   atClose：T 日收盘价买入 → T+1 收盘（涨停各组实测正期望）
+ *   atOpen ：T+1 开盘价买入 → T+1 收盘（涨停各组实测中位 **0.00%，无正期望**）
  * 这正是本引擎要给用户的最重要一条提醒：**别开盘追高**。
+ *
+ * 【2026-12-02 全档重测】277 交易日候选池，腾讯 qfq 日K 同源口径（proxy.finance.qq.com
+ * newfqkline，与 fetch_breadth 的 K线 shard 同一端点；T 收→T+1 收 / T+1 开→T+1 收）。
+ * 分组次序 = 命中次序（更特殊的组合优先）。涨停各组 atOpen 中位恰为 0.00% 的原因：
+ * 一价日（一字板双向 + 平盘一字）占 4~38% 在 0 处形成零簇，且涨跌两侧大体对称
+ * （openP25 ≈ −3%，openP75 ≈ +3%）——中位落在零簇上，即「开盘买入的中位结局是白忙」，
+ * 下行尾部（P25 ≈ −3%）仍显著深于收盘口径，纪律不变。
  *
  * @returns {{atClose:object, atOpen:object, verdict:string, warn:string|null}}
  */
@@ -354,36 +361,41 @@ export function expectedReturn(c) {
   const turn = finite(c1.turnoverPct) ? +c1.turnoverPct : null;
   const lowTurn = turn != null && turn < 10;
 
-  // 按实测分组给中位数（数据来自 scripts/backtest_predict.mjs 的输出）
-  let atClose = { median: 0, n: 0, group: '未知' };
-  if (streak === 2 && lowTurn) atClose = { median: 4.99, n: 72, group: '2 连板 + 低换手' };
-  else if (streak >= 3 && lowTurn) atClose = { median: 4.77, n: 77, group: '3 连板以上 + 低换手' };
-  else if (streak === 1 && lowTurn) atClose = { median: 0.97, n: 515, group: '首板 + 低换手' };
-  else if (streak === 2) atClose = { median: 2.54, n: 130, group: '2 连板' };
-  else if (streak >= 3) atClose = { median: 4.77, n: 77, group: '3 连板以上' };
-  else if (streak === 1) atClose = { median: 0.64, n: 768, group: '首板' };
-  else if (finite(c1.netWan) && +c1.netWan >= 20000) atClose = { median: 1.74, n: 108, group: '净买 ≥2 亿（未涨停）' };
-
-  // 开盘追高的口径：实测为负，且越是热门越负
-  const atOpenMedian = (streak === 2 && lowTurn) ? 0.00
-    : (streak === 1 && lowTurn) ? -0.34
-      : lowTurn ? -0.28 : -0.28;
-  const atOpen = { median: atOpenMedian, n: 975, group: '全部涨停股（T+1 开盘买入）' };
+  // 实测分组表（2026-12-02 全档重测；median=T收→T+1收 中位%，openMedian=T+1开→T+1收 中位%）
+  const ER_GROUPS = [
+    { group: '2 连板 + 低换手', hit: (s, lt) => s === 2 && lt, median: 2.22, n: 570, openMedian: 0.00 },
+    { group: '3 连板以上 + 低换手', hit: (s, lt) => s >= 3 && lt, median: 9.97, n: 231, openMedian: 0.00 },
+    { group: '首板 + 低换手', hit: (s, lt) => s === 1 && lt, median: 1.70, n: 3794, openMedian: 0.00 },
+    { group: '2 连板', hit: (s) => s === 2, median: 2.24, n: 2189, openMedian: 0.00 },
+    { group: '3 连板以上', hit: (s) => s >= 3, median: 4.97, n: 1348, openMedian: 0.00 },
+    { group: '首板', hit: (s) => s === 1, median: 0.90, n: 12391, openMedian: 0.00 },
+    // 净买 ≥2 亿但未涨停：无连板证据，靠资金金额单独成组
+    { group: '净买 ≥2 亿（未涨停）', hit: null, median: 1.05, n: 246, openMedian: 0.66 },
+  ];
+  const hit = ER_GROUPS.find((g) => (g.hit ? g.hit(streak, lowTurn) : finite(c1.netWan) && +c1.netWan >= 20000));
+  const atClose = hit
+    ? { median: hit.median, n: hit.n, group: hit.group }
+    : { median: 0, n: 0, group: '未知' };
+  const atOpen = hit
+    ? { median: hit.openMedian, n: hit.n, group: `${hit.group}（T+1 开盘买入）` }
+    : { median: null, n: 0, group: '无匹配分组（T+1 开盘买入）' };
 
   let verdict;
   let warn = null;
-  // 注意：atOpenMedian 可能是 0（非负），文案不能说成「负期望」——否则自相矛盾。
-  const openDesc = atOpenMedian < 0 ? `${atOpenMedian.toFixed(2)}%（负期望）`
-    : atOpenMedian === 0 ? '0.00%（无正期望，属纯粹的波动赌注）'
-      : `${atOpenMedian.toFixed(2)}%（弱正期望）`;
+  // 注意：atOpen median 可能是 0（非负），文案不能说成「负期望」——否则自相矛盾。
+  const om = atOpen.median;
+  const openDesc = om == null ? '无同组实测'
+    : om < 0 ? `${om.toFixed(2)}%（负期望）`
+      : om === 0 ? '0.00%（无正期望，属纯粹的波动赌注）'
+        : `${om.toFixed(2)}%（弱正期望）`;
   if (atClose.median > 2 && atClose.n >= 50) {
     verdict = 'positive';
-    warn = '⚠ 这个正期望**只在「T 日收盘价」口径下成立**。实测 T+1 开盘价买入、当日收盘卖出的均收益是 '
+    warn = '⚠ 这个正期望**只在「T 日收盘价」口径下成立**。实测 T+1 开盘价买入、当日收盘卖出的中位是 '
       + `${openDesc}——涨停股次日普遍高开，开盘追进去的胜率明显低于收盘价买入。`
       + '务必等回落、别在开盘价附近直接买入。';
   } else if (atClose.median >= 0.5 && atClose.n >= 50) {
     verdict = 'weak';
-    warn = '期望为正但幅度不大（中位涨幅不到 1%），扣掉双边费用与滑点后所剩有限；'
+    warn = `期望为正但幅度不大（同组中位涨幅 ${atClose.median.toFixed(2)}%），扣掉双边费用与滑点后所剩有限；`
       + '同样不要开盘追高。';
   } else {
     verdict = 'flat';

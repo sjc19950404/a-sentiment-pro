@@ -13,6 +13,8 @@ import {
   reasonsOf, risksOf, suggestWeight, recommendPicks, applyEmotionGates,
   applyTradabilityFilters, isAdmissible, isRiskName, filterAdmissible,
 } from '../src/picks.js';
+// 净流出罚分常量：与引擎共用同一份（不手抄数字）。
+import { LHB_NET_OUTFLOW_PENALTY } from '../src/lhbfilter.js';
 
 // 构造一份最小可用的「存档日」。字段名与 archive.json 严格一致，
 // 避免测试因为字段拼错而「恰好通过」——那会让引擎上线后取不到值却无人发现。
@@ -151,6 +153,27 @@ test('综合评分：主线精确命中 > 词根命中 > 仅泛题材', () => {
   const gn = scoreCandidate({ ...base, inMainTheme: false, mainThemeMatch: null });
   assert.ok(ex.score > st.score, `精确 ${ex.score} 应 > 词根 ${st.score}`);
   assert.ok(st.score > gn.score, `词根 ${st.score} 应 > 泛题材 ${gn.score}`);
+});
+
+test('综合评分：无净买记录（涨停未上榜）不扣分；有记录净流出仍扣 10（2026-12-02 对齐 v2）', () => {
+  // 实测：涨停未上榜是全池最强组（上涨 59.4%，n=13805）——旧罚分方向与数据相反。
+  // 对齐后与 lhbfilter hasAnyRecord、predict 概率罚分三处口径统一：只有「有记录且 ≤0」
+  // 才是真净流出，才扣 LHB_NET_OUTFLOW_PENALTY.SCORE。
+  const ctx = { totalDealWan: 200000 };
+  const noRecord = scoreCandidate({ netWan: null, isZt: true, streak: 1, themes: [] }, ctx);
+  const negative = scoreCandidate({ netWan: -5000, buyWan: 0, sellWan: 0, isZt: true, streak: 1, themes: [] }, ctx);
+  const zero = scoreCandidate({ netWan: 0, buyWan: 0, sellWan: 0, isZt: true, streak: 1, themes: [] }, ctx);
+  const positive = scoreCandidate({ netWan: 3000, buyWan: 5000, sellWan: 2000, isZt: true, streak: 1, themes: [] }, ctx);
+  assert.equal(noRecord.penalty, 0, '无净买记录不得扣综合分');
+  assert.equal(noRecord.outflowText, null, '未扣分不得产出扣分说明');
+  // 同基础分（fund=0、流动性=0）下，净流出票恰好比无记录票低一个罚分值（0 分下限夹取后）
+  assert.equal(negative.score, Math.max(0, noRecord.score - LHB_NET_OUTFLOW_PENALTY.SCORE),
+    '净流出票应比无记录票低 10 分（受 0 分下限约束）');
+  assert.equal(negative.penalty, LHB_NET_OUTFLOW_PENALTY.SCORE, '净买为负（有记录）仍须扣固定分');
+  assert.ok(negative.score < negative.rawScore, '净流出票分数必须低于扣前原始分');
+  assert.match(negative.outflowText, /扣 10 分/);
+  assert.equal(zero.penalty, LHB_NET_OUTFLOW_PENALTY.SCORE, '净买为 0（有记录）同样扣分');
+  assert.equal(positive.penalty, 0, '净买为正不扣分');
 });
 
 // ────────────────────── 三、候选池去噪（口径纪律） ──────────────────────
