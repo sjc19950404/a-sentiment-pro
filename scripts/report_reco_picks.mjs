@@ -120,6 +120,77 @@ function auctionOf(code, auctionMap) {
   };
 }
 
+/* ═══ 2026-12-02 隔夜委托竞价自动判定（用户定义）═══
+ * 正面条件：缩量硬板 + 封单大 + 换手少 + 早封盘 + 合力足 + 龙头主线/前排支线。
+ * 判据全部复用 src/picks.js 同源规则，**不新拍阈值**：
+ *   封板晚  fbt >= LATE_SEAL_TIME(100000, picks.js:620)
+ *   封单弱  fund/ltsz <= 5%（lockedSeal 5%, picks.js:647 的反向）
+ *   换手高  hs >= 5%（shrinkBoard 5%, picks.js:646 的反向）
+ *   烂板    zbc > 0（盘中开板, picks.js:661）
+ *   合力足  机构/北向/游资逐票净买合计 > 0（有席位明细才算，无则如实标注不猜）
+ *   龙头    gateTags 含「核心龙头」；「前排支线」全库无落档口径，不编造。
+ * 铁律：label 中所有实测数字从落档字段动态插值，不写死。
+ */
+const OVERNIGHT_CFG = Object.freeze({
+  lateSeal: 100000,   // 与 picks.js LATE_SEAL_TIME 同源
+  sealPct: 5,         // 与 picks.js lockedSeal 5% 同源
+  turnPct: 5,         // 与 picks.js shrinkBoard 5% 同源
+});
+
+function overnightOf(code, p, ztMap, featMap) {
+  const z = ztMap.get(String(code)) || null;
+  const f = featMap.get(String(code)) || null;
+  const reasons = [];
+  let fund = null, hs = null, fbt = null, zbc = null, sealRatio = null;
+  if (!z) {
+    reasons.push('当日涨停池无档（非涨停或未落档）');
+  } else {
+    fund = yi(z.fund);
+    hs = num2(z.hs);
+    fbt = hhmmss(z.fbt);
+    zbc = Number.isFinite(+z.zbc) ? Math.floor(+z.zbc) : null;
+    sealRatio = (z.ltsz > 0 && z.fund > 0) ? +(+z.fund / +z.ltsz * 100).toFixed(2) : 0;
+    if (zbc && zbc > 0) reasons.push('烂板（炸板 ' + zbc + ' 次）');
+    if (Number.isFinite(+z.fbt) && +z.fbt >= OVERNIGHT_CFG.lateSeal) {
+      reasons.push('封板晚（首封 ' + fbt + ' ≥ 10:00）');
+    }
+    if (sealRatio <= OVERNIGHT_CFG.sealPct) {
+      reasons.push('封单弱（' + (fund == null ? '无档' : fund + ' 亿') + '，占流通市值 ' + sealRatio + '% ≤ ' + OVERNIGHT_CFG.sealPct + '%）');
+    }
+    if (hs == null || hs >= OVERNIGHT_CFG.turnPct) {
+      reasons.push('换手高（' + (hs == null ? '无档' : hs + '%') + ' ≥ ' + OVERNIGHT_CFG.turnPct + '%）');
+    }
+  }
+  // 合力足：逐票三类净买合计 > 0；无当日席位明细就明说不足，不用市场级数据冒充个股合力。
+  const nets = f && [f.instNetWan, f.northNetWan, f.hotNetWan].filter((v) => v != null);
+  let forceNetWan = null;
+  if (!f || !f.onLhb || !nets || nets.length < 3) {
+    reasons.push('合力不足（无当日龙虎榜逐票席位明细，不猜机构/北向/游资）');
+  } else {
+    forceNetWan = +nets.reduce((a, b) => a + b, 0).toFixed(2);
+    if (!(forceNetWan > 0)) reasons.push('合力不足（机构/北向/游资净买合计 ' + forceNetWan + ' 万 ≤ 0）');
+  }
+  const tags = Array.isArray(p.gateTags) ? p.gateTags : [];
+  const leaderTag = tags.includes('核心龙头');
+  if (!leaderTag) reasons.push('无核心龙头落档标签（前排支线无落档口径，不猜）');
+
+  const verdict = reasons.length ? '❌禁止隔夜' : '✅可隔夜候选';
+  return {
+    verdict,
+    // 用户要的直接结论格式：通过只给 ✅；不通过括号里逐条列真实原因，不用人工翻备注
+    label: verdict === '✅可隔夜候选' ? verdict : verdict + '（' + reasons.join(' / ') + '）',
+    reasons,
+    checks: {
+      ztInPool: !!z, firstSeal: fbt, breakCount: zbc,
+      sealFundYi: fund, sealRatioPct: sealRatio, turnoverPct: hs,
+      forceNetWan, leaderTag,
+    },
+    caliber: '判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；'
+      + '换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；'
+      + '龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。',
+  };
+}
+
 // 当日涨停池：ztpool_history 按日匹配 day.trade_date（归一化去非数字）
 function loadZtpoolForDay(dateStr) {
   try {
@@ -196,9 +267,10 @@ function main() {
     streakTop: !!p.streakTop,
     gateTags: p.gateTags || null,
     suggestWeight: p.suggestWeight != null ? p.suggestWeight : null,
-    // ↓ 2026-12-02 增量字段（原字段全部保留）：备注 + 竞价关联
+    // ↓ 2026-12-02 增量字段（原字段全部保留）：备注 + 竞价关联 + 隔夜判定
     note: noteOf(p.code, p, ztMap, featMap, mainThemeName),
     auction: auctionOf(p.code, auctionMap),
+    overnight: overnightOf(p.code, p, ztMap, featMap),
   }));
 
   /* 【2026-11-24 拍板二：前端只渲染不自算】此前前端 mountReco 用 archive-recent.json
@@ -226,6 +298,7 @@ function main() {
     // ↓ 2026-12-02 增量字段（原字段全部保留）
     note: noteOf(p.code, p, ztMap, featMap, mainThemeName),
     auction: auctionOf(p.code, auctionMap),
+    overnight: overnightOf(p.code, p, ztMap, featMap),
   });
   const keptNoWeight = (res.picks || []).filter((p) => !(p.suggestWeight > 0)).map((p) => toObserve(p, 'kept_no_weight'));
   const belowAll = (res.belowAll || res.belowThreshold || []);

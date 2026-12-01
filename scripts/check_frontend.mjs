@@ -2930,6 +2930,16 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('选股·复制文含备注/竞价/合规声明（与屏幕同源，不另起一套数字）',
       /p\.note/.test(picksSrc) && /p\.auction/.test(picksSrc)
       && /不构成投资建议/.test(picksSrc), '');
+    check('选股·隔夜判定：落档 verdict/label/reasons，禁止逐条列真实原因',
+      /overnight:\s*overnightOf\(/.test(repoSrc) && /const verdict = reasons\.length/.test(repoSrc)
+      && /label:\s*verdict/.test(repoSrc) && /❌禁止隔夜/.test(repoSrc), '');
+    check('选股·隔夜判定：判据复用 picks.js 同源阈值（不新拍脑袋）',
+      /lateSeal:\s*100000/.test(repoSrc) && /sealPct:\s*5/.test(repoSrc)
+      && /turnPct:\s*5/.test(repoSrc) && /LATE_SEAL_TIME/.test(repoSrc)
+      && /lockedSeal/.test(repoSrc) && /shrinkBoard/.test(repoSrc), '');
+    check('选股·隔夜判定：表格新列 + 抽屉 + 复制文三处同源渲染，无数据标注未落档',
+      /隔夜判定/.test(picksSrc) && /p\.overnight\.verdict/.test(picksSrc)
+      && /未落档/.test(picksSrc) && /'隔夜判定 ' \+ p\.overnight\.label/.test(picksSrc), '');
   }
 }
 

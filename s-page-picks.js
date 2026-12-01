@@ -72,6 +72,10 @@
     if (p.streakText) lines.push('连板 ' + p.streakText);
     if (p.buyPoint) lines.push('买点 ' + p.buyPoint);
     if (p.gateTags && p.gateTags.length) lines.push('标签 ' + p.gateTags.join('、'));
+    if (p.overnight) {
+      lines.push('隔夜判定 ' + p.overnight.label);
+      if (p.overnight.caliber) lines.push('判定口径 ' + p.overnight.caliber);
+    }
     if (p.note) lines.push('备注 ' + p.note);
     if (p.auction) {
       const a = p.auction;
@@ -207,6 +211,12 @@
               + ' / 额 ' + esc(p.auction.jjAmt == null ? '—' : (p.auction.jjAmt / 1e8).toFixed(2) + '亿')
               + ' / 占昨额 ' + esc(p.auction.amtRatio == null ? '—' : p.auction.amtRatio) + '</div>'
             : '<div class="s-text-3 s-pick-why">竞价 无当日档（非昨涨停池/持仓票）</div>') + '</td>'
+          + '<td>' + (p.overnight
+            ? '<span class="s-badge ' + (p.overnight.verdict === '✅可隔夜候选' ? 's-badge--up' : 's-badge--down') + '"'
+              + ' title="' + esc(p.overnight.label) + '">' + esc(p.overnight.verdict) + '</span>'
+              + (p.overnight.reasons && p.overnight.reasons.length
+                ? '<div class="s-text-3 s-pick-why">' + esc(p.overnight.reasons.join(' / ')) + '</div>' : '')
+            : '<span class="s-badge s-badge--muted">未落档</span>') + '</td>'
           + '<td style="white-space:nowrap"><button type="button" class="s-btn s-btn--ghost s-btn--xs" data-fill-code="'
           + esc(p.code) + '">填入下单</button> '
           + '<button type="button" class="s-btn s-btn--ghost s-btn--xs" data-copy-code="'
@@ -218,7 +228,8 @@
       const table = (picks.length || obsRows.length)
         ? '<div class="s-table-wrap"><div class="s-table__viewport"><table class="s-table s-table--compact">'
         + '<thead><tr><th>性质</th><th>名称 / 代码</th><th>涨跌幅</th><th>相对强度（校准见注）</th>'
-        + '<th title="C 终态：情绪分仅告警不参与仓位——此列为满仓 beta 等权 1/n（受单票 20% 上限约束）；旧 V5.2 档位/风控帽口径已停用">建议仓位（等权）</th><th>核心逻辑</th><th>操作</th></tr></thead><tbody>'
+        + '<th title="C 终态：情绪分仅告警不参与仓位——此列为满仓 beta 等权 1/n（受单票 20% 上限约束）；旧 V5.2 档位/风控帽口径已停用">建议仓位（等权）</th><th>核心逻辑</th>'
+        + '<th title="隔夜委托竞价自动判定：缩量硬板+封单大+换手少+早封盘+合力足+龙头标签；判据复用 picks.js，详见落档 caliber">隔夜判定</th><th>操作</th></tr></thead><tbody>'
         + rows + obsRows + '</tbody></table></div></div>'
         : '<div class="s-empty"><div class="s-empty__title">今日无推荐与观察标的</div>'
         + '<div class="s-empty__hint">' + esc(String(arc.note || '').slice(0, 120) || '按当日口径无达标标的，不填充估算值。') + '</div></div>';
@@ -266,6 +277,9 @@
                   + '</div><div class="s-kpi__value" style="font-size:var(--s-font-lg)">' + esc(v) + '</div></div>').join('')
                 + '</div>'
                 + (p.buyPoint ? '<p class="s-kpi__note">买点：' + esc(p.buyPoint) + '</p>' : '')
+                + (p.overnight ? '<p class="s-kpi__note">隔夜判定：<b>' + esc(p.overnight.verdict) + '</b>'
+                  + (p.overnight.reasons && p.overnight.reasons.length ? '<br>' + esc(p.overnight.reasons.join(' / ')) : '')
+                  + '<br><span class="s-text-3">' + esc(p.overnight.caliber || '') + '</span></p>' : '')
                 + (p.note ? '<p class="s-kpi__note">备注：' + esc(p.note) + '</p>' : '')
                 + (p.auction
                   ? '<p class="s-kpi__note">竞价：匹配价 ' + esc(p.auction.jjPrice == null ? '—' : p.auction.jjPrice)
