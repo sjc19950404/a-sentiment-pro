@@ -24,6 +24,8 @@
   let REGIME = null;    // { emotion, score, date }
   let DT = null;        // { ...data/paper/dual_track_latest.json }（只读实证账本）
   let DT_HELPERS = null; // src/dual_track_shared.js 的统计面搬运助手（与 signals 注入侧同源）
+  let RECO = null;       // { ...data/reco_picks_latest.json }（推荐票，生成模拟委托记录）
+  let SIM_HELPERS = null; // src/sim_order_shared.js（与企微推送脚本共用的记录生成器）
 
   function enabled() { return S.getFlag('paperV2', true) !== false; }
   function esc(s) {
@@ -171,6 +173,41 @@
     if (gatesBox) gatesBox.innerHTML = gateRows;
   }
 
+  /* ---------- 推荐票模拟委托记录：与企微推送共用 src/sim_order_shared.js ----------
+   * 用户 2026-12-02 纠正：企微要推的是「推荐票的模拟委托记录」，不是买入信号；
+   * 工作台必须显示同一批记录。这里只渲染共享生成器产物，不另算仓位/价格。 */
+  function renderSimOrders(raw, helpers) {
+    const host = $('#sPpSimOrderHost', currentPanel);
+    if (!host) return;
+    if (!helpers || typeof helpers.buildSimOrders !== 'function') {
+      setTxt('sPpSimOrderNote', '模拟委托记录生成器未加载（src/sim_order_shared.js）——不另算一套');
+      host.innerHTML = '<tr><td colspan="9" class="muted">记录生成器未加载</td></tr>';
+      return;
+    }
+    if (!raw || raw.__error || !Array.isArray(raw.picks)) {
+      setTxt('sPpSimOrderNote', '推荐票未取到（data/reco_picks_latest.json）——不是“无推荐”');
+      host.innerHTML = '<tr><td colspan="9" class="muted">推荐票档未取到</td></tr>';
+      return;
+    }
+    const cash = ACCOUNT && Number.isFinite(+ACCOUNT.cash) ? +ACCOUNT.cash : null;
+    const orders = helpers.buildSimOrders(raw, cash);
+    const badge = $('#sPpSimOrderCount', currentPanel);
+    if (badge) badge.textContent = `共 ${orders.length} 笔 · 模拟现金 ${cash == null ? '未取到' : wan(cash)}`;
+    setTxt('sPpSimOrderNote', `与企微推送同源（scripts/sim_order_push.mjs）· ${raw.date || '—'} · 只读模拟，不写账本`);
+    if (!orders.length) {
+      host.innerHTML = '<tr><td colspan="9" class="muted">当日无有效推荐票（picks 空或代码非 6 位）</td></tr>';
+      return;
+    }
+    host.innerHTML = orders.map((o) => `<tr>`
+      + `<td>${esc(o.date || '—')}</td><td>${esc(o.code)}</td><td>${esc(o.name)}</td>`
+      + `<td class="s-num s-num--up">${esc(o.sideLabel)}</td>`
+      + `<td class="s-num">${o.qty == null ? '—' : wan(o.qty)}</td>`
+      + `<td class="s-num">${o.submitPrice == null ? '未取到' : (+o.submitPrice).toFixed(2)}</td>`
+      + `<td class="s-num">${(o.weight * 100).toFixed(0)}%</td>`
+      + `<td><span class="s-badge s-badge--muted">${esc(o.statusLabel)}</span></td>`
+      + `<td class="muted">${esc(o.priceCaliber)} · 止损 ${esc(o.stopLabel)}</td></tr>`).join('');
+  }
+
   const STATUS_LABEL = {
     filled: { t: '已成交', c: 's-num--up' },
     expired: { t: '已过期', c: '' },
@@ -207,6 +244,17 @@
       + `<div class="s-card__body"><div class="s-table-wrap"><div class="s-table__viewport"><table class="s-table"><thead><tr><th>项目</th><th>账本读数</th></tr></thead>`
       + `<tbody id="sPpDtGates"><tr><td colspan="2" class="muted">加载中…</td></tr></tbody></table></div></div></div></div>`
       + `</div>`
+      /* ---- 2026-12-02 用户纠正：推荐票模拟委托记录主视图可见，且与企微推送同源 ---- */
+      + `<div class="s-section"><div class="s-section__head">`
+      + `<h2 class="s-section__title">推荐票 · 模拟委托记录</h2>`
+      + `<p class="s-section__note" id="sPpSimOrderNote">与企微推送同源 · 加载中…</p></div>`
+      + `<div class="s-card__tools"><span class="s-badge s-badge--muted" id="sPpSimOrderCount">—</span>`
+      + `<span class="s-badge s-badge--muted">只读模拟，不写账本</span></div>`
+      + `<div class="s-table-wrap"><div class="s-table__viewport"><table class="s-table"><thead><tr>`
+      + `<th>日期</th><th>代码</th><th>名称</th><th>方向</th><th>数量</th><th>委托价</th><th>仓位</th><th>状态</th><th>口径</th>`
+      + `</tr></thead><tbody id="sPpSimOrderHost"><tr><td colspan="9" class="muted">加载中…</td></tr></tbody></table></div></div>`
+      + `<p class="s-kpi__note" style="margin-top:var(--s-space-2)">买价取 9:25 竞价匹配价 jjPrice；数量按建议仓位×模拟账户可用现金换算（向下取整到 100 股）；状态为模拟待撮合，T+1 按真实收盘价撮合。本表不是真实委托，不下单。</p>`
+      + `</div>`
       /* ---- 原纸盘账户真值：字段/委托/预算占用全量折叠保留，不删不改 ---- */
       + `<details id="sPpPaperFold" style="margin-top:var(--s-space-4)"><summary class="s-kpi__note" style="cursor:pointer;padding:6px 0">模拟账户真值（原始纸盘数据，折叠保留）</summary>`
       + `<div class="s-section"><div class="s-section__head">`
@@ -242,7 +290,7 @@
        * （与决策闸同口径镜像）填占用/剩余/槽位；台账未就绪 fail-open 只写提示。 */
       + `<div class="s-kpi__note" style="margin:0 0 var(--s-space-2);padding:0 4px" id="sPpBudget">风险预算：台账加载中…</div>`
       /* ---- 生产延伸：委托记录（真实 orders） ---- */
-      + `<div class="s-section"><h2 class="s-section__title">委托记录</h2>`
+      + `<div class="s-section"><h2 class="s-section__title">模拟账户委托记录（账本真值）</h2>`
       + `<div class="s-card__tools"><span class="s-badge s-badge--muted" id="sPpOrderCount">加载中…</span>`
       + `<span class="s-badge s-badge--muted" id="sPpMode">分页</span></div>`
       + `<div id="sPpOrderHost" aria-busy="true"></div>`
@@ -407,6 +455,7 @@
     const host = $('#sPpOrderHost', currentPanel);
     if (host) { host.innerHTML = `<p class="s-ph-desc">${esc(t)}</p>`; host.setAttribute('aria-busy', 'false'); }
     setTxt('sPpDtNote', t);
+    setTxt('sPpSimOrderNote', t);
     const chart = $('#sPpDtChart', currentPanel);
     if (chart) { chart.dataset.state = 'pending'; chart.innerHTML = '<div class="s-chart__host">' + esc(t) + '</div>'; }
   }
@@ -430,12 +479,16 @@
       fetchJSON('./data/paper/dual_track_latest.json').catch((e) => ({ __error: e })),
       /* 统计面搬运助手与 signals 注入侧同源；浏览器端动态 import，失败只降级不重算。 */
       import('./src/dual_track_shared.js').catch(() => null),
-    ]).then(([acc, eh, rb, dtp, helpers]) => {
+      /* 推荐票模拟委托记录：与企微推送共用同一生成器。 */
+      fetchJSON('./data/reco_picks_latest.json').catch((e) => ({ __error: e })),
+      import('./src/sim_order_shared.js').catch(() => null),
+    ]).then(([acc, eh, rb, dtp, helpers, reco, simHelpers]) => {
       if (settled) return;
       settled = true; clearTimeout(timeout); loadTimer = null;
       if (!enabled()) return;
       ACCOUNT = acc;
       DT = dtp; DT_HELPERS = helpers;
+      RECO = reco; SIM_HELPERS = simHelpers;
       const h = eh && Array.isArray(eh.history) && eh.history.length ? eh.history[eh.history.length - 1] : null;
       REGIME = h ? { emotion: h.emotion, score: h.score, date: h.date } : null;
       window.__sPpBudget = Array.isArray(rb) ? rb[rb.length - 1] : null;
@@ -447,6 +500,7 @@
         gn.textContent = `门槛校验：regime ${em || '—'} → 单笔上限 ${cold ? '10%' : '20%'}；未通过时给出原因而非静默禁用。`;
       }
       renderDualTrack(DT, DT_HELPERS);
+      renderSimOrders(RECO, SIM_HELPERS);
       renderPositions();
       renderAccount();
     }).catch(() => {
@@ -461,6 +515,7 @@
     if (tableApi && typeof tableApi.destroy === 'function') { tableApi.destroy(); tableApi = null; }
     ACCOUNT = null; REGIME = null; window.__sPpBudget = null;
     DT = null; DT_HELPERS = null;
+    RECO = null; SIM_HELPERS = null;
     currentPanel = null;
   }
 

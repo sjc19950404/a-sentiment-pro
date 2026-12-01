@@ -2913,6 +2913,8 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     const rootSrc = readFileSync(join(ROOT, 's-root.js'), 'utf8');
     const dualSrc = readFileSync(join(ROOT, 'src/dual_track.js'), 'utf8');
     const sharedSrc = readFileSync(join(ROOT, 'src/dual_track_shared.js'), 'utf8');
+    const simPushSrc = readFileSync(join(ROOT, 'scripts/sim_order_push.mjs'), 'utf8');
+    const simSharedSrc = readFileSync(join(ROOT, 'src/sim_order_shared.js'), 'utf8');
     check('选股·填入下单：选股页传入 fillCode，模拟盘页接收并写入 #sPpCode',
       /showPage\('模拟盘',\s*\{\s*fillCode:/.test(picksSrc)
       && /opts\s*&&\s*opts\.fillCode/.test(paperPageSrc)
@@ -2961,6 +2963,18 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
       /dual_track_shared\.js/.test(dualSrc)
       && /export function cumFromSummary/.test(sharedSrc)
       && /export function statsFromSummary/.test(sharedSrc), '');
+    /* 【2026-12-02 用户纠正】企微要推的是推荐票模拟委托记录，界面也必须可见：
+     * 静态锁住"页面表格 + 共享生成器 + 推送脚本"三端同源，防止再推回买入信号。 */
+    check('模拟委托·界面可见：推荐票模拟委托记录在主视图且与推送同源',
+      /推荐票 · 模拟委托记录/.test(paperPageSrc)
+      && /sPpSimOrderHost/.test(paperPageSrc)
+      && /sim_order_shared\.js/.test(paperPageSrc)
+      && /scripts\/sim_order_push\.mjs/.test(paperPageSrc), '');
+    check('模拟委托·推送同源：记录来自 reco_picks，买价 jjPrice，不写去重指纹',
+      /reco_picks_latest\.json/.test(simPushSrc)
+      && /buildSimOrders/.test(simPushSrc)
+      && /stateFile:\s*null/.test(simPushSrc)
+      && /auction\.jjPrice/.test(simSharedSrc), '');
   }
 }
 
