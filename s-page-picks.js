@@ -27,6 +27,63 @@
       + '<div class="s-empty__hint">' + esc(hint) + '</div></div>';
   }
 
+  /* 【2026-12-02】一键复制：复用落档字段拼纯文本，不重算、不编造。
+   * 双通道：navigator.clipboard（需 https/用户手势）→ execCommand 兜底。
+   * 按钮只复制，不提交任何下单动作。 */
+  function copyText(text) {
+    const done = () => { flashCopy('已复制到剪贴板'); };
+    const fail = () => { flashCopy('复制失败，请手动选中文本'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done).catch(() => legacyCopy(text, done, fail));
+    } else legacyCopy(text, done, fail);
+  }
+  function legacyCopy(text, done, fail) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      const ok = document.execCommand && document.execCommand('copy');
+      document.body.removeChild(ta);
+      ok ? done() : fail();
+    } catch (_) { fail(); }
+  }
+  function flashCopy(msg) {
+    const host = $('#sPkRecoHost', panelRef);
+    if (!host) return;
+    let tip = host.querySelector('.s-copy-tip');
+    if (!tip) {
+      tip = document.createElement('div');
+      tip.className = 's-copy-tip s-text-3';
+      tip.style.margin = 'var(--s-space-2) 0';
+      host.insertBefore(tip, host.firstChild);
+    }
+    tip.textContent = msg;
+    setTimeout(() => { if (tip && tip.textContent === msg) tip.textContent = ''; }, 2600);
+  }
+  function pickText(p, tier) {
+    const lines = [
+      (p.name || p.code) + ' ' + p.code + ' [' + (tier === 'pick' ? '推荐档' : '观察档') + ']',
+      '涨跌幅 ' + String(p.changePct == null ? '—' : p.changePct + '%'),
+      '相对强度 ' + String(p.probScore == null ? '—' : p.probScore),
+      '建议仓位 ' + (p.suggestWeight > 0 ? (p.suggestWeight * 100).toFixed(1) + '%' : '观察档'),
+    ];
+    if (p.probText) lines.push('上涨概率 ' + p.probText);
+    if (p.streakText) lines.push('连板 ' + p.streakText);
+    if (p.buyPoint) lines.push('买点 ' + p.buyPoint);
+    if (p.gateTags && p.gateTags.length) lines.push('标签 ' + p.gateTags.join('、'));
+    if (p.note) lines.push('备注 ' + p.note);
+    if (p.auction) {
+      const a = p.auction;
+      lines.push('竞价 匹配价 ' + (a.jjPrice == null ? '—' : a.jjPrice)
+        + ' / 涨幅 ' + (a.jjPct == null ? '—' : a.jjPct + '%')
+        + ' / 竞价额 ' + (a.jjAmt == null ? '—' : a.jjAmt)
+        + ' / 占昨额 ' + (a.amtRatio == null ? '—' : a.amtRatio));
+    }
+    lines.push('数据日 ' + (p._date || '—') + ' · 仅为落档统计，不构成投资建议');
+    return lines.join('\n');
+  }
+
   let recoTimer = null;
   /* 【2026-11-24 拍板二落地：前端只渲染不自算】此前 mountReco 读 __picks()（浏览器里
    * 用 recent.latest 数据实时重跑 recommendPicks）——与 Pi 落档 reco_picks_latest.json
@@ -142,9 +199,18 @@
           + '<td class="s-num ' + cls(p.changePct) + '">' + sign(p.changePct, '%') + '</td>'
           + '<td class="s-num">' + (p.probScore == null ? '—' : String(p.probScore)) + '</td>'
           + '<td>' + (p.suggestWeight > 0 ? num(p.suggestWeight * 100, 1) + '%' : '观察档') + '</td>'
-          + '<td>' + tags + (whyText ? '<div class="s-text-3 s-pick-why">' + esc(whyText) + '</div>' : '') + '</td>'
-          + '<td><button type="button" class="s-btn s-btn--ghost s-btn--xs" data-fill-code="'
-          + esc(p.code) + '">填入下单</button></td></tr>';
+          + '<td>' + tags + (whyText ? '<div class="s-text-3 s-pick-why">' + esc(whyText) + '</div>' : '')
+          + (p.note ? '<div class="s-text-3 s-pick-why" title="备注：封单/换手/封板时间/缩量硬板/合力/主线">备注 ' + esc(p.note) + '</div>' : '')
+          + (p.auction
+            ? '<div class="s-text-3 s-pick-why" title="9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）">竞价 匹配价 ' + esc(p.auction.jjPrice == null ? '—' : p.auction.jjPrice)
+              + ' / 涨幅 ' + esc(p.auction.jjPct == null ? '—' : p.auction.jjPct + '%')
+              + ' / 额 ' + esc(p.auction.jjAmt == null ? '—' : (p.auction.jjAmt / 1e8).toFixed(2) + '亿')
+              + ' / 占昨额 ' + esc(p.auction.amtRatio == null ? '—' : p.auction.amtRatio) + '</div>'
+            : '<div class="s-text-3 s-pick-why">竞价 无当日档（非昨涨停池/持仓票）</div>') + '</td>'
+          + '<td style="white-space:nowrap"><button type="button" class="s-btn s-btn--ghost s-btn--xs" data-fill-code="'
+          + esc(p.code) + '">填入下单</button> '
+          + '<button type="button" class="s-btn s-btn--ghost s-btn--xs" data-copy-code="'
+          + esc(p.code) + '" title="复制本股落档资料（纯文本）">复制</button></td></tr>';
       };
       const rows = picks.map((p) => pickRow(p, 'pick')).join('');
       const obsRows = observe.map((p) => pickRow(p, p.observeTier || 'below_threshold')).join('');
@@ -175,8 +241,13 @@
         + '<div class="s-rej-body">' + rejDetail + filterNoteHtml + '</div></details>'
         : '';
 
+      const copyAll = (picks.length || observe.length)
+        ? '<div class="s-card__tools" style="margin-bottom:var(--s-space-2)">'
+          + '<button type="button" class="s-btn s-btn--ghost s-btn--xs" id="sPkCopyAll"'
+          + ' title="复制推荐 + 观察全部落档资料（纯文本）">复制本表</button></div>'
+        : '';
       host.innerHTML = '<div class="s-card"><div class="s-card__body">'
-        + capAlert + meta + table + rejected + '</div></div>';
+        + copyAll + capAlert + meta + table + rejected + '</div></div>';
 
       /* 交互：行下钻抽屉（落档字段裁剪版） */
       const allRows = picks.concat(observe);
@@ -194,7 +265,15 @@
                 .map(([n, v]) => '<div><div class="s-kpi__label">' + n
                   + '</div><div class="s-kpi__value" style="font-size:var(--s-font-lg)">' + esc(v) + '</div></div>').join('')
                 + '</div>'
-                + (p.buyPoint ? '<p class="s-kpi__note">买点：' + esc(p.buyPoint) + '</p>' : '');
+                + (p.buyPoint ? '<p class="s-kpi__note">买点：' + esc(p.buyPoint) + '</p>' : '')
+                + (p.note ? '<p class="s-kpi__note">备注：' + esc(p.note) + '</p>' : '')
+                + (p.auction
+                  ? '<p class="s-kpi__note">竞价：匹配价 ' + esc(p.auction.jjPrice == null ? '—' : p.auction.jjPrice)
+                    + ' / 涨幅 ' + esc(p.auction.jjPct == null ? '—' : p.auction.jjPct + '%')
+                    + ' / 竞价量 ' + esc(p.auction.jjVol == null ? '—' : p.auction.jjVol + ' 手')
+                    + ' / 竞价额 ' + esc(p.auction.jjAmt == null ? '—' : (p.auction.jjAmt / 1e8).toFixed(2) + ' 亿')
+                    + ' / 占昨额 ' + esc(p.auction.amtRatio == null ? '—' : p.auction.amtRatio) + '</p>'
+                  : '<p class="s-kpi__note">竞价：无当日档（非昨涨停池/持仓票，不编造）</p>');
             },
           });
         };
@@ -204,8 +283,24 @@
       host.querySelectorAll('[data-fill-code]').forEach((b) => b.addEventListener('click', (e) => {
         e.stopPropagation();
         if (typeof window.__paperFill === 'function') window.__paperFill(b.dataset.fillCode);
-        else if (typeof S.showPage === 'function') S.showPage('模拟盘');
+        else if (typeof S.showPage === 'function') S.showPage('模拟盘', { fillCode: b.dataset.fillCode });
       }));
+      host.querySelectorAll('[data-copy-code]').forEach((b) => b.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const p = allRows.find((x) => x.code === b.dataset.copyCode);
+        if (!p) return;
+        const tier = picks.indexOf(p) >= 0 ? 'pick' : (p.observeTier || 'observe');
+        copyText(pickText(Object.assign({ _date: arc.date }, p), tier));
+      }));
+      const copyAllBtn = $('#sPkCopyAll', host);
+      if (copyAllBtn) copyAllBtn.addEventListener('click', () => {
+        const text = [].concat(
+          picks.map((p) => pickText(Object.assign({ _date: arc.date }, p), 'pick')),
+          observe.map((p) => pickText(Object.assign({ _date: arc.date }, p), p.observeTier || 'observe'))
+        ).join('\n────────\n');
+        copyText('研判推荐 · 数据日 ' + arc.date + '\n' + text
+          + '\n\n概率为历史统计，不是收益承诺；不构成投资建议，买卖由你自行判断。');
+      });
   }
   /* 【2026-11-24 校准回测后改名——理由修正（用户拍板）】270 交易日分层校准
    * （tools/backtest/prob_calibration.mjs）显示该刻度单调性破坏（55–60 档命中率 64.5%

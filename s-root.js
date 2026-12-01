@@ -86,7 +86,7 @@
     }
     currentPage = null;
   }
-  function showPage(name, panel) {
+  function showPage(name, panel, opts) {
     panel = panel || document.querySelector('#sRoot .s-ph-panel');
     if (!panel) return;
     if (currentPage !== name) {
@@ -94,6 +94,20 @@
       if (typeof S.onTabChange === 'function') { try { S.onTabChange(); } catch (_) {} } // 【16 册门禁⑤】切 tab 关抽屉
     }
     currentPage = name;
+    /* 【2026-12-02】程序化切页（如选股页「填入下单」跳模拟盘）同步 tab 高亮：
+     * 之前只有点 tab 的 click handler 改 active，程序化 showPage 不改——用户看到
+     * 「点了没反应」。这里按 TABS 索引对齐 .s-nav__link，纯 DOM 状态不动数据。 */
+    try {
+      const idx = TABS.indexOf(name);
+      const navLink = idx >= 0 ? document.querySelector('#sRoot .s-nav__link[data-page="' + idx + '"]') : null;
+      if (navLink && !navLink.classList.contains('is-active')) {
+        document.querySelectorAll('#sRoot .s-nav__link').forEach((b) => {
+          b.classList.remove('is-active'); b.removeAttribute('aria-current');
+        });
+        navLink.classList.add('is-active');
+        navLink.setAttribute('aria-current', 'page');
+      }
+    } catch (_) {}
     /* 【P1-5 切换反馈 2026-11-19】render 同步注入壳（含「加载中…」占位），但异步数据
      * 要 6~8s 才到——期间无任何视觉反馈，像「点了没反应」。加顶部 2px 流动进度条：
      * 内容（.s-card/.s-section）挂载后由 observer 自动移除；9s 兜底移除防残留。 */
@@ -109,7 +123,7 @@
     } catch (_) {}
     const rec = pages[name];
     if (rec && typeof rec.render === 'function') {
-      try { rec.render(panel); } catch (e) { try { console.error('[s-root] 页面渲染失败', name, e); } catch (_) {} }
+      try { rec.render(panel, opts); } catch (e) { try { console.error('[s-root] 页面渲染失败', name, e); } catch (_) {} }
     } else {
       /* 【原型 L345-355 generic 对齐】未实现 tab 显示结构契约说明（原型原样），
        * 不放假图表（不造假原则——原型的示例 svg 是设计示意，生产不伪造数据面板）。 */
@@ -129,7 +143,7 @@
         + `</section>`;
     }
   }
-  S.showPage = (name) => showPage(name);
+  S.showPage = (name, opts) => showPage(name, undefined, opts);
 
   /* ---------- DOM 助手 ---------- */
   const $ = (id) => document.getElementById(id);

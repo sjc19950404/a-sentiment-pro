@@ -14,6 +14,7 @@ import { marketTierVersion } from '../src/tier_policy.js';   // 产物档位口�
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { recommendPicks } from '../src/picks.js';
+import { featuresOf } from '../src/lhbfilter.js';
 // V5.3 核心引擎调优（2026-10-28）：极寒分化惩罚 + 主线降权过滤的共享纯函数（只读报告侧消费结论）。
 import {
   detectClusteringBubble, computeRedIndustryRatio, buildMainLineInput, selectMainLine, penaltyApplies,
@@ -24,8 +25,100 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 // 而非 dual_track_latest.json（仅 track 精简快照，无候选）。这是生产 recommendPicks 真正使用的数据。
 const ARCHIVE = resolve(ROOT, 'data/archive.json');
 const ZTPOOL = resolve(ROOT, 'data/ztpool_history.json');
+const AUCTION = resolve(ROOT, 'data/auction_score.json');
 const OUT = resolve(ROOT, 'data/reco_picks_latest.json');
 const TOP_N = 6;
+
+/* ═══ 2026-12-02 增量披露（原字段一律保留，只新增 note / auction 两个键）═══
+ * 铁律：一个数字都不写死——封单/换手/封板时间/竞价全部从落档字段动态插值；
+ * 合力只写「有席位明细」的逐票真值，没有就如实写无数据，绝不猜。 */
+const num2 = (v, d = 2) => (v == null || !Number.isFinite(+v) ? null : +(+v).toFixed(d));
+const yi = (v, d = 2) => (v == null || !Number.isFinite(+v) ? null : +(+v / 1e8).toFixed(d));  // 元 → 亿
+const hhmmss = (v) => {
+  if (!Number.isFinite(+v)) return null;
+  const s = String(Math.floor(+v)).padStart(6, '0');
+  return s.slice(0, 2) + ':' + s.slice(2, 4) + ':' + s.slice(4, 6);
+};
+
+// 当日涨停池按 code 建索引（收盘档：封单 fund / 换手 hs / 首末封 fbt/lbt / 封板次数 zbc）
+function ztIndex(ztpool) {
+  const m = new Map();
+  for (const p of (Array.isArray(ztpool) ? ztpool : [])) {
+    if (p && p.c) m.set(String(p.c), p);
+  }
+  return m;
+}
+
+// 当日竞价打分档按 code 建索引（已落档字段：jjPrice/jjPct/jjVol/jjAmt/amtRatio/chgLevel/yizi）
+// 只取与推荐档同一交易日的记录——竞价档历史与当日合并在同一数组，盲取末条会串日。
+function auctionIndex(dateStr) {
+  const j = readJsonSafe(AUCTION);
+  const rows = Array.isArray(j) ? j : [];
+  const key = String(dateStr || '').replace(/\D/g, '');
+  const day = rows.find((r) => r && key && String(r.trade_date).replace(/\D/g, '') === key)
+    || (rows.length === 1 ? rows[0] : null);
+  const m = new Map();
+  for (const it of ((day && day.items) || [])) {
+    if (it && it.c) m.set(String(it.c), it);
+  }
+  return m;
+}
+
+// 备注栏：逐维度拼真实数据；缺失就写「无档」，不填估算值。
+function noteOf(code, p, ztMap, featMap, mainTheme) {
+  const z = ztMap.get(String(code)) || null;
+  const f = featMap.get(String(code)) || null;
+  const parts = [];
+  if (z) {
+    const fund = yi(z.fund);
+    const hs = num2(z.hs);
+    parts.push('封单 ' + (fund == null ? '无档' : fund + ' 亿'));
+    parts.push('换手 ' + (hs == null ? '无档' : hs + '%'));
+    const fbt = hhmmss(z.fbt);
+    if (fbt) parts.push('首封 ' + fbt);
+    const lbt = hhmmss(z.lbt);
+    if (lbt && lbt !== fbt) parts.push('末封 ' + lbt);
+    // 缩量硬板：复用 picks.js 的实测判据（换手 <5% 或封单/流通市值 >5%），不另立口径
+    const sealRatio = (z.ltsz > 0 && z.fund > 0) ? +(z.fund / z.ltsz * 100).toFixed(1) : null;
+    const shrink = hs != null && hs < 5;
+    const locked = sealRatio != null && sealRatio > 5;
+    parts.push(shrink || locked
+      ? '缩量硬板（' + [shrink && '换手 ' + hs + '%<5%', locked && '封单 ' + sealRatio + '%>5%'].filter(Boolean).join('、') + '）'
+      : '非缩量硬板');
+    if (Number.isFinite(+z.zbc) && +z.zbc > 0) parts.push('炸板 ' + Math.floor(+z.zbc) + ' 次');
+  } else {
+    parts.push('当日涨停池无档（非涨停或未落档）');
+  }
+  // 合力：仅当日龙虎榜有席位明细的票有真值；无席位就明确写无数据。
+  if (f && f.onLhb && (f.buyByType || f.sellByType)) {
+    const b = f.buyByType || {}, s = f.sellByType || {};
+    const fmt = (k) => (b[k] == null ? '—' : b[k]) + '/' + (s[k] == null ? '—' : s[k]);
+    parts.push('合力（买/卖·万）机构 ' + fmt('inst') + ' 北向 ' + fmt('north') + ' 游资 ' + fmt('hot'));
+    if (f.instNetWan != null || f.northNetWan != null || f.hotNetWan != null) {
+      parts.push('净买（万）机构 ' + (f.instNetWan ?? '—') + ' 北向 ' + (f.northNetWan ?? '—') + ' 游资 ' + (f.hotNetWan ?? '—'));
+    }
+  } else {
+    parts.push('合力：当日无龙虎榜席位明细（不猜机构/北向/游资）');
+  }
+  // 龙头/主线：gateTags 是现成标签；主线名取当日 summary.main_theme；「前排支线」无口径不编。
+  const tags = Array.isArray(p.gateTags) ? p.gateTags : [];
+  if (tags.length) parts.push('标签 ' + tags.join('、'));
+  if (mainTheme) parts.push('当日主线 ' + mainTheme);
+  if (!tags.length && !mainTheme) parts.push('无主线/龙头标签');
+  return parts.join('；');
+}
+
+function auctionOf(code, auctionMap) {
+  const a = auctionMap.get(String(code));
+  if (!a) return null;   // 无竞价档就是 null，前端如实显示「无竞价数据」
+  return {
+    jjPrice: num2(a.jjPrice), jjPct: num2(a.jjPct),
+    jjVol: num2(a.jjVol), jjAmt: num2(a.jjAmt),
+    amtRatio: num2(a.amtRatio), chgLevel: a.chgLevel || null,
+    yizi: a.yizi || null,
+    caliber: '9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）',
+  };
+}
 
 // 当日涨停池：ztpool_history 按日匹配 day.trade_date（归一化去非数字）
 function loadZtpoolForDay(dateStr) {
@@ -81,6 +174,16 @@ function main() {
   const seatsDetail = (day.summary && day.summary.seats && day.summary.seats.detail) || null;
   const res = recommendPicks(day, { topN: TOP_N, emotionScore: effEmotionScore, ztpool, isClusteringBubble, mainLine, fullBelow: true, seatsDetail });
 
+  // 增量披露索引（原字段一个不改）：涨停池封单/换手/封板时间、竞价档、席位合力
+  const ztMap = ztIndex(ztpool);
+  const auctionMap = auctionIndex(date);
+  const featMap = new Map();
+  for (const c of (res.picks || []).concat(res.belowAll || res.belowThreshold || [])) {
+    if (c && c.code) featMap.set(String(c.code), featuresOf(String(c.code), day));
+  }
+  const mainThemeName = (day.summary && day.summary.main_theme && day.summary.main_theme.name)
+    || null;
+
   const picks = (res.picks || []).map((p) => ({
     code: String(p.code),
     name: p.name || null,
@@ -93,6 +196,9 @@ function main() {
     streakTop: !!p.streakTop,
     gateTags: p.gateTags || null,
     suggestWeight: p.suggestWeight != null ? p.suggestWeight : null,
+    // ↓ 2026-12-02 增量字段（原字段全部保留）：备注 + 竞价关联
+    note: noteOf(p.code, p, ztMap, featMap, mainThemeName),
+    auction: auctionOf(p.code, auctionMap),
   }));
 
   /* 【2026-11-24 拍板二：前端只渲染不自算】此前前端 mountReco 用 archive-recent.json
@@ -117,6 +223,9 @@ function main() {
     isZt: !!p.isZt,
     suggestWeight: p.suggestWeight != null ? p.suggestWeight : 0,
     observeTier: tier,
+    // ↓ 2026-12-02 增量字段（原字段全部保留）
+    note: noteOf(p.code, p, ztMap, featMap, mainThemeName),
+    auction: auctionOf(p.code, auctionMap),
   });
   const keptNoWeight = (res.picks || []).filter((p) => !(p.suggestWeight > 0)).map((p) => toObserve(p, 'kept_no_weight'));
   const belowAll = (res.belowAll || res.belowThreshold || []);

@@ -291,7 +291,7 @@
     currentPanel = null;
   }
 
-  function render(panel) {
+  function render(panel, opts) {
     if (!panel) return;
     teardown();
     if (!enabled()) {
@@ -306,6 +306,20 @@
     const prev = $('#sPpPreview', panel);
     if (prev) prev.addEventListener('click', previewOrder);
     load(panel);
+    /* 【2026-12-02】选股页「填入下单」程序化切页：把代码写进本页快捷下单框。
+     * 这是**只读工作台**：只预填代码并给可见反馈，绝不代提交委托；完整下单区
+     * 仍在研报视图 #poCode（paper_ui.js 的 fillPickToOrder 链路）。 */
+    const fillCode = opts && opts.fillCode ? String(opts.fillCode) : '';
+    if (/^\d{6}$/.test(fillCode)) {
+      const codeEl = $('#sPpCode', panel);
+      const qtyEl = $('#sPpQty', panel);
+      const out = $('#sPpPreviewOut', panel);
+      if (codeEl) codeEl.value = fillCode;
+      if (qtyEl) qtyEl.value = '100';
+      if (out) out.textContent = '已从选股页带入代码 ' + fillCode + '（数量 100 股为占位，请自行核对）；'
+        + '本页只读预览委托，不下单。完整下单区在研报视图。';
+      try { codeEl && codeEl.focus(); } catch (_) {}
+    }
   }
 
   S.registerPagePaper = () => {

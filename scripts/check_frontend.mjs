@@ -2904,6 +2904,32 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     const offline = readFileSync(join(ROOT, 'src/offline.js'), 'utf8');
     check('离线看盘：策略层唯一出处 src/offline.js（数据 network-first / 外壳 cache-first）',
       /network-first/.test(offline) && /cache-first/.test(offline), '');
+
+    /* 【2026-12-02】选股页四项增量守卫：填入下单/复制/备注/竞价——静态检查链路两端，
+     * 防止再次出现「按钮调用不存在的桥」这种零覆盖存活的断裂。 */
+    const picksSrc = readFileSync(join(ROOT, 's-page-picks.js'), 'utf8');
+    const repoSrc = readFileSync(join(ROOT, 'scripts/report_reco_picks.mjs'), 'utf8');
+    const paperPageSrc = readFileSync(join(ROOT, 's-page-paper.js'), 'utf8');
+    const rootSrc = readFileSync(join(ROOT, 's-root.js'), 'utf8');
+    check('选股·填入下单：选股页传入 fillCode，模拟盘页接收并写入 #sPpCode',
+      /showPage\('模拟盘',\s*\{\s*fillCode:/.test(picksSrc)
+      && /opts\s*&&\s*opts\.fillCode/.test(paperPageSrc)
+      && /\$\('#sPpCode',\s*panel\)/.test(paperPageSrc)
+      && /codeEl\.value\s*=\s*fillCode/.test(paperPageSrc), '');
+    check('选股·填入下单：showPage 透传 opts 给页面 render',
+      /rec\.render\(panel,\s*opts\)/.test(rootSrc) && /S\.showPage = \(name, opts\)/.test(rootSrc), '');
+    check('选股·一键复制：单股与整表按钮 + 双通道复制实现',
+      /data-copy-code/.test(picksSrc) && /sPkCopyAll/.test(picksSrc)
+      && /navigator\.clipboard\.writeText/.test(picksSrc) && /execCommand\('copy'\)/.test(picksSrc), '');
+    check('选股·备注栏：落档逐票 note（封单/换手/封板时间/合力/主线），空值如实标注',
+      /note:\s*noteOf\(/.test(repoSrc) && /合力：当日无龙虎榜席位明细/.test(repoSrc)
+      && /封单 ' \+/.test(repoSrc) && /换手 ' \+/.test(repoSrc), '');
+    check('选股·竞价：落档逐票 auction（匹配价/涨幅/量/额/占昨额），无档返回 null',
+      /auction:\s*auctionOf\(/.test(repoSrc) && /jjPrice:\s*num2\(a\.jjPrice\)/.test(repoSrc)
+      && /amtRatio:\s*num2\(a\.amtRatio\)/.test(repoSrc) && /if \(!a\) return null/.test(repoSrc), '');
+    check('选股·复制文含备注/竞价/合规声明（与屏幕同源，不另起一套数字）',
+      /p\.note/.test(picksSrc) && /p\.auction/.test(picksSrc)
+      && /不构成投资建议/.test(picksSrc), '');
   }
 }
 
