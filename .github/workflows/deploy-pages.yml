@@ -187,8 +187,14 @@ jobs:
       # 数据档变更（如 signals 新字段）要等次日 EOD 才上 R2，页面当天读到旧档。
       # 部署成功后立刻同步，与 Pages 同版。只传本次 push 真正变化的文件
       # （R2_CHANGED_ONLY_FROM=github.event.before，脚本内 git diff 过滤）；diff 不可用
-      # 时脚本自动回落全量。同步失败不吞掉——job 红 → 走下方 failure 企微告警。
+      # 时脚本自动回落全量。
+      # 2026-12-01 修复：R2 是 CDN 加速旁路，不是部署本身。此前 bundle 步的 npm install
+      # 偶发 E404（@aws-sdk/credential-provider-ini tarball 404）被其 continue-on-error 吞掉，
+      # 本步因 SDK 未装退出 1 → Pages 明明 Reported success! 却 job 红 + 发 deploy-fail
+      # 误报告警（run 46565447438）。改为容错：失败只 WARN，不再拖红已成功的部署；
+      # 下轮部署会重试，最坏是 data/* 暂读 github.io 原站。
       - name: R2 快速 CDN 同步（部署后增量）
+        continue-on-error: true
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}

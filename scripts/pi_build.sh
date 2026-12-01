@@ -28,8 +28,12 @@ step "fetch_pain";           node scripts/fetch_pain.mjs || true
 #   缓存目录 data/.breadth_kline 是未提交的本地档，若不带 --force 则命中即跳过 → 缓存永远停在
 #   最后一次重建日（此前卡 10-26），breadth 面板随之冻结。必须 --force 每轮重建，否则必滞后。
 step "fetch_breadth";        node scripts/fetch_breadth.mjs --shards 8 --force || echo "⚠ 广度抓取失败（不阻断，下轮自愈）"
-# 4.5 双轨账本重放（须在主管道写 signals-latest 之前！否则 dualTrack 段读到旧文件 → null）
-step "dual_track";           node tools/backtest/paper_dual_track.mjs || true
+# 4.5 双轨账本重放已移至 step 8（backtest）之后——见下方说明。
+#   2026-12-01 修复：账本门禁①②对账 data/backtest.json::v52/v53，若先于 backtest 跑，
+#   用的是刚入库的当日 archive、比的却是上一轮锚点，新交易日一入库就判真漂移并 exit 1；
+#   `|| true` 吞掉失败 → 账本停更（11-27 实证）→ signals.dualTrack=null → 双轨披露"未生成"。
+#   CI daily.yml 的顺序本来就是 backtest→dual_track，此处对齐；脚本自身会自愈 signals
+#   的 dualTrack 段，晚于 pipeline(main) 不影响落盘。
 # 4.6 LLM 舆情因子（容错；须在主管道写 signals-latest 之前——write.js 的 llmFn 在 buildSignals
 #   时读 data/llm-sentiment-latest.json 注入 signals.llm）。fetch 脚本：缺配置 → 退出非 0 不落档
 #   （简报八节显示「未生成」）；已配置但失败/超时/非法 JSON → 兜底落「获取失败，默认中性」档。
@@ -50,8 +54,13 @@ gate "pipeline(main)"        "node src/pipeline.js"
 step "freshness";            node scripts/freshness.mjs || true
 # 7 外围行情（隔夜美股/汇率/商品）
 step "fetch_global";         node scripts/fetch_global.mjs || true
-# 8 回测档
+# 8 回测档（必须先于 dual_track：账本门禁①②对账本步产出的 backtest.json 锚点）
 step "backtest";             node scripts/backtest.mjs || true
+# 8.5 双轨账本重放（对齐 CI daily.yml：backtest → dual_track）
+#   2026-12-01 修复：此前放在 step 4.5，账本用当日 archive 算、却跟上一轮 backtest 锚点对账，
+#   样本窗差一天即门禁失败；`|| true` 静默吞错导致账本从 11-27 起锁死、双轨披露消失。
+#   移到本步后锚点与样本同轮；失败仍容错不阻断主链，但显式 WARN，下轮自愈。
+step "dual_track";           node tools/backtest/paper_dual_track.mjs || echo "⚠ 双轨账本重放失败（不改主链；下轮 backtest 重锚后自愈）"
 # 10 策略收益回测
 step "backtest_strategies";  node scripts/backtest_strategies.mjs || true
 # 11 版本回归验证
