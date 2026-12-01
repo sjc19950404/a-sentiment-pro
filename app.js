@@ -1510,19 +1510,23 @@ function buildBrief(days, arc) {
   // 口径披露用的派生量全部由档内字段算出：maWin 来自 breadth.thresholds。
   // ⚠ requested 只是「能取到前复权日K的候选列表长度」（11-30=3814），已比全市场少约 1/4，
   //   拿 den/requested 算的是列表内完整度，会把市场覆盖缺口藏成 0.1%——禁止当覆盖率。
-  //   市场分母取同一行交易所汇总的「当日有涨跌个股」up+down（11-30=5190），不含平盘。
+  // 覆盖率分母是股票宇宙：交易所 summary 的 up+down+flat（11-30=5298），平盘票也算在宇宙内。
+  // 不能借用红盘占比的 up+down（5190）：那会剔除平盘，而 den=3810 的 K线样本本身含平盘票，
+  // 分子含平盘、分母剔平盘会让覆盖率虚高约 1.5pp。禁止按目标结果反推分母。
   const maWin = (bwSnap && bwSnap.thresholds && bwSnap.thresholds.MA_WINDOW != null) ? bwSnap.thresholds.MA_WINDOW : null;
   const maBars = maWin != null ? maWin + 1 : null;
-  const mktN = (up != null && dn != null && up + dn > 0) ? up + dn : null;
-  const maCoverPct = (mktN > 0 && bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.den > 0)
-    ? (bwSnap.aboveMa.den / mktN * 100).toFixed(1) : null;
+  const flat = s.flat_count;
+  const mktRedN = (up != null && dn != null && up + dn > 0) ? up + dn : null;
+  const universeN = (up != null && dn != null && flat != null && up + dn + flat > 0) ? up + dn + flat : null;
+  const maCoverPct = (universeN > 0 && bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.den > 0)
+    ? (bwSnap.aboveMa.den / universeN * 100).toFixed(1) : null;
   // 沪深涨跌家数两源留痕：本行主口径取交易所 summary；breadth.updownCn 可能降级为 kline 自算。
   const cnSnap = (bwSnap && bwSnap.updownCn) ? bwSnap.updownCn : null;
-  const cnDiff = (mktN > 0 && cnSnap && cnSnap.n != null) ? mktN - cnSnap.n : null;
+  const cnDiff = (universeN > 0 && cnSnap && cnSnap.n != null) ? universeN - cnSnap.n : null;
   const cnCrossNote = (redScope === '沪深两市' && cnDiff != null && cnDiff !== 0)
     ? `<span class="muted">（本行 ${up}/${dn} 取交易所汇总；breadth.updownCn 取 ${esc(cnSnap.src || '未标注')} 样本 ${cnSnap.n}，差 ${Math.abs(cnDiff)} 只，两源不互校）</span>` : '';
-  const sec4CalDual = (mktN > 0 && cnSnap && cnSnap.n != null)
-    ? `本节主口径 ${up}/${dn} 取交易所汇总（当日有涨跌 ${mktN} 只）；breadth.updownCn 取 ${esc(cnSnap.src || '未标注')} 样本 ${cnSnap.n}${cnDiff !== 0 ? `，差 ${Math.abs(cnDiff)} 只` : ''}，两源不互校；站上均线覆盖率分母取 ${mktN}，不是 requested=${bwSnap && bwSnap.requested != null ? bwSnap.requested : '—'}（K 线候选列表长度，已剔除取不到前复权的票）。`
+  const sec4CalDual = (universeN > 0 && cnSnap && cnSnap.n != null)
+    ? `本节主口径 ${up}/${dn} 取交易所汇总（红盘占比分母 ${mktRedN}，股票宇宙 ${universeN} 含平盘 ${flat}）；breadth.updownCn 取 ${esc(cnSnap.src || '未标注')} 样本 ${cnSnap.n}${cnDiff !== 0 ? `，差 ${Math.abs(cnDiff)} 只` : ''}，两源不互校；站上均线覆盖率分母取股票宇宙 ${universeN}，不是红盘占比分母 ${mktRedN}，也不是 requested=${bwSnap && bwSnap.requested != null ? bwSnap.requested : '—'}（K 线候选列表长度）。分子 aboveMa.den 来自含北交所的 K 线候选，分母来自沪深交易所汇总，比例略偏高。`
     : '';
   // tanh 示例锚点按引擎留痕的同一公式算，不在文案里另写一套 50/86/97。
   const amtScoreAt = (cal, r) => (cal && cal.tanhK != null && cal.mid != null && cal.scale != null)
@@ -1578,7 +1582,7 @@ function buildBrief(days, arc) {
     redPct != null ? li(`涨跌家数 ${redScope === '沪深两市' ? `沪深两市 ${up} / ${dn}${bwAllLine}${cnCrossNote}` : `${redScope} ${bwSnap.updownAll.up} / ${bwSnap.updownAll.down}`}，红盘占比 ${redPct.toFixed(0)}%——${redPct >= 65 ? '普涨' : redPct >= 55 ? '结构性行情' : redPct >= 45 ? '震荡分化' : '普跌'}`) : '',
     // P1⑤ 宽度双口径：个股「站上20日线占比」必须与行业红盘并列（失真清单指控5——行业红盘
     //   但大量个股没站上均线＝板块内部分化，单看行业红盘会高估扩散）。
-    (bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.ratio != null) ? li(`个股趋势宽度：站上${maWin != null ? maWin : 'N'}日线 <b>${(bwSnap.aboveMa.ratio * 100).toFixed(1)}%</b>（${bwSnap.aboveMa.n}/${bwSnap.aboveMa.den}，分母为可取到 ${maBars != null ? '≥' + maBars : '足够长度'} 根前复权K线的样本${maCoverPct != null ? `，占当日沪深有涨跌个股 ${bwSnap.aboveMa.den}/${mktN} ≈ ${maCoverPct}%` : ''}）——${bwSnap.aboveMa.ratio >= 0.6 ? '趋势参与度高' : bwSnap.aboveMa.ratio >= 0.4 ? '趋势参与度中等' : '趋势参与度低，多数个股未走强'}${(indPct != null && indPct >= 50 && bwSnap.aboveMa.ratio < 0.4) ? '<span class="bf-warn">（行业红盘但个股站上均线不足四成＝板块指数行情、内部分化，慎言"扩散良好"）</span>' : ''}`) : '',
+    (bwSnap && bwSnap.aboveMa && bwSnap.aboveMa.ratio != null) ? li(`个股趋势宽度：站上${maWin != null ? maWin : 'N'}日线 <b>${(bwSnap.aboveMa.ratio * 100).toFixed(1)}%</b>（${bwSnap.aboveMa.n}/${bwSnap.aboveMa.den}，分母为可取到 ${maBars != null ? '≥' + maBars : '足够长度'} 根前复权K线的样本${maCoverPct != null ? `，占沪深有成交个股 ${bwSnap.aboveMa.den}/${universeN} ≈ ${maCoverPct}%，分子含少量北交所个股，比例略偏高` : ''}）——${bwSnap.aboveMa.ratio >= 0.6 ? '趋势参与度高' : bwSnap.aboveMa.ratio >= 0.4 ? '趋势参与度中等' : '趋势参与度低，多数个股未走强'}${(indPct != null && indPct >= 50 && bwSnap.aboveMa.ratio < 0.4) ? '<span class="bf-warn">（行业红盘但个股站上均线不足四成＝板块指数行情、内部分化，慎言"扩散良好"）</span>' : ''}`) : '',
     /* 【2026-11-20 A4 成交额进正文（豆包评审）】因子名叫"广度与量能"、量能权重 15%、
      * 阈值 ±10% 有定义，正文却不输出成交额数值——因子有名字没数值。档里
      * summary.amount_yi 全史在档（11-20=14222 亿），补正文首行 + 环比自动比对。 */
