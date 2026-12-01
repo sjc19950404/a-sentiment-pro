@@ -1,110 +1,110 @@
 {
   "schema": "research-baseline-v1",
-  "generatedAt": "2026-11-14T03:11:54",
+  "generatedAt": "2026-12-01T11:00:06",
   "provenance": {
-    "archiveDays": 265,
+    "archiveDays": 277,
     "firstDay": "2025-10-09",
-    "lastDay": "2026-11-13",
+    "lastDay": "2026-12-01",
     "klineRebuildDays": 223,
     "excludedBackfillDays": 0,
     "systemEnabled": "2026-09-28",
-    "liveTradingDaysSinceEnable": 27,
+    "liveTradingDaysSinceEnable": 39,
     "paperAccountStart": "2026-10-23",
-    "paperTradingDays": 16,
+    "paperTradingDays": 28,
     "caveat": "主档回溯 ≠ 实盘观察；257 天里大量为 K 线重建口径（klineRebuildDays），结论仅用于管线自检与口径对比，不构成投资建议。"
   },
   "indexBacktest": {
     "fullSample": {
       "v52": {
-        "total": -6.04,
-        "annual": -5.76,
-        "sharpe": -0.328,
-        "maxDd": 17.71,
-        "winRate": 49.62
+        "total": -4.14,
+        "annual": -3.77,
+        "sharpe": -0.184,
+        "maxDd": 19.17,
+        "winRate": 49.28
       },
       "v53": {
-        "total": -8.1,
-        "annual": -7.72,
-        "sharpe": -1.011,
-        "maxDd": 12.58
+        "total": -7.7,
+        "annual": -7.03,
+        "sharpe": -0.895,
+        "maxDd": 13.84
       },
       "hold": null
     },
-    "metaNote": "样本仅 265 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。",
+    "metaNote": "样本仅 277 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。",
     "series": {
       "fullSample": {
-        "emotion": -49.14,
-        "navBase": -16.56,
-        "navV52": -6.04,
-        "navV53": -8.1,
-        "navHold": -13.87,
+        "emotion": -25.96,
+        "navBase": -12.45,
+        "navV52": -4.14,
+        "navV53": -7.7,
+        "navHold": -13.05,
         "posV52": null,
         "posV53": null
       },
       "sinceSystemEnabled": {
-        "emotion": 19.63,
-        "navBase": -9.55,
-        "navV52": -4.54,
-        "navV53": -4.35,
-        "navHold": -10.43,
-        "posV52": -21.05,
-        "posV53": 73.91
+        "emotion": 74.14,
+        "navBase": -5.09,
+        "navV52": -2.61,
+        "navV53": -3.93,
+        "navHold": -9.58,
+        "posV52": 50,
+        "posV53": 130.43
       },
       "note": "区间收益 = 末值/起点值 − 1；hold 为同三大指数买入持有基准（未扣主动管理）。"
     }
   },
   "versionRegressionIC": {
     "sample": {
-      "archiveDays": 265,
-      "mainDays": 265,
-      "withNextRet": 264,
+      "archiveDays": 277,
+      "mainDays": 277,
+      "withNextRet": 276,
       "dateRange": [
         "2025-10-09",
-        "2026-11-13"
+        "2026-12-01"
       ],
       "partialDays": 0,
       "noneDays": 0,
-      "breadthProxyDays": 6
+      "breadthProxyDays": 10
     },
     "cautions": [
-      "主样本 264 个交易日（含次日收益），相关系数的 95% 置信区间约 ±0.12——足以暴露量级差异与方向性异常，但版本间小幅差异仍不足以判定优劣，需样本外证据佐证。",
-      "本样本中有 6/265 天缺少涨跌家数真值（up_count/down_count），s_pos 因子走 posRatio 代理——版本间差异会被代理值稀释，真实差异应大于本表所示。",
+      "主样本 276 个交易日（含次日收益），相关系数的 95% 置信区间约 ±0.12——足以暴露量级差异与方向性异常，但版本间小幅差异仍不足以判定优劣，需样本外证据佐证。",
+      "本样本中有 10/277 天缺少涨跌家数真值（up_count/down_count），s_pos 因子走 posRatio 代理——版本间差异会被代理值稀释，真实差异应大于本表所示。",
       "版本差异可归因于「净买原料口径」（v4.5 全量 / v5.0 当日 / v5.2 当日剔新股）与「s_net 归一方式」（v5.3 分位映射 vs 其余 tanh5）两个维度；其余因子在各版本中完全相同。",
-      "v5.3-pro 的均分相对基线偏移 -3.72 分（64.3 → 60.5），这是**分位归一转 positive 作用的必然结果**：tanh(x/5) 把中位数交易日顶到 97 分以上，分位映射把中位数拉回 50 分——即\"削掉了虚高\"。⚠ 因此切换基线**必须同步重标定档位阈值（24/65/80）**，否则大量原本判\"满仓\"的日子会掉到\"半仓\"档，这是口径变更而非市场变化。",
-      "饱和改善：s_net ≥99.9 的天数 82/264 → 0/264（候选版 vs 基线）。这是 v5.3 存在的**唯一设计目标**，已达成；但它不能被解读为\"预测力更强\"——Pearson 差异在 n=264 下不显著。"
+      "v5.3-pro 的均分相对基线偏移 -3.74 分（63.9 → 60.2），这是**分位归一转 positive 作用的必然结果**：tanh(x/5) 把中位数交易日顶到 97 分以上，分位映射把中位数拉回 50 分——即\"削掉了虚高\"。⚠ 因此切换基线**必须同步重标定档位阈值（24/65/80）**，否则大量原本判\"满仓\"的日子会掉到\"半仓\"档，这是口径变更而非市场变化。",
+      "饱和改善：s_net ≥99.9 的天数 82/276 → 0/276（候选版 vs 基线）。这是 v5.3 存在的**唯一设计目标**，已达成；但它不能被解读为\"预测力更强\"——Pearson 差异在 n=276 下不显著。"
     ],
     "table": {
       "v4.5": {
-        "scoreMean": 66.37,
-        "pearson": -0.02,
-        "spearman": -0.03,
-        "directionAcc": 48.11,
-        "hit": 127,
-        "total": 264
+        "scoreMean": 65.92,
+        "pearson": 0.01,
+        "spearman": 0,
+        "directionAcc": 48.54,
+        "hit": 133,
+        "total": 274
       },
       "v5.0": {
-        "scoreMean": 64.49,
-        "pearson": -0.01,
-        "spearman": -0.02,
-        "directionAcc": 48.86,
-        "hit": 129,
-        "total": 264
+        "scoreMean": 64.12,
+        "pearson": 0.02,
+        "spearman": 0.02,
+        "directionAcc": 49.64,
+        "hit": 137,
+        "total": 276
       },
       "v5.2-pro": {
-        "scoreMean": 64.25,
-        "pearson": -0.01,
-        "spearman": -0.01,
-        "directionAcc": 49.62,
-        "hit": 131,
-        "total": 264
+        "scoreMean": 63.89,
+        "pearson": 0.03,
+        "spearman": 0.02,
+        "directionAcc": 50.18,
+        "hit": 137,
+        "total": 273
       },
       "v5.3-pro": {
-        "scoreMean": 60.53,
-        "pearson": 0,
-        "spearman": -0.03,
-        "directionAcc": 47.35,
-        "hit": 125,
-        "total": 264
+        "scoreMean": 60.16,
+        "pearson": 0.03,
+        "spearman": 0,
+        "directionAcc": 48.54,
+        "hit": 133,
+        "total": 274
       }
     },
     "interpretation": "情绪分与次日指数收益 Pearson ≈ 0、方向准确率 ≈ 50% ⇒ 对次日方向无统计显著预测力。"
@@ -112,213 +112,213 @@
   "strategyBacktests": {
     "benchmark": {
       "label": "沪深300 买入持有（同区间）",
-      "total": -12.53,
-      "annual": -12,
-      "maxDd": 21.23,
-      "sharpe": -0.71
+      "total": -14.7,
+      "annual": -13.65,
+      "maxDd": 21.84,
+      "sharpe": -0.82
     },
     "rows": [
       {
         "key": "0",
         "label": "冰点反转（滚动 P15 买 / P85 避险，持有 3 日）",
-        "trades": 26,
-        "total": 1.97,
-        "annual": 1.88,
-        "maxDd": 5.83,
-        "sharpe": 0.24,
-        "winRate": 42.31,
-        "plRatio": 1.2131
+        "trades": 29,
+        "total": -0.52,
+        "annual": -0.48,
+        "maxDd": 6.06,
+        "sharpe": 0,
+        "winRate": 41.38,
+        "plRatio": 1.0637
       },
       {
         "key": "1",
         "label": "题材动量（top1 题材等权，持有 3 日）",
-        "trades": 12,
-        "total": 348.93,
-        "annual": 319.31,
-        "maxDd": 4.87,
-        "sharpe": 4.2,
-        "winRate": 91.67,
-        "plRatio": 8.3123
+        "trades": 14,
+        "total": 301.44,
+        "annual": 260.74,
+        "maxDd": 15.57,
+        "sharpe": 3.67,
+        "winRate": 85.71,
+        "plRatio": 2.4094
       },
       {
         "key": "2",
         "label": "梯队风险偏好（高度≥4且2板+≥8 买 / 高度≤2 断层卖，持有 3 日）",
-        "trades": 80,
-        "total": -10.87,
-        "annual": -10.4,
+        "trades": 82,
+        "total": -11.18,
+        "annual": -10.36,
         "maxDd": 19.26,
-        "sharpe": -0.62,
-        "winRate": 37.5,
-        "plRatio": 1.0357
+        "sharpe": -0.63,
+        "winRate": 37.8,
+        "plRatio": 1.0149
       },
       {
         "key": "3",
         "label": "冰点反转（滚动 P15 买 / P85 避险，持有 5 日）",
-        "trades": 22,
-        "total": 0.66,
-        "annual": 0.63,
+        "trades": 23,
+        "total": -0.91,
+        "annual": -0.84,
         "maxDd": 7.33,
-        "sharpe": 0.11,
-        "winRate": 45.45,
-        "plRatio": 1.034
+        "sharpe": -0.02,
+        "winRate": 43.48,
+        "plRatio": 1.0182
       },
       {
         "key": "4",
         "label": "题材动量（top1 题材等权，持有 5 日）",
-        "trades": 8,
-        "total": 177.39,
-        "annual": 164.82,
-        "maxDd": 12.12,
-        "sharpe": 2.97,
-        "winRate": 100,
-        "plRatio": null
+        "trades": 9,
+        "total": 167.1,
+        "annual": 147.66,
+        "maxDd": 14.17,
+        "sharpe": 2.66,
+        "winRate": 87.5,
+        "plRatio": 3.3541
       },
       {
         "key": "5",
         "label": "梯队风险偏好（高度≥4且2板+≥8 买 / 高度≤2 断层卖，持有 5 日）",
-        "trades": 49,
-        "total": -15.09,
-        "annual": -14.45,
+        "trades": 50,
+        "total": -16.62,
+        "annual": -15.44,
         "maxDd": 19.98,
-        "sharpe": -0.85,
-        "winRate": 42.86,
-        "plRatio": 0.7956
+        "sharpe": -0.93,
+        "winRate": 42,
+        "plRatio": 0.7962
       },
       {
         "key": "6",
         "label": "冰点反转（滚动 P15 买 / P85 避险，持有 10 日）",
-        "trades": 17,
-        "total": -6.01,
-        "annual": -5.74,
+        "trades": 18,
+        "total": -4.7,
+        "annual": -4.34,
         "maxDd": 13.52,
-        "sharpe": -0.46,
-        "winRate": 41.18,
-        "plRatio": 0.8416
+        "sharpe": -0.32,
+        "winRate": 44.44,
+        "plRatio": 0.8126
       },
       {
         "key": "7",
         "label": "题材动量（top1 题材等权，持有 10 日）",
-        "trades": 4,
-        "total": 24.46,
-        "annual": 23.23,
+        "trades": 5,
+        "total": 34.93,
+        "annual": 31.86,
         "maxDd": 13.2,
-        "sharpe": 0.96,
-        "winRate": 100,
-        "plRatio": null
+        "sharpe": 1.19,
+        "winRate": 75,
+        "plRatio": 70.5645
       },
       {
         "key": "8",
         "label": "梯队风险偏好（高度≥4且2板+≥8 买 / 高度≤2 断层卖，持有 10 日）",
-        "trades": 25,
-        "total": -18.48,
-        "annual": -17.72,
-        "maxDd": 21.58,
+        "trades": 26,
+        "total": -19.11,
+        "annual": -17.78,
+        "maxDd": 21.72,
         "sharpe": -1.09,
-        "winRate": 32,
-        "plRatio": 1.0258
+        "winRate": 30.77,
+        "plRatio": 1.0641
       }
     ],
-    "sampleNote": "样本含六因子回填天（K 线重建池口径）。样本期情绪区间 17.9~92.4。",
+    "sampleNote": "样本含六因子回填天（K 线重建池口径）。样本期情绪区间 17.9~94.0。",
     "note": "持有期（3/5/10 日）一改符号翻转、样本量极小（4~24 笔）⇒ 更像多重选择结果，非稳定 alpha。"
   },
   "predictCalibration257d": {
     "method": "archive-only next-day/3rd-day close lookup（离线、可复现、有存活偏差）",
     "dateFrom": "2025-10-09",
-    "dateTo": "2026-11-13",
-    "tradeDays": 265,
-    "candidates": 29272,
-    "withT1": 6353,
+    "dateTo": "2026-12-01",
+    "tradeDays": 277,
+    "candidates": 30932,
+    "withT1": 6979,
     "note": "覆盖低于 streak_backtest（后者用外部前复权 K 线全样本）；且仅计入次日仍进入 hot/lhb 的票，存在「存活偏差」（仍被关注的票更可能已上涨），故 up% 偏高、不可与 5b) 无偏结果直接比较；本分组仅作方向性校验，正式重校准见 5b)。",
     "groups": [
       {
         "label": "全部候选（有T+1数据）",
-        "n": 6353,
-        "t1Mean": 2.15,
-        "t1Med": 2.78,
-        "t3Med": 4.26,
-        "upPct": 59.12,
-        "againPct": 26.44
+        "n": 6979,
+        "t1Mean": 2.47,
+        "t1Med": 3.42,
+        "t3Med": 4.6,
+        "upPct": 60.73,
+        "againPct": 29.03
       },
       {
         "label": "全部涨停股",
-        "n": 2592,
-        "t1Mean": 5.45,
-        "t1Med": 9.92,
-        "t3Med": 9.67,
-        "upPct": 76.2,
-        "againPct": 46.1
+        "n": 3007,
+        "t1Mean": 5.86,
+        "t1Med": 9.96,
+        "t3Med": 10.31,
+        "upPct": 77.98,
+        "againPct": 49.88
       },
       {
         "label": "涨停·首板",
-        "n": 1690,
-        "t1Mean": 6.35,
-        "t1Med": 9.96,
-        "t3Med": 10.9,
-        "upPct": 81.01,
-        "againPct": 46.8
+        "n": 1980,
+        "t1Mean": 6.77,
+        "t1Med": 9.98,
+        "t3Med": 10.98,
+        "upPct": 82.63,
+        "againPct": 51.82
       },
       {
         "label": "涨停·2连板",
-        "n": 481,
-        "t1Mean": 3.82,
-        "t1Med": 5.59,
-        "t3Med": 11.43,
-        "upPct": 65.9,
-        "againPct": 44.28
+        "n": 565,
+        "t1Mean": 4.19,
+        "t1Med": 7,
+        "t3Med": 12.17,
+        "upPct": 68.14,
+        "againPct": 45.84
       },
       {
         "label": "涨停·3连板及以上",
-        "n": 421,
-        "t1Mean": 3.73,
-        "t1Med": 6.87,
-        "t3Med": 6.99,
-        "upPct": 68.65,
-        "againPct": 45.37
+        "n": 462,
+        "t1Mean": 3.97,
+        "t1Med": 7.82,
+        "t3Med": 7.69,
+        "upPct": 70.13,
+        "againPct": 46.54
       },
       {
         "label": "涨停·首板&换手<10%",
-        "n": 714,
-        "t1Mean": 8.51,
+        "n": 917,
+        "t1Mean": 8.89,
         "t1Med": 10,
-        "t3Med": 21.72,
-        "upPct": 90.62,
-        "againPct": 71.71
+        "t3Med": 22.83,
+        "upPct": 92.26,
+        "againPct": 75.79
       },
       {
         "label": "涨停·2连板&换手<10%",
-        "n": 215,
-        "t1Mean": 6.12,
+        "n": 262,
+        "t1Mean": 6.37,
         "t1Med": 9.99,
-        "t3Med": 16.82,
-        "upPct": 78.6,
-        "againPct": 60.93
+        "t3Med": 18.18,
+        "upPct": 80.53,
+        "againPct": 61.45
       },
       {
         "label": "涨停·换手>=25%",
-        "n": 616,
-        "t1Mean": 1.68,
-        "t1Med": 1.75,
-        "t3Med": 3.75,
-        "upPct": 56.33,
-        "againPct": 18.67
+        "n": 655,
+        "t1Mean": 1.78,
+        "t1Med": 1.77,
+        "t3Med": 3.79,
+        "upPct": 56.49,
+        "againPct": 19.54
       },
       {
         "label": "涨停·龙虎净买>0",
-        "n": 1400,
-        "t1Mean": 5.56,
+        "n": 1467,
+        "t1Mean": 5.55,
         "t1Med": 7.78,
-        "t3Med": 8.05,
-        "upPct": 76.36,
-        "againPct": 36.64
+        "t3Med": 8.26,
+        "upPct": 76.07,
+        "againPct": 36.88
       },
       {
         "label": "涨停·龙虎净买>=2亿",
-        "n": 260,
-        "t1Mean": 5.58,
-        "t1Med": 6.75,
-        "t3Med": 6.16,
-        "upPct": 79.62,
-        "againPct": 31.15
+        "n": 274,
+        "t1Mean": 5.55,
+        "t1Med": 6.92,
+        "t3Med": 6.01,
+        "upPct": 78.83,
+        "againPct": 32.48
       }
     ]
   },
@@ -402,31 +402,97 @@
       }
     ]
   },
+  "multipleTesting": {
+    "method": "benjamini-hochberg",
+    "alpha": 0.05,
+    "n": 8,
+    "k": 6,
+    "threshold": 0.021188856584844262,
+    "decisions": [
+      {
+        "label": "全部涨停股",
+        "n": 976,
+        "upPct": 55.23,
+        "p": 0.0005419788343462573,
+        "rejected": true
+      },
+      {
+        "label": "涨停·首板",
+        "n": 769,
+        "upPct": 53.71,
+        "p": 0.01981281252233491,
+        "rejected": true
+      },
+      {
+        "label": "涨停·2连板",
+        "n": 130,
+        "upPct": 59.23,
+        "p": 0.017655872732711964,
+        "rejected": true
+      },
+      {
+        "label": "涨停·3连板",
+        "n": 46,
+        "upPct": 60.87,
+        "p": 0.07017643046897704,
+        "rejected": false
+      },
+      {
+        "label": "涨停·首板&换手<10%",
+        "n": 516,
+        "upPct": 57.56,
+        "p": 0.00029675947442575623,
+        "rejected": true
+      },
+      {
+        "label": "涨停·2连板&换手<10%",
+        "n": 72,
+        "upPct": 65.28,
+        "p": 0.004755760544637555,
+        "rejected": true
+      },
+      {
+        "label": "涨停·换手>=25%",
+        "n": 53,
+        "upPct": 47.17,
+        "p": 0.6598501193556559,
+        "rejected": false
+      },
+      {
+        "label": "涨停·净买>=2亿",
+        "n": 41,
+        "upPct": 65.85,
+        "p": 0.021188856584844262,
+        "rejected": true
+      }
+    ],
+    "note": "BH-FDR：拒绝 6/8——控制错误发现率（期望假阳性占比 ≤ α）；探索性筛选用此法，入围者建议再过 Bonferroni 复核"
+  },
   "dualTrackP2": {
     "p2Start": "2026-10-23",
     "p2StartNote": "P2 基期 2026-10-23 已启动：门禁只认该日之后的影子生效日（当前 0 日 / 需 ≥10）；summary.ledgerP2End 为 P2 窗累计",
     "activeTrack": "A",
     "gates": {
       "trackA_v52": {
-        "total": -0.060431,
-        "maxDd": 0.177091,
+        "total": -0.041406,
+        "maxDd": 0.19168,
         "ref": "data/backtest.json::v52"
       },
       "trackB_v53": {
-        "total": -0.081048,
-        "maxDd": 0.125766,
+        "total": -0.076956,
+        "maxDd": 0.138356,
         "ref": "data/backtest.json::v53",
         "note": "锚点口径 unknown→null；披露口径见 trackB"
       },
       "shadowC_t1": {
         "0.3": {
-          "total": -0.05249,
-          "maxDd": 0.178814,
+          "total": -0.033304,
+          "maxDd": 0.193372,
           "episodes": 19
         },
         "0.4": {
-          "total": -0.047301,
-          "maxDd": 0.176092,
+          "total": -0.0285,
+          "maxDd": 0.191106,
           "episodes": 19
         }
       },
@@ -436,7 +502,7 @@
           "2025-10-09",
           "2025-10-10"
         ],
-        "deltaTotal": 0.00421
+        "deltaTotal": 0.004229
       },
       "p2Episodes": {
         "0.3": 0,
@@ -447,46 +513,46 @@
     },
     "summary": {
       "trackA": {
-        "total": -0.060431,
-        "maxDd": 0.177091,
-        "sharpe": -0.32799
+        "total": -0.041406,
+        "maxDd": 0.19168,
+        "sharpe": -0.184423
       },
       "trackB": {
-        "total": -0.076838,
-        "maxDd": 0.125766,
-        "sharpe": -0.983269
+        "total": -0.072727,
+        "maxDd": 0.138356,
+        "sharpe": -0.865171
       },
       "trackC": {
         "0.3": {
-          "total": -0.05249,
-          "maxDd": 0.178814,
-          "sharpe": -0.296612,
+          "total": -0.033304,
+          "maxDd": 0.193372,
+          "sharpe": -0.147202,
           "episodes": 19,
-          "shadowCumEnd": 0.007942
+          "shadowCumEnd": 0.008103
         },
         "0.4": {
-          "total": -0.047301,
-          "maxDd": 0.176092,
-          "sharpe": -0.253775,
+          "total": -0.0285,
+          "maxDd": 0.191106,
+          "sharpe": -0.111831,
           "episodes": 19,
-          "shadowCumEnd": 0.012737
+          "shadowCumEnd": 0.012906
         },
         "0.5": {
-          "total": -0.037047,
-          "maxDd": 0.167896,
-          "sharpe": -0.178231,
+          "total": -0.018244,
+          "maxDd": 0.183394,
+          "sharpe": -0.043052,
           "episodes": 19,
-          "shadowCumEnd": 0.022794
+          "shadowCumEnd": 0.023066
         }
       },
       "ledgerEnd": {
         "since": "2025-10-09",
-        "premiumCum": 0.016407,
-        "coverageCum": 0.051326,
+        "premiumCum": 0.03132,
+        "coverageCum": 0.038556,
         "shadowCum": {
-          "0.3": 0.007942,
-          "0.4": 0.012737,
-          "0.5": 0.022794
+          "0.3": 0.008103,
+          "0.4": 0.012906,
+          "0.5": 0.023066
         },
         "episodes": {
           "0.3": 19,
@@ -495,21 +561,21 @@
         },
         "activeDays": 19
       },
-      "coverageMax": 0.051326,
+      "coverageMax": 0.053324,
       "divergence": {
-        "daysGt02": 250,
-        "daysGt03": 250,
+        "daysGt02": 260,
+        "daysGt03": 260,
         "max": 0.8,
         "maxDate": "2026-04-14",
         "thresholds": "0.02/0.03 为 P2 观察清单第一节 [待确认] 告警/暂停阈值"
       },
       "regimeCensus": {
         "unknown": 2,
-        "climax": 62,
+        "climax": 65,
         "neutral": 30,
-        "ice": 74,
-        "recover": 37,
-        "ebb": 41,
+        "ice": 80,
+        "recover": 38,
+        "ebb": 43,
         "shift": 19
       },
       "activeDays": 19,
@@ -517,11 +583,11 @@
       "p2ShiftEpisodes": 0,
       "p2BitingEpisodes": 0,
       "ledgerP2End": {
-        "premiumCum": -0.003758,
+        "premiumCum": 0.012278,
         "shadowCum": {
           "0.3": 0.000675,
-          "0.4": -0.000873,
-          "0.5": 0.000148
+          "0.4": -0.001375,
+          "0.5": -0.00055
         },
         "activeDays": 0
       }
@@ -586,12 +652,12 @@
     "note": "均为基线冻结 / 新增配置键 / 默认关闭开关；无完整 oos-20pct 权重晋升。"
   },
   "reportHealth": {
-    "total": 85,
+    "total": 122,
     "byKindStatus": {
-      "intraday|degraded": 26,
-      "post|degraded": 24,
-      "pre|degraded": 29,
-      "weekly|degraded": 6
+      "intraday|degraded": 37,
+      "post|degraded": 36,
+      "pre|degraded": 41,
+      "weekly|degraded": 8
     },
     "note": "周报 win_rate=null（剧本绑定缺席）；无月度报告；状态多为 degraded（字段缺失）。"
   },
