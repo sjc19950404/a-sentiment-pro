@@ -139,11 +139,19 @@ function main() {
       below: (res.pred && Number.isFinite(+res.pred.below)) ? +res.pred.below : null,
       minProb: (res.pred && Number.isFinite(+res.pred.minProb)) ? +res.pred.minProb : null,
       observeCount: null,  // 落档后回填
+      // 汇总型过滤（极寒分化/高开急拉）只有 reason+count+note、无个股 code——
+      // 混进 rejected 会显示成一条无名「大概率亏」。单独披露，个股列表保持一一对应。
+      filterNotes: (res.rejected || []).filter((r) => !r.code && (r.note || r.reason))
+        .map((r) => ({ reason: r.reason, count: r.count ?? null, note: r.note || null })),
     },
-    rejected: (res.rejected || []).map((r) => ({
-      code: r.code != null ? String(r.code) : null,
+    // 只留有 code 的个股剔除；每条 reasons 必须是非空真实依据，不再兜底空数组。
+    rejected: (res.rejected || []).filter((r) => r && r.code).map((r) => ({
+      code: String(r.code),
       name: r.name || null,
-      reasons: [r.reason, r.why].filter(Boolean),
+      // 三类来源字段并存：可交易性剔除用 reasons[]，预测引擎用 reason+why，
+      // 汇总过滤用 note。此前只读 [reason,why] 把可交易性的 reasons[] 整个丢了
+      // → 前端兜底「大概率亏」（中嘉博创 11-30 空理由实证）。
+      reasons: [...(Array.isArray(r.reasons) ? r.reasons : []), r.reason, r.why, r.note].filter(Boolean),
     })),
     note: res.note || null,
   };

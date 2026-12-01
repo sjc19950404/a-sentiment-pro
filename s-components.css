@@ -451,6 +451,9 @@
 .s-badge--warn { color: var(--s-warn); border-color: var(--s-warn); background: var(--s-warn-soft); }
 .s-badge--info { color: var(--s-info); border-color: var(--s-info); background: var(--s-info-soft); }
 .s-badge--muted { color: var(--s-muted); border-color: var(--s-border-1); background: var(--s-surface-3); }
+/* 选股逐只理由（2026-12-01）：推荐档买点/概率依据、观察档未入选原因、剔除汇总过滤——
+   必须逐只可见，不藏在下钻抽屉；窄单元格内允许折行，避免长统计文案撑破表格。 */
+.s-pick-why { display: block; margin-top: 2px; font-size: var(--s-font-xs); line-height: 1.5; overflow-wrap: anywhere; }
 
 .s-alert {
   position: relative;

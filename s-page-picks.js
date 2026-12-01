@@ -125,13 +125,24 @@
           ? '<span class="s-badge s-badge--up">推荐档</span>'
           : '<span class="s-badge s-badge--warn">' + esc(tier === 'below_zt' ? '观察档·涨停未过门槛'
             : tier === 'kept_no_weight' ? '观察档·未获仓位' : '观察档·未达买入门槛') + '</span>';
+        // 理由必须逐只可见，不藏在下钻抽屉里（2026-12-01 用户反馈）：
+        // 推荐档 = 买点 + 概率依据 + 连板概率；观察档 = 为什么没进推荐（门槛差几分/为何无仓位）。
+        const minProb = (arc.stats && arc.stats.minProb) || 57;
+        const whyText = tier === 'pick'
+          ? [p.buyPoint, p.probText, p.streakText && '连板 ' + p.streakText].filter(Boolean).join('；')
+          : tier === 'below_zt'
+            ? `当日涨停，相对强度 ${p.probScore == null ? '—' : p.probScore} < 买入门槛 ${minProb}`
+              + (p.probScore != null ? `（差 ${Math.max(0, minProb - p.probScore)} 分）` : '') + '——非买入信号'
+            : tier === 'kept_no_weight'
+              ? '引擎准入但当前档位不给仓位（只减仓不新建 / 单票上限），同池同参数仅门槛不同——非买入信号'
+              : `相对强度 ${p.probScore == null ? '—' : p.probScore} < 买入门槛 ${minProb}——非买入信号`;
         return '<tr data-pick-code="' + esc(p.code) + '" tabindex="0" role="button" title="点看个股详情">'
           + '<td>' + badge + (p.streakTop ? ' <span class="s-badge s-badge--up">连板</span>' : '') + '</td>'
           + '<td><b>' + esc(p.name || p.code) + '</b> <span class="s-num s-text-3">' + esc(p.code) + '</span></td>'
           + '<td class="s-num ' + cls(p.changePct) + '">' + sign(p.changePct, '%') + '</td>'
           + '<td class="s-num">' + (p.probScore == null ? '—' : String(p.probScore)) + '</td>'
           + '<td>' + (p.suggestWeight > 0 ? num(p.suggestWeight * 100, 1) + '%' : '观察档') + '</td>'
-          + '<td>' + tags + '</td>'
+          + '<td>' + tags + (whyText ? '<div class="s-text-3 s-pick-why">' + esc(whyText) + '</div>' : '') + '</td>'
           + '<td><button type="button" class="s-btn s-btn--ghost s-btn--xs" data-fill-code="'
           + esc(p.code) + '">填入下单</button></td></tr>';
       };
@@ -148,12 +159,20 @@
 
       /* 已剔除：落档 rejected（规则剔除，reasons 数组） */
       const rj = arc.rejected || [];
+      // 原因缺失就如实说「原因未落档」——不再用「大概率亏」兜底（那是结论不是原因，
+      // 且看起来像拍脑袋）。真正的原因来自 reasons[]：规则标签 + 实测统计，逐只可核。
       const rejDetail = rj.map((p) => '<div class="s-rej-row">'
         + '<b>' + esc(p.name || p.code) + '</b> <span class="s-text-3 s-num">' + esc(p.code || '') + '</span>'
-        + ' <span class="s-badge s-badge--down">' + esc((p.reasons || []).join('；') || '大概率亏') + '</span></div>').join('');
+        + ' <span class="s-badge s-badge--down">'
+        + esc((p.reasons || []).join('；') || '规则拦截·原因未落档') + '</span></div>').join('');
+      const filterNotes = (arc.stats && arc.stats.filterNotes) || [];
+      const filterNoteHtml = filterNotes.length
+        ? '<div class="s-text-3 s-pick-why">另：' + filterNotes.map((f) =>
+          esc(f.note || f.reason || '汇总过滤') + (f.count != null ? '（' + f.count + ' 只）' : '')).join('；') + '</div>'
+        : '';
       const rejected = rj.length
-        ? '<details class="s-rej"><summary>已剔除 ' + rj.length + ' 只「大概率亏 / 闸门拦截」（点开看原因）</summary>'
-        + '<div class="s-rej-body">' + rejDetail + '</div></details>'
+        ? '<details class="s-rej"><summary>已剔除 ' + rj.length + ' 只「规则拦截」（点开看实测原因）</summary>'
+        + '<div class="s-rej-body">' + rejDetail + filterNoteHtml + '</div></details>'
         : '';
 
       host.innerHTML = '<div class="s-card"><div class="s-card__body">'

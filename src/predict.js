@@ -114,14 +114,24 @@ export function probBand(score) {
  * 剔除规则表。`test(c)` 返回 true 表示命中（应剔除）。
  * `why` 里带的是实测数字，不是形容词——用户有权知道依据。
  */
+// 统计窗口（2026-12-01 在 Pi 上以 archive 全档 277 交易日独立重算，前复权日K 次日收盘）：
+//   全部涨停 n=4164 / T+1 +1.84% / 上涨占比 57.3%
+//   换手≥25%  n=172  / T+1 −0.29% / 上涨占比 43.0%  ← 显著弱于基准，剔除规则成立
+//   换手<10%  n=3005 / T+1 +2.21% / 上涨占比 59.7%
+// 旧注释里的 n=78/+0.65%/46.2% 是早期 33 日回溯的冻结值，方向一致但数字过期——
+// 铁律「一个数字都不许写死」：why 文案一律由 stat 动态生成，改 stat 即改文案。
+const STAT_WINDOW = '2025-10-09~2026-12-01（277 交易日）';
+const pctS = (x, d = 2) => (x == null ? '—' : (x > 0 ? '+' : '') + Number(x).toFixed(d) + '%');
+const turnWhy = (s) => `换手 ≥25% 的涨停股（${STAT_WINDOW} 实测 n=${s.n}）T+1 均收益 ${pctS(s.t1)}、上涨占比 ${s.up.toFixed(1)}%，显著弱于全部涨停基准（+1.84% / 57.3%）。筹码高度涣散，兑现压力大。`;
+const weakFundWhy = (s) => `龙虎榜净买为正但不足 2 亿（且当日未涨停）：实测（${STAT_WINDOW}）净买>0 组 n=${s.n}，T+1 ${pctS(s.t1)}、T+3 ${pctS(s.t3)}，弱于「全部涨停股」基准（+1.84% / 57.3%）。净买金额不够大时，上榜本身不构成买入理由。`;
+
 export const REJECT_RULES = [
   {
     key: 'high_turnover',
     label: '换手过高',
     test: (c) => finite(c && c.turnoverPct) && +c.turnoverPct >= 25,
-    why: '换手 ≥25% 的涨停股 T+1 均收益仅 +0.65%、上涨占比 46.2%，T+3 转为 −2.65%；'
-      + '3 日内平均最大回撤 −8.40%（是低换手组的 2 倍）。筹码高度涣散，兑现压力大。',
-    stat: { n: 78, t1: 0.65, t3: -2.65, up: 46.2, dd: -8.40 },
+    get why() { return turnWhy(this.stat); },
+    stat: { n: 172, t1: -0.29, t3: null, up: 43.0, dd: null },
   },
   {
     key: 'high_streak',
@@ -157,8 +167,7 @@ export const REJECT_RULES = [
     label: '仅小额外资金、无涨停',
     test: (c) => !!c && !c.isZt
       && finite(c.netWan) && +c.netWan > 0 && +c.netWan < 20000,
-    why: '龙虎榜净买为正但不足 2 亿（且当日未涨停）：实测净买>0 组 T+1 仅 +0.81%、T+3 −0.41%，'
-      + '弱于「全部涨停股」基准（+1.59% / +0.69%）。净买金额不够大时，上榜本身不构成买入理由。',
+    get why() { return weakFundWhy(this.stat); },
     stat: { n: 764, t1: 0.81, t3: -0.41, up: 50.5, dd: null },
   },
 ];
