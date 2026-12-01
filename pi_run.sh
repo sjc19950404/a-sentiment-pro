@@ -142,6 +142,12 @@ case "$MODE" in
     if ! bash scripts/pi_build.sh "${@:2}"; then
       log "pi_build 失败（守卫拦截），不推送"; alert "pi_run: 盘后管道守卫失败，未推送"; exit 1
     fi
+    # 2026-12-01 修复心跳哨兵「冒烟档陈旧」告警：CI 时代 build job 自带 smoke 步骤，
+    #   18:30/21:00 每日收盘档刷新 smoke-latest.json；Pi 迁移后 smoke 只剩 08:30 盘前
+    #   cron，收盘后 smoke-latest 始终锚上一交易日（12-01 哨兵报 tradeDateAnchored=
+    #   2026-11-30 陈旧）。锚点取自 getharden 当日源数据，盘后补跑即锚当日收盘档，
+    #   并随本轮 pi_push 一并入库。失败 best-effort 告警，不拦 EOD 推送。
+    node scripts/smoke_sources.mjs 2>>"$LOG_FILE" || { log "EOD 冒烟刷新失败（best-effort，不拦推送）"; alert "pi_run: EOD 冒烟刷新失败，smoke-latest 可能陈旧"; }
     # 方案B（2026-10-27）：EOD 数据生成后，把 K线+聚合侧车档推送到独立数据仓 a-sentiment-kline，
     #   供 GitHub Pages 终端经 terminal.js 的 durl() + jsDelivr CDN 拉取（这些档刻意不入主仓 git）。
     #   数据仓未建/PAT 未授权时脚本内部静默跳过（exit 0），绝不影响 EOD 主流程。
