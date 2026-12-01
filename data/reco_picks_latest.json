@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "marketTierVersion": "marketTier/v5.3-alert_only",
-  "generated_at": "2026-12-01T17:28:34.558Z",
+  "generated_at": "2026-12-01T18:23:37.111Z",
   "emotionScore": 53.7,
   "ztpoolLoaded": true,
   "picks": [
@@ -18,7 +18,18 @@
       "gateTags": [
         "核心龙头"
       ],
-      "suggestWeight": 0.2
+      "suggestWeight": 0.2,
+      "note": "封单 1.57 亿；换手 7.48%；首封 09:36:39；末封 14:41:30；非缩量硬板；炸板 6 次；合力（买/卖·万）机构 85839/47040 北向 154265/118265 游资 55267/74898；净买（万）机构 38799 北向 36000 游资 -19631；标签 核心龙头；当日主线 机器人",
+      "auction": {
+        "jjPrice": 101.99,
+        "jjPct": 6.51,
+        "jjVol": 12040,
+        "jjAmt": 122795960,
+        "amtRatio": 0.04,
+        "chgLevel": "strong",
+        "yizi": null,
+        "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      }
     },
     {
       "code": "603009",
@@ -33,7 +44,18 @@
       "gateTags": [
         "核心龙头"
       ],
-      "suggestWeight": 0.2
+      "suggestWeight": 0.2,
+      "note": "封单 0.05 亿；换手 6.22%；首封 09:31:23；末封 14:48:35；非缩量硬板；炸板 52 次；合力（买/卖·万）机构 0/11432 北向 18722/6847 游资 29059/9078；净买（万）机构 -11432 北向 11875 游资 19981；标签 核心龙头；当日主线 机器人",
+      "auction": {
+        "jjPrice": 51.02,
+        "jjPct": 2.7,
+        "jjVol": 4136,
+        "jjAmt": 21101872,
+        "amtRatio": 0.04,
+        "chgLevel": "neutral",
+        "yizi": null,
+        "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      }
     },
     {
       "code": "603061",
@@ -48,7 +70,18 @@
       "gateTags": [
         "核心龙头"
       ],
-      "suggestWeight": 0.2
+      "suggestWeight": 0.2,
+      "note": "封单 0 亿；换手 8.37%；首封 09:32:55；末封 14:56:43；非缩量硬板；炸板 10 次；合力（买/卖·万）机构 0/22723 北向 30431/17942 游资 23986/12548；净买（万）机构 -22723 北向 12489 游资 11438；标签 核心龙头；当日主线 机器人",
+      "auction": {
+        "jjPrice": 228,
+        "jjPct": 8.71,
+        "jjVol": 1720,
+        "jjAmt": 39216000,
+        "amtRatio": 0.17,
+        "chgLevel": "strong",
+        "yizi": null,
+        "caliber": "9:25 竞价档；amtRatio=竞价额/昨日全天额（非量比）"
+      }
     }
   ],
   "observe": [
@@ -61,7 +94,9 @@
       "gateTags": null,
       "isZt": true,
       "suggestWeight": 0,
-      "observeTier": "below_zt"
+      "observeTier": "below_zt",
+      "note": "封单 4.11 亿；换手 5.49%；首封 13:54:33；非缩量硬板；合力（买/卖·万）机构 5224/18816 北向 10929/18725 游资 15976/4807；净买（万）机构 -13592 北向 -7796 游资 11169；当日主线 机器人",
+      "auction": null
     }
   ],
   "stats": {
