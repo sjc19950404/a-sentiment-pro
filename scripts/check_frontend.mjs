@@ -2911,6 +2911,8 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     const repoSrc = readFileSync(join(ROOT, 'scripts/report_reco_picks.mjs'), 'utf8');
     const paperPageSrc = readFileSync(join(ROOT, 's-page-paper.js'), 'utf8');
     const rootSrc = readFileSync(join(ROOT, 's-root.js'), 'utf8');
+    const dualSrc = readFileSync(join(ROOT, 'src/dual_track.js'), 'utf8');
+    const sharedSrc = readFileSync(join(ROOT, 'src/dual_track_shared.js'), 'utf8');
     check('选股·填入下单：选股页传入 fillCode，模拟盘页接收并写入 #sPpCode',
       /showPage\('模拟盘',\s*\{\s*fillCode:/.test(picksSrc)
       && /opts\s*&&\s*opts\.fillCode/.test(paperPageSrc)
@@ -2940,6 +2942,25 @@ check('运行期无 JS 异常', errors.length === 0, errors.slice(0, 2).join(' |
     check('选股·隔夜判定：表格新列 + 抽屉 + 复制文三处同源渲染，无数据标注未落档',
       /隔夜判定/.test(picksSrc) && /p\.overnight\.verdict/.test(picksSrc)
       && /未落档/.test(picksSrc) && /'隔夜判定 ' \+ p\.overnight\.label/.test(picksSrc), '');
+    /* 【2026-12-02 路2】工作台模拟盘页主视图改成双轨实证账本：静态锁住数据源、
+     * 展示要素与证据边界（B/C 非信号、门禁不是调参入口），并确认统计助手同源。 */
+    check('模拟盘·策略实证：主视图改为双轨账本且只展示账本不自算',
+      /策略实证 · 双轨账本/.test(paperPageSrc)
+      && /\.\/data\/paper\/dual_track_latest\.json/.test(paperPageSrc)
+      && /dual_track_shared\.js/.test(paperPageSrc)
+      && /只展示不重算|不重算策略统计/.test(paperPageSrc), '');
+    check('模拟盘·实证要素：净值曲线/当日盈亏/累计/回撤/三轨/晋升门禁齐全',
+      /sPpDtChart/.test(paperPageSrc) && /sPpDtDayPnl/.test(paperPageSrc)
+      && /sPpDtCum/.test(paperPageSrc) && /sPpDtDd/.test(paperPageSrc)
+      && /sPpDtTracks/.test(paperPageSrc) && /sPpDtGates/.test(paperPageSrc), '');
+    check('模拟盘·证据边界：B/C 非买卖信号 + 晋升门禁不是调参入口',
+      /B\/C 风控参考，非买卖信号/.test(paperPageSrc)
+      && /promote_params \+ stress-test/.test(paperPageSrc)
+      && /只展示证据，不改参数/.test(paperPageSrc), '');
+    check('双轨统计助手：signals 注入侧与浏览器工作台共用唯一实现',
+      /dual_track_shared\.js/.test(dualSrc)
+      && /export function cumFromSummary/.test(sharedSrc)
+      && /export function statsFromSummary/.test(sharedSrc), '');
   }
 }
 

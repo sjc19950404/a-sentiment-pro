@@ -1,8 +1,9 @@
 /* ══════════════════════════════════════════════════════════════════════════
- * s-page-paper.js — 工作台「模拟盘」页（原型 index.html L326-337 结构逐字对齐）
+ * s-page-paper.js — 工作台「模拟盘」页（2026-12-02 起主视图=策略实证 · 双轨账本）
  * ──────────────────────────────────────────────────────────────────────────
- * 硬边界：只新增文件，不改 app.js / 研报结构 / 研报样式；工作台自行 fetch 只读
- *   ./data/paper/account.json（模拟盘引擎导出，version paper-v1）等静态 JSON。
+ * 硬边界：只改本页文件，不改 app.js / 研报结构 / 研报样式；工作台自行 fetch 只读
+ *   ./data/paper/dual_track_latest.json（自动轨实证，主视图）与
+ *   ./data/paper/account.json（模拟盘账户真值，折叠保留，version paper-v1）等静态 JSON。
  * 原型结构：8/4 栅格 = 持仓卡（空仓 s-empty + 查看建仓条件按钮→小抽屉）
  *   + 快捷下单卡（代码/方向/数量/预览委托 + 门槛校验 note）。
  *   生产延伸：账户概要 KPI（真值）+ 委托记录表（真实 orders，S.Table 分页）——
@@ -21,6 +22,8 @@
   let currentPanel = null;
   let ACCOUNT = null;   // { ...account.json }
   let REGIME = null;    // { emotion, score, date }
+  let DT = null;        // { ...data/paper/dual_track_latest.json }（只读实证账本）
+  let DT_HELPERS = null; // src/dual_track_shared.js 的统计面搬运助手（与 signals 注入侧同源）
 
   function enabled() { return S.getFlag('paperV2', true) !== false; }
   function esc(s) {
@@ -34,6 +37,140 @@
     const n = +v;
     return Math.abs(n) >= 10000 ? ((+ (n/10000).toFixed(2)) % 1 === 0 ? (n/10000).toFixed(0) : (n/10000).toFixed(2)) + ' 万' : n.toLocaleString();
   }
+
+  /* ---------- 双轨实证：只搬运账本，不自算策略统计 ----------
+   * 数字唯一出处 = tools/backtest/paper_dual_track.mjs → data/paper/dual_track_latest.json。
+   * cum/stats 通过 src/dual_track_shared.js（signals 注入侧同源助手）投影；这里只做
+   * 显示层单位换算（小数→百分比；相邻净值→当日盈亏元），不重算收益/回撤/夏普。 */
+  const num = (v) => (v == null || v === '' || !Number.isFinite(+v)) ? null : +v;
+  const fmtPct = (v, d = 2) => { const n = num(v); return n == null ? '—' : (n * 100).toFixed(d) + '%'; };
+  const fmtSignedPct = (v, d = 2) => { const n = num(v); return n == null ? '—' : (n > 0 ? '+' : '') + (n * 100).toFixed(d) + '%'; };
+  const fmtYuan = (v) => {
+    const n = num(v);
+    if (n == null) return '—';
+    return (n > 0 ? '+' : n < 0 ? '−' : '') + Math.abs(n).toLocaleString('en-US', { maximumFractionDigits: 0 });
+  };
+  const fmtNum = (v, d = 2) => { const n = num(v); return n == null ? '—' : n.toFixed(d); };
+  const setTxt = (id, txt) => { const n = $('#' + id, currentPanel); if (n) n.textContent = txt; return n; };
+  const setTone = (el, v) => { if (el) el.classList.toggle('s-kpi__value--down', num(v) != null && num(v) < 0); };
+
+  function sparkline(series) {
+    const pts = (Array.isArray(series) ? series : [])
+      .map((p) => ({ date: p && p.date, equity: num(p && p.equity) }))
+      .filter((p) => p.equity != null);
+    if (pts.length < 2) return '<p class="s-ph-desc">净值样本不足</p>';
+    const w = 720, h = 180, pad = 10;
+    const vals = pts.map((p) => p.equity);
+    const lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    const span = hi - lo || 1;
+    const coords = pts.map((p, i) => [
+      pad + i * (w - 2 * pad) / (pts.length - 1),
+      h - pad - ((p.equity - lo) / span) * (h - 2 * pad),
+    ]);
+    const line = coords.map(([x, y]) => x.toFixed(1) + ',' + y.toFixed(1)).join(' ');
+    const last = coords[coords.length - 1];
+    return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" role="img" aria-label="A轨净值曲线">`
+      + `<line class="s-chart__grid" x1="${pad}" y1="${h - pad}" x2="${w - pad}" y2="${h - pad}"></line>`
+      + `<polyline class="s-chart__line-main" points="${line}"></polyline>`
+      + `<circle cx="${last[0].toFixed(1)}" cy="${last[1].toFixed(1)}" r="4" fill="var(--s-accent)"></circle>`
+      + `<text class="s-chart__axis" x="${pad}" y="${h - 2}">${esc(pts[0].date || '')}</text>`
+      + `<text class="s-chart__axis" x="${w - pad}" y="${h - 2}" text-anchor="end">${esc(pts[pts.length - 1].date || '')}</text>`
+      + `</svg>`;
+  }
+
+  function renderDualTrack(lt, helpers) {
+    const chart = $('#sPpDtChart', currentPanel);
+    if (!lt || lt.__error || !lt.day || !lt.intraday_valuation) {
+      setTxt('sPpDtNote', '双轨账本未生成/加载失败（需收盘后跑 tools/backtest/paper_dual_track.mjs）——这不是“轨道一致”');
+      ['sPpDtRange', 'sPpDtAsOf', 'sPpDtEquity', 'sPpDtDayPnl', 'sPpDtDayPnlNote',
+        'sPpDtDayRet', 'sPpDtCum', 'sPpDtDd', 'sPpDtNavCount', 'sPpDtChartNote']
+        .forEach((id) => setTxt(id, '—'));
+      if (chart) { chart.dataset.state = 'pending'; chart.innerHTML = '<div class="s-chart__host">账本未生成</div>'; }
+      const tracks = $('#sPpDtTracks', currentPanel);
+      if (tracks) tracks.innerHTML = '<tr><td colspan="8" class="muted">双轨账本未生成——不是“轨道一致”</td></tr>';
+      const gatesBox = $('#sPpDtGates', currentPanel);
+      if (gatesBox) gatesBox.innerHTML = '<tr><td colspan="2" class="muted">双轨账本未生成</td></tr>';
+      return;
+    }
+    const day = lt.day || {};
+    const iv = lt.intraday_valuation || {};
+    const sample = lt.sample || {};
+    const summary = lt.summary || {};
+    const g = lt.gates || {};
+    const dr = day.dayReturns || {};
+    /* cum/stats 与 signals-latest::dualTrack 共用同一搬运助手；导入失败时只直读原字段，绝不新算。 */
+    const cum = helpers && typeof helpers.cumFromSummary === 'function'
+      ? helpers.cumFromSummary(summary)
+      : { trackA: num(summary.trackA && summary.trackA.total), trackB: num(summary.trackB && summary.trackB.total) };
+    const st = helpers && typeof helpers.statsFromSummary === 'function'
+      ? helpers.statsFromSummary(summary)
+      : { trackA: summary.trackA, trackB: summary.trackB, trackC: summary.trackC, shiftEpisodes: num(summary.shiftEpisodes), activeDays: num(summary.activeDays) };
+    const ns = Array.isArray(iv.nav_series) ? iv.nav_series : [];
+    const last = ns.length ? ns[ns.length - 1] : null;
+    const prev = ns.length > 1 ? ns[ns.length - 2] : null;
+    const le = last ? num(last.equity) : null;
+    const pe = prev ? num(prev.equity) : null;
+    const dayPnl = (le != null && pe != null) ? le - pe : null;
+
+    setTxt('sPpDtRange', `${sample.from || '—'} → ${sample.to || (last && last.date) || '—'}`);
+    setTxt('sPpDtAsOf', `账本截至 ${day.date || (last && last.date) || '—'} · ${sample.days || ns.length} 个交易日`);
+    setTxt('sPpDtEquity', le == null ? '—' : le.toLocaleString('en-US', { maximumFractionDigits: 2 }));
+    setTone(setTxt('sPpDtDayPnl', fmtYuan(dayPnl)), dayPnl);
+    setTxt('sPpDtDayPnlNote', (last && prev) ? `账本相邻净值差 ${prev.date} → ${last.date}` : '账本净值样本不足');
+    setTone(setTxt('sPpDtDayRet', fmtSignedPct(dr.A)), dr.A);
+    setTone(setTxt('sPpDtCum', fmtSignedPct(cum.trackA)), cum.trackA);
+    setTxt('sPpDtDd', fmtPct(st.trackA && st.trackA.maxDd));
+    setTxt('sPpDtNavCount', ns.length + ' 日净值');
+    setTxt('sPpDtChartNote', '当日盈亏（元）= 账本相邻两日净值差（仅展示换算）；收益率/累计/回撤/夏普均取账本原值，本页不重算策略统计。');
+    setTxt('sPpDtNote', '唯一出处 tools/backtest/paper_dual_track.mjs · data/paper/dual_track_latest.json；本页只展示不重算。轨道 B/C 为风控参考与影子记账，非买卖信号。');
+    if (chart) { chart.dataset.state = 'ready'; chart.innerHTML = '<div class="s-chart__host">' + sparkline(ns) + '</div>'; }
+
+    const posOf = (o, key) => {
+      const v = o && o[key];
+      if (!v || typeof v !== 'object') return null;
+      const arr = Object.values(v);
+      return arr.length ? num(arr[0]) : null;
+    };
+    const row = (name, target, pool, daily, total, dd, sharpe, extra, cls, tag) => `<tr>`
+      + `<td>${esc(name)} <span class="s-badge s-badge--${esc(cls || 'muted')}">${esc(tag || '')}</span></td>`
+      + `<td class="s-num">${fmtPct(target, 0)}</td><td class="s-num">${fmtPct(pool, 0)}</td>`
+      + `<td class="s-num">${fmtSignedPct(daily)}</td><td class="s-num">${fmtSignedPct(total)}</td>`
+      + `<td class="s-num">${fmtPct(dd)}</td><td class="s-num">${fmtNum(sharpe)}</td>`
+      + `<td class="muted">${esc(extra || '')}</td></tr>`;
+    const rows = [
+      row('A · V5.2 执行轨', posOf(day.trackA, 'targetPos'), num(day.trackA && day.trackA.poolPos), dr.A,
+        cum.trackA, st.trackA && st.trackA.maxDd, st.trackA && st.trackA.sharpe, '唯一执行轨道', 'ok', '执行'),
+      row('B · V5.3 参考线', posOf(day.trackB, 'refPos'), num(day.trackB && day.trackB.poolPos), dr.B,
+        cum.trackB, st.trackB && st.trackB.maxDd, st.trackB && st.trackB.sharpe, '风控参考，永不执行', 'muted', '参考'),
+    ];
+    ['0.3', '0.4', '0.5'].forEach((k) => {
+      const cs = st.trackC && st.trackC[k];
+      rows.push(row(`C · ${k} 次日帽（影子）`, null,
+        num(day.trackC && day.trackC.shadowPos && day.trackC.shadowPos[k]), dr['C' + k],
+        cum.trackC && cum.trackC[k], cs && cs.maxDd, cs && cs.sharpe,
+        `episodes ${cs && cs.episodes != null ? cs.episodes : '—'} · 影子记账，非买卖信号`, 'muted', '影子'));
+    });
+    const tracks = $('#sPpDtTracks', currentPanel);
+    if (tracks) tracks.innerHTML = rows.join('');
+    setTxt('sPpDtTrackNote', `账本截至 ${day.date || '—'}：仓位由 regime 映射为风控上限，B/C 只做参考与影子记账；影子晋升须过框架门禁，本页不是调参入口。`);
+
+    const led = day.ledger || {};
+    const eps = led.episodes || {};
+    const p2 = g.p2Episodes || {};
+    const trip = (o) => ['0.3', '0.4', '0.5'].map((k) => `${k.slice(2)} ${o && o[k] != null ? o[k] : '—'}`).join(' / ');
+    const gateRows = [
+      ['影子生效 episodes（晋升分母）', trip(eps)],
+      ['P2 起 episodes', trip(p2) + ` · p2Shift ${g.p2ShiftEpisodes != null ? g.p2ShiftEpisodes : '—'}`],
+      ['shift 总次数 / 生效日', `${st.shiftEpisodes != null ? st.shiftEpisodes : '—'} / ${st.activeDays != null ? st.activeDays : '—'}`],
+      ['累计保费（Σ A−B）', fmtSignedPct(led.premiumCum)],
+      ['累计保额（回撤差）', fmtSignedPct(led.coverageCum)],
+      ['影子增益 C−A', ['0.3', '0.4', '0.5'].map((k) => `${k.slice(2)} ${fmtSignedPct(led.shadowCum && led.shadowCum[k])}`).join(' / ')],
+      ['晋升纪律', '计数达标 ≠ 自动晋升；参数变更仍走 promote_params + stress-test 门禁'],
+    ].map(([k, v]) => `<tr><td>${esc(k)}</td><td class="muted">${esc(v)}</td></tr>`).join('');
+    const gatesBox = $('#sPpDtGates', currentPanel);
+    if (gatesBox) gatesBox.innerHTML = gateRows;
+  }
+
   const STATUS_LABEL = {
     filled: { t: '已成交', c: 's-num--up' },
     expired: { t: '已过期', c: '' },
@@ -46,10 +183,35 @@
     const host = document.createElement('div');
     host.className = 's-page-paper';
     host.innerHTML =
-      /* ---- 原型 L327-336 逐字：section head + 8/4 栅格两卡 ---- */
+      /* ---- 2026-12-02 路2：策略实证 · 双轨账本（自动轨真实实证，数字唯一出处账本） ---- */
       `<div class="s-section"><div class="s-section__head">`
-      + `<h2 class="s-section__title">模拟盘 · 纸上交易台</h2>`
-      + `<p class="s-section__note">操作层 · 空仓是真实状态，空状态也有设计</p></div>`
+      + `<h2 class="s-section__title">策略实证 · 双轨账本</h2>`
+      + `<p class="s-section__note" id="sPpDtNote">自动执行轨实证 · 加载中…</p></div>`
+      + `<div class="s-grid s-grid--kpi">`
+      + `<div class="s-kpi"><span class="s-kpi__label">账本区间</span><span class="s-kpi__value" id="sPpDtRange" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta" id="sPpDtAsOf">—</span></div>`
+      + `<div class="s-kpi"><span class="s-kpi__label">最近净值</span><span class="s-kpi__value" id="sPpDtEquity" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta">A · V5.2 执行轨</span></div>`
+      + `<div class="s-kpi"><span class="s-kpi__label">当日盈亏（元）</span><span class="s-kpi__value" id="sPpDtDayPnl" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta" id="sPpDtDayPnlNote">账本相邻净值差</span></div>`
+      + `<div class="s-kpi"><span class="s-kpi__label">当日收益</span><span class="s-kpi__value" id="sPpDtDayRet" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta">dayReturns.A（账本原值）</span></div>`
+      + `<div class="s-kpi"><span class="s-kpi__label">累计收益</span><span class="s-kpi__value" id="sPpDtCum" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta">summary.trackA.total</span></div>`
+      + `<div class="s-kpi"><span class="s-kpi__label">最大回撤</span><span class="s-kpi__value" id="sPpDtDd" style="font-size:var(--s-font-lg)">—</span><span class="s-kpi__delta">summary.trackA.maxDd</span></div>`
+      + `</div>`
+      + `<div class="s-card" style="margin-top:var(--s-space-3)"><div class="s-card__head"><h3 class="s-card__title">A 轨净值曲线</h3><span class="s-badge s-badge--muted" id="sPpDtNavCount">—</span></div>`
+      + `<div class="s-card__body"><div class="s-chart s-chart--wide" id="sPpDtChart" data-state="pending"><div class="s-chart__host">加载中…</div></div>`
+      + `<p class="s-kpi__note" id="sPpDtChartNote">净值序列来自双轨账本，前端只渲染。</p></div></div>`
+      + `<div class="s-card" style="margin-top:var(--s-space-3)"><div class="s-card__head"><h3 class="s-card__title">三轨对照（当日 / 累计 / 风险）</h3><span class="s-badge s-badge--muted">B/C 风控参考，非买卖信号</span></div>`
+      + `<div class="s-card__body"><div class="s-table-wrap"><div class="s-table__viewport"><table class="s-table"><thead><tr>`
+      + `<th>轨道</th><th>目标仓位</th><th>池仓位</th><th>当日</th><th>累计</th><th>最大回撤</th><th>夏普</th><th>口径</th>`
+      + `</tr></thead><tbody id="sPpDtTracks"><tr><td colspan="8" class="muted">加载中…</td></tr></tbody></table></div></div>`
+      + `<p class="s-kpi__note" id="sPpDtTrackNote">统计面来自账本 summary，与 signals 注入侧同源。</p></div></div>`
+      + `<div class="s-card" style="margin-top:var(--s-space-3)"><div class="s-card__head"><h3 class="s-card__title">晋升门禁与保险账本</h3><span class="s-badge s-badge--muted">只展示证据，不改参数</span></div>`
+      + `<div class="s-card__body"><div class="s-table-wrap"><div class="s-table__viewport"><table class="s-table"><thead><tr><th>项目</th><th>账本读数</th></tr></thead>`
+      + `<tbody id="sPpDtGates"><tr><td colspan="2" class="muted">加载中…</td></tr></tbody></table></div></div></div></div>`
+      + `</div>`
+      /* ---- 原纸盘账户真值：字段/委托/预算占用全量折叠保留，不删不改 ---- */
+      + `<details id="sPpPaperFold" style="margin-top:var(--s-space-4)"><summary class="s-kpi__note" style="cursor:pointer;padding:6px 0">模拟账户真值（原始纸盘数据，折叠保留）</summary>`
+      + `<div class="s-section"><div class="s-section__head">`
+      + `<h2 class="s-section__title">模拟账户真值 · 纸上交易台（保留）</h2>`
+      + `<p class="s-section__note">原始持仓/快捷下单/账户概要/委托记录全部保留，数据来源仍是模拟盘引擎</p></div>`
       + `<div class="s-grid">`
       + `<div class="s-col-8"><div class="s-card"><div class="s-card__head"><h3 class="s-card__title">持仓</h3><span class="s-badge s-badge--muted" id="sPpPosCount">—</span></div>`
       + `<div class="s-card__body" id="sPpPosBody"><div class="s-empty"><div style="font-size:24px;color:var(--s-text-3)">◇</div>`
@@ -85,7 +247,8 @@
       + `<span class="s-badge s-badge--muted" id="sPpMode">分页</span></div>`
       + `<div id="sPpOrderHost" aria-busy="true"></div>`
       + `<p class="s-kpi__note" style="margin-top:var(--s-space-2)">委托由模拟盘引擎每日收盘批处理结算；网页端为只读展示，不做实时下单。</p>`
-      + `</div>`;
+      + `</div>`
+      + `</details>`;
     return host;
   }
 
@@ -243,6 +406,9 @@
     if (body) body.innerHTML = `<p class="s-ph-desc">${esc(t)}</p>`;
     const host = $('#sPpOrderHost', currentPanel);
     if (host) { host.innerHTML = `<p class="s-ph-desc">${esc(t)}</p>`; host.setAttribute('aria-busy', 'false'); }
+    setTxt('sPpDtNote', t);
+    const chart = $('#sPpDtChart', currentPanel);
+    if (chart) { chart.dataset.state = 'pending'; chart.innerHTML = '<div class="s-chart__host">' + esc(t) + '</div>'; }
   }
 
   function fetchJSON(url) {
@@ -260,11 +426,16 @@
       fetchJSON('./data/paper/account.json'),
       fetchJSON('./data/emotion_history.json'),
       fetchJSON('./data/risk_budget_preview.json'),
-    ]).then(([acc, eh, rb]) => {
+      /* 双轨账本单独容错：账本未生成不能拖垮原纸盘账户真值。 */
+      fetchJSON('./data/paper/dual_track_latest.json').catch((e) => ({ __error: e })),
+      /* 统计面搬运助手与 signals 注入侧同源；浏览器端动态 import，失败只降级不重算。 */
+      import('./src/dual_track_shared.js').catch(() => null),
+    ]).then(([acc, eh, rb, dtp, helpers]) => {
       if (settled) return;
       settled = true; clearTimeout(timeout); loadTimer = null;
       if (!enabled()) return;
       ACCOUNT = acc;
+      DT = dtp; DT_HELPERS = helpers;
       const h = eh && Array.isArray(eh.history) && eh.history.length ? eh.history[eh.history.length - 1] : null;
       REGIME = h ? { emotion: h.emotion, score: h.score, date: h.date } : null;
       window.__sPpBudget = Array.isArray(rb) ? rb[rb.length - 1] : null;
@@ -275,6 +446,7 @@
         const cold = em ? /冰点|退潮|偏冷/.test(em) : false;
         gn.textContent = `门槛校验：regime ${em || '—'} → 单笔上限 ${cold ? '10%' : '20%'}；未通过时给出原因而非静默禁用。`;
       }
+      renderDualTrack(DT, DT_HELPERS);
       renderPositions();
       renderAccount();
     }).catch(() => {
@@ -288,6 +460,7 @@
     if (loadTimer) { clearTimeout(loadTimer); loadTimer = null; }
     if (tableApi && typeof tableApi.destroy === 'function') { tableApi.destroy(); tableApi = null; }
     ACCOUNT = null; REGIME = null; window.__sPpBudget = null;
+    DT = null; DT_HELPERS = null;
     currentPanel = null;
   }
 
@@ -295,8 +468,8 @@
     if (!panel) return;
     teardown();
     if (!enabled()) {
-      panel.innerHTML = '<h2 class="s-ph-title">工作台 · 模拟盘</h2>'
-        + '<p class="s-ph-desc">模拟盘视图已回退（flag paperV2=false），研报原节点未改动。</p>';
+      panel.innerHTML = '<h2 class="s-ph-title">工作台 · 策略实证 · 双轨账本</h2>'
+        + '<p class="s-ph-desc">双轨实证视图已回退（flag paperV2=false），研报原节点未改动。</p>';
       return;
     }
     let host = panel.querySelector('.s-page-paper');
@@ -311,6 +484,9 @@
      * 仍在研报视图 #poCode（paper_ui.js 的 fillPickToOrder 链路）。 */
     const fillCode = opts && opts.fillCode ? String(opts.fillCode) : '';
     if (/^\d{6}$/.test(fillCode)) {
+      /* 从选股页跳来时自动展开折叠的纸盘账户区，否则预填看不到。 */
+      const fold = $('#sPpPaperFold', panel);
+      if (fold) fold.open = true;
       const codeEl = $('#sPpCode', panel);
       const qtyEl = $('#sPpQty', panel);
       const out = $('#sPpPreviewOut', panel);

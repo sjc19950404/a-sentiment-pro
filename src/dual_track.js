@@ -20,6 +20,9 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { guardModuleFreshness } from './module_freshness.js';
+// 统计面搬运助手下沉为无 Node 依赖的共享模块：signals 注入侧与浏览器工作台共用同一实现。
+import { cumFromSummary, statsFromSummary } from './dual_track_shared.js';
+export { cumFromSummary, statsFromSummary };
 
 // 披露口径注解（沿用 DISCLAIMER 口径，轨道 B/C 是风控参考不是买卖信号）
 const DISCLOSURE_NOTE = '轨道 B/C 为风控参考与影子记账，非买卖信号；分歧=当日保费敞口，账本 P2 起累计。'
@@ -41,50 +44,8 @@ export function buildTrackNote(fallback, commit) {
     + ' · 唯一事实源 data/paper/track_state.json（本字段为展示镜像，抓取重写后由 paper_dual_track 每日自愈）';
 }
 
-/**
- * summary.total 面 → cum 块的提取（唯一出处，check_contract 一致性守卫复用同一函数——
- * 两处各自实现 = 第二套口径，R4 事故源）。summary 是审计面 optional（门禁失败时账本
- * 仍会写出供尸检），缺席 → 各位 null（未生成语义，绝不补 0）。
- * @param {object} summary dual_track_latest.json::summary（可缺席）
- * @returns {{trackA:number|null, trackB:number|null, trackC:object|null}} 累计收益面
- */
-export function cumFromSummary(summary) {
-  const s = (summary && typeof summary === 'object') ? summary : {};
-  const tot = (o) => (o && Number.isFinite(o.total)) ? o.total : null;
-  const tc = (s.trackC && typeof s.trackC === 'object') ? s.trackC : null;
-  return {
-    trackA: tot(s.trackA),
-    trackB: tot(s.trackB),
-    trackC: tc ? { '0.3': tot(tc['0.3']), '0.4': tot(tc['0.4']), '0.5': tot(tc['0.5']) } : null,
-  };
-}
-
-/* 【2026-11-20 A7 §七实证接入（用户拍板"触发模拟交易"）】手动模拟盘零成交不等于
- * 系统没有实证——双轨自动账本 270 天日度净值在跑（v52 轨 maxDd 18.84% 已穿 15%
- * 降仓线、trackC 降仓 episode 19 次）。此前 §七 只读手动账户，把这套实证全埋了。
- * statsFromSummary 搬运渲染所需统计面（maxDd/sharpe/episodes/census）——
- * check_contract.mjs 对 stats 做与 cum 同样的现算一致性比对，防止搬运失真。 */
-export function statsFromSummary(summary) {
-  const s = (summary && typeof summary === 'object') ? summary : {};
-  const trk = (o) => (o && typeof o === 'object') ? {
-    total: Number.isFinite(o.total) ? o.total : null,
-    maxDd: Number.isFinite(o.maxDd) ? o.maxDd : null,
-    sharpe: Number.isFinite(o.sharpe) ? o.sharpe : null,
-  } : null;
-  const tc = (s.trackC && typeof s.trackC === 'object') ? s.trackC : null;
-  return {
-    trackA: trk(s.trackA),
-    trackB: trk(s.trackB),
-    trackC: tc ? {
-      '0.3': trk(tc['0.3']) && { ...trk(tc['0.3']), episodes: tc['0.3'].episodes ?? null },
-      '0.4': trk(tc['0.4']) && { ...trk(tc['0.4']), episodes: tc['0.4'].episodes ?? null },
-      '0.5': trk(tc['0.5']) && { ...trk(tc['0.5']), episodes: tc['0.5'].episodes ?? null },
-    } : null,
-    regimeCensus: (s.regimeCensus && typeof s.regimeCensus === 'object') ? s.regimeCensus : null,
-    shiftEpisodes: Number.isFinite(s.shiftEpisodes) ? s.shiftEpisodes : null,
-    activeDays: Number.isFinite(s.activeDays) ? s.activeDays : null,
-  };
-}
+/* cumFromSummary / statsFromSummary 的实现已下沉到 src/dual_track_shared.js（本文件顶部
+ * import + re-export 保持既有 API 不变）。两处共用同一搬运口径，避免 R4 第二套口径事故。 */
 
 /**
  * 组装 signals-latest 的 dualTrack 披露块（纯搬运，不重算）。
