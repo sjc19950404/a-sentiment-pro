@@ -2,67 +2,67 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-02",
- "generatedAt": "2026-12-02T18:33:57.539+08:00",
+ "generatedAt": "2026-12-02T21:03:54.145+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.8,
- "confidence": 0.9,
- "reason": "市场涨停家数较多，强势股表现活跃，题材动量中多个新晋题材表现强劲，整体市场情绪积极。",
+ "sentiment": 0.9,
+ "confidence": 0.8,
+ "reason": "市场涨停家数较多，强势股表现活跃，题材动量中多个新晋题材表现强劲，市场情绪积极。",
  "events": [
   {
    "type": "业绩预告",
    "target": "骏亚科技",
    "tone": "positive",
-   "note": "PCB业务增长带动股价上涨。"
+   "note": "PCB行业及AI算力推动股价上涨"
   },
   {
-   "type": "行业催化",
-   "target": "空气能热泵",
-   "tone": "positive",
-   "note": "日出东方受益于空气能热泵行业增长。"
-  },
-  {
-   "type": "增持",
+   "type": "高管变动",
    "target": "*ST威领",
    "tone": "positive",
-   "note": "山南锑金增持，股价上涨。"
+   "note": "山南锑金增持，股价上涨"
   },
   {
    "type": "行业催化",
-   "target": "国产算力芯片",
+   "target": "数据中心交换机",
    "tone": "positive",
-   "note": "燧原科技受益于国产算力芯片行业的发展。"
+   "note": "新晋题材带动相关股票上涨"
   },
   {
-   "type": "行业催化",
-   "target": "人形机器人",
+   "type": "政策",
+   "target": "锂电池",
    "tone": "positive",
-   "note": "金帝股份受益于人形机器人行业的发展。"
-  },
-  {
-   "type": "行业催化",
-   "target": "电网设备",
-   "tone": "positive",
-   "note": "东方电子受益于电网设备行业的发展。"
+   "note": "锂云母及有色金属开采题材活跃"
   },
   {
    "type": "行业催化",
    "target": "机器人",
    "tone": "positive",
-   "note": "神驰机电受益于机器人行业的发展。"
+   "note": "机器人题材持续活跃，带动相关股票上涨"
   },
   {
    "type": "行业催化",
-   "target": "商业航天",
+   "target": "半导体",
    "tone": "positive",
-   "note": "众合科技受益于商业航天行业的发展。"
+   "note": "半导体题材活跃，华为概念股表现强劲"
+  },
+  {
+   "type": "行业催化",
+   "target": "空气能热泵",
+   "tone": "positive",
+   "note": "新能源题材如空气能热泵带动相关股票上涨"
+  },
+  {
+   "type": "行业催化",
+   "target": "东方环宇",
+   "tone": "positive",
+   "note": "物联网题材带动相关股票上涨"
   }
  ],
  "inputDigest": {
   "themes": 100,
   "hotListed": 15,
   "ztCount": 85,
-  "emotionValue": 77.6,
+  "emotionValue": 77.8,
   "painVerdict": "接力顺畅（昨涨停今日翻绿仅 37%、高位板晋级失败 71%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

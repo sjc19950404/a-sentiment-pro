@@ -2,25 +2,15 @@
  "kind": "llm-risk-blacklist",
  "version": 1,
  "asOfDate": "2026-12-02",
- "generatedAt": "2026-12-02T18:45:43.457+08:00",
+ "generatedAt": "2026-12-02T21:16:40.480+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 22,
- "scannedOk": 22,
+ "scanned": 25,
+ "scannedOk": 25,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
- "blacklist": [
-  {
-   "code": "300366",
-   "name": "创意信息",
-   "riskLevel": "medium",
-   "reasons": [
-    "撤销其他风险警示"
-   ],
-   "evidence": "ST创意：关于撤销其他风险警示暨股票停复牌的公告"
-  }
- ],
+ "blacklist": [],
  "degraded": false,
  "note": "正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。"
 }

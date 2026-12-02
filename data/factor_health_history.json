@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-01T13:17:50.203Z",
+  "updatedAt": "2026-12-02T10:47:30.735Z",
   "status": "alarm",
-  "headline": "❌ 告警：连续 2 周负超额",
+  "headline": "❌ 告警：连续 2 周负超额；【博弈生态异动预警】本周分歧频率 67%（P95=60%，前4周中位 20%）——结构尺与情绪尺分歧密集，警惕生态突变/制度冲击",
   "attribution": {
-    "type": "unclassified",
-    "label": "未归类",
-    "note": "劣化信号存在但不足以归入三分类——样本不足或形态混合，继续观察积累（如实标注，不强行归类）。"
+    "type": "structural",
+    "label": "结构衰减",
+    "note": "博弈生态异动（分歧频率告警）与超额劣化同时出现——典型结构衰减形态（市场机制变化，突发、常不可逆）。处置参考：人工确认制度/生态事件，确认后按退役框架降权观察（不自动执行）。"
   },
   "metrics": {
     "alphaWinRate8": 0.625,
     "negStreak": 2,
-    "ma4Pct": 0.7543859649122807,
-    "sharpe8": -0.557,
+    "ma4Pct": 0.7368421052631579,
+    "sharpe8": -0.51,
     "seatAlarm": false,
-    "divAlarm": false
+    "divAlarm": true
   },
   "regimeCheck": [
     {
@@ -26,16 +26,16 @@
     {
       "regime": "climax",
       "label": "climax",
-      "weeks": 15,
-      "avgAlpha": -0.006104,
-      "winRate": 0.267
+      "weeks": 14,
+      "avgAlpha": -0.006026,
+      "winRate": 0.286
     },
     {
       "regime": "ebb",
       "label": "ebb",
-      "weeks": 9,
-      "avgAlpha": 0.001347,
-      "winRate": 0.556
+      "weeks": 10,
+      "avgAlpha": 0.000115,
+      "winRate": 0.5
     },
     {
       "regime": "neutral",
@@ -1249,23 +1249,23 @@
     },
     {
       "week": "2026-11-30",
-      "end": "2026-12-01",
-      "days": 2,
-      "strat": 0.006388,
-      "mkt": 0.013581,
-      "alpha": -0.007193,
-      "regime": "climax",
-      "exposure": 0.5333,
+      "end": "2026-12-02",
+      "days": 3,
+      "strat": 0.007911,
+      "mkt": 0.018885,
+      "alpha": -0.010974,
+      "regime": "ebb",
+      "exposure": 0.4778,
       "seatAlpha": 0,
       "seatPool": {
         "passSeat": 1,
         "contSeat": 0,
-        "passBase": 1,
+        "passBase": 2,
         "contBase": 0,
         "rateSeat": 0,
         "rateBase": 0
       },
-      "divergRate": 0.5
+      "divergRate": 0.667
     }
   ]
 }

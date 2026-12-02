@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-02",
+ "hash": "b84c41a593",
+ "cachedAt": "2026-12-02T13:03:54.144Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.8,
+  "reason": "市场涨停家数较多，强势股表现活跃，题材动量中多个新晋题材表现强劲，市场情绪积极。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "骏亚科技",
+    "tone": "positive",
+    "note": "PCB行业及AI算力推动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "*ST威领",
+    "tone": "positive",
+    "note": "山南锑金增持，股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "数据中心交换机",
+    "tone": "positive",
+    "note": "新晋题材带动相关股票上涨"
+   },
+   {
+    "type": "政策",
+    "target": "锂电池",
+    "tone": "positive",
+    "note": "锂云母及有色金属开采题材活跃"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人题材持续活跃，带动相关股票上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "半导体题材活跃，华为概念股表现强劲"
+   },
+   {
+    "type": "行业催化",
+    "target": "空气能热泵",
+    "tone": "positive",
+    "note": "新能源题材如空气能热泵带动相关股票上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "东方环宇",
+    "tone": "positive",
+    "note": "物联网题材带动相关股票上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

@@ -3,8 +3,8 @@
     "created": "2026-11-07T13:53:17.263Z",
     "note": "妖股纯情绪标记历史（每日 EOD 留存，同日覆盖幂等）；验证脚本 scripts/dragon_purity_validation.mjs（T+1 续板率对照）",
     "source": "llm-dragon-logic-latest.json::dragons（连续连板口径 zt_lb）",
-    "updated": "2026-12-01T13:17:48.994Z",
-    "days": 18
+    "updated": "2026-12-02T10:47:29.575Z",
+    "days": 19
   },
   "days": [
     {
@@ -4776,6 +4776,292 @@
         }
       ],
       "savedAt": "2026-12-01T13:17:48.980Z"
+    },
+    {
+      "date": "20261202",
+      "marks": [
+        {
+          "code": "002197",
+          "name": "证通电子",
+          "lb": 6,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "000158",
+          "name": "常山北明",
+          "lb": 5,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "002261",
+          "name": "拓维信息",
+          "lb": 5,
+          "is_pure": true,
+          "reason": "炸板一次，情绪分歧"
+        },
+        {
+          "code": "603608",
+          "name": "天创股份",
+          "lb": 4,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "002281",
+          "name": "光迅科技",
+          "lb": 4,
+          "is_pure": true,
+          "reason": "炸板六次，情绪松动"
+        },
+        {
+          "code": "000716",
+          "name": "黑芝麻",
+          "lb": 3,
+          "is_pure": true,
+          "reason": "炸板两次，情绪分歧"
+        },
+        {
+          "code": "600130",
+          "name": "波导股份",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "炸板两次，情绪分歧"
+        },
+        {
+          "code": "600505",
+          "name": "西昌电力",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "600980",
+          "name": "北矿科技",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "炸板一次，情绪分歧"
+        },
+        {
+          "code": "603711",
+          "name": "香飘飘",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "000544",
+          "name": "中原环保",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪溢价"
+        },
+        {
+          "code": "000525",
+          "name": "红太阳",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "无利好，高位缩量，情绪加速"
+        },
+        {
+          "code": "300270",
+          "name": "中威电子",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "300287",
+          "name": "300287",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "300366",
+          "name": "300366",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "300541",
+          "name": "300541",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "300921",
+          "name": "南凌科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "600198",
+          "name": "大唐电信",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "600410",
+          "name": "华胜天成",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "600510",
+          "name": "黑牡丹",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，无明确驱动"
+        },
+        {
+          "code": "600601",
+          "name": "方正科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "600605",
+          "name": "汇通能源",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "600611",
+          "name": "大众交通",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "600728",
+          "name": "600728",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "600839",
+          "name": "四川长虹",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "600892",
+          "name": "大晟文化",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "601869",
+          "name": "长飞光纤",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "603011",
+          "name": "合锻智能",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "603051",
+          "name": "鹿山新材",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "603080",
+          "name": "新疆火炬",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪游资试水"
+        },
+        {
+          "code": "603097",
+          "name": "江苏华辰",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603109",
+          "name": "神驰机电",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603206",
+          "name": "嘉环科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603232",
+          "name": "格尔软件",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603270",
+          "name": "金帝股份",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603366",
+          "name": "日出东方",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603386",
+          "name": "骏亚科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603496",
+          "name": "恒为科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603583",
+          "name": "603583",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603595",
+          "name": "东尼电子",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新连板，无题材，纯情绪炒作"
+        }
+      ],
+      "savedAt": "2026-12-02T10:47:29.561Z"
     }
   ]
 }

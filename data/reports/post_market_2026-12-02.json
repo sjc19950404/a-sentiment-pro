@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-02",
- "generated_at": "2026-12-02T10:45:51.473Z",
+ "generated_at": "2026-12-02T13:16:48.566Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "ebb",
    "label": "退潮",
-   "score": 77.89,
+   "score": 77.97,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 77.89
+   "score_adjusted": 77.97
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 77.9,
+   "emotion": 78,
    "pct_rank": 83.1,
    "indexes": {
     "上证指数": 0.4,
@@ -189,7 +189,7 @@
    "up_down": null,
    "amount_yi": 18182.8,
    "zt_dt": "85/0",
-   "breadth": "站上20日线 45.5%",
+   "breadth": "站上20日线 45.7%",
    "pain": "接力顺畅",
    "seats": "游资/其他（营业部·分公司·自营）主导"
   },
