@@ -538,7 +538,33 @@ runTest('terminal：模拟盘视图 —— 空账户（无持仓/无挂单/无�
 });
 
 runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板块情绪(紫) / 事件流', async () => {
+  // 2026-12-03 修复：GLM 侧车降级日 sectorSentiment.sectors=[]（12-02 21:00 补抓批次解析失败即如此），
+  //   terminal.js 会诚实落到空态标题「AI 板块情绪」。若本用例直接读磁盘真实档，pre-push 门禁
+  //   就变成「外部 LLM 今日是否健康」的探针——一次降级会连带堵死 Pi 的 data/ 同步。
+  //   改为注入确定性夹具，仍完整覆盖榜单/双基准/事件流路径；降级空态由下一条用例单独锁住。
+  const SS = {
+    asOfDate: '2026-10-27', scanned: 3,
+    macro: { label: '中性', score100: 50, confidence: 0.5, reason: '夹具：宏观中性' },
+    sectors: [
+      { sector: '基建', score: 3.2, newsCount: 2, bullish: 1, bearish: 0, headlines: ['基建独立新闻A'] },
+      { sector: 'AI', score: 2.1, newsCount: 2, bullish: 1, bearish: 0, headlines: ['AI独立新闻B'] },
+      { sector: '算力', score: -1.0, newsCount: 1, bullish: 0, bearish: 1, headlines: ['算力独立新闻C'] },
+    ],
+    events: [
+      { date: '2026-10-27', direction: 'positive', intensity: 0.6, sectors: ['基建'], headline: '基建订单回暖', reason: '订单同比转正' },
+      { date: '2026-10-27', direction: 'negative', intensity: 0.4, sectors: ['算力'], headline: '算力资本开支下修', reason: '需求走弱' },
+    ],
+    blackTalk: '夹具：别光顾着上头，仓位要适度',
+  };
+  const base = readJsonSafe('data/signals-latest.json') || {};
+  const sig = { ...base, sectorSentiment: SS };
   const { w, errors } = makeDom();
+  const realFetch = w.fetch;
+  w.fetch = (url) => {
+    const u = String(url).replace(/^https?:\/\/localhost\//, '');
+    if (u === 'data/signals-latest.json') return Promise.resolve({ ok: true, json: async () => sig });
+    return realFetch(url);
+  };
   w.eval(readFileSync(join(ROOT, 'terminal.js'), 'utf8'));
   await new Promise((r) => setTimeout(r, 300));
 
@@ -560,7 +586,6 @@ runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板�
   for (const k of ['上涨板块', '上涨占比', '行业中位数', '降级状态']) {
     assert.ok(wd.textContent.includes(k), `板块宽度含：${k}`);
   }
-  const sig = readJsonSafe('data/signals-latest.json') || {};
   const ir = ((sig.latest || {}).industry_relative) || {};
   assert.ok(wd.textContent.includes(String(ir.upCount)), '上涨板块家数取引擎原值 upCount');
 
@@ -606,6 +631,32 @@ runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板�
   assert.equal(evRows.length, (ss.events || []).length, '事件流行数 = 侧车事件数');
   assert.ok(ev.querySelector('.t-res.is-pass') || ev.querySelector('.t-res.is-no'), '事件流有方向徽标（利多/利空）');
   assert.deepEqual(errors, [], `不应有 JS 错误：${errors.join(' | ')}`);
+});
+
+// 回归（2026-12-03）：侧车降级 → 必须显示诚实空态，不得伪装成有数据的「AI 板块情绪榜」。
+//   12-02 21:00 补抓 GLM 批次解析失败即落此态；曾因上一条用例无条件要求榜单标题堵住 pre-push。
+runTest('terminal：板块情绪侧车降级 → 诚实空态（侧车未产出）', async () => {
+  const base = readJsonSafe('data/signals-latest.json') || {};
+  const S = { ...base, sectorSentiment: { asOfDate: '2026-12-02', degraded: true, sectors: [], events: [] } };
+  const { w, errors } = makeDom();
+  const realFetch = w.fetch;
+  w.fetch = (url) => {
+    const u = String(url).replace(/^https?:\/\/localhost\//, '');
+    if (u === 'data/signals-latest.json') return Promise.resolve({ ok: true, json: async () => S });
+    return realFetch(url);
+  };
+  w.eval(readFileSync(join(ROOT, 'terminal.js'), 'utf8'));
+  await new Promise((r) => setTimeout(r, 300));
+  const root = w.document.getElementById('tRoot');
+  [...root.querySelectorAll('.t-nav button')].find((b) => b.dataset.v === 'sector')
+    .dispatchEvent(new w.MouseEvent('click', { bubbles: true }));
+  await new Promise((r) => setTimeout(r, 320));
+  const titles = [...root.querySelectorAll('.t-panel-h .t-pt')].map((n) => n.textContent.trim());
+  assert.ok(titles.includes('AI 板块情绪'), '降级日显示空态标题「AI 板块情绪」');
+  assert.ok(!titles.includes('AI 板块情绪榜'), '侧车无数据不得伪装成完整榜单');
+  assert.match(root.textContent, /侧车未产出/, '空态文案说明当日无板块情绪侧车数据');
+  assert.match(root.textContent, /⚠ 侧车降级/, '声明侧车已降级，结论可能不完整');
+  assert.deepEqual(errors, [], `降级态不应有 JS 错误：${errors.join(' | ')}`);
 });
 
 // 回归：首期总览的「涨跌停分布」因读 archive-recent.json 的 .days（该档无此键）恒为空态；

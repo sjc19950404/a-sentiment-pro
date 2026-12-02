@@ -186,7 +186,16 @@ case "$MODE" in
     # 回场研究采集管道（2026-11-09 建）：成交额250日分位+20日波动分位+指数位置分位，
     #    自包含东财指数日K全量重建（幂等），供回场触发日直接使用完整历史；
     #    只读只留存不产生信号，回场触发判定仍为人工/事件信号。
-    node scripts/market_context_history.mjs 2>/dev/null || log "市场背景采集失败（best-effort，继续）"
+    # 2026-12-03 修复：此前 2>/dev/null 把失败原因整条吞掉（12-02 18:47 / 21:20 东财被封，
+    #   两次静默停摆，直到侧车哨兵告警才发现）。改为 stdout+stderr 全入 run.log，并有限
+    #   重试 3 次（间隔 20s）扛住东财瞬时不可达；仍失败交由下面的哨兵告警，不阻断 EOD。
+    mc_ok=0
+    for mc_try in 1 2 3; do
+      if node scripts/market_context_history.mjs >>"$LOG_FILE" 2>&1; then mc_ok=1; break; fi
+      log "市场背景采集第 ${mc_try}/3 次失败（原因见上方 stderr；20 秒后重试）"
+      [ "$mc_try" -lt 3 ] && sleep 20
+    done
+    [ "$mc_ok" -eq 1 ] || log "市场背景采集 3 次均失败（best-effort，继续；侧车哨兵随后告警）"
     # ⑧c 人机对照基线（2026-11-09 建）：同 GLM 标记批改口径攒"人的盘感"样本，
     #    人工每天在 data/human_baseline.json 给 guess 填 cont/break（约30秒），
     #    快照+T+1自动批改全自动；与 GLM 命中率双份对照。
@@ -194,7 +203,7 @@ case "$MODE" in
     # 侧车新鲜度哨兵（2026-11-09 全系统审计）：⑧c账本/人机基线/回场管道/仪表账本是否仍在长。
     #    旧 freshness 门禁不覆盖这些新侧车，静默失败无人知晓（⑧c 三个月采样会无声停摆）。
     #    停滞 → 自行发企微告警（OPS_WEBHOOK）；全新鲜 → 静默 exit 0。
-    node scripts/sidecar_freshness.mjs 2>/dev/null || log "侧车新鲜度告警（已发企微，详见检查输出）"
+    node scripts/sidecar_freshness.mjs >>"$LOG_FILE" 2>&1 || log "侧车新鲜度告警（已发企微，详见上方 run.log 检查输出）"
     # 2026-11-09：supplement（21:00 补抓档）与 eod 共用本分支，重跑推送时抑制 AI 副报文——
     #   AI 情报每次 GLM 现场生成、内容指纹必不同 → 每天双份 AI（实测 40 只/36 只各一份）。
     #   主报文照常重推：数据更全时内容更新（指纹不同会发），未变则被指纹去重拦截。
