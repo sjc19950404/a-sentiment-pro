@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-02",
+ "hash": "4f7a131515",
+ "cachedAt": "2026-12-02T10:33:57.538Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场涨停家数较多，强势股表现活跃，题材动量中多个新晋题材表现强劲，整体市场情绪积极。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "骏亚科技",
+    "tone": "positive",
+    "note": "PCB业务增长带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "空气能热泵",
+    "tone": "positive",
+    "note": "日出东方受益于空气能热泵行业增长。"
+   },
+   {
+    "type": "增持",
+    "target": "*ST威领",
+    "tone": "positive",
+    "note": "山南锑金增持，股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "国产算力芯片",
+    "tone": "positive",
+    "note": "燧原科技受益于国产算力芯片行业的发展。"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "金帝股份受益于人形机器人行业的发展。"
+   },
+   {
+    "type": "行业催化",
+    "target": "电网设备",
+    "tone": "positive",
+    "note": "东方电子受益于电网设备行业的发展。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "神驰机电受益于机器人行业的发展。"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "众合科技受益于商业航天行业的发展。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

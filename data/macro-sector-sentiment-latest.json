@@ -1,90 +1,121 @@
 {
  "kind": "macro-sector-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-01",
- "newsDate": "2026-12-01",
- "generatedAt": "2026-12-01T21:06:41.330+08:00",
+ "asOfDate": "2026-12-02",
+ "newsDate": "2026-12-02",
+ "generatedAt": "2026-12-02T18:36:41.678+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "macro": {
-  "sentiment": 0.13,
-  "score100": 56,
+  "sentiment": 0.06,
+  "score100": 53,
   "label": "中性",
-  "confidence": 0.46,
-  "reason": "利好板块：AI(+0.6)、算力(+0.6)、光模块(+0.55)、化肥(+0.5)、农药(+0.5)；利空板块：稀土(-0.5)、地产(-0.33)"
+  "confidence": 0.44,
+  "reason": "利好板块：软件(+0.7)、基建(+0.7)、算力(+0.63)、AI(+0.58)、工业母机(+0.5)；利空板块：农业(-0.5)、食品饮料(-0.5)、旅游(-0.4)、零售(-0.25)"
  },
  "sectors": [
   {
-   "sector": "AI",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 5,
-   "bullish": 5,
+   "sector": "软件",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
-    "AI芯片需求拉动 日本揖斐电与韩国厂商加码封装基板扩产",
-    "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-    "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速"
+    "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "央行：11月公开市场国债买卖净投放1500亿元"
    ]
   },
   {
    "sector": "算力",
-   "score": 0.6,
-   "score100": 80,
+   "score": 0.63,
+   "score100": 81,
    "newsCount": 4,
    "bullish": 4,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
-    "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-    "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
-    "百度集团副总裁：AI基础设施的竞争正从“投入多少算力”转向“产出多少有效智能”"
+    "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+    "灵核数智华璐坷：制造业AI不能只做提效，还要把改善成果留住",
+    "科技股重返升势，华为算力链全面爆发，三大指数集体收涨| 华宝基金3A日报（2026.12.2）",
+    "【12.2 ETF综述】DeepSeek验证昇腾推理，云计算狂涨4.56%，小盘风格强势，超额肉眼可见！"
    ]
   },
   {
-   "sector": "光模块",
-   "score": 0.55,
-   "score100": 78,
+   "sector": "AI",
+   "score": 0.58,
+   "score100": 79,
+   "newsCount": 6,
+   "bullish": 6,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+    "灵核数智华璐坷：制造业AI不能只做提效，还要把改善成果留住",
+    "华为：61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖",
+    "科技股重返升势，华为算力链全面爆发，三大指数集体收涨| 华宝基金3A日报（2026.12.2）"
+   ]
+  },
+  {
+   "sector": "工业母机",
+   "score": 0.5,
+   "score100": 75,
    "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "两连板后续涨！1300亿市值长飞光纤最新回应",
-    "百度集团副总裁：AI基础设施的竞争正从“投入多少算力”转向“产出多少有效智能”"
+    "华泰联合证券独家保荐傲拓科技上市，助力国内中大型PLC领军企业启新程",
+    "灵核数智华璐坷：制造业AI不能只做提效，还要把改善成果留住"
    ]
   },
   {
-   "sector": "化肥",
+   "sector": "智能驾驶",
    "score": 0.5,
    "score100": 75,
-   "newsCount": 4,
-   "bullish": 4,
+   "newsCount": 2,
+   "bullish": 2,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "优邦材料：拟首次公开发行股票并在创业板上市",
-    "优邦科技：披露IPO相关股份锁定等投资者保护承诺",
-    "优邦科技：多方出具IPO相关承诺函",
-    "北路智控：截至11月30日累计回购股份111.17万股"
+    "比亚迪宣布获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测",
+    "本田计划将印度产电动SUV出口至亚洲及欧洲"
    ]
   },
   {
-   "sector": "农药",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
+   "sector": "农业",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
    "neutral": 0,
    "headlines": [
-    "优邦材料：拟首次公开发行股票并在创业板上市",
-    "优邦科技：披露IPO相关股份锁定等投资者保护承诺",
-    "优邦科技：多方出具IPO相关承诺函",
-    "北路智控：截至11月30日累计回购股份111.17万股"
+    "厄尔尼诺影响下 柬埔寨稻米收成预计下滑20%"
+   ]
+  },
+  {
+   "sector": "食品饮料",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "厄尔尼诺影响下 柬埔寨稻米收成预计下滑20%"
    ]
   },
   {
@@ -96,301 +127,253 @@
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "商务部新闻发言人就美国发布中国商业风险提示答记者问"
+    "立陶宛拟对石油企业征收33%暴利税 用于国防开支"
    ]
   },
   {
-   "sector": "稀土",
-   "score": -0.5,
-   "score100": 25,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "“高低切”特征显著，科技股集体回调，稀土、地产逆市走强| 华宝基金3A日报（2026.12.1）"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": -0.33,
-   "score100": 33,
-   "newsCount": 3,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 1,
-   "headlines": [
-    "报告：近九成单身人群关注购房政策 超三成增加看房频率",
-    "荣盛发展：被债权人申请重整及预重整 法院将召开听证会",
-    "“高低切”特征显著，科技股集体回调，稀土、地产逆市走强| 华宝基金3A日报（2026.12.1）"
-   ]
-  },
-  {
-   "sector": "化工",
-   "score": 0.31,
-   "score100": 66,
-   "newsCount": 7,
-   "bullish": 5,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "联泓新科：拟3062万元收购控股股东旗下国科山东60%股权",
-    "优邦材料：拟首次公开发行股票并在创业板上市",
-    "优邦科技：披露IPO相关股份锁定等投资者保护承诺",
-    "优邦科技：多方出具IPO相关承诺函"
-   ]
-  },
-  {
-   "sector": "信创",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "传智元完成新一轮数十亿元融资，估值升至600亿元",
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "君联资本、鼎晖投资、深创投等超20家机构投资，OceanBase融资逾40亿元"
-   ]
-  },
-  {
-   "sector": "医疗器械",
-   "score": 0.3,
-   "score100": 65,
+   "sector": "光模块",
+   "score": 0.5,
+   "score100": 75,
    "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "三鑫医疗：截至11月30日公司累计回购股份2499800股"
+    "源杰科技再投12亿元扩产 光芯片高盈利周期能否延续"
    ]
   },
   {
    "sector": "芯片",
-   "score": 0.28,
-   "score100": 64,
-   "newsCount": 4,
-   "bullish": 3,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
-    "AI芯片需求拉动 日本揖斐电与韩国厂商加码封装基板扩产",
-    "美光在韩招聘HBM研发人员 挖角三星、SK海力士",
-    "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速"
-   ]
-  },
-  {
-   "sector": "银行",
-   "score": 0.27,
-   "score100": 63,
+   "score": 0.4,
+   "score100": 70,
    "newsCount": 3,
    "bullish": 2,
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "张家港行：拟每10股派0.9元，12月8日除权除息",
-    "进出口银行董事长陈怀宇与大连市市长姚华明举行会谈",
-    "沪农商行：2027年度现金分红比例不低于30%，常态化开展中期分红"
+    "已回购约8.1亿元！新易盛回购金额已超下限，时间刚一个月",
+    "科技股重返升势，华为算力链全面爆发，三大指数集体收涨| 华宝基金3A日报（2026.12.2）",
+    "源杰科技再投12亿元扩产 光芯片高盈利周期能否延续"
    ]
   },
   {
-   "sector": "工业母机",
-   "score": 0.25,
-   "score100": 63,
+   "sector": "旅游",
+   "score": -0.4,
+   "score100": 30,
    "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "猎奇智能：拟首次公开发行股票并在创业板上市",
-    "追觅MOVA：官方商城渠道正常运营"
-   ]
-  },
-  {
-   "sector": "低空经济",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "猎奇智能：拟首次公开发行股票并在创业板上市",
-    "追觅MOVA：官方商城渠道正常运营"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.24,
-   "score100": 62,
-   "newsCount": 5,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "传智元完成新一轮数十亿元融资，估值升至600亿元",
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "君联资本、鼎晖投资、深创投等超20家机构投资，OceanBase融资逾40亿元",
-    "法本信息：股票交易异常波动 无应披露未披露重大事项"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "进出口银行董事长陈怀宇与大连市市长姚华明举行会谈"
-   ]
-  },
-  {
-   "sector": "家电",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "A股“回购王”美的集团，121亿元回购收官，股份将全部注销"
-   ]
-  },
-  {
-   "sector": "通信",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "两连板后续涨！1300亿市值长飞光纤最新回应"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.17,
-   "score100": 58,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "传智元完成新一轮数十亿元融资，估值升至600亿元",
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-    "申昊科技：拟8820万元出售高性能服务器资产"
-   ]
-  },
-  {
-   "sector": "消费电子",
-   "score": 0.17,
-   "score100": 58,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 1,
+   "bullish": 0,
+   "bearish": 2,
    "neutral": 0,
    "headlines": [
-    "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-    "美光在韩招聘HBM研发人员 挖角三星、SK海力士",
-    "影石发布Ace Pro 3运动相机，售价3298元起"
+    "锦江集团遭证监会立案调查！",
+    "西贝在美国一门店开业1年多闭店，开业初期曾排队且取号紧张，西贝回应：优先稳住国内业务"
    ]
   },
   {
-   "sector": "医药",
-   "score": -0.15,
-   "score100": 43,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "硕世生物：控股股东涉挪用资金案被立案侦查",
-    "特宝生物：11月份回购公司股份657100股"
-   ]
-  },
-  {
-   "sector": "机器人",
-   "score": 0.1,
-   "score100": 55,
-   "newsCount": 5,
+   "sector": "航空",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
-   "neutral": 4,
+   "neutral": 0,
    "headlines": [
-    "小鹏高管回应腿式机器人出口管制：现有产品及其关键监管指标均符合新规要求，不影响整机出口",
-    "申昊科技：拟8820万元出售一批高性能服务器",
-    "猎奇智能：拟首次公开发行股票并在创业板上市",
-    "追觅MOVA：官方商城渠道正常运营"
+    "摩根士丹利将法航荷航取代IAG 列为航空股首选"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "摩根士丹利将法航荷航取代IAG 列为航空股首选"
+   ]
+  },
+  {
+   "sector": "苹果产业链",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "魅族新机入网手机产品线将复活？客服回应：非传统手机，是魅族AI小方块"
+   ]
+  },
+  {
+   "sector": "地产",
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "央行：11月公开市场国债买卖净投放1500亿元",
+    "巴菲特与中国的三十年：一箱樱桃可乐、三笔投资与四次慈善午餐"
+   ]
+  },
+  {
+   "sector": "零售",
+   "score": -0.25,
+   "score100": 38,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "锦江集团遭证监会立案调查！",
+    "“求求赶紧投诉吧！”无印良品搞“噪音服务”，员工无奈求助：不喊欢迎会被劝退"
    ]
   },
   {
    "sector": "半导体",
-   "score": 0.09,
-   "score100": 54,
-   "newsCount": 7,
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "已回购约8.1亿元！新易盛回购金额已超下限，时间刚一个月",
+    "源杰科技再投12亿元扩产 光芯片高盈利周期能否延续"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": 0.24,
+   "score100": 62,
+   "newsCount": 5,
    "bullish": 3,
-   "bearish": 2,
-   "neutral": 2,
-   "headlines": [
-    "AI芯片需求拉动 日本揖斐电与韩国厂商加码封装基板扩产",
-    "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-    "美光在韩招聘HBM研发人员 挖角三星、SK海力士",
-    "华工科技：关于召开2026年第四次临时股东会的通知"
-   ]
-  },
-  {
-   "sector": "黄金",
-   "score": -0.08,
-   "score100": 46,
-   "newsCount": 6,
-   "bullish": 0,
    "bearish": 1,
-   "neutral": 5,
+   "neutral": 1,
    "headlines": [
-    "AXPM:贵金属分化凸显流动性影响",
-    "CBCX:黄金高位整理等待数据指引",
-    "CPT Markets:黄金震荡聚焦就业数据窗口",
-    "EasyMarkets易信:白银铂金波动扩大关注区间"
+    "充个电差点“被”投保险？实测多地11个电动自行车充电桩",
+    "比亚迪宣布获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测",
+    "电池供应商警告：不应推迟脱欧后电动汽车相关规则",
+    "本田计划将印度产电动SUV出口至亚洲及欧洲"
    ]
   },
   {
-   "sector": "服务器",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 3,
-   "bullish": 0,
+   "sector": "消费电子",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 5,
+   "bullish": 2,
    "bearish": 0,
    "neutral": 3,
    "headlines": [
-    "申昊科技：拟8820万元出售一批高性能服务器",
-    "申昊科技：拟8820万元出售高性能服务器资产",
-    "申昊科技：拟8820万元出售高性能服务器资产"
+    "已回购约8.1亿元！新易盛回购金额已超下限，时间刚一个月",
+    "聚焦一代传奇巴菲特：大中华投资收益颇丰 比亚迪公开悼念 访华回顾",
+    "中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑",
+    "华为：61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖"
+   ]
+  },
+  {
+   "sector": "汽车",
+   "score": 0.14,
+   "score100": 57,
+   "newsCount": 5,
+   "bullish": 2,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "比亚迪宣布获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测",
+    "聚焦一代传奇巴菲特：大中华投资收益颇丰 比亚迪公开悼念 访华回顾",
+    "中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑",
+    "本田计划将印度产电动SUV出口至亚洲及欧洲"
+   ]
+  },
+  {
+   "sector": "纺织服装",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "“VOGUE主编去优衣库叠穿”冲上热搜，网友吐槽：“感觉优衣库被黑了”",
+    "突发！五洲特纸副总经理曹亮被立案，涉嫌短线交易，公司股价较年内高点回撤逾三成",
+    "赵露思、鞠婧祎、金晨同款发夹被买爆，78元炒到459元，网友：代购价涨得比黄金还猛"
+   ]
+  },
+  {
+   "sector": "保险",
+   "score": -0.07,
+   "score100": 46,
+   "newsCount": 8,
+   "bullish": 2,
+   "bearish": 3,
+   "neutral": 3,
+   "headlines": [
+    "厦航“拉黑”85家供应商 太平财险、中膳金勺子、苏小糖等在列",
+    "一天亏200多”：低风险理财回撤蔓延，业内称暂无大规模赎回",
+    "603986，已回购超13亿元，将全部注销！",
+    "中低风险理财和债基也不“稳”了，产品精准分级呼声日盛"
+   ]
+  },
+  {
+   "sector": "银行",
+   "score": -0.03,
+   "score100": 48,
+   "newsCount": 19,
+   "bullish": 3,
+   "bearish": 6,
+   "neutral": 10,
+   "headlines": [
+    "央行：11月公开市场国债买卖净投放1500亿元",
+    "一天亏200多”：低风险理财回撤蔓延，业内称暂无大规模赎回",
+    "原四川银监局局长王泽平一审获刑14年 非法收受财物7898万余元",
+    "贵阳银行：股东贵阳国资办理1.77亿股股份质押展期"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.03,
+   "score100": 52,
+   "newsCount": 9,
+   "bullish": 3,
+   "bearish": 2,
+   "neutral": 4,
+   "headlines": [
+    "央行：11月公开市场国债买卖净投放1500亿元",
+    "一天亏200多”：低风险理财回撤蔓延，业内称暂无大规模赎回",
+    "603986，已回购超13亿元，将全部注销！",
+    "中低风险理财和债基也不“稳”了，产品精准分级呼声日盛"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "“求求赶紧投诉吧！”无印良品搞“噪音服务”，员工无奈求助：不喊欢迎会被劝退"
    ]
   },
   {
    "sector": "数据中心",
    "score": 0,
    "score100": 50,
-   "newsCount": 3,
+   "newsCount": 1,
    "bullish": 0,
    "bearish": 0,
-   "neutral": 3,
+   "neutral": 1,
    "headlines": [
-    "申昊科技：拟8820万元出售一批高性能服务器",
-    "申昊科技：拟8820万元出售高性能服务器资产",
-    "申昊科技：拟8820万元出售高性能服务器资产"
+    "KKR投资的新加坡数据中心企业24亿美元贷款配售遭遇推迟"
    ]
   },
   {
-   "sector": "电力",
+   "sector": "服务器",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -398,11 +381,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
+    "KKR投资的新加坡数据中心企业24亿美元贷款配售遭遇推迟"
    ]
   },
   {
-   "sector": "火电",
+   "sector": "创新药",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -410,11 +393,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
+    "替尔泊肽药企高层变动：礼来两名高管退休 | 药财局"
    ]
   },
   {
-   "sector": "水电",
+   "sector": "CXO",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -422,11 +405,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
+    "替尔泊肽药企高层变动：礼来两名高管退休 | 药财局"
    ]
   },
   {
-   "sector": "核电",
+   "sector": "锂电",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -434,11 +417,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
+    "电池供应商警告：不应推迟脱欧后电动汽车相关规则"
    ]
   },
   {
-   "sector": "绿电",
+   "sector": "固态电池",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -446,963 +429,642 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "纺织服装",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "种业",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "传媒",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "游戏",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "出版",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "教育",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "运营商",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "6G",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "快递",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "旅游",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "免税",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "零售",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "美容护理",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元"
-   ]
-  },
-  {
-   "sector": "保险",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "59岁中银保险董事长田传战被解聘职务"
-   ]
-  },
-  {
-   "sector": "白酒",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "茅台只排第二！谁是2025年度A股股东价值创造强者"
+    "电池供应商警告：不应推迟脱欧后电动汽车相关规则"
    ]
   }
  ],
  "events": [
   {
-   "headline": "小鹏高管回应腿式机器人出口管制：现有产品及其关键监管指标均符合新规要求，不影响整机出口",
-   "date": "2026-12-01",
+   "headline": "华泰联合证券独家保荐傲拓科技上市，助力国内中大型PLC领军企业启新程",
+   "date": "2026-12-02",
    "sectors": [
-    "机器人"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "现有产品符合新规，影响有限"
-  },
-  {
-   "headline": "DeepSeek开源生产级昇腾推理代码，实现全球第一梯队的低延迟和经济性",
-   "date": "2026-12-01",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片"
+    "工业母机"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "技术突破，提升行业竞争力"
+   "reason": "PLC领军企业上市，利好工业母机板块"
   },
   {
-   "headline": "证监会出手！立案！",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "negative",
+   "headline": "余承东：鸿蒙要走向世界，成为源自中国的全球性操作系统生态",
+   "date": "2026-12-02",
+   "sectors": [
+    "AI",
+    "算力",
+    "软件"
+   ],
+   "direction": "positive",
    "intensity": 0.7,
-   "reason": "监管加强，市场风险增加"
+   "reason": "鸿蒙操作系统发展，利好AI、算力、软件板块"
   },
   {
-   "headline": "五连板牛股，提示风险！",
-   "date": "2026-12-01",
+   "headline": "欧元区失业率意外升至2023年以来最高水平",
+   "date": "2026-12-02",
    "sectors": [],
    "direction": "neutral",
-   "intensity": 0.4,
-   "reason": "风险提示，影响不确定"
+   "intensity": 0.2,
+   "reason": "欧元区失业率上升，对A股影响尚不确定"
   },
   {
-   "headline": "AI芯片需求拉动 日本揖斐电与韩国厂商加码封装基板扩产",
-   "date": "2026-12-01",
+   "headline": "破产服务信托频频现身上市公司重整，今年过半草案参与其中，提高破产重整效率",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "破产重整效率提高，对A股影响尚不确定"
+  },
+  {
+   "headline": "央行：11月公开市场国债买卖净投放1500亿元",
+   "date": "2026-12-02",
    "sectors": [
-    "芯片",
+    "券商",
+    "银行",
+    "地产",
+    "基建"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "央行净投放，利好券商、银行、地产、基建板块"
+  },
+  {
+   "headline": "充个电差点“被”投保险？实测多地11个电动自行车充电桩",
+   "date": "2026-12-02",
+   "sectors": [
+    "新能源汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "电动自行车充电桩发展，利好新能源汽车、充电桩板块"
+  },
+  {
+   "headline": "厦航“拉黑”85家供应商 太平财险、中膳金勺子、苏小糖等在列",
+   "date": "2026-12-02",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "供应商被拉黑，利空保险板块"
+  },
+  {
+   "headline": "“VOGUE主编去优衣库叠穿”冲上热搜，网友吐槽：“感觉优衣库被黑了”",
+   "date": "2026-12-02",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "时尚事件，对纺织服装板块影响有限"
+  },
+  {
+   "headline": "德福科技16亿再扩产背后：经营现金流连续9年为负、有息负债破百亿 19亿定增夭折再推28亿融资",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司扩产融资，对A股影响尚不确定"
+  },
+  {
+   "headline": "事关A股，重要指数调整！",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "指数调整，对A股影响尚不确定"
+  },
+  {
+   "headline": "一天亏200多”：低风险理财回撤蔓延，业内称暂无大规模赎回",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行",
+    "券商",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "理财回撤蔓延，但暂无大规模赎回，对银行、券商、保险板块影响有限"
+  },
+  {
+   "headline": "锦江集团遭证监会立案调查！",
+   "date": "2026-12-02",
+   "sectors": [
+    "旅游",
+    "零售"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "锦江集团被立案调查，可能影响其业务和股价，对旅游、零售板块利空"
+  },
+  {
+   "headline": "原四川银监局局长王泽平一审获刑14年 非法收受财物7898万余元",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "银监局局长获刑，可能影响银行业监管环境，对银行板块利空"
+  },
+  {
+   "headline": "特朗普过去24小时都忙了什么？",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "特朗普的活动对A股板块无直接影响"
+  },
+  {
+   "headline": "贵阳银行：股东贵阳国资办理1.77亿股股份质押展期",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "股东股份质押展期，对银行板块影响有限"
+  },
+  {
+   "headline": "603986，已回购超13亿元，将全部注销！",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "公司回购注销股份，可能提升公司价值，对券商、银行、保险板块利好"
+  },
+  {
+   "headline": "农业银行榆林分行被罚15.8万元：违反国库管理规定",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "农业银行分行被罚，可能影响银行业监管环境，对银行板块利空"
+  },
+  {
+   "headline": "广西龙胜农商银行被罚66.86万元：提供虚假统计报表等",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "农商银行被罚，可能影响银行业监管环境，对银行板块利空"
+  },
+  {
+   "headline": "分析师：韩国股市稳定基金不太可能引发银行债券发行量激增",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "韩国股市稳定基金对A股银行板块影响有限"
+  },
+  {
+   "headline": "晋城农商银行被罚94余万元：未采取防范计算机病毒的技术措施等",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "农商银行被罚，可能影响银行业监管环境，对银行板块利空"
+  },
+  {
+   "headline": "新的主线出现了",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻未明确指出具体板块影响"
+  },
+  {
+   "headline": "比亚迪宣布获时速120公里L3测试牌照，多辆L3自动驾驶车型已投入实测",
+   "date": "2026-12-02",
+   "sectors": [
+    "智能驾驶",
+    "新能源汽车",
+    "汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "自动驾驶技术进步利好相关板块"
+  },
+  {
+   "headline": "中低风险理财和债基也不“稳”了，产品精准分级呼声日盛",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "理财和债基风险增加，对金融板块影响不确定"
+  },
+  {
+   "headline": "美国近两年来最大银行倒闭案：联合忠诚银行被接管，地区银行房地产风险浮出水面",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "美国银行风险事件可能影响全球金融板块"
+  },
+  {
+   "headline": "遂宁银行前两任均未转正，吴波新拟任行长再“赴考”",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行人事变动对板块影响有限"
+  },
+  {
+   "headline": "已回购约8.1亿元！新易盛回购金额已超下限，时间刚一个月",
+   "date": "2026-12-02",
+   "sectors": [
     "半导体",
+    "芯片",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "回购行为对板块影响有限"
+  },
+  {
+   "headline": "志丹民生村镇银行获批解散 业务、财产等由民生银行承接",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行业务变动对板块影响有限"
+  },
+  {
+   "headline": "宝钛集团获批受让西部信托2.88%股权",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "信托股权变动对板块影响有限"
+  },
+  {
+   "headline": "“求求赶紧投诉吧！”无印良品搞“噪音服务”，员工无奈求助：不喊欢迎会被劝退",
+   "date": "2026-12-02",
+   "sectors": [
+    "零售",
+    "家电"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "零售企业服务问题对板块影响有限"
+  },
+  {
+   "headline": "长安银行获批发行不超过30亿元无固定期限资本债券",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行债券发行对板块影响有限"
+  },
+  {
+   "headline": "突发！五洲特纸副总经理曹亮被立案，涉嫌短线交易，公司股价较年内高点回撤逾三成",
+   "date": "2026-12-02",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "涉嫌短线交易，对公司股价造成负面影响"
+  },
+  {
+   "headline": "万飞获批担任中银富登村镇银行行长、董事",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行人事变动，对板块影响有限"
+  },
+  {
+   "headline": "赵露思、鞠婧祎、金晨同款发夹被买爆，78元炒到459元，网友：代购价涨得比黄金还猛",
+   "date": "2026-12-02",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "明星同款产品热销，对相关产品销售有正面影响"
+  },
+  {
+   "headline": "天津银行第二中心支行被罚140万元：授信管理不尽职等",
+   "date": "2026-12-02",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行违规被罚，对板块信心造成一定影响"
+  },
+  {
+   "headline": "巴菲特与中国的三十年：一箱樱桃可乐、三笔投资与四次慈善午餐",
+   "date": "2026-12-02",
+   "sectors": [
+    "保险",
+    "银行",
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "巴菲特投资回顾，对相关板块影响有限"
+  },
+  {
+   "headline": "聚焦一代传奇巴菲特：大中华投资收益颇丰 比亚迪公开悼念 访华回顾",
+   "date": "2026-12-02",
+   "sectors": [
+    "汽车",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "巴菲特投资比亚迪，对相关板块影响有限"
+  },
+  {
+   "headline": "灵核数智华璐坷：制造业AI不能只做提效，还要把改善成果留住",
+   "date": "2026-12-02",
+   "sectors": [
+    "AI",
+    "算力",
+    "工业母机"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI在制造业的应用前景被看好"
+  },
+  {
+   "headline": "西贝在美国一门店开业1年多闭店，开业初期曾排队且取号紧张，西贝回应：优先稳住国内业务",
+   "date": "2026-12-02",
+   "sectors": [
+    "旅游"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "西贝美国业务受挫，对相关板块信心造成一定影响"
+  },
+  {
+   "headline": "中石油卖得早，比亚迪拿得久：巴菲特“相反”操作背后是什么逻辑",
+   "date": "2026-12-02",
+   "sectors": [
+    "汽车",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "巴菲特投资策略，对相关板块影响有限"
+  },
+  {
+   "headline": "太平财险贵州分公司被罚103万元：跨期确认保费收入等",
+   "date": "2026-12-02",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险公司违规被罚，对板块信心造成一定影响"
+  },
+  {
+   "headline": "厄尔尼诺影响下 柬埔寨稻米收成预计下滑20%",
+   "date": "2026-12-02",
+   "sectors": [
+    "农业",
+    "食品饮料"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "稻米收成下滑将影响相关食品饮料供应链"
+  },
+  {
+   "headline": "KKR投资的新加坡数据中心企业24亿美元贷款配售遭遇推迟",
+   "date": "2026-12-02",
+   "sectors": [
+    "数据中心",
+    "服务器"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "贷款配售推迟对相关板块影响有限"
+  },
+  {
+   "headline": "从砍管理费到砍尾佣，公募降费压力给到谁？",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公募降费可能影响券商和基金业务收入"
+  },
+  {
+   "headline": "年薪近300万，第一创业8年总裁为何卸任？",
+   "date": "2026-12-02",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个别公司高管变动对板块影响有限"
+  },
+  {
+   "headline": "华为：61987名员工、9356名研发OD人员获得“鸿蒙生态团队”集体大功连嘉奖",
+   "date": "2026-12-02",
+   "sectors": [
+    "消费电子",
     "AI"
    ],
    "direction": "positive",
    "intensity": 0.6,
-   "reason": "需求增加，行业扩产"
+   "reason": "华为表彰研发团队，利好相关产业链"
   },
   {
-   "headline": "联泓新科：拟3062万元收购控股股东旗下国科山东60%股权",
-   "date": "2026-12-01",
+   "headline": "5000亿顺德农商行扩表速度，反超南海农商行",
+   "date": "2026-12-02",
    "sectors": [
-    "化工"
+    "银行"
    ],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "公司收购，影响有限"
+   "reason": "农商行扩表对板块影响有限"
   },
   {
-   "headline": "传智元完成新一轮数十亿元融资，估值升至600亿元",
-   "date": "2026-12-01",
+   "headline": "替尔泊肽药企高层变动：礼来两名高管退休 | 药财局",
+   "date": "2026-12-02",
    "sectors": [
-    "计算机",
-    "软件",
-    "信创"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "融资增加，公司估值提升"
-  },
-  {
-   "headline": "报告：近九成单身人群关注购房政策 超三成增加看房频率",
-   "date": "2026-12-01",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "购房政策关注，影响不确定"
-  },
-  {
-   "headline": "Hut 8股价盘前一度大涨约11%",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "股价上涨，行业关注"
-  },
-  {
-   "headline": "硕世生物：控股股东涉挪用资金案被立案侦查",
-   "date": "2026-12-01",
-   "sectors": [
-    "医药"
-   ],
-   "direction": "negative",
-   "intensity": 0.6,
-   "reason": "公司风险事件，影响行业信心"
-  },
-  {
-   "headline": "15篇公告及博客的背后：一文看懂看英伟达的战略布局",
-   "date": "2026-12-01",
-   "sectors": [
-    "AI",
-    "算力",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "英伟达战略布局利好相关产业链"
-  },
-  {
-   "headline": "申昊科技：拟8820万元出售一批高性能服务器",
-   "date": "2026-12-01",
-   "sectors": [
-    "服务器",
-    "数据中心",
-    "机器人"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "出售服务器对相关板块影响有限"
-  },
-  {
-   "headline": "猎奇智能：拟首次公开发行股票并在创业板上市",
-   "date": "2026-12-01",
-   "sectors": [
-    "机器人",
-    "工业母机",
-    "低空经济"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "机器人板块迎来新公司，利好板块"
-  },
-  {
-   "headline": "优邦材料：拟首次公开发行股票并在创业板上市",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "新材料公司上市，利好相关板块"
-  },
-  {
-   "headline": "优邦科技：披露IPO相关股份锁定等投资者保护承诺",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "IPO股份锁定承诺，利好相关板块"
-  },
-  {
-   "headline": "优邦科技：多方出具IPO相关承诺函",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "IPO承诺函，利好相关板块"
-  },
-  {
-   "headline": "追觅MOVA：官方商城渠道正常运营",
-   "date": "2026-12-01",
-   "sectors": [
-    "机器人",
-    "工业母机",
-    "低空经济"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "公司运营正常，对板块影响有限"
-  },
-  {
-   "headline": "申昊科技：拟8820万元出售高性能服务器资产",
-   "date": "2026-12-01",
-   "sectors": [
-    "服务器",
-    "数据中心",
-    "机器人"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "出售服务器资产，对板块影响有限"
-  },
-  {
-   "headline": "北路智控：截至11月30日累计回购股份111.17万股",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "回购股份，利好相关板块"
-  },
-  {
-   "headline": "南网能源：董事长宋新明提议回购公司股份，资金总额1亿元-1.5亿元",
-   "date": "2026-12-01",
-   "sectors": [
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "创新药",
+    "CXO"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "回购股份，对多数板块影响有限"
+   "reason": "药企高层变动对板块影响有限"
   },
   {
-   "headline": "突发！688246，被证监会立案！财报存在会计差错",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "证监会立案通常对相关个股或板块产生负面影响"
-  },
-  {
-   "headline": "申昊科技：拟8820万元出售高性能服务器资产",
-   "date": "2026-12-01",
+   "headline": "电池供应商警告：不应推迟脱欧后电动汽车相关规则",
+   "date": "2026-12-02",
    "sectors": [
-    "服务器",
-    "数据中心",
-    "计算机"
+    "新能源汽车",
+    "锂电",
+    "固态电池"
    ],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "出售资产对板块影响有限"
+   "reason": "电池供应商警告对板块影响有限"
   },
   {
-   "headline": "两连板后续涨！1300亿市值长飞光纤最新回应",
-   "date": "2026-12-01",
-   "sectors": [
-    "通信",
-    "光模块"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "股价上涨对相关板块有正面影响"
-  },
-  {
-   "headline": "59岁中银保险董事长田传战被解聘职务",
-   "date": "2026-12-01",
-   "sectors": [
-    "保险"
-   ],
+   "headline": "美银证券称对明年的首选投资建议是买日元",
+   "date": "2026-12-02",
+   "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "高管变动对板块影响有限"
+   "reason": "投资建议对板块影响有限"
   },
   {
-   "headline": "美光在韩招聘HBM研发人员 挖角三星、SK海力士",
-   "date": "2026-12-01",
-   "sectors": [
-    "芯片",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "人才竞争加剧可能影响行业格局"
+   "headline": "日元尾部风险对冲需求升温 汇率逼近161关口",
+   "date": "2026-12-02",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "日元汇率变动对板块影响有限"
   },
   {
-   "headline": "君联资本、鼎晖投资、深创投等超20家机构投资，OceanBase融资逾40亿元",
-   "date": "2026-12-01",
+   "headline": "本田计划将印度产电动SUV出口至亚洲及欧洲",
+   "date": "2026-12-02",
    "sectors": [
-    "软件",
-    "信创"
+    "新能源汽车",
+    "汽车",
+    "智能驾驶"
    ],
    "direction": "positive",
-   "intensity": 0.4,
-   "reason": "融资增加行业关注度"
+   "intensity": 0.5,
+   "reason": "电动SUV出口增长，利好新能源汽车产业链"
   },
   {
-   "headline": "AXPM:贵金属分化凸显流动性影响",
-   "date": "2026-12-01",
-   "sectors": [
-    "黄金"
-   ],
+   "headline": "清科集团创始人倪正东：上半年抢项目，下半年踩刹车",
+   "date": "2026-12-02",
+   "sectors": [],
    "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "贵金属价格波动对板块影响有限"
+   "intensity": 0.2,
+   "reason": "个人观点，对A股影响有限"
   },
   {
-   "headline": "DeepSeek 开源生产级昇腾推理代码：国产算力换挡提速",
-   "date": "2026-12-01",
+   "headline": "科技股重返升势，华为算力链全面爆发，三大指数集体收涨| 华宝基金3A日报（2026.12.2）",
+   "date": "2026-12-02",
    "sectors": [
     "AI",
     "算力",
     "芯片"
    ],
    "direction": "positive",
-   "intensity": 0.5,
-   "reason": "开源代码有助于提升国产算力"
-  },
-  {
-   "headline": "长春一东：控股股东1443.05万股股份解除司法冻结",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "股份解除冻结对板块影响有限"
-  },
-  {
-   "headline": "天源迪科：股票交易异常波动 无应披露未披露重大事项",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "股票波动对板块影响有限"
-  },
-  {
-   "headline": "百度集团副总裁：AI基础设施的竞争正从“投入多少算力”转向“产出多少有效智能”",
-   "date": "2026-12-01",
-   "sectors": [
-    "AI",
-    "算力",
-    "光模块"
-   ],
-   "direction": "positive",
    "intensity": 0.7,
-   "reason": "AI技术发展推动相关产业链增长"
+   "reason": "科技股上涨，利好相关板块"
   },
   {
-   "headline": "荣盛发展：被债权人申请重整及预重整 法院将召开听证会",
-   "date": "2026-12-01",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "公司财务状况恶化，影响地产板块"
-  },
-  {
-   "headline": "泰达股份：拟5.95亿元收购四家固废公司100%股权",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "收购固废公司，推动环保产业发展"
-  },
-  {
-   "headline": "法本信息：股票交易异常波动 无应披露未披露重大事项",
-   "date": "2026-12-01",
-   "sectors": [
-    "软件"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "无重大事项，对板块影响有限"
-  },
-  {
-   "headline": "江波龙：截至2026年11月30日股份总数无变动",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司股份变动对板块影响有限"
-  },
-  {
-   "headline": "CBCX:黄金高位整理等待数据指引",
-   "date": "2026-12-01",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "黄金价格波动，对板块影响有限"
-  },
-  {
-   "headline": "润建股份：截至11月30日公司累计回购股份3325317股",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司回购股份，对板块影响有限"
-  },
-  {
-   "headline": "CPT Markets:黄金震荡聚焦就业数据窗口",
-   "date": "2026-12-01",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "黄金价格波动，对板块影响有限"
-  },
-  {
-   "headline": "影石发布Ace Pro 3运动相机，售价3298元起",
-   "date": "2026-12-01",
-   "sectors": [
-    "消费电子"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "新产品发布，推动消费电子行业发展"
-  },
-  {
-   "headline": "南卫股份总经理何凌峰辞职 拟聘王晓成为董事长",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司管理层变动，对板块影响有限"
-  },
-  {
-   "headline": "茅台只排第二！谁是2025年度A股股东价值创造强者",
-   "date": "2026-12-01",
-   "sectors": [
-    "白酒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "新闻关注股东价值创造，但对白酒板块具体影响尚不确定"
-  },
-  {
-   "headline": "EasyMarkets易信:白银铂金波动扩大关注区间",
-   "date": "2026-12-01",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "关注区间扩大，但对黄金板块具体影响尚不确定"
-  },
-  {
-   "headline": "商务部新闻发言人就美国发布中国商业风险提示答记者问",
-   "date": "2026-12-01",
+   "headline": "立陶宛拟对石油企业征收33%暴利税 用于国防开支",
+   "date": "2026-12-02",
    "sectors": [
     "军工"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "商业风险提示可能引发地缘紧张，利好军工和石油石化"
+   "reason": "石油企业税收增加，利好军工板块"
   },
   {
-   "headline": "福昕软件：实控人提议公司2000万元—4000万元回购股份",
-   "date": "2026-12-01",
-   "sectors": [
-    "软件"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "回购股份可能提升投资者信心，利好软件板块"
-  },
-  {
-   "headline": "张家港行：拟每10股派0.9元，12月8日除权除息",
-   "date": "2026-12-01",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "派息信息对银行板块影响有限"
-  },
-  {
-   "headline": "FPG财盛国际:金价回升与美元强势并存",
-   "date": "2026-12-01",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "金价回升与美元强势并存，但对黄金板块具体影响尚不确定"
-  },
-  {
-   "headline": "华工科技：关于召开2026年第四次临时股东会的通知",
-   "date": "2026-12-01",
-   "sectors": [
-    "半导体"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "股东会通知对半导体板块影响有限"
-  },
-  {
-   "headline": "进出口银行董事长陈怀宇与大连市市长姚华明举行会谈",
-   "date": "2026-12-01",
-   "sectors": [
-    "银行",
-    "基建"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "银行与地方政府合作可能推动基建项目，利好相关板块"
-  },
-  {
-   "headline": "“高低切”特征显著，科技股集体回调，稀土、地产逆市走强| 华宝基金3A日报（2026.12.1）",
-   "date": "2026-12-01",
+   "headline": "源杰科技再投12亿元扩产 光芯片高盈利周期能否延续",
+   "date": "2026-12-02",
    "sectors": [
     "半导体",
-    "地产",
-    "稀土"
+    "芯片",
+    "光模块"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "光芯片扩产，利好半导体板块"
+  },
+  {
+   "headline": "【12.2 ETF综述】DeepSeek验证昇腾推理，云计算狂涨4.56%，小盘风格强势，超额肉眼可见！",
+   "date": "2026-12-02",
+   "sectors": [
+    "AI",
+    "算力"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "云计算上涨，利好相关板块"
+  },
+  {
+   "headline": "花旗：德国汽车生产成本远超欧洲同业",
+   "date": "2026-12-02",
+   "sectors": [
+    "汽车",
+    "新能源汽车"
    ],
    "direction": "negative",
-   "intensity": 0.5,
-   "reason": "科技股回调，稀土和地产逆市走强，利好相关板块"
-  },
-  {
-   "headline": "GO Markets:装运节奏变化影响原油结构",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "装运节奏变化对原油结构影响，但对石油石化板块具体影响尚不确定"
-  },
-  {
-   "headline": "法国总统马克龙：等待美方就黄仁勋一事作出澄清",
-   "date": "2026-12-01",
-   "sectors": [
-    "半导体"
-   ],
-   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "黄仁勋事件涉及半导体行业，但具体影响尚不确定"
+   "reason": "成本上升，利空汽车板块"
   },
   {
-   "headline": "GTCFX:黄金反弹仍受利率预期牵制",
-   "date": "2026-12-01",
+   "headline": "摩根士丹利将法航荷航取代IAG 列为航空股首选",
+   "date": "2026-12-02",
    "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "利率预期牵制黄金反弹，对黄金板块不利"
-  },
-  {
-   "headline": "A股“回购王”美的集团，121亿元回购收官，股份将全部注销",
-   "date": "2026-12-01",
-   "sectors": [
-    "家电"
+    "航空",
+    "航运"
    ],
    "direction": "positive",
    "intensity": 0.4,
-   "reason": "美的集团回购股份注销，提升每股收益，利好家电板块"
+   "reason": "航空股被看好，利好航空板块"
   },
   {
-   "headline": "沪农商行：2027年度现金分红比例不低于30%，常态化开展中期分红",
-   "date": "2026-12-01",
+   "headline": "魅族新机入网手机产品线将复活？客服回应：非传统手机，是魅族AI小方块",
+   "date": "2026-12-02",
    "sectors": [
-    "银行"
+    "消费电子",
+    "AI",
+    "苹果产业链"
    ],
    "direction": "positive",
    "intensity": 0.4,
-   "reason": "银行提高分红比例，增强投资者信心，利好银行板块"
+   "reason": "新机发布，利好相关板块"
   },
   {
-   "headline": "三鑫医疗：截至11月30日公司累计回购股份2499800股",
-   "date": "2026-12-01",
+   "headline": "摩根大通：欧洲银行股仍有上涨空间 需精选标的",
+   "date": "2026-12-02",
    "sectors": [
-    "医疗器械"
+    "银行",
+    "券商",
+    "保险"
    ],
    "direction": "positive",
-   "intensity": 0.3,
-   "reason": "三鑫医疗回购股份，可能提升每股收益，利好医疗器械板块"
-  },
-  {
-   "headline": "金辰股份：截至11月30日公司累计回购股份1342000股",
-   "date": "2026-12-01",
-   "sectors": [
-    "半导体"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "金辰股份回购股份，可能提升每股收益，利好半导体板块"
-  },
-  {
-   "headline": "金洲管道：11月份第三期累计回购公司股份3433700股",
-   "date": "2026-12-01",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "金洲管道回购股份，可能提升每股收益，利好管道板块"
-  },
-  {
-   "headline": "红太阳：关于召开公司2026年第四次临时股东会的通知",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司召开股东会，具体影响尚不确定"
-  },
-  {
-   "headline": "特宝生物：11月份回购公司股份657100股",
-   "date": "2026-12-01",
-   "sectors": [
-    "医药"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "特宝生物回购股份，可能提升每股收益，利好医药板块"
-  },
-  {
-   "headline": "华正新材：11月份回购公司股份15.90万股",
-   "date": "2026-12-01",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "positive",
-   "intensity": 0.2,
-   "reason": "华正新材回购股份，可能提升每股收益，利好化工板块"
+   "intensity": 0.4,
+   "reason": "银行股上涨空间，利好金融板块"
   }
  ],
  "scanned": 60,
  "scannedOk": 60,
  "source": "sina-roll",
  "degraded": false,
- "blackTalk": "今天AI、算力火得一塌糊涂，别上头，稀土地产压着盘，仓位得控制好啊！😨",
+ "blackTalk": "多头挺进，软件基建领航，但农业食品饮料压着，别光顾着上头，仓位要适度，小心题材分化哈～😅",
  "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
 }
