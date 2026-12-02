@@ -22,6 +22,7 @@
 import { safeJson } from '../src/safe_json.mjs';
 import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { resolve } from 'node:path';
 import { atomicWriteJSON } from '../src/fsutil.js';
 import { decodeArchive } from '../src/lhb_codec.js';
 import { bjStamp } from '../src/time.js';
@@ -118,6 +119,49 @@ const SYSTEM = `你是 A 股宏观/行业新闻分析师。我会给你一批财
 只输出一个 JSON 数组（不要任何其他文字），元素：
 {"headline":"原标题","date":"YYYY-MM-DD","sectors":["板块"],"direction":"positive|negative|neutral","intensity":0.0,"reason":""}`;
 
+// 2026-12-03 加固：GLM 偶尔漏转义长标题里的引号 → 原实现「一处坏、整批 10 条废」，
+//   12-02 21:00 补抓即因此降级。先严格解析；失败时按平衡括号切出顶层 {...} 逐个严格解析，
+//   只保留真合法条目——不补齐字段、不猜值、不重试 LLM（不增加任何 Token 成本）。
+//   partial=true 仍计入 degraded，绝不把抢救出的残缺样本冒充全量情绪。
+export function parseGlmClassificationArray(chat) {
+  const text = String(chat || '').trim().replace(/^```(?:json)?/i, '').replace(/```$/i, '').trim();
+  const bracket = text.match(/\[[\s\S]*\]/);
+  for (const c of bracket ? [bracket[0], text] : [text]) {
+    try {
+      const parsed = JSON.parse(c);
+      if (Array.isArray(parsed)) return { items: parsed, partial: false, dropped: 0 };
+    } catch { /* 试下一个候选 */ }
+  }
+  const chunks = [];
+  let start = -1, depth = 0, inStr = false, esc = false;
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (start < 0) {
+      if (ch === '{') { start = i; depth = 1; inStr = false; esc = false; }
+      continue;
+    }
+    if (inStr) {
+      if (esc) esc = false;
+      else if (ch === '\\') esc = true;
+      else if (ch === '"') inStr = false;
+      continue;
+    }
+    if (ch === '"') inStr = true;
+    else if (ch === '{') depth += 1;
+    else if (ch === '}') {
+      depth -= 1;
+      if (depth === 0) { chunks.push(text.slice(start, i + 1)); start = -1; }
+    }
+  }
+  const items = [];
+  let dropped = 0;
+  for (const chunk of chunks) {
+    try { items.push(JSON.parse(chunk)); } catch { dropped += 1; }
+  }
+  if (!items.length) throw new Error('分类响应 JSON 损坏且无可抢救条目');
+  return { items, partial: true, dropped };
+}
+
 async function callGLM(items, { API_URL, API_KEY, MODEL }, newsDate) {
   // 军规#3：写死当前时间，防止 GLM 用训练记忆替今日判断（防穿越）
   const user = `当前时间：${newsDate}（以下为当日滚动新闻，请据此而非训练记忆判断）。\n\n板块列表：${SECTORS.join('、')}\n\n新闻（编号. [日期] 标题）：\n`
@@ -143,9 +187,17 @@ async function callGLM(items, { API_URL, API_KEY, MODEL }, newsDate) {
       return text;
     },
   }, 3, 2000);
-  const m = chat.match(/\[[\s\S]*\]/);
-  if (!m) throw new Error('回复中未找到 JSON 数组');
-  return JSON.parse(m[0]);
+  let parsed;
+  try {
+    parsed = parseGlmClassificationArray(chat);
+  } catch (e) {
+    console.error(`[macro-sent] ⚠ 分类响应完全无法解析：${e.message}；原始片段：${chat.slice(0, 240).replace(/\s+/g, ' ')}`);
+    throw e;
+  }
+  if (parsed.partial) {
+    console.error(`[macro-sent] ⚠ 批次响应部分损坏：抢救 ${parsed.items.length} 条 / 丢弃 ${parsed.dropped} 条（本批仍按 degraded 计）；原始片段：${chat.slice(0, 240).replace(/\s+/g, ' ')}`);
+  }
+  return parsed;
 }
 
 // ── 2b. GLM 生成「游资复盘黑话」（场景二·暗黑系口吻，纯情绪吐槽，不涉建议）──
@@ -329,7 +381,8 @@ async function main() {
   }
 
   let events;
-  let failedBatches = 0;   // 部分批次失败计数（下游据此判 degraded，不把部分结果冒充完整）
+  let failedBatches = 0;   // 整批失败计数（下游据此判 degraded，不把部分结果冒充完整）
+  let salvageBatches = 0;  // JSON 部分损坏但抢救成功的批次；同样按 degraded 计，不冒充全量
   if (MOCK) {
     events = rawItems;
   } else {
@@ -344,7 +397,8 @@ async function main() {
       const batch = rawItems.slice(i, i + BATCH);
       console.log(`[macro-sent] 分类批次 ${Math.ceil((i + 1) / BATCH)}/${Math.ceil(rawItems.length / BATCH)}…`);
       try {
-        const arr = await callGLM(batch, { API_URL, API_KEY, MODEL }, newsDate);
+        const { items: arr, partial } = await callGLM(batch, { API_URL, API_KEY, MODEL }, newsDate);
+        if (partial) salvageBatches += 1;
         (Array.isArray(arr) ? arr : []).forEach((x) => {
           if (x && typeof x.headline === 'string') {
             events.push({
@@ -389,13 +443,13 @@ async function main() {
   }
   // 降级显式化（2026-11-28）：任一分类批次失败 → degraded=true，
   // 下游按 degraded!==true 才采信，绝不把部分样本冒充全量情绪。缓存亦不固化失败档。
-  const macroDegraded = failedBatches > 0;
+  const macroDegraded = failedBatches > 0 || salvageBatches > 0;
   const payload = writePayload({
     asOfDate, newsDate, model: MODEL, macro, sectors, events,
     scanned: rawItems.length, scannedOk: events.length, source,
     degraded: macroDegraded, blackTalk,
     note: macroDegraded
-      ? `⚠ ${failedBatches} 个分类批次失败：板块情绪基于残缺样本（成功 ${events.length}/${rawItems.length} 条），不可作完整结论；已按 degraded 标记。`
+      ? `⚠ ${failedBatches} 个分类批次整批失败、${salvageBatches} 个批次部分损坏后抢救：板块情绪基于残缺样本（成功 ${events.length}/${rawItems.length} 条），不可作完整结论；已按 degraded 标记。`
       : undefined,
   });
   if (!macroDegraded) {
@@ -403,7 +457,7 @@ async function main() {
     saveCache('macro-sector', asOfDate, newsHash, { events, blackTalk, macro });
     console.log(`[macro-sent] LLM 结论已缓存（${asOfDate}/${newsHash}）——同日重跑将复读`);
   } else {
-    console.log(`[macro-sent] ⚠ 本轮降级（${failedBatches} 批失败），不写缓存，下轮重跑`);
+    console.log(`[macro-sent] ⚠ 本轮降级（${failedBatches} 批整批失败 / ${salvageBatches} 批部分抢救），不写缓存，下轮重跑`);
   }
   console.log(`[macro-sent] 黑话：${blackTalk || '（模板兜底）'}`);
   console.log(`[macro-sent] ${asOfDate} 宏观情绪=${payload.macro.label}(${payload.macro.sentiment}) | 涉及板块 ${sectors.length} 个`);
@@ -411,6 +465,9 @@ async function main() {
   console.log(`[macro-sent] 写出 ${fileURLToPath(OUT)}`);
 }
 
-main().catch((e) => { console.error('[macro-sent] 致命错误：', e); process.exit(1); });
+// 仅直接执行时跑主流程；被测试 import 时不触发抓取/LLM（2026-12-03 加固同批补）
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((e) => { console.error('[macro-sent] 致命错误：', e); process.exit(1); });
+}
 
 export { parseSinaRoll, SECTORS, aggregate, buildMockEvents };

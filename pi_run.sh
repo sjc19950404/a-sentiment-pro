@@ -176,13 +176,13 @@ case "$MODE" in
     #   多条错峰发送（默认 3s）。盘中紧急异动 / 盘前排雷与观察清单由各自独立 cron 模式推送，不受此 gate。
     # ⑧c 妖股标记历史留存（2026-11-07）：GLM 标记每日被覆盖，先落账本再推送，
     #    供 dragon_purity_validation.mjs 做 T+1 续板率验证（判断必须能被回测检验）。
-    node scripts/dragon_marks_history.mjs 2>/dev/null || log "妖股标记留存失败（best-effort，继续）"
+    node scripts/dragon_marks_history.mjs >>"$LOG_FILE" 2>&1 || log "妖股标记留存失败（best-effort，继续；详见 run.log）"
     # 因子健康度仪表（2026-11-09 外部拍板）：alpha 序列/胜率/基准差三表针 + 三态
     #    预警（✅健康 ⚠️观察 ❌告警）+ 分 regime 基准校验；周粒度账本
     #    data/factor_health_history.json（幂等同周覆盖）。纪律：仪表只读只报警，
     #    系统禁止自动修改规则；告警仅供人工评估，独立风控闸口（各 gate/锚点门禁）
     #    不受其影响。失败 best-effort 不拦 EOD。
-    node scripts/factor_health.mjs 2>/dev/null || log "因子健康度仪表失败（best-effort，继续）"
+    node scripts/factor_health.mjs >>"$LOG_FILE" 2>&1 || log "因子健康度仪表失败（best-effort，继续；详见 run.log）"
     # 回场研究采集管道（2026-11-09 建）：成交额250日分位+20日波动分位+指数位置分位，
     #    自包含东财指数日K全量重建（幂等），供回场触发日直接使用完整历史；
     #    只读只留存不产生信号，回场触发判定仍为人工/事件信号。
@@ -199,7 +199,7 @@ case "$MODE" in
     # ⑧c 人机对照基线（2026-11-09 建）：同 GLM 标记批改口径攒"人的盘感"样本，
     #    人工每天在 data/human_baseline.json 给 guess 填 cont/break（约30秒），
     #    快照+T+1自动批改全自动；与 GLM 命中率双份对照。
-    node scripts/dragon_human_baseline.mjs 2>/dev/null || log "人机基线侧车失败（best-effort，继续）"
+    node scripts/dragon_human_baseline.mjs >>"$LOG_FILE" 2>&1 || log "人机基线侧车失败（best-effort，继续；详见 run.log）"
     # 侧车新鲜度哨兵（2026-11-09 全系统审计）：⑧c账本/人机基线/回场管道/仪表账本是否仍在长。
     #    旧 freshness 门禁不覆盖这些新侧车，静默失败无人知晓（⑧c 三个月采样会无声停摆）。
     #    停滞 → 自行发企微告警（OPS_WEBHOOK）；全新鲜 → 静默 exit 0。
