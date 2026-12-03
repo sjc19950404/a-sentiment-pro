@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-03",
+ "hash": "da854179db",
+ "cachedAt": "2026-12-03T10:34:01.428Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场整体情绪稳定，涨停家数多于跌停家数，强势股表现活跃，但亏钱效应存在。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "华昌化工",
+    "tone": "positive",
+    "note": "煤化工和化肥价格上涨，控制权变更带来积极预期。"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST晨鸣",
+    "tone": "positive",
+    "note": "国资拟增持，浆纸一体化和国企改革预期提升。"
+   },
+   {
+    "type": "政策",
+    "target": "东数西算",
+    "tone": "positive",
+    "note": "新晋题材，政策支持，市场关注度提升。"
+   },
+   {
+    "type": "行业催化",
+    "target": "功率半导体",
+    "tone": "positive",
+    "note": "新晋题材，行业需求增长，市场关注度提升。"
+   },
+   {
+    "type": "行业催化",
+    "target": "电网设备",
+    "tone": "positive",
+    "note": "新晋题材，基础设施建设需求增加。"
+   },
+   {
+    "type": "行业催化",
+    "target": "软件",
+    "tone": "positive",
+    "note": "新晋题材，软件行业持续发展，市场关注度提升。"
+   },
+   {
+    "type": "行业催化",
+    "target": "高速连接器",
+    "tone": "positive",
+    "note": "新晋题材，5G 网络建设推动需求增长。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "延续题材，AI 技术发展推动算力需求。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
