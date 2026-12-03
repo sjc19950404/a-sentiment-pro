@@ -36,21 +36,40 @@ async function fetchKline(secid) {
   const url =
     `https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=${secid}` +
     `&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f53,f57&klt=101&fqt=1&beg=0&end=20500101&lmt=${LMT}`;
-  const res = await fetch(url, {
-    headers: { 'User-Agent': 'Mozilla/5.0', Referer: 'https://quote.eastmoney.com/' },
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`EM ${secid} HTTP ${res.status}`);
-  const j = await safeJson(res);
-  const kl = j?.data?.klines;
-  if (!Array.isArray(kl) || kl.length < WINDOW + VOL_N) {
-    throw new Error(`EM ${secid} 数据不足：${kl?.length ?? 0} 根（需 ≥${WINDOW + VOL_N}）`);
+  // 2026-12-03 加固：EOD 18:49 连续三次 fetch failed，21:00 手动即成功——东财瞬断。
+  //   原脚本单次失败即退出，只能靠 pi_run.sh 外层 20s 重试；这里在数据源内部做
+  //   3 次退避重试（20s/40s）并记录 cause.code（DNS/TLS/超时等），不再盲等。
+  let lastErr = null;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': 'Mozilla/5.0', Referer: 'https://quote.eastmoney.com/' },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) throw new Error(`EM ${secid} HTTP ${res.status}`);
+      const j = await safeJson(res);
+      const kl = j?.data?.klines;
+      if (!Array.isArray(kl) || kl.length < WINDOW + VOL_N) {
+        throw new Error(`EM ${secid} 数据不足：${kl?.length ?? 0} 根（需 ≥${WINDOW + VOL_N}）`);
+      }
+      // f51=date, f53=close, f57=amount(元)
+      return kl.map((s) => {
+        const [date, close, amount] = s.split(',');
+        return { date, close: +close, amount: +amount };
+      });
+    } catch (e) {
+      lastErr = e;
+      const msg = String(e?.message || '');
+      const cause = e?.cause?.code || e?.cause?.message || '';
+      console.error(`[market_context_history] ${secid} 第 ${attempt}/3 次抓取失败：${msg}${cause ? `（cause=${cause}）` : ''}`);
+      // 数据结构不足=源端改版，重试无意义；HTTP 4xx（除 429）同理。网络瞬断/限流/超时才重试。
+      if (/数据不足/.test(msg)) throw e;
+      const status = /HTTP (\d+)/.exec(msg);
+      if (status && !/^(429|5\d\d)$/.test(status[1])) throw e;
+      if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 20000));
+    }
   }
-  // f51=date, f53=close, f57=amount(元)
-  return kl.map((s) => {
-    const [date, close, amount] = s.split(',');
-    return { date, close: +close, amount: +amount };
-  });
+  throw lastErr;
 }
 
 const pctRank = (x, arr) => {
