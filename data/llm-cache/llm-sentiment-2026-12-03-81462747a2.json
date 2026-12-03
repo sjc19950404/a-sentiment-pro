@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-03",
+ "hash": "81462747a2",
+ "cachedAt": "2026-12-03T13:03:56.522Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场涨停家数远超跌停家数，强势股多，且涉及多个热点题材，市场情绪偏向正面。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "华昌化工",
+    "tone": "positive",
+    "note": "控制权变更带来积极预期"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST晨鸣",
+    "tone": "positive",
+    "note": "国资拟增持提升市场信心"
+   },
+   {
+    "type": "政策",
+    "target": "东数西算",
+    "tone": "positive",
+    "note": "新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "功率半导体",
+    "tone": "positive",
+    "note": "新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "电网设备",
+    "tone": "positive",
+    "note": "新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "软件",
+    "tone": "positive",
+    "note": "新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "高速连接器",
+    "tone": "positive",
+    "note": "新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "延续题材保持市场热度"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
