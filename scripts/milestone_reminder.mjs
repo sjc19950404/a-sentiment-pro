@@ -63,6 +63,16 @@ const MILESTONES = [
     ready: () => true,   // 回看型提醒：无数据判据，到点即提
     readyText: () => '试点已满 2 个交易日',
   },
+  /* 2026-12-04 用户拍板：短线全方向检验后暂停短线，攒竞价数据到 60 日后重测「竞价后决策」。
+   * 提醒人回来拍板/安排重测，本任务不自动改代码、不自动恢复短线信号。
+   * 门槛 60 日 = 用户拍板「60~120 天再测」的下限；到点且数据就绪才推，最多提醒 3 次。 */
+  {
+    id: 'auction-60d-shortline-retest',
+    due: '2026-12-04',
+    title: '竞价数据已攒满 60 日 → 回来拍板「竞价后决策」短线重测（9:25 竞价信号 → T 日开盘买 → 收盘卖；严格 FDR + train/test + 稳健性三重检验）；数据够了出结果再决定是否彻底放弃短线',
+    ready: () => daysOf('data/auction_history.json') >= 60,
+    readyText: () => `auction_history 已 ${daysOf('data/auction_history.json')} 天（门槛 60 天）`,
+  },
 ];
 
 function loadState() {
