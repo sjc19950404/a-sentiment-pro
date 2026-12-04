@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-04",
+ "hash": "2fca1cac8a",
+ "cachedAt": "2026-12-04T10:34:09.258Z",
+ "parsed": {
+  "sentiment": -0.5,
+  "confidence": 0.8,
+  "reason": "市场涨停家数少于跌停家数，炸板率较高，亏钱效应显著，显示市场情绪较为悲观。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "华升股份",
+    "tone": "positive",
+    "note": "华升股份因算力租赁、并购重组等因素涨停，带动市场情绪。"
+   },
+   {
+    "type": "高管变动",
+    "target": "华映科技",
+    "tone": "positive",
+    "note": "华映科技因显示面板、华为概念等因素涨停，高管变动可能带来积极影响。"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "半导体行业因华为昇腾、光刻机等因素持续活跃，带动市场情绪。"
+   },
+   {
+    "type": "政策",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天题材因政策支持而活跃，提升市场情绪。"
+   },
+   {
+    "type": "减持",
+    "target": "重组推进",
+    "tone": "negative",
+    "note": "重组推进题材退潮，可能因减持等因素导致市场情绪下降。"
+   },
+   {
+    "type": "行业催化",
+    "target": "猪饲料",
+    "tone": "negative",
+    "note": "猪饲料行业因生猪养殖退潮等因素影响，市场情绪受挫。"
+   },
+   {
+    "type": "行业催化",
+    "target": "医疗服务",
+    "tone": "negative",
+    "note": "医疗服务行业因AI短剧题材退潮等因素影响，市场情绪受挫。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI短剧",
+    "tone": "negative",
+    "note": "AI短剧题材退潮，可能因市场对题材的预期减弱，导致市场情绪下降。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

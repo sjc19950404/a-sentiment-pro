@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generatedAt": "2026-12-03T13:18:20.477Z",
-  "days": 279,
-  "exact_days": 31,
+  "generatedAt": "2026-12-04T10:47:48.960Z",
+  "days": 280,
+  "exact_days": 32,
   "approx_days": 248,
   "rules": "src/emotion_cycle.js（冰点>退潮>高潮>主升>复苏>震荡；score 六项加权 0-100）",
   "caliber_note": "approx=true 日子来自 archive.json 汇总字段：broken_rate/hard_board_rate 为触板口径（≠池内 zbc 口径）、theme_concentration 为 null（主升不触发）；精确数据自 ztpool_history.json 积累之日起覆盖（接口只能取最近交易日）",
@@ -10,7 +10,7 @@
    "震荡": 168,
    "复苏": 63,
    "冰点": 3,
-   "退潮": 14,
+   "退潮": 15,
    "高潮": 31
   }
  },
@@ -4445,6 +4445,21 @@
     "theme_concentration": 0.25,
     "theme_top": "化学制品",
     "hard_board_rate": 0.625,
+    "zbc_unknown": 0
+   }
+  },
+  {
+   "date": "20261204",
+   "emotion": "退潮",
+   "score": 29,
+   "metrics": {
+    "limit_up_count": 37,
+    "continuous_count": 10,
+    "broken_rate": 0.6757,
+    "max_board": 3,
+    "theme_concentration": 0.0811,
+    "theme_top": "IT服务Ⅱ",
+    "hard_board_rate": 0.3243,
     "zbc_unknown": 0
    }
   }

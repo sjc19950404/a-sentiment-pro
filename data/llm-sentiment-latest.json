@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-03",
- "generatedAt": "2026-12-03T21:03:56.523+08:00",
+ "asOfDate": "2026-12-04",
+ "generatedAt": "2026-12-04T18:34:09.260+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.8,
- "confidence": 0.9,
- "reason": "市场涨停家数远超跌停家数，强势股多，且涉及多个热点题材，市场情绪偏向正面。",
+ "sentiment": -0.5,
+ "confidence": 0.8,
+ "reason": "市场涨停家数少于跌停家数，炸板率较高，亏钱效应显著，显示市场情绪较为悲观。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "华昌化工",
+   "target": "华升股份",
    "tone": "positive",
-   "note": "控制权变更带来积极预期"
+   "note": "华升股份因算力租赁、并购重组等因素涨停，带动市场情绪。"
   },
   {
    "type": "高管变动",
-   "target": "ST晨鸣",
+   "target": "华映科技",
    "tone": "positive",
-   "note": "国资拟增持提升市场信心"
+   "note": "华映科技因显示面板、华为概念等因素涨停，高管变动可能带来积极影响。"
+  },
+  {
+   "type": "行业催化",
+   "target": "半导体",
+   "tone": "positive",
+   "note": "半导体行业因华为昇腾、光刻机等因素持续活跃，带动市场情绪。"
   },
   {
    "type": "政策",
-   "target": "东数西算",
+   "target": "商业航天",
    "tone": "positive",
-   "note": "新晋题材受到市场关注"
+   "note": "商业航天题材因政策支持而活跃，提升市场情绪。"
+  },
+  {
+   "type": "减持",
+   "target": "重组推进",
+   "tone": "negative",
+   "note": "重组推进题材退潮，可能因减持等因素导致市场情绪下降。"
   },
   {
    "type": "行业催化",
-   "target": "功率半导体",
-   "tone": "positive",
-   "note": "新晋题材受到市场关注"
+   "target": "猪饲料",
+   "tone": "negative",
+   "note": "猪饲料行业因生猪养殖退潮等因素影响，市场情绪受挫。"
   },
   {
    "type": "行业催化",
-   "target": "电网设备",
-   "tone": "positive",
-   "note": "新晋题材受到市场关注"
+   "target": "医疗服务",
+   "tone": "negative",
+   "note": "医疗服务行业因AI短剧题材退潮等因素影响，市场情绪受挫。"
   },
   {
    "type": "行业催化",
-   "target": "软件",
-   "tone": "positive",
-   "note": "新晋题材受到市场关注"
-  },
-  {
-   "type": "行业催化",
-   "target": "高速连接器",
-   "tone": "positive",
-   "note": "新晋题材受到市场关注"
-  },
-  {
-   "type": "行业催化",
-   "target": "AI算力",
-   "tone": "positive",
-   "note": "延续题材保持市场热度"
+   "target": "AI短剧",
+   "tone": "negative",
+   "note": "AI短剧题材退潮，可能因市场对题材的预期减弱，导致市场情绪下降。"
   }
  ],
  "inputDigest": {
-  "themes": 103,
+  "themes": 61,
   "hotListed": 15,
-  "ztCount": 88,
-  "emotionValue": 77.2,
-  "painVerdict": "多空拉锯（昨涨停今日翻绿 44%、高位板晋级失败 83%，追高盈亏各半）"
+  "ztCount": 37,
+  "emotionValue": 52.3,
+  "painVerdict": "亏钱效应显著（昨涨停今日翻绿 70%、高位板晋级失败 79%，追高者整体受损）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }
