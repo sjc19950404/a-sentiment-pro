@@ -12,6 +12,9 @@
  *   3. 重档写 data/.minute5/<trade_date>.json（gitignore，Pi 本地持久 + R2 备份）；
  *      只把轻量索引 data/minute5_index.json 入库。禁止把分钟重档塞进 git。
  *   4. 幂等：同日档存在即跳过，--force 才覆盖；覆盖率不足不落空档（宁缺毋假）。
+ *   5. 数据源：腾讯 ifzq m5 为主源（Pi 上东财 push2his 实测全镜像不可达），东财 fqt=1 为备源。
+ *      只取日内开高低收做当日退出百分比，不做跨日复权比较，因此腾讯 raw 与东财前复权在
+ *      同一交易日内的收益率一致。
  *
  * 用法：node scripts/fetch_minute5.mjs [--date YYYY-MM-DD] [--force] [--dry-run]
  */
@@ -87,9 +90,50 @@ function secid(code) {
   if (/^(0|3|4|8)/.test(c)) return '0.' + c;
   return null;
 }
+function txSymbol(code) {
+  const c = String(code);
+  if (/^(6|9)/.test(c)) return 'sh' + c;
+  if (/^(0|3)/.test(c)) return 'sz' + c;
+  if (/^(4|8)/.test(c)) return 'bj' + c;
+  return null;
+}
 
-/** 东财 5 分钟前复权 K；多镜像重试，返回仅目标交易日的紧凑行。 */
-async function fetchOne(code, date) {
+/** 腾讯 m5 主源：Pi 实测可达；640 根覆盖约 13 个交易日，足够当日补抓。 */
+async function fetchTencent(code, date) {
+  const sym = txSymbol(code);
+  if (!sym) return [];
+  const ymd = date.replace(/-/g, '');
+  const url = `https://ifzq.gtimg.cn/appstock/app/kline/mkline?param=${sym},m5,,640`;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, {
+        headers: { 'User-Agent': UA, Referer: 'https://gu.qq.com/' },
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!res.ok) continue;
+      const j = await res.json();
+      const rows = j?.data?.[sym]?.m5;
+      if (!Array.isArray(rows) || !rows.length) continue;
+      const out = [];
+      for (const p of rows) {
+        const t = String(p[0] || '');
+        if (!t.startsWith(ymd) || t.length < 12) continue;
+        const o = +p[1], c = +p[2], h = +p[3], l = +p[4];
+        if (![o, c, h, l].every(Number.isFinite)) continue;
+        const ts = `${date} ${t.slice(8, 10)}:${t.slice(10, 12)}`;
+        const vol = Number.isFinite(+p[5]) ? +p[5] : 0;
+        const amt = Number.isFinite(+p[7]) ? +p[7] : 0;
+        out.push([ts, +o.toFixed(3), +c.toFixed(3), +h.toFixed(3), +l.toFixed(3), vol, amt]);
+      }
+      if (out.length) return out.sort((a, b) => String(a[0]).localeCompare(String(b[0])));
+    } catch { /* 下一轮重试 */ }
+    if (attempt === 0) await sleep(400);
+  }
+  return [];
+}
+
+/** 东财 fqt=1 备源；本地可达时保持与探索性检验的同源口径。 */
+async function fetchEastmoney(code, date) {
   const sid = secid(code);
   if (!sid) return [];
   const urlTail = `/api/qt/stock/kline/get?secid=${sid}&klt=5&fqt=1&lmt=600&end=20500101` +
@@ -124,21 +168,33 @@ async function fetchOne(code, date) {
   return [];
 }
 
+async function fetchOne(code, date) {
+  let bars = await fetchTencent(code, date);
+  if (bars.length >= MIN_BARS) return { bars, provider: 'tencent' };
+  bars = await fetchEastmoney(code, date);
+  if (bars.length >= MIN_BARS) return { bars, provider: 'eastmoney' };
+  return { bars: [], provider: null };
+}
+
 async function fetchAll(targets, date) {
   const symbols = {};
+  const providerCounts = { tencent: 0, eastmoney: 0 };
   let done = 0;
   for (let i = 0; i < targets.length; i += CONCURRENCY) {
     const batch = targets.slice(i, i + CONCURRENCY);
     await Promise.all(batch.map(async (t) => {
-      const bars = await fetchOne(t.code, date);
-      if (bars.length >= MIN_BARS) symbols[t.code] = { ...t, bars };
+      const { bars, provider } = await fetchOne(t.code, date);
+      if (bars.length >= MIN_BARS && provider) {
+        symbols[t.code] = { ...t, provider, bars };
+        providerCounts[provider]++;
+      }
     }));
     done += batch.length;
     if (done % 100 < CONCURRENCY || done === targets.length) {
-      console.error(`[minute5] ${done}/${targets.length} 已处理，有效 ${Object.keys(symbols).length}`);
+      console.error(`[minute5] ${done}/${targets.length} 已处理，有效 ${Object.keys(symbols).length}（腾讯 ${providerCounts.tencent} / 东财 ${providerCounts.eastmoney}）`);
     }
   }
-  return symbols;
+  return { symbols, providerCounts };
 }
 
 function hypothesisMeta() {
@@ -176,9 +232,9 @@ function loadIndex() {
     schemaVersion: 1,
     updatedAt: null,
     caliber: {
-      provider: 'eastmoney', endpoint: 'push2his /api/qt/stock/kline/get',
-      klt: 5, fqt: 1, fields: 'f51..f57', storage: 'data/.minute5/<trade_date>.json',
-      note: '重档 gitignore + R2 备份；只有本索引入库。',
+      provider: 'tencent', endpoint: 'ifzq /appstock/app/kline/mkline (m5)',
+      klt: 5, fqt: 1, fields: 'time,o,c,h,l,vol,amt', storage: 'data/.minute5/<trade_date>.json',
+      note: 'Pi 上东财 push2his 全镜像不可达，腾讯 m5 为主源、东财 fqt=1 为备源；只做日内收益率，不做跨日复权比较。重档 gitignore + R2 备份，只有本索引入库。',
     },
     hypothesis: hypothesisMeta(),
     days: [],
@@ -205,9 +261,11 @@ async function main() {
   if (!targets.length) throw new Error(`${date} 无采集对象（候选池空）`);
   console.error(`[minute5] ${date} 信号日 ${signalDates.join(',')} 目标 ${targets.length} 只`);
   if (dryRun) { console.log(JSON.stringify({ date, signalDates, n: targets.length, codes: targets.slice(0, 20).map((t) => t.code) }, null, 2)); return; }
-  const symbols = await fetchAll(targets, date);
-  const coverage = symbols.length / targets.length;
-  if (coverage < MIN_COVERAGE) {
+  const { symbols, providerCounts } = await fetchAll(targets, date);
+  const okCount = Object.keys(symbols).length;
+  const coverage = targets.length ? okCount / targets.length : 0;
+  const barLens = Object.values(symbols).map((s) => s.bars.length);
+  if (!(coverage >= MIN_COVERAGE)) {
     console.error(`[minute5] ${date} 覆盖率 ${(coverage * 100).toFixed(1)}% < ${MIN_COVERAGE * 100}%——不落档（宁缺毋假）`);
     process.exitCode = 2;
     return;
@@ -216,13 +274,13 @@ async function main() {
     schemaVersion: 1,
     tradeDate: date,
     capturedAt: new Date().toISOString(),
-    source: { provider: 'eastmoney', klt: 5, fqt: 1, url: 'push2his /api/qt/stock/kline/get' },
+    source: { provider: 'tencent-eastmoney', klt: 5, fqt: 1, providerCounts },
     signalDates,
     targetCount: targets.length,
-    okCount: Object.keys(symbols).length,
+    okCount,
     coverage: +coverage.toFixed(4),
-    minBars: Math.min(...Object.values(symbols).map((s) => s.bars.length)),
-    maxBars: Math.max(...Object.values(symbols).map((s) => s.bars.length)),
+    minBars: barLens.length ? Math.min(...barLens) : 0,
+    maxBars: barLens.length ? Math.max(...barLens) : 0,
     symbols,
   };
   mkdirSync(DIR, { recursive: true });

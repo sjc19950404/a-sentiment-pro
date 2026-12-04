@@ -15,7 +15,7 @@
       "type": "object",
       "required": ["provider", "endpoint", "klt", "fqt", "fields", "storage"],
       "properties": {
-        "provider": { "type": "string", "const": "eastmoney" },
+        "provider": { "type": "string", "enum": ["eastmoney", "tencent", "tencent-eastmoney"] },
         "endpoint": { "type": "string", "minLength": 1 },
         "klt": { "type": "number", "const": 5 },
         "fqt": { "type": "number", "const": 1 },

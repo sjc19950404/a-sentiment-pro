@@ -52,6 +52,13 @@ test('minute5: 门槛未满或任一子项不过只能是 HYPOTHESIS_ONLY', () =
   assert.equal(decideStatus(optimistic).status, 'HYPOTHESIS_ONLY', '止盈优先诊断口径不得参与验收');
 });
 
+test('minute5: Pi 主源必须有腾讯回退，且覆盖率必须拒绝 NaN 空档', () => {
+  const fetch = read('scripts/fetch_minute5.mjs');
+  assert.match(fetch, /ifzq\.gtimg\.cn\/appstock\/app\/kline\/mkline/, 'Pi 东财不可达，必须有腾讯 m5 主源');
+  assert.match(fetch, /push2his\.eastmoney\.com/, '东财 fqt=1 备源不能丢，保持探索口径可核');
+  assert.match(fetch, /if \(!\(coverage >= MIN_COVERAGE\)\)/, '覆盖率 NaN 必须走拒绝分支，不能落空档');
+});
+
 test('minute5: 里程碑提醒必须按索引 days 数组计数，不能拿对象长度糊弄', () => {
   const ms = read('scripts/milestone_reminder.mjs');
   assert.match(ms, /minute5-90d-shortline-retest/, '必须有 90 日到期提醒');
