@@ -1,0 +1,727 @@
+{
+ "kind": "llm-cache",
+ "name": "macro-sector",
+ "asOfDate": "2026-12-04",
+ "hash": "1d78d346d6",
+ "cachedAt": "2026-12-04T13:07:18.947Z",
+ "events": [
+  {
+   "headline": "德银下调H&M、英联食品及翠丰集团评级至卖出，看好2027年零售行业龙头",
+   "date": "2026-12-04",
+   "sectors": [
+    "零售"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "零售行业龙头评级下调，但看好未来，影响中性"
+  },
+  {
+   "headline": "极智嘉宣布通用人形机器人Gino 1批量出货",
+   "date": "2026-12-04",
+   "sectors": [
+    "机器人",
+    "工业母机",
+    "低空经济"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "机器人出货量增加，利好相关板块"
+  },
+  {
+   "headline": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：稳定性确实存在问题，非常重视用户的意见",
+   "date": "2026-12-04",
+   "sectors": [
+    "AI",
+    "算力",
+    "数据中心",
+    "服务器"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "大模型稳定性问题，对AI相关板块不利"
+  },
+  {
+   "headline": "小红书被曝在广州成立新门诊部，官方暂无回应",
+   "date": "2026-12-04",
+   "sectors": [
+    "传媒",
+    "游戏",
+    "出版",
+    "教育"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新门诊部成立，对相关板块影响不确定"
+  },
+  {
+   "headline": "“渤海保呗”因APP频繁自启动和关联启动被通报 渤海人寿回应：系某三方SDK所致，现拟删除此SDK",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险APP问题，对保险板块不利"
+  },
+  {
+   "headline": "芒格用直白六个字，道出他与巴菲特为何从不效仿马斯克",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "芒格言论，对A股无直接影响"
+  },
+  {
+   "headline": "长城基金：震荡整固，关注均衡偏价值方向",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "基金观点，对A股无直接影响"
+  },
+  {
+   "headline": "巴菲特净资产达1570亿美元 —— 他的巨额财富如今流向何方",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "巴菲特财富流向，对A股无直接影响"
+  },
+  {
+   "headline": "美国银行发布2027年欧股行业展望：上调矿业股评级，下调能源股评级，首选防御性板块",
+   "date": "2026-12-04",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "欧股行业展望，对A股无直接影响"
+  },
+  {
+   "headline": "F1车队官方估值报告：法拉利以100亿美元领跑，车队平均估值54亿美元",
+   "date": "2026-12-04",
+   "sectors": [
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "F1车队估值报告，对A股无直接影响"
+  },
+  {
+   "headline": "多家银行下调存款利率",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "降息可能刺激银行贷款业务"
+  },
+  {
+   "headline": "摩根士丹利发布2027年美国汽车行业展望：上调福特、伟世通及Rivian评级",
+   "date": "2026-12-04",
+   "sectors": [
+    "汽车",
+    "智能驾驶",
+    "新能源汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "评级上调利好相关汽车股"
+  },
+  {
+   "headline": "报道：汇丰要求技术部门集中精力提升网络安全韧性",
+   "date": "2026-12-04",
+   "sectors": [
+    "网络安全",
+    "通信",
+    "运营商"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "提升网络安全需求增加相关行业投资"
+  },
+  {
+   "headline": "50亿棕榈油诈骗案终审落槌！金龙鱼为何不服？",
+   "date": "2026-12-04",
+   "sectors": [
+    "食品饮料",
+    "农业"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "案件对相关行业影响有限"
+  },
+  {
+   "headline": "德银集体下调欧洲八家半导体企业目标价：AI投资热潮降温，行业将进入消化期",
+   "date": "2026-12-04",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "AI"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "半导体行业前景悲观"
+  },
+  {
+   "headline": "地方AMC股权再度上架 国投资产拟“清仓”国瑞金资",
+   "date": "2026-12-04",
+   "sectors": [
+    "券商",
+    "保险",
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "AMC股权变动对相关板块影响有限"
+  },
+  {
+   "headline": "花旗解读币圈风暴：量子风险撼动比特币“存储价值”根基，黄金避险吸引力上升",
+   "date": "2026-12-04",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "黄金避险需求增加"
+  },
+  {
+   "headline": "海南省省长刘小明与中国太平保险集团董事长尹兆君一行举行工作会谈",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "会谈内容尚不明确"
+  },
+  {
+   "headline": "今夜！美伊局势，突传大消息！黄金、白银、油价，集体下挫",
+   "date": "2026-12-04",
+   "sectors": [
+    "黄金",
+    "航运"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "地缘政治紧张导致避险情绪下降"
+  },
+  {
+   "headline": "联合国全球契约组织刘萌：中国企业出海要主动管理ESG风险、赢得长期信任",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "ESG风险管理对A股影响有限，但长期信任可能带来正面影响"
+  },
+  {
+   "headline": "新云概念股与芯片股大跌，OpenAI第四季度营收不及预期",
+   "date": "2026-12-04",
+   "sectors": [
+    "芯片",
+    "半导体"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "OpenAI营收不及预期，影响相关板块股价"
+  },
+  {
+   "headline": "期权交易者，正涌入看涨期权交易",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "期权交易活跃度对A股影响有限"
+  },
+  {
+   "headline": "特斯拉股东大会，马斯克释放新信号！人形机器人将贡献约80%的收入！AI5计划2027年二季度量产！",
+   "date": "2026-12-04",
+   "sectors": [
+    "机器人"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "特斯拉机器人业务和AI计划利好相关板块"
+  },
+  {
+   "headline": "贵州绿色产业技术研究院特聘金融专家赵世磊：AI金融时代，胜负关键在于数据要素治理能力",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI金融发展利好相关板块"
+  },
+  {
+   "headline": "外资加仓长鑫科技",
+   "date": "2026-12-04",
+   "sectors": [
+    "芯片",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "外资加仓长鑫科技，利好芯片板块"
+  },
+  {
+   "headline": "特斯拉推送OTA更新，核心升级为“特斯拉辅助驾驶”，强调属于L2级组合驾驶辅助",
+   "date": "2026-12-04",
+   "sectors": [
+    "智能驾驶",
+    "汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "特斯拉辅助驾驶升级，利好相关板块"
+  },
+  {
+   "headline": "从创新型产品规模骤降38.93%，看保险资管的“资产荒”与换挡路",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "保险资管产品规模下降，影响保险板块"
+  },
+  {
+   "headline": "斥资84.29亿并购！A股千亿龙头大动作",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "并购新闻对A股影响有限"
+  },
+  {
+   "headline": "万亿巨头公告，拟豪派超263亿元分红",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "分红新闻对A股影响有限"
+  },
+  {
+   "headline": "停产减亏！渤海化学PDH装置再度按下 “停车键”，公司前三季亏损3.89亿元",
+   "date": "2026-12-04",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "停产减亏对化工行业影响有限"
+  },
+  {
+   "headline": "300468，终止赴港上市！",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "个股事件对市场影响较小"
+  },
+  {
+   "headline": "央行再注销一张支付牌照！陕西预付卡机构易通商联退出市场",
+   "date": "2026-12-04",
+   "sectors": [
+    "物流",
+    "快递"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "支付牌照注销对相关行业影响有限"
+  },
+  {
+   "headline": "质保6年，突然变3年了？ 长安启源悄悄修改权益惹怒车主，官方紧急回应“误解！App展示出错”",
+   "date": "2026-12-04",
+   "sectors": [
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "汽车行业事件对市场影响较小"
+  },
+  {
+   "headline": "西藏银行阿里分行被罚13.5万元：违反支付结算业务管理规定等",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "银行违规事件对市场影响较小"
+  },
+  {
+   "headline": "获批参股33家农商行，江西农商联合银行大手笔投资16.87亿元，“上参下”再推进",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行投资行为利好银行业"
+  },
+  {
+   "headline": "木头姐：AI繁荣不会重演互联网泡沫，英伟达GPU份额或跌破50%",
+   "date": "2026-12-04",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体",
+    "芯片",
+    "消费电子",
+    "苹果产业链"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "AI行业前景不确定性增加"
+  },
+  {
+   "headline": "688496，退市！",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "个股退市对市场影响较小"
+  },
+  {
+   "headline": "5天3板，6个交易日涨近150%，三未信安：抗量子密码收入仅百万级",
+   "date": "2026-12-04",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "个股上涨对相关板块有一定提振作用"
+  },
+  {
+   "headline": "青岛银行：完成发行20亿元小微贷专项债及5亿元绿色金融债",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行发行债券对银行业利好"
+  },
+  {
+   "headline": "九阳股份回应太空业务布局：没有将家用豆浆机应用于空间站计划",
+   "date": "2026-12-04",
+   "sectors": [
+    "家电",
+    "机器人",
+    "商业航天"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "太空业务布局对相关板块影响有限"
+  },
+  {
+   "headline": "Google推出新一代医疗开源大模型Med Gemma 2",
+   "date": "2026-12-04",
+   "sectors": [
+    "AI",
+    "医药",
+    "医疗器械"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI技术在医疗领域的应用前景良好"
+  },
+  {
+   "headline": "突发利空！博雅生物被责令改正，5名责任人领警示函，公司股价年内近乎“腰斩”",
+   "date": "2026-12-04",
+   "sectors": [
+    "医药",
+    "创新药",
+    "CXO"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "公司负面事件对相关板块造成负面影响"
+  },
+  {
+   "headline": "农业银行金华分行被罚15万元：违反信用信息采集、提供、查询及相关管理规定",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行违规事件对板块影响有限"
+  },
+  {
+   "headline": "招商银行披露2026年半年度利润分配方案：拟每股派1.043元",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行利润分配方案对板块有一定正面影响"
+  },
+  {
+   "headline": "建设银行衢州分行被罚283.42万元：违反金融统计管理规定等",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行违规事件对板块影响有限"
+  },
+  {
+   "headline": "欧洲央行的Radev：存在再度加息的切实可能性",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "加息预期对金融板块影响尚不确定"
+  },
+  {
+   "headline": "上海超硅，IPO终止",
+   "date": "2026-12-04",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "光模块"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "IPO终止对相关板块影响有限"
+  },
+  {
+   "headline": "董成志、郭伟超获批担任中意人寿监事",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "人事变动对板块影响有限"
+  },
+  {
+   "headline": "比特币囤币大户Metaplanet考虑减持 拟出售约15%的持仓",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "比特币减持对相关板块影响有限"
+  },
+  {
+   "headline": "法国兴业银行（中国）有限公司新任董事长任职资格获核准",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新任董事长任职资格获核准，对银行板块影响有限"
+  },
+  {
+   "headline": "张东获批担任中邮资产董事",
+   "date": "2026-12-04",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "中邮资产董事变动，对券商板块影响有限"
+  },
+  {
+   "headline": "农业银行阿勒泰一八四团支行被罚25万元：信贷业务管理不到位",
+   "date": "2026-12-04",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "农业银行被罚，对银行板块造成负面影响"
+  },
+  {
+   "headline": "中华联合财险布尔津县支公司被罚0.8万元：许可证管理不到位",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "中华联合财险被罚，对保险板块造成负面影响"
+  },
+  {
+   "headline": "范雪莹获批担任中汇人寿副总经理",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "中汇人寿副总经理变动，对保险板块影响有限"
+  },
+  {
+   "headline": "一场48小时机器人赛事背后，具身智能大模型缺的是什么？",
+   "date": "2026-12-04",
+   "sectors": [
+    "机器人",
+    "AI",
+    "算力"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "机器人赛事，对机器人、AI、算力板块影响有限"
+  },
+  {
+   "headline": "11月暴跌并未充分洗出多头！对冲基金杠杆仍处高位，散户持续抄底",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "市场情绪分析，对A股板块影响有限"
+  },
+  {
+   "headline": "佑威新材IPO：申报前一个月保荐机构突击入股，申报前五类差错追溯更正，废料账外现金旧账未清",
+   "date": "2026-12-04",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "IPO相关消息，对A股板块影响有限"
+  },
+  {
+   "headline": "“海航系”旧账翻篇，渤海人寿迎来“海选”总经理",
+   "date": "2026-12-04",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "渤海人寿总经理变动，对保险板块影响有限"
+  },
+  {
+   "headline": "情绪错杀？OpenAI营收传闻触发，光模块CPO龙头跳水，高“光”指数收跌5.74%，资金关注度升温",
+   "date": "2026-12-04",
+   "sectors": [
+    "光模块",
+    "CPO",
+    "半导体",
+    "芯片",
+    "消费电子",
+    "AI",
+    "算力"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "光模块CPO龙头跳水，对相关板块造成负面影响"
+  }
+ ],
+ "blackTalk": "{\"blackTalk\":\"今儿多头热闹，但别上头，创新药这波跌得狠，小心明后天分歧，仓位要稳住！",
+ "macro": {
+  "sentiment": 0.03,
+  "score100": 51,
+  "label": "中性",
+  "confidence": 0.49,
+  "reason": "利好板块：新能源汽车(+0.7)、工业母机(+0.5)、低空经济(+0.5)、医疗器械(+0.5)、机器人(+0.33)；利空板块：创新药(-0.7)、CXO(-0.7)、消费电子(-0.5)、苹果产业链(-0.5)、CPO(-0.5)"
+ }
+}

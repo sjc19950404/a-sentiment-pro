@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-04",
- "generated_at": "2026-12-04T10:47:41.256Z",
+ "generated_at": "2026-12-04T13:17:00.165Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -147,7 +147,7 @@
   "regime": {
    "key": "neutral",
    "label": "中性",
-   "score": 52.09,
+   "score": 52.31,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -155,7 +155,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 52.09
+   "score_adjusted": 52.31
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -212,7 +212,7 @@
    {
     "date": "2026-12-04",
     "day_return": -0.014163,
-    "score": 52.09,
+    "score": 52.31,
     "regime": "neutral"
    }
   ],
@@ -234,7 +234,7 @@
      "date": "2026-12-04",
      "from": "退潮",
      "to": "中性",
-     "value": 52.1
+     "value": 52.3
     }
    ],
    "shadow_note": "影子线（trackC 0.5 档）重放累计 -0.032373 vs 执行轨 -0.055257（T1 窗生效日 19，克隆保真锚点，非晋升门禁） · P2 实盘影子生效日 0/10，历史触发节奏约 7.3 个月攒满 10 个生效日，已沉寂约 3 个月，以 regime 转档为前提 · 参数晋升走 promote_params（params.train→live OOS 门禁），与本行无关联"
@@ -339,12 +339,12 @@
   ],
   "factor_health": {
    "status": "alarm",
-   "headline": "❌ 告警：连续 2 周负超额；【博弈生态异动预警】本周分歧频率 75%（P95=60%，前4周中位 20%）——结构尺与情绪尺分歧密集，警惕生态突变/制度冲击",
-   "week_alpha": -0.008883,
-   "alpha_win_rate_8w": 0.625,
-   "sharpe8_display": -0.548,
+   "headline": "❌ 告警：【博弈生态异动预警】本周分歧频率 60%（P95=60%，前4周中位 20%）——结构尺与情绪尺分歧密集，警惕生态突变/制度冲击",
+   "week_alpha": 0.006471,
+   "alpha_win_rate_8w": 0.75,
+   "sharpe8_display": -0.86,
    "seat_alpha": 0,
-   "diverg_rate": 0.75,
+   "diverg_rate": 0.6,
    "regime_check": [
     {
      "regime": "ice",
@@ -364,8 +364,8 @@
      "regime": "ebb",
      "label": "ebb",
      "weeks": 10,
-     "avg_alpha": 0.000324,
-     "win_rate": 0.5
+     "avg_alpha": 0.00186,
+     "win_rate": 0.6
     },
     {
      "regime": "neutral",
