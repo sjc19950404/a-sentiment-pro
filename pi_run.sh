@@ -10,6 +10,7 @@
 #     a50         A50 夜盘收盘档（北京 05:20）
 #     pre_open    盘前观察清单 + 推送（09:00）
 #     candidates  盘中候选池 + 推送（09:35 / 10:30 / 14:00）
+#     minute5     5分钟动态退出策略假设采集（手动补跑；正常随 eod|supplement 自动跑）
 #
 #   流程：校时 → git fetch + reset --hard origin/main（干净起点；网络不可达时自动降级为「本地代码继续」，绝不中断报告）
 #        → 跑对应任务（产生 data/）→ 渲染 dist/（供本地隧道）→ 安全推送 data/ 到 main → 推送企微报告
@@ -166,7 +167,11 @@ case "$MODE" in
     #   买点预期标注 + 烂板弱转强偏好），落盘 data/reco_picks_latest.json，供终端展示「买点预期」。
     #   只读 dual_track + ztpool_history，绝不交易。
     node scripts/report_reco_picks.mjs 2>>"$LOG_FILE" || log "可交易性选股报告生成失败（best-effort，不影响 EOD 推送）"
-    # 数据已全部生成（含上面的 etf_hedge_signal / reco_picks_latest），一次性提交并推 GitHub/Pages。
+    # 2026-12-04 用户拍板新建 5 分钟动态退出策略假设采集链：T 日收盘信号 → T+1 开盘买 →
+    #   日内动态退出。必须在 archive 刷新后跑（候选池同源）；重档 gitignore 留 Pi + R2，
+    #   只有轻量索引 minute5_index.json 入库。失败 best-effort，不阻断 EOD 主链。
+    node scripts/fetch_minute5.mjs 2>>"$LOG_FILE" || log "5分钟数据采集失败（best-effort，下轮 eod/supplement 自愈）"
+    # 数据已全部生成（含上面的 etf_hedge_signal / reco_picks_latest / minute5_index），一次性提交并推 GitHub/Pages。
     # data 同步 GitHub 失败不影响本地交易与复盘推送：pi_push.sh 已发企微友好通知并保留本地提交。
     bash scripts/pi_push.sh || log "data 同步 GitHub 失败（已发企微通知，详见 push.log），继续复盘推送"
     # 数据新鲜度门禁（激活）：对比各离线模块档日期与档案锚日，落后/缺失即企微告警（不 exit 1，避免阻断推送）。
@@ -237,6 +242,11 @@ case "$MODE" in
     node scripts/snapshot_intraday.mjs 2>>"$LOG_FILE" || log "盘中实时快照失败（best-effort，按滞后处理）"
     node scripts/build_ai_report.mjs --type intraday 2>>"$LOG_FILE" || { log "盘中报告生成失败（详见 run.log）"; alert "pi_run: 盘中报告生成失败"; }
     node scripts/push_ai_report.mjs --latest intraday 2>>"$LOG_FILE" || { log "盘中报告推送失败（详见 run.log）"; alert "pi_run: 盘中报告推送失败"; }
+    bash scripts/pi_push.sh
+    ;;
+  minute5)
+    # 手动补跑/重试入口；正常由 eod|supplement 在 archive 刷新后自动调用。
+    node scripts/fetch_minute5.mjs 2>>"$LOG_FILE" || { log "5分钟采集失败（minute5 手动模式）"; alert "pi_run: 5分钟采集失败"; }
     bash scripts/pi_push.sh
     ;;
   research_monthly)

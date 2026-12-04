@@ -37,6 +37,10 @@ data/.breadth_kline/
 # 要入库的是**回测结论** data/backtest-strategies.json。
 data/.bt_kline/
 
+# 5分钟动态退出策略假设的原始分钟K重档（Pi 本地持久 + R2 备份；6个月约 1~2GB，绝不入库）
+# 入库的只有轻量索引 data/minute5_index.json（含口径/门槛/每日覆盖摘要）。
+data/.minute5/
+
 # 工作区记忆（本地，不入库）
 .workbuddy/
 

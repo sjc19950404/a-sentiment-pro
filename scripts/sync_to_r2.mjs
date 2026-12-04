@@ -75,8 +75,11 @@ const encodeBody = (p, buf) => {
 };
 
 // 待同步源（相对仓库根）——与 push_data_repo.sh 推送清单一致
-const SRC_DIRS = ['ui/kline'];
+const SRC_DIRS = ['ui/kline', 'data/.minute5'];
 const SRC_FILES = [
+  // 2026-12-04 分钟动态退出策略假设：重档不入库（Pi 本地持久），R2 做远端备份；
+  // 轻量索引入库并同步，验证脚本/里程碑提醒都读它。
+  'data/minute5_index.json',
   'data/emotion_history.json',
   'data/main_theme_history.json',
   'data/announcements-latest.json',

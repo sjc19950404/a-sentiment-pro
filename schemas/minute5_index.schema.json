@@ -1,0 +1,85 @@
+{
+  "$comment": [
+    "前后端接口契约 · minute5_index.json（2026-12-04 新建分钟动态退出链路）",
+    "生产方：scripts/fetch_minute5.mjs（采集并汇总轻量索引）",
+    "消费方：scripts/validate_minute5_exit.mjs / scripts/milestone_reminder.mjs",
+    "★ 重档 data/.minute5/<trade_date>.json 不入库；只有本索引与假设门槛入库。",
+    "★ status=HYPOTHESIS_ONLY 是唯一允许在门槛前的状态；STRATEGY_CANDIDATE 只能由验证器产出。"
+  ],
+  "type": "object",
+  "required": ["schemaVersion", "updatedAt", "caliber", "hypothesis", "days"],
+  "properties": {
+    "schemaVersion": { "type": "number", "const": 1 },
+    "updatedAt": { "type": "string", "minLength": 1 },
+    "caliber": {
+      "type": "object",
+      "required": ["provider", "endpoint", "klt", "fqt", "fields", "storage"],
+      "properties": {
+        "provider": { "type": "string", "const": "eastmoney" },
+        "endpoint": { "type": "string", "minLength": 1 },
+        "klt": { "type": "number", "const": 5 },
+        "fqt": { "type": "number", "const": 1 },
+        "fields": { "type": "string", "minLength": 1 },
+        "storage": { "type": "string", "minLength": 1 },
+        "note": { "type": ["string", "null"] }
+      }
+    },
+    "hypothesis": {
+      "type": "object",
+      "required": ["id", "status", "signal", "entry", "exits", "focusGroup", "gate"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "status": { "type": "string", "enum": ["HYPOTHESIS_ONLY", "STRATEGY_CANDIDATE"] },
+        "signal": { "type": "string", "minLength": 1 },
+        "entry": { "type": "string", "minLength": 1 },
+        "focusGroup": { "type": "string", "minLength": 1 },
+        "exits": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "rule"],
+            "properties": {
+              "id": { "type": "string", "minLength": 1 },
+              "rule": { "type": "string", "minLength": 1 },
+              "caliber": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "gate": {
+          "type": "object",
+          "required": ["minDays", "bhQD05", "trainUpAbove50", "testUpAbove50", "dayMedianPositiveRateMin", "monthPositiveRateMin", "minMonths", "conservativeStopFirstForR1"],
+          "properties": {
+            "minDays": { "type": "number", "minimum": 1 },
+            "bhQD05": { "type": "boolean", "const": true },
+            "trainUpAbove50": { "type": "boolean", "const": true },
+            "testUpAbove50": { "type": "boolean", "const": true },
+            "dayMedianPositiveRateMin": { "type": "number", "minimum": 0, "maximum": 100 },
+            "monthPositiveRateMin": { "type": "number", "minimum": 0, "maximum": 100 },
+            "minMonths": { "type": "number", "minimum": 1 },
+            "conservativeStopFirstForR1": { "type": "boolean", "const": true },
+            "note": { "type": ["string", "null"] }
+          }
+        }
+      }
+    },
+    "days": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tradeDate", "capturedAt", "file", "sha256", "targetCount", "okCount", "coverage", "minBars", "maxBars", "signalDates"],
+        "properties": {
+          "tradeDate": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "capturedAt": { "type": "string", "minLength": 1 },
+          "file": { "type": "string", "minLength": 1 },
+          "sha256": { "type": "string", "minLength": 1 },
+          "targetCount": { "type": "number", "minimum": 0 },
+          "okCount": { "type": "number", "minimum": 0 },
+          "coverage": { "type": "number", "minimum": 0, "maximum": 1 },
+          "minBars": { "type": "number", "minimum": 0 },
+          "maxBars": { "type": "number", "minimum": 0 },
+          "signalDates": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    }
+  }
+}

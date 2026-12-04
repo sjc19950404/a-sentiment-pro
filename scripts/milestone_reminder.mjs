@@ -29,6 +29,13 @@ const daysOf = (rel) => {
     return Array.isArray(j) ? j.length : 0;
   } catch { return 0; }
 };
+/** minute5_index 是对象（含假设门槛），实际天数在 days 数组；不能用 daysOf 的长度口径。 */
+const minute5Days = () => {
+  try {
+    const j = JSON.parse(readFileSync(join(ROOT, 'data/minute5_index.json'), 'utf8'));
+    return Array.isArray(j?.days) ? j.days.length : 0;
+  } catch { return 0; }
+};
 
 /**
  * 里程碑表（用户拍板时间表的固化）——到点且数据就绪才提醒。
@@ -72,6 +79,15 @@ const MILESTONES = [
     title: '竞价数据已攒满 60 日 → 回来拍板「竞价后决策」短线重测（9:25 竞价信号 → T 日开盘买 → 收盘卖；严格 FDR + train/test + 稳健性三重检验）；数据够了出结果再决定是否彻底放弃短线',
     ready: () => daysOf('data/auction_history.json') >= 60,
     readyText: () => `auction_history 已 ${daysOf('data/auction_history.json')} 天（门槛 60 天）`,
+  },
+  /* 2026-12-04 用户拍板「升级为策略结论，新建采集链路」：9 天影子只能登记为策略假设，
+   * 攒满 90 个入场日后才跑严格验证并决定是否升级为策略结论。提醒不自动改代码/不接策略。 */
+  {
+    id: 'minute5-90d-shortline-retest',
+    due: '2026-12-04',
+    title: '5分钟动态退出策略假设已攒满 90 个入场日 → 跑 node scripts/validate_minute5_exit.mjs（FDR + train/test + 逐日/逐月 + 保守止损口径），再拍板是否升级为策略结论；未过门槛只能继续 HYPOTHESIS_ONLY',
+    ready: () => minute5Days() >= 90,
+    readyText: () => `minute5_index 已 ${minute5Days()} 个入场日（门槛 90 日）`,
   },
 ];
 
