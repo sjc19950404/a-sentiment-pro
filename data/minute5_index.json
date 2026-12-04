@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04T17:42:27.551Z",
+  "caliber": {
+    "provider": "tencent",
+    "endpoint": "ifzq /appstock/app/kline/mkline (m5)",
+    "klt": 5,
+    "fqt": 1,
+    "fields": "time,o,c,h,l,vol,amt",
+    "storage": "data/.minute5/<trade_date>.json",
+    "note": "Pi 上东财 push2his 全镜像不可达，腾讯 m5 为主源、东财 fqt=1 为备源；只做日内收益率，不做跨日复权比较。重档 gitignore + R2 备份，只有本索引入库。"
+  },
+  "hypothesis": {
+    "id": "minute5-dynamic-exit-first-board-v1",
+    "status": "HYPOTHESIS_ONLY",
+    "signal": "T 日收盘 buildCandidates(T)（生产同源）",
+    "entry": "T+1 第一根 5 分钟 K 开盘价买入，扣 0.15% 往返成本",
+    "exits": [
+      {
+        "id": "r1",
+        "rule": "+2% 止盈 / -1% 止损",
+        "caliber": "5分钟K无法判定同根先后，验收必须使用止损优先保守口径"
+      },
+      {
+        "id": "r2",
+        "rule": "第4根起收盘价跌破累计(开+收)/2均值卖出"
+      },
+      {
+        "id": "r3",
+        "rule": "当日收盘卖"
+      }
+    ],
+    "focusGroup": "首板（isZt && streak===1）",
+    "gate": {
+      "minDays": 90,
+      "bhQD05": true,
+      "trainUpAbove50": true,
+      "testUpAbove50": true,
+      "dayMedianPositiveRateMin": 60,
+      "monthPositiveRateMin": 60,
+      "minMonths": 6,
+      "conservativeStopFirstForR1": true,
+      "note": "门槛未达或任一子项不通过，只能输出 HYPOTHESIS_ONLY；不得写成已验证策略结论。"
+    }
+  },
+  "days": [
+    {
+      "tradeDate": "2026-12-04",
+      "capturedAt": "2026-12-04T17:42:27.544Z",
+      "file": "data/.minute5/2026-12-04.json",
+      "sha256": "3104f84a825bc762e7f9f8f29115e6055bb2d26cdb44ae6b622aea72a6acc6c7",
+      "targetCount": 115,
+      "okCount": 114,
+      "coverage": 0.9913,
+      "minBars": 48,
+      "maxBars": 48,
+      "signalDates": [
+        "2026-12-03",
+        "2026-12-04"
+      ]
+    }
+  ]
+}
