@@ -154,7 +154,9 @@ const snapshot = {
   updatedAt: new Date().toISOString(),
   status: verdict.status,
   headline: verdict.headline,
-  attribution: verdict.attribution || null, // 2026-11-09 衰减归因标签（三分类+beta 辨析，纯标签不改判定）
+  // 2026-12-07 契约修复：judge 的健康/warming 态仍返回 null（测试与语义不变），
+  // 但落盘快照必须给 object；用显式 none 标签满足 schema，前端按 label/note 展示。
+  attribution: verdict.attribution || { type: 'none', label: '无衰减归因', note: '本轮为健康/观察态，未触发衰减归因标签' },
   metrics: { alphaWinRate8: verdict.alphaWinRate8, negStreak: verdict.negStreak, ma4Pct: verdict.ma4Pct, sharpe8, seatAlarm: !!verdict.seatAlarm, divAlarm: !!verdict.divAlarm },
   regimeCheck: regimeBreakdown(weeks),
   weeks: weeksFull,

@@ -17,6 +17,7 @@
  * 纪律：fail-open，失败不影响 EOD 主流程；同日重跑覆盖（幂等）。
  */
 import { safeJson } from '../src/safe_json.mjs';
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -31,6 +32,10 @@ const SECIDS = [
   { secid: '1.000001', key: 'sh', name: '上证综指' },
   { secid: '0.399106', key: 'sz', name: '深证综指' },
 ];
+// 2026-12-07 加固：东财 push2his 被宿主网络阻断期间，用 Baostock 同口径日 K 兜底。
+//   两源在上证/深证综指的 close/amount 字段逐日一致（2026-12-04 人工复核），只补新日期、不覆盖历史。
+const BS_PY = '/home/sjc19950404/.venvs/baostock/bin/python';
+const BS_HELPER = path.join(ROOT, 'scripts', 'market_context_history_bs.py');
 
 async function fetchKline(secid) {
   const url =
@@ -83,7 +88,20 @@ const round2 = (x) => (x == null ? null : +x.toFixed(2));
 
 try {
   const series = {};
-  for (const s of SECIDS) series[s.key] = await fetchKline(s.secid);
+  try {
+    for (const s of SECIDS) series[s.key] = await fetchKline(s.secid);
+  } catch (e) {
+    console.error('[market_context_history] 东财源不可用，切换 Baostock 兜底:', e.message);
+    if (!fs.existsSync(BS_PY) || !fs.existsSync(BS_HELPER)) {
+      throw new Error(`Baostock 兜底不可用：python=${BS_PY} helper=${BS_HELPER}`);
+    }
+    const r = spawnSync(BS_PY, [BS_HELPER], { encoding: 'utf8', cwd: ROOT, timeout: 180000 });
+    if (r.status === 0) {
+      if (r.stdout?.trim()) console.log(r.stdout.trim());
+      process.exit(0);
+    }
+    throw new Error(`Baostock 兜底失败：${r.stderr?.trim() || r.error?.message || 'unknown'}`);
+  }
 
   const szByDate = new Map(series.sz.map((r) => [r.date, r]));
   const rows = [];
@@ -137,11 +155,23 @@ try {
     rows.push(row);
   }
 
+  // 主源只取最近 LMT 根；历史档必须按日期保留，禁止把 7416 行截成 320 行。
+  const byDate = new Map();
+  let oldMeta = {};
+  try {
+    const old = JSON.parse(fs.readFileSync(OUT, 'utf8'));
+    oldMeta = old.meta || {};
+    for (const r of old.rows || []) byDate.set(r.date, r);
+  } catch { /* 首次落档 */ }
+  for (const r of rows) if (!byDate.has(r.date)) byDate.set(r.date, r);
+  const mergedRows = [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
+
   const out = {
     kind: 'market-context-history',
     version: 1,
     updatedAt: new Date().toISOString().slice(0, 10),
     meta: {
+      ...oldMeta,
       source: 'eastmoney push2his klt=101 fqt=1',
       window: WINDOW,
       volN: VOL_N,
@@ -152,13 +182,13 @@ try {
         '只读留存，不产生信号，不触发交易；回场触发判定仍为人工/事件信号',
       ],
     },
-    rows,
+    rows: mergedRows,
   };
   fs.mkdirSync(path.dirname(OUT), { recursive: true });
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
-  const last = rows[rows.length - 1];
+  const last = mergedRows[mergedRows.length - 1];
   console.log(
-    `市场背景采集完成：${rows.length} 行（截至 ${last.date}）成交额分位 ${last.amountPct ?? '—'}｜` +
+    `市场背景采集完成：${mergedRows.length} 行（截至 ${last.date}）成交额分位 ${last.amountPct ?? '—'}｜` +
     `vol20 ${last.vol20 ?? '—'}%(分位 ${last.vol20Pct ?? '—'})｜指数位置 ${last.rangePosPct ?? '—'}%`
   );
 } catch (e) {
