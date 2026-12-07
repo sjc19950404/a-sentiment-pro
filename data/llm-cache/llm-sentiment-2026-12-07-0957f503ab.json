@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-07",
+ "hash": "0957f503ab",
+ "cachedAt": "2026-12-07T10:33:58.001Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场情绪偏向中性，涨停与跌停家数接近，强势股多来自新晋题材和国企改革，市场整体表现稳定。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "古越龙山",
+    "tone": "positive",
+    "note": "高端黄酒概念股表现强劲，推动市场情绪"
+   },
+   {
+    "type": "政策",
+    "target": "国企改革",
+    "tone": "positive",
+    "note": "国企改革题材持续活跃，提振市场信心"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念股表现突出，带动市场情绪"
+   },
+   {
+    "type": "行业催化",
+    "target": "绿色算力",
+    "tone": "positive",
+    "note": "绿色算力新题材受到市场关注，推动市场情绪"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁题材受到市场关注，推动市场情绪"
+   },
+   {
+    "type": "行业催化",
+    "target": "外销",
+    "tone": "positive",
+    "note": "外销题材受到市场关注，推动市场情绪"
+   },
+   {
+    "type": "行业催化",
+    "target": "北斗导航",
+    "tone": "positive",
+    "note": "北斗导航题材受到市场关注，推动市场情绪"
+   },
+   {
+    "type": "行业催化",
+    "target": "合成生物",
+    "tone": "positive",
+    "note": "合成生物题材受到市场关注，推动市场情绪"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

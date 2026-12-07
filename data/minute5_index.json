@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T17:42:27.551Z",
+  "updatedAt": "2026-12-07T10:48:16.906Z",
   "caliber": {
     "provider": "tencent",
     "endpoint": "ifzq /appstock/app/kline/mkline (m5)",
@@ -57,6 +57,21 @@
       "signalDates": [
         "2026-12-03",
         "2026-12-04"
+      ]
+    },
+    {
+      "tradeDate": "2026-12-07",
+      "capturedAt": "2026-12-07T10:48:16.901Z",
+      "file": "data/.minute5/2026-12-07.json",
+      "sha256": "4d90e8e5efab1877a010d0820baba8c21687e0fbbb965ec99635e53204dc9845",
+      "targetCount": 78,
+      "okCount": 78,
+      "coverage": 1,
+      "minBars": 48,
+      "maxBars": 48,
+      "signalDates": [
+        "2026-12-04",
+        "2026-12-07"
       ]
     }
   ]
