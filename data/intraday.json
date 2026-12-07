@@ -3180,7 +3180,9 @@
     ],
     "degradations": [],
     "fallbackUsed": [
-      "hot"
+      "hot",
+      "screener",
+      "breadth"
     ]
   },
   "sourcesFailed": [
@@ -3189,13 +3191,13 @@
   ],
   "prevCapturedAtBJ": "2026-12-07 11:00",
   "prevPools": {
-    "zt": 50,
-    "zb": 11,
-    "seal_pct": 82
+    "zt": 49,
+    "zb": 13,
+    "seal_pct": 79
   },
   "rolling": {
-    "generatedAtBJ": "2026-12-07 11:30",
-    "minutes_to_close": 210,
+    "generatedAtBJ": "2026-12-07 12:00",
+    "minutes_to_close": 180,
     "trend_pool_mode": "trend",
     "streak_pool": [
       {
