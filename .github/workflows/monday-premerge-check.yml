@@ -52,8 +52,11 @@ jobs:
       #      （用户 2026-10-10 明确：pain 陈旧 + freshness behind 属预期内、不动），
       #      拿它拦合并等于让数据侧问题永久阻塞代码侧交付，与合并窗定位不符。
       #   真滞后仍由 daily.yml 21:00 班次那个门禁 step 拦并告警，判定唯一。
+      # 2026-12-07 补强：脚本在 CI checkout 缺 data/archive.json 时会 exit 2；
+      #   虽然本步不传 --require-fresh，ENOENT 仍会让 step 红并触发误导性 guard issue #99。
+      #   既然定位是"只输出不设闸"，必须显式吞掉退出码，保留 stdout 供人工看。
       - name: 数据新鲜度判定（输出可读结论，不设闸）
-        run: node scripts/freshness.mjs
+        run: node scripts/freshness.mjs || true
 
       # 门禁⑤ 归档切片一致性
       - name: 归档切片一致性（--check 只读）
