@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-07",
- "generated_at": "2026-12-07T01:35:32.983Z",
+ "generated_at": "2026-12-07T02:35:35.206Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -135,7 +135,7 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": 0.001461,
+    "chgPct": 0.0016150000000000001,
     "state": "ok",
     "stale": false,
     "cacheNote": null
@@ -152,9 +152,9 @@
   "externalStale": [
    "外围「道琼斯」已陈旧 2 天（未刷新），已置空",
    "外围「标普500」已陈旧 2 天（未刷新），已置空",
-   "外围「纳斯达克」（外围未刷新到最新会话），已置空",
-   "外围「纳斯达克100」（外围未刷新到最新会话），已置空",
-   "外围「费城半导体指数」（外围未刷新到最新会话），已置空"
+   "外围「纳斯达克」已陈旧 2 天（未刷新），已置空",
+   "外围「纳斯达克100」已陈旧 2 天（未刷新），已置空",
+   "外围「费城半导体指数」已陈旧 2 天（未刷新），已置空"
   ],
   "nav_realtime": 1000000,
   "market_context": {
@@ -165,14 +165,18 @@
     "深证成指": -3.03,
     "创业板指": -4.48
    },
-   "up_down": "3320/1602/376",
+   "up_down": "1996/3080/222",
    "amount_yi": 20232.6,
-   "zt_dt": "18/8",
+   "zt_dt": "40/20",
    "breadth": "站上20日线仅 27.3%",
    "pain": "亏钱效应显著",
    "seats": "游资/其他（营业部·分公司·自营）主导",
    "highest_chain": 6,
-   "breadth_stale": false
+   "breadth_stale": false,
+   "fallbackUsed": [
+    "hot"
+   ],
+   "fallbackFromAt": "2026-12-07T02:30:05.833Z"
   },
   "approx": false,
   "drawdown_vs_threshold": {
@@ -228,8 +232,8 @@
  "disclaimer": "本报告只描述系统状态与风险特征，不构成投资建议；缺失项标注未知而非补 0。",
  "marketTierVersion": "marketTier/v5.3-alert_only",
  "push_verification": {
-  "checkedAtBJ": "09:35",
-  "snapshotAtBJ": "2026-12-07 09:35",
+  "checkedAtBJ": "10:35",
+  "snapshotAtBJ": "2026-12-07 10:30",
   "tradeDate": "2026-12-07",
   "trend_pool_mode": "trend",
   "minutes_to_close": null,
