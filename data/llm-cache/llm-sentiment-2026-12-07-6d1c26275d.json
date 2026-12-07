@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-07",
+ "hash": "6d1c26275d",
+ "cachedAt": "2026-12-07T13:03:56.888Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场情绪偏向中性，涨停与跌停家数接近，强势股表现多样，市场整体表现平稳。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "古越龙山",
+    "tone": "positive",
+    "note": "高端黄酒业务增长带动股价上涨。"
+   },
+   {
+    "type": "政策",
+    "target": "国企改革",
+    "tone": "positive",
+    "note": "国企改革题材持续活跃，北新建材等受益。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "人形机器人概念股如恒而达等表现强劲。"
+   },
+   {
+    "type": "行业催化",
+    "target": "绿色算力",
+    "tone": "positive",
+    "note": "绿色算力新晋题材受到市场关注。"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁题材新晋，民丰特纸等表现良好。"
+   },
+   {
+    "type": "行业催化",
+    "target": "外销",
+    "tone": "positive",
+    "note": "外销题材如惠而浦等受益于国际市场。"
+   },
+   {
+    "type": "行业催化",
+    "target": "北斗导航",
+    "tone": "positive",
+    "note": "北斗导航题材新晋，市场关注度提升。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI应用",
+    "tone": "positive",
+    "note": "AI应用题材如家家悦等表现活跃。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
