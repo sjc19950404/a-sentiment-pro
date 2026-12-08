@@ -60,43 +60,39 @@ if (!smoke) {
   // 周末/节假日自动回退到上一交易日）——它恒等于"最近已收盘交易日"，与上面节假日感知的
   // latestClosed 天然对齐；用运行日(generatedAt)反而会在节假日把假日当天误判为已收盘。
   const tsDay = bjDayOf(smoke.tradeDateAnchored || smoke.updatedAt || smoke.generatedAt || smoke.meta?.generatedAt);
-  const latestClosed = assessFreshness({}, new Date(), holidays).latestClosed;
-  const todayBJ = new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10);
   if (!tsDay) {
     alerts.push('② 冒烟档缺时间戳，无法判定新鲜度');
-  } else if (tsDay !== latestClosed && tsDay !== todayBJ) {
-    alerts.push(`② 冒烟档陈旧：tradeDateAnchored=${tsDay}，最近已收盘=${latestClosed} → 冒烟未按预期更新`);
+  } else {
+    // 2026-12-08 修复：GitHub schedule 实测可延迟 9h+ 落在 15:00~19:30「已收盘但收盘档
+    // 尚未发布」窗口；与 ① 同口径走 assessFreshness 的 pending 宽限，过 PUBLISH_HHMM
+    // 仍落后才告警，避免延迟执行的哨兵误报。
+    const f2 = assessFreshness({ tradeDate: tsDay }, new Date(), holidays);
+    if (f2.state === 'behind') {
+      alerts.push(`② 冒烟档陈旧：tradeDateAnchored=${tsDay}，最近已收盘=${f2.latestClosed} → 冒烟未按预期更新`);
+    }
   }
 }
 
-// ③ 双轨账本（dualTrack）：asOf 是否覆盖最近交易日——build job 被平台取消源(#200/#201)干掉时，
+// ③ 双轨账本（dualTrack）：asOf 是否覆盖最近交易日——Pi eod/supplement 未跑或守卫拦截时，
 //   backtest.json 不重算 → paper_dual_track.mjs 不跑 → 双轨随收盘档一起悄停。用 asOf 作代理：
-//   若 asOf 落后最近已收盘交易日，说明双轨未刷新。优先读 signals-latest.dualTrack.asOf，
-//   缺失则回退 data/paper/dual_track_latest.json 的 day.date。
+//   优先读 signals-latest.dualTrack.asOf，缺失则回退 data/paper/dual_track_latest.json 的 day.date。
 const dtAsOf = (sig && sig.dualTrack && sig.dualTrack.asOf) || null;
-if (!dtAsOf) {
-  const dtFile = readJsonSafe(join(ROOT, 'data', 'paper', 'dual_track_latest.json'));
-  const dtFallback = ((dtFile && dtFile.day && dtFile.day.date) || (dtFile && dtFile.asOf)) || null;
-  if (!dtFallback) {
-    alerts.push('③ 双轨账本缺失：signals-latest.json.dualTrack.asOf 与 data/paper/dual_track_latest.json 均无可读日期');
-  } else {
-    const latestClosed3 = assessFreshness({}, new Date(), holidays).latestClosed;
-    if (dtFallback < latestClosed3) {
-      alerts.push(`③ 双轨账本停更：asOf=${dtFallback}，落后最近已收盘 ${latestClosed3}（build job 可能未跑）`);
-    }
-  }
+const dtFile = dtAsOf ? null : readJsonSafe(join(ROOT, 'data', 'paper', 'dual_track_latest.json'));
+const dtDay = dtAsOf || ((dtFile && dtFile.day && dtFile.day.date) || (dtFile && dtFile.asOf) || null);
+if (!dtDay) {
+  alerts.push('③ 双轨账本缺失：signals-latest.json.dualTrack.asOf 与 data/paper/dual_track_latest.json 均无可读日期');
 } else {
-  const latestClosed3 = assessFreshness({}, new Date(), holidays).latestClosed;
-  if (dtAsOf < latestClosed3) {
-    alerts.push(`③ 双轨账本停更：asOf=${dtAsOf}，落后最近已收盘 ${latestClosed3}（build job 可能未跑）`);
+  const f3 = assessFreshness({ tradeDate: dtDay }, new Date(), holidays);
+  if (f3.state === 'behind') {
+    alerts.push(`③ 双轨账本停更：asOf=${dtDay}，落后最近已收盘 ${f3.latestClosed}（Pi 数据生产链路可能未跑）`);
   }
 }
 
 if (alerts.length) {
   const content = [
-    '# ⚠ 系统停更告警（心跳哨兵 08:00）',
+    '# ⚠ 系统停更告警（心跳哨兵）',
     '',
-    '> 以下数据档未按预期覆盖最近交易日，请排查 CI 跑批链路（尤其是 build / smoke job 是否被取消源干掉）：',
+    '> 以下数据档在发布时限后仍未覆盖最近交易日，请排查 Pi 数据生产链路（pi_run.sh smoke / eod / supplement）：',
     '',
     ...alerts.map((a, i) => `${i + 1}. ${a}`),
     '',
