@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-08",
+ "hash": "a545fde754",
+ "cachedAt": "2026-12-08T13:01:45.420Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远多于跌停家数，成交额放大，亏钱效应较低，题材活跃度较高。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "金帝股份",
+    "tone": "positive",
+    "note": "人形机器人概念股，业绩预增带动股价上涨。"
+   },
+   {
+    "type": "高管变动",
+    "target": "航天动力",
+    "tone": "positive",
+    "note": "实控人航天科技背景，公司业务受关注。"
+   },
+   {
+    "type": "回购",
+    "target": "聚石化学",
+    "tone": "positive",
+    "note": "回购动作显示公司对未来发展信心。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人关节模组",
+    "tone": "positive",
+    "note": "机器人概念持续发酵，相关产业链受益。"
+   },
+   {
+    "type": "政策",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天政策支持，相关企业股价上涨。"
+   },
+   {
+    "type": "技术突破",
+    "target": "钙钛矿叠层",
+    "tone": "positive",
+    "note": "钙钛矿叠层技术突破，光伏设备行业受益。"
+   },
+   {
+    "type": "地域概念",
+    "target": "南宁百货",
+    "tone": "positive",
+    "note": "平陆运河概念，区域发展预期带动股价。"
+   },
+   {
+    "type": "行业热点",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人概念持续发酵，市场关注度提升。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
