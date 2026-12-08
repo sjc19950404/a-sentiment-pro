@@ -28,12 +28,12 @@
    }
   },
   "600467": {
-   "pos": "sealed",
+   "pos": "red",
    "counts": {
     "lift": 0,
     "red": 1,
     "seal": 1,
-    "dtBreak": 0
+    "dtBreak": 1
    }
   },
   "600619": {
@@ -73,7 +73,7 @@
    }
   },
   "603324": {
-   "pos": "red",
+   "pos": "lifted",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -100,10 +100,10 @@
    }
   },
   "603375": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
-    "red": 0,
+    "red": 1,
     "seal": 0,
     "dtBreak": 0
    }
@@ -370,6 +370,6 @@
    }
   }
  },
- "notified": 26,
+ "notified": 28,
  "date": "2026-12-08"
 }
