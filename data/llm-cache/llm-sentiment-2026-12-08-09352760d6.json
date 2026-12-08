@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-08",
+ "hash": "09352760d6",
+ "cachedAt": "2026-12-08T10:33:53.681Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场涨停家数远多于跌停家数，成交额放大，亏钱效应低，赚钱效应占优，且多个题材和强势股表现积极。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "金帝股份",
+    "tone": "positive",
+    "note": "人形机器人概念带动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "航天动力",
+    "tone": "positive",
+    "note": "实控人航天科技背景和泵业增资提升市场信心"
+   },
+   {
+    "type": "回购",
+    "target": "聚石化学",
+    "tone": "positive",
+    "note": "回购动作显示公司对未来发展有信心"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天和军工信息化题材持续活跃"
+   },
+   {
+    "type": "政策",
+    "target": "抗量子密码",
+    "tone": "positive",
+    "note": "抗量子密码题材受到市场关注"
+   },
+   {
+    "type": "新晋题材",
+    "target": "华为概念",
+    "tone": "positive",
+    "note": "华为概念新晋市场，引发关注"
+   },
+   {
+    "type": "新晋题材",
+    "target": "金刚石散热",
+    "tone": "positive",
+    "note": "金刚石散热题材新晋市场，带来新动力"
+   },
+   {
+    "type": "新晋题材",
+    "target": "核聚变",
+    "tone": "positive",
+    "note": "核聚变题材新晋市场，引发市场关注"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-07",
- "generatedAt": "2026-12-07T21:03:56.889+08:00",
+ "asOfDate": "2026-12-08",
+ "generatedAt": "2026-12-08T18:33:53.682+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.5,
- "confidence": 0.8,
- "reason": "市场情绪偏向中性，涨停与跌停家数接近，强势股表现多样，市场整体表现平稳。",
+ "sentiment": 0.8,
+ "confidence": 0.9,
+ "reason": "市场涨停家数远多于跌停家数，成交额放大，亏钱效应低，赚钱效应占优，且多个题材和强势股表现积极。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "古越龙山",
+   "target": "金帝股份",
    "tone": "positive",
-   "note": "高端黄酒业务增长带动股价上涨。"
+   "note": "人形机器人概念带动股价上涨"
+  },
+  {
+   "type": "高管变动",
+   "target": "航天动力",
+   "tone": "positive",
+   "note": "实控人航天科技背景和泵业增资提升市场信心"
+  },
+  {
+   "type": "回购",
+   "target": "聚石化学",
+   "tone": "positive",
+   "note": "回购动作显示公司对未来发展有信心"
+  },
+  {
+   "type": "行业催化",
+   "target": "商业航天",
+   "tone": "positive",
+   "note": "商业航天和军工信息化题材持续活跃"
   },
   {
    "type": "政策",
-   "target": "国企改革",
+   "target": "抗量子密码",
    "tone": "positive",
-   "note": "国企改革题材持续活跃，北新建材等受益。"
+   "note": "抗量子密码题材受到市场关注"
   },
   {
-   "type": "行业催化",
-   "target": "机器人",
+   "type": "新晋题材",
+   "target": "华为概念",
    "tone": "positive",
-   "note": "人形机器人概念股如恒而达等表现强劲。"
+   "note": "华为概念新晋市场，引发关注"
   },
   {
-   "type": "行业催化",
-   "target": "绿色算力",
+   "type": "新晋题材",
+   "target": "金刚石散热",
    "tone": "positive",
-   "note": "绿色算力新晋题材受到市场关注。"
+   "note": "金刚石散热题材新晋市场，带来新动力"
   },
   {
-   "type": "行业催化",
-   "target": "稀土永磁",
+   "type": "新晋题材",
+   "target": "核聚变",
    "tone": "positive",
-   "note": "稀土永磁题材新晋，民丰特纸等表现良好。"
-  },
-  {
-   "type": "行业催化",
-   "target": "外销",
-   "tone": "positive",
-   "note": "外销题材如惠而浦等受益于国际市场。"
-  },
-  {
-   "type": "行业催化",
-   "target": "北斗导航",
-   "tone": "positive",
-   "note": "北斗导航题材新晋，市场关注度提升。"
-  },
-  {
-   "type": "行业催化",
-   "target": "AI应用",
-   "tone": "positive",
-   "note": "AI应用题材如家家悦等表现活跃。"
+   "note": "核聚变题材新晋市场，引发市场关注"
   }
  ],
  "inputDigest": {
-  "themes": 73,
+  "themes": 129,
   "hotListed": 15,
-  "ztCount": 51,
-  "emotionValue": 52.9,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 38%、高位板晋级失败 50%，赚钱效应占优）"
+  "ztCount": 108,
+  "emotionValue": 84.5,
+  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 24%、高位板晋级失败 60%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

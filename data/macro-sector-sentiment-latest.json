@@ -1,1115 +1,575 @@
 {
  "kind": "macro-sector-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-07",
- "newsDate": "2026-12-07",
- "generatedAt": "2026-12-07T21:07:22.612+08:00",
+ "asOfDate": "2026-12-08",
+ "newsDate": "2026-12-08",
+ "generatedAt": "2026-12-08T18:36:53.870+08:00",
  "cachedFrom": null,
- "model": "glm-4-flash",
+ "model": null,
  "macro": {
-  "sentiment": 0.05,
-  "score100": 52,
-  "label": "中性",
-  "confidence": 0.47,
-  "reason": "利好板块：芯片(+0.34)、军工(+0.3)、卫星互联网(+0.3)、商业航天(+0.3)、机器人(+0.3)；利空板块：医药(-0.4)、CXO(-0.4)、创新药(-0.27)、中药(-0.27)、医疗器械(-0.27)"
+  "sentiment": 0.24,
+  "score100": 62,
+  "label": "偏多",
+  "confidence": 0.43,
+  "reason": "利好板块：商业航天(+0.6)、卫星互联网(+0.6)、军工(+0.5)、基建(+0.5)、水泥(+0.5)；利空板块：无"
  },
  "sectors": [
   {
-   "sector": "医药",
-   "score": -0.4,
-   "score100": 30,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 0,
-   "headlines": [
-    "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-    "嘉和美康（688246）被立案，股民索赔可期"
-   ]
-  },
-  {
-   "sector": "CXO",
-   "score": -0.4,
-   "score100": 30,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 0,
-   "headlines": [
-    "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-    "嘉和美康（688246）被立案，股民索赔可期"
-   ]
-  },
-  {
-   "sector": "芯片",
-   "score": 0.34,
-   "score100": 67,
-   "newsCount": 9,
-   "bullish": 6,
-   "bearish": 1,
-   "neutral": 2,
-   "headlines": [
-    "前芯片首富拟豪掷84亿“追光”，遭上交所火速问询",
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”"
-   ]
-  },
-  {
-   "sector": "军工",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 5,
-   "bullish": 3,
+   "sector": "商业航天",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 1,
+   "bullish": 1,
    "bearish": 0,
-   "neutral": 2,
+   "neutral": 0,
    "headlines": [
-    "以色列新政府何时就职？情况并不简单",
-    "特斯拉与SpaceX终止合并谈判",
-    "中船汉光：控股股东汉光重工100%股权无偿划转至中国船舶集团",
-    "“神兵”天降！盘点中国航展十大“首秀”"
+    "中天火箭：拟对超码科技增资6.6亿元"
    ]
   },
   {
    "sector": "卫星互联网",
-   "score": 0.3,
-   "score100": 65,
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中天火箭：拟对超码科技增资6.6亿元"
+   ]
+  },
+  {
+   "sector": "军工",
+   "score": 0.5,
+   "score100": 75,
    "newsCount": 3,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中天火箭：拟对超码科技增资6.6亿元",
+    "中车唐山取得用于动车组电开水炉的漏水测试装置专利",
+    "西安航空制动科技取得一种剪切性能测试的夹具专利"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-    "特斯拉美股盘前一度跌超10%"
+    "中国江西国际取得水利水电工程用辅助埋线装置专利，提高对铺设后线缆的保护",
+    "中国十九冶取得用于悬索桥主缆除湿管线布设的施工方法专利"
    ]
   },
   {
-   "sector": "商业航天",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 3,
+   "sector": "水泥",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-    "特斯拉美股盘前一度跌超10%"
+    "中国江西国际取得水利水电工程用辅助埋线装置专利，提高对铺设后线缆的保护",
+    "中国十九冶取得用于悬索桥主缆除湿管线布设的施工方法专利"
    ]
   },
   {
-   "sector": "机器人",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 3,
+   "sector": "储能",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-    "特斯拉美股盘前一度跌超10%"
+    "海天微电子取得全自动化光伏接线盒生产线专利",
+    "固纳材料取得一种用于电池隔膜的萃取刮液装置专利，确保膜材在刮液过程中始终保持平直无偏移状态"
    ]
   },
   {
-   "sector": "工业母机",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 3,
-   "bullish": 2,
+   "sector": "通信",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-    "特斯拉美股盘前一度跌超10%"
+    "华为取得去中心化匿名通信系统专利"
    ]
   },
   {
-   "sector": "低空经济",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 3,
-   "bullish": 2,
+   "sector": "网络安全",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "创新药",
-   "score": -0.27,
-   "score100": 37,
-   "newsCount": 3,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 1,
-   "headlines": [
-    "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-    "中国科学院再发情况通报",
-    "嘉和美康（688246）被立案，股民索赔可期"
-   ]
-  },
-  {
-   "sector": "中药",
-   "score": -0.27,
-   "score100": 37,
-   "newsCount": 3,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 1,
-   "headlines": [
-    "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-    "中国科学院再发情况通报",
-    "嘉和美康（688246）被立案，股民索赔可期"
+    "华为取得去中心化匿名通信系统专利"
    ]
   },
   {
    "sector": "医疗器械",
-   "score": -0.27,
-   "score100": 37,
-   "newsCount": 3,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 1,
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
    "headlines": [
-    "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-    "中国科学院再发情况通报",
-    "嘉和美康（688246）被立案，股民索赔可期"
+    "研中生物申请基于介电润湿数字微流控芯片的生化检测系统及方法专利，实现样本进、结果出的全自动快速检测"
+   ]
+  },
+  {
+   "sector": "航空",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "西安航空制动科技取得一种剪切性能测试的夹具专利"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "海天微电子取得全自动化光伏接线盒生产线专利"
+   ]
+  },
+  {
+   "sector": "石油",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国石化、中石化北京化工研究院申请负载型催化剂及其制备方法与烯烃氢甲酰化应用专利，提高了活性金属在载体表面的分散度"
+   ]
+  },
+  {
+   "sector": "石化",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国石化、中石化北京化工研究院申请负载型催化剂及其制备方法与烯烃氢甲酰化应用专利，提高了活性金属在载体表面的分散度"
+   ]
+  },
+  {
+   "sector": "燃气",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国石化、中石化北京化工研究院申请负载型催化剂及其制备方法与烯烃氢甲酰化应用专利，提高了活性金属在载体表面的分散度"
+   ]
+  },
+  {
+   "sector": "苹果产业链",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "柔米科技取得一种防水连接器专利，有效提升了连接器在潮湿、多尘等恶劣环境下的防水防尘性能"
+   ]
+  },
+  {
+   "sector": "固态电池",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "固纳材料取得一种用于电池隔膜的萃取刮液装置专利，确保膜材在刮液过程中始终保持平直无偏移状态"
+   ]
+  },
+  {
+   "sector": "锂电",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "固纳材料取得一种用于电池隔膜的萃取刮液装置专利，确保膜材在刮液过程中始终保持平直无偏移状态"
    ]
   },
   {
    "sector": "船舶",
-   "score": 0.25,
-   "score100": 63,
+   "score": 0.45,
+   "score100": 73,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中车唐山取得用于动车组电开水炉的漏水测试装置专利",
+    "西安航空制动科技取得一种剪切性能测试的夹具专利"
+   ]
+  },
+  {
+   "sector": "建材",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 4,
+   "bullish": 4,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "南钢股份申请一种超快冷免调质钢的穿水冷却方法专利，显著降低了棒材近表面硬度极差",
+    "华菱湘钢申请轧机轴承防护面密封处理工艺方法专利，实现了密封防护效能极致提升",
+    "中国江西国际取得水利水电工程用辅助埋线装置专利，提高对铺设后线缆的保护",
+    "中国十九冶取得用于悬索桥主缆除湿管线布设的施工方法专利"
+   ]
+  },
+  {
+   "sector": "港口",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "马士基与中集世联达合资成立天津星联物流服务有限公司"
+   ]
+  },
+  {
+   "sector": "数据中心",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "世纪互联取得水冷系统模式切换方法及装置专利"
+   ]
+  },
+  {
+   "sector": "服务器",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "世纪互联取得水冷系统模式切换方法及装置专利"
+   ]
+  },
+  {
+   "sector": "铜",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "金田铜业取得5N级铜原料制备方法专利"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 4,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "伊朗战事推动 “影子油轮” 转向正规运营",
+    "深海一号是否已经复产？中国海油回应",
+    "中远海控：12月8日回购471.55万股H股股份",
+    "盛航股份：董事会通过2027年度不超30亿元融资额度"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.34,
+   "score100": 67,
+   "newsCount": 8,
+   "bullish": 7,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "东吴证券芦哲：债务无法被“化解”，AI或成破解高杠杆困局的新变量",
+    "章俊：AI时代，分析师的角色是什么？",
+    "华创证券荣获'第八届新浪财经金麒麟最佳分析师评选'23项大奖",
+    "国信证券荣获'第八届新浪财经金麒麟最佳分析师评选'14项大奖"
+   ]
+  },
+  {
+   "sector": "铝",
+   "score": 0.33,
+   "score100": 67,
+   "newsCount": 3,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "海川轻量化申请用于轨道交通专用铝型材热处理的矫直装置专利，保证输送平稳",
+    "锦联铝材取得汽轮机中压汽阀卡涩故障处理方法专利",
+    "金田铜业取得5N级铜原料制备方法专利"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": 0.33,
+   "score100": 67,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "爱旭太阳能申请光伏电池膜色分选系统及分选方法专利，提升光伏电池膜色分选的准确性和一致性",
+    "海天微电子取得全自动化光伏接线盒生产线专利",
+    "晶科科技：董事会9票同意变更回购股份用途并注销"
+   ]
+  },
+  {
+   "sector": "钢铁",
+   "score": 0.3,
+   "score100": 65,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "南钢股份申请一种超快冷免调质钢的穿水冷却方法专利，显著降低了棒材近表面硬度极差",
+    "华菱湘钢申请轧机轴承防护面密封处理工艺方法专利，实现了密封防护效能极致提升"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": 0.3,
+   "score100": 65,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "卧龙电驱：拟回购注销30万股限制性股票"
+   ]
+  },
+  {
+   "sector": "煤炭",
+   "score": 0.3,
+   "score100": 65,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国煤科太原研究院、山西天地煤机取得掘进机水路系统专利"
+   ]
+  },
+  {
+   "sector": "AI",
+   "score": 0.28,
+   "score100": 64,
    "newsCount": 4,
    "bullish": 2,
    "bearish": 0,
    "neutral": 2,
    "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "中船汉光：控股股东汉光重工100%股权无偿划转至中国船舶集团",
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0.24,
-   "score100": 62,
-   "newsCount": 8,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "化工",
-   "score": -0.24,
-   "score100": 38,
-   "newsCount": 5,
-   "bullish": 0,
-   "bearish": 3,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%",
-    "新亚强（603155）被立案，股民索赔可期",
-    "ST中路：新增实控人关联方非经营性资金占用 公司股票将被叠加实施其他风险警示"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "众议院预计本周就两项限制议员股票交易的法案举行投票",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "家电",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "纺织服装",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "游戏",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "出版",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "信创",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "运营商",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "6G",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "美容护理",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "光模块",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "PCB",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "数据中心",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "服务器",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "消费电子",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "苹果考虑推出AI智能体应用商店",
-    "摩尔线程点亮预期",
-    "中国科学院再发情况通报",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "免税",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "收入增速进一步滑落，携程、同程靠什么走过“磨底期”",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "零售",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "收入增速进一步滑落，携程、同程靠什么走过“磨底期”",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "巴特尔任自然资源部党组书记",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "巴特尔任自然资源部党组书记",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "巴特尔任自然资源部党组书记",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "众议院预计本周就两项限制议员股票交易的法案举行投票",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "教育",
-   "score": 0.2,
-   "score100": 60,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 5,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "航发",
-   "score": 0.17,
-   "score100": 58,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "“神兵”天降！盘点中国航展十大“首秀”",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "传媒",
-   "score": 0.16,
-   "score100": 58,
-   "newsCount": 12,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 9,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "券商",
-   "score": 0.16,
-   "score100": 58,
-   "newsCount": 9,
-   "bullish": 4,
-   "bearish": 3,
-   "neutral": 2,
-   "headlines": [
-    "众议院预计本周就两项限制议员股票交易的法案举行投票",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0.16,
-   "score100": 58,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "快递",
-   "score": 0.16,
-   "score100": 58,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0.16,
-   "score100": 58,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "旅游",
-   "score": 0.15,
-   "score100": 57,
-   "newsCount": 8,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 5,
-   "headlines": [
-    "收入增速进一步滑落，携程、同程靠什么走过“磨底期”",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。"
-   ]
-  },
-  {
-   "sector": "AI",
-   "score": 0.14,
-   "score100": 57,
-   "newsCount": 9,
-   "bullish": 4,
-   "bearish": 2,
-   "neutral": 3,
-   "headlines": [
-    "苹果考虑推出AI智能体应用商店",
-    "微软股价遭遇重挫，OpenAI增长放缓或是罪魁祸首",
-    "AI正在重塑美国就业市场 但大规模裁员尚未迫近",
-    "国际清算银行警告：AI举债热潮或加剧高负债国家的融资压力"
-   ]
-  },
-  {
-   "sector": "通信",
-   "score": 0.14,
-   "score100": 57,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "苹果产业链",
-   "score": 0.14,
-   "score100": 57,
-   "newsCount": 5,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "苹果考虑推出AI智能体应用商店",
-    "特斯拉美股盘前一度跌超10%",
-    "特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致",
-    "特斯拉与SpaceX正式终止合并谈判"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": 0.13,
-   "score100": 56,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "种业",
-   "score": 0.13,
-   "score100": 56,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": 0.13,
-   "score100": 56,
-   "newsCount": 7,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 4,
-   "headlines": [
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "特斯拉与SpaceX终止合并谈判",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "保险",
-   "score": 0.12,
-   "score100": 56,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 2,
-   "neutral": 2,
-   "headlines": [
-    "众议院预计本周就两项限制议员股票交易的法案举行投票",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
-   ]
-  },
-  {
-   "sector": "银行",
-   "score": 0.12,
-   "score100": 56,
-   "newsCount": 6,
-   "bullish": 2,
-   "bearish": 2,
-   "neutral": 2,
-   "headlines": [
-    "众议院预计本周就两项限制议员股票交易的法案举行投票",
-    "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-    "美联储本周即将加息，但它下一步的动向尚不明确。",
-    "张奥平：127政治局会议，释放2027年八大关键信号"
+    "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型",
+    "东吴证券芦哲：债务无法被“化解”，AI或成破解高杠杆困局的新变量",
+    "章俊：AI时代，分析师的角色是什么？",
+    "柔米科技取得一种防水连接器专利，有效提升了连接器在潮湿、多尘等恶劣环境下的防水防尘性能"
    ]
   },
   {
    "sector": "半导体",
-   "score": 0.1,
-   "score100": 55,
-   "newsCount": 10,
-   "bullish": 4,
-   "bearish": 3,
-   "neutral": 3,
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 8,
+   "bullish": 5,
+   "bearish": 1,
+   "neutral": 2,
    "headlines": [
-    "微软股价遭遇重挫，OpenAI增长放缓或是罪魁祸首",
-    "AI正在重塑美国就业市场 但大规模裁员尚未迫近",
-    "国际清算银行警告：AI举债热潮或加剧高负债国家的融资压力",
-    "前芯片首富拟豪掷84亿“追光”，遭上交所火速问询"
+    "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
+    "赛微电子：全资子公司5000万元投资同歌基金",
+    "联赢激光：目前公司产能利用率接近饱和，经营情况无明显季节性影响",
+    "普达特半导体设备取得半导体SiC晶圆电化学打磨抛光系统专利"
+   ]
+  },
+  {
+   "sector": "芯片",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 6,
+   "bullish": 4,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
+    "赛微电子：全资子公司5000万元投资同歌基金",
+    "联赢激光：目前公司产能利用率接近饱和，经营情况无明显季节性影响",
+    "普达特半导体设备取得半导体SiC晶圆电化学打磨抛光系统专利"
+   ]
+  },
+  {
+   "sector": "光模块",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型",
+    "普达特半导体设备取得半导体SiC晶圆电化学打磨抛光系统专利"
    ]
   },
   {
    "sector": "算力",
-   "score": 0.07,
-   "score100": 54,
-   "newsCount": 8,
-   "bullish": 3,
-   "bearish": 2,
-   "neutral": 3,
-   "headlines": [
-    "微软股价遭遇重挫，OpenAI增长放缓或是罪魁祸首",
-    "AI正在重塑美国就业市场 但大规模裁员尚未迫近",
-    "国际清算银行警告：AI举债热潮或加剧高负债国家的融资压力",
-    "摩尔线程点亮预期"
-   ]
-  },
-  {
-   "sector": "白酒",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 3,
+   "bullish": 1,
    "bearish": 0,
    "neutral": 2,
    "headlines": [
-    "独家 | 陈璐已任茅台进出口公司董事长，黄杰调任至茅台工会",
-    "可以盲买的勃艮第，罕见90年老藤村级，500档名家口粮"
+    "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型",
+    "东吴证券芦哲：债务无法被“化解”，AI或成破解高杠杆困局的新变量",
+    "章俊：AI时代，分析师的角色是什么？"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "马士基与中集世联达合资成立天津星联物流服务有限公司",
+    "物产中大：拟以1亿元-2亿元回购公司股份"
+   ]
+  },
+  {
+   "sector": "PCB",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型",
+    "得润电子取得一种连接器及电子设备专利，降低连接器的制造成本"
+   ]
+  },
+  {
+   "sector": "机器人",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "卧龙电驱：拟回购注销30万股限制性股票",
+    "中自科技：拟6000万元-1亿元回购股份"
+   ]
+  },
+  {
+   "sector": "工业母机",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "卧龙电驱：拟回购注销30万股限制性股票",
+    "豪江智能：首次回购股份3万股 成交金额30.16万元"
+   ]
+  },
+  {
+   "sector": "消费电子",
+   "score": 0.09,
+   "score100": 54,
+   "newsCount": 8,
+   "bullish": 4,
+   "bearish": 3,
+   "neutral": 1,
+   "headlines": [
+    "泡泡玛特业绩下滑，对公司业绩影响大吗？青木科技回应",
+    "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
+    "蓝思科技：收购巨腾国际要约多项先决条件尚未达成",
+    "联赢激光：目前公司产能利用率接近饱和，经营情况无明显季节性影响"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": 0.05,
+   "score100": 53,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "江特电机：1亿元增资维他动力未按期交割",
+    "海曙恒通取得电动汽车用线束插接头专利，第一锁紧结构和第二锁紧结构互为备份"
    ]
   },
   {
    "sector": "汽车",
-   "score": 0,
-   "score100": 50,
+   "score": 0.05,
+   "score100": 53,
    "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
    "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
+    "江特电机：1亿元增资维他动力未按期交割",
+    "海曙恒通取得电动汽车用线束插接头专利，第一锁紧结构和第二锁紧结构互为备份"
    ]
   },
   {
    "sector": "智能驾驶",
-   "score": 0,
-   "score100": 50,
+   "score": 0.05,
+   "score100": 53,
    "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
    "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "化肥",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "农药",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "钢铁",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "煤炭",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "有色",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "铜",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "铝",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "黄金",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "稀土",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "石油",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "石化",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "燃气",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "电力",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "火电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "水电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "核电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "绿电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "特斯拉与SpaceX终止合并谈判",
-    "特斯拉美股盘前一度跌超10%"
+    "江特电机：1亿元增资维他动力未按期交割",
+    "海曙恒通取得电动汽车用线束插接头专利，第一锁紧结构和第二锁紧结构互为备份"
    ]
   },
   {
@@ -1121,7 +581,19 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "可以盲买的勃艮第，罕见90年老藤村级，500档名家口粮"
+    "益客食品：向特定对象发行股票获深交所审核通过"
+   ]
+  },
+  {
+   "sector": "农业",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "益客食品：向特定对象发行股票获深交所审核通过"
    ]
   },
   {
@@ -1133,11 +605,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "特斯拉美股盘前一度跌超10%"
+    "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型"
    ]
   },
   {
-   "sector": "固态电池",
+   "sector": "化工",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -1145,991 +617,635 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "锂电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "储能",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "光伏",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "风电",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "氢能源",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
-   ]
-  },
-  {
-   "sector": "新能源汽车",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "特斯拉美股盘前一度跌超10%"
+    "湖南安广检验检测取得一种LNG系统安全阀螺纹锁紧防护罩专利，解决现有防护罩安装不稳、易松动的问题"
    ]
   }
  ],
  "events": [
   {
-   "headline": "苹果考虑推出AI智能体应用商店",
-   "date": "2026-12-07",
+   "headline": "伊朗战事推动 “影子油轮” 转向正规运营",
+   "date": "2026-12-08",
    "sectors": [
-    "苹果产业链",
-    "AI",
-    "消费电子"
+    "航运"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "苹果推出AI应用商店将推动相关产业链发展"
+   "intensity": 0.5,
+   "reason": "地缘紧张推动石油需求，航运业受益"
   },
   {
-   "headline": "微软股价遭遇重挫，OpenAI增长放缓或是罪魁祸首",
-   "date": "2026-12-07",
-   "sectors": [
-    "AI",
-    "算力",
-    "半导体"
-   ],
-   "direction": "negative",
-   "intensity": 0.6,
-   "reason": "OpenAI增长放缓影响相关产业链"
-  },
-  {
-   "headline": "收入增速进一步滑落，携程、同程靠什么走过“磨底期”",
-   "date": "2026-12-07",
-   "sectors": [
-    "旅游",
-    "免税",
-    "零售"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "旅游行业收入增速下滑，但具体影响尚不确定"
-  },
-  {
-   "headline": "黄子韬主理香薰品牌翻车？博主称拍摄时瓶盖脱落产品碎裂割伤手指，品牌回应：双方已达成和解",
-   "date": "2026-12-07",
+   "headline": "章俊：大变局重塑研究框架，“选择比努力更重要",
+   "date": "2026-12-08",
    "sectors": [],
    "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "事件影响有限，无明确板块相关"
+   "intensity": 0.2,
+   "reason": "观点性评论，对A股影响不确定"
   },
   {
-   "headline": "以色列新政府何时就职？情况并不简单",
-   "date": "2026-12-07",
+   "headline": "瑞银美国路演见闻：华尔街普遍看空2027年油价，但仍在寻找能源板块的结构性机会",
+   "date": "2026-12-08",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "华尔街观点，对A股影响尚不确定"
+  },
+  {
+   "headline": "泡泡玛特业绩下滑，对公司业绩影响大吗？青木科技回应",
+   "date": "2026-12-08",
    "sectors": [
-    "军工"
+    "消费电子"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "泡泡玛特业绩下滑，影响相关产业链"
+  },
+  {
+   "headline": "习近平会见波兰总理图斯克",
+   "date": "2026-12-08",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "外交事件，对A股影响不确定"
+  },
+  {
+   "headline": "马士基与中集世联达合资成立天津星联物流服务有限公司",
+   "date": "2026-12-08",
+   "sectors": [
+    "物流",
+    "港口"
    ],
    "direction": "positive",
-   "intensity": 0.5,
-   "reason": "地缘政治紧张可能利好军工和石油石化"
+   "intensity": 0.4,
+   "reason": "物流行业合作，提升行业竞争力"
   },
   {
-   "headline": "AI正在重塑美国就业市场 但大规模裁员尚未迫近",
-   "date": "2026-12-07",
+   "headline": "益客食品：向特定对象发行股票获深交所审核通过",
+   "date": "2026-12-08",
    "sectors": [
-    "AI",
-    "算力",
-    "半导体"
+    "食品饮料",
+    "农业"
    ],
    "direction": "neutral",
-   "intensity": 0.4,
-   "reason": "AI对就业市场影响尚不确定"
+   "intensity": 0.2,
+   "reason": "公司融资，对行业影响有限"
   },
   {
-   "headline": "国际清算银行警告：AI举债热潮或加剧高负债国家的融资压力",
-   "date": "2026-12-07",
+   "headline": "AI数据中心吞噬芯片产能，汽车厂商再度为芯片短缺做好应对",
+   "date": "2026-12-08",
    "sectors": [
-    "AI",
-    "算力",
-    "半导体"
+    "半导体",
+    "芯片",
+    "消费电子"
    ],
    "direction": "negative",
    "intensity": 0.5,
-   "reason": "AI举债热潮可能影响相关产业链融资"
+   "reason": "芯片短缺，影响相关产业链"
   },
   {
-   "headline": "前芯片首富拟豪掷84亿“追光”，遭上交所火速问询",
-   "date": "2026-12-07",
+   "headline": "赛微电子：全资子公司5000万元投资同歌基金",
+   "date": "2026-12-08",
    "sectors": [
     "半导体",
     "芯片"
    ],
    "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司投资，对行业影响有限"
+  },
+  {
+   "headline": "蓝思科技：收购巨腾国际要约多项先决条件尚未达成",
+   "date": "2026-12-08",
+   "sectors": [
+    "消费电子"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "收购受阻，影响相关产业链"
+  },
+  {
+   "headline": "联赢激光：目前公司产能利用率接近饱和，经营情况无明显季节性影响",
+   "date": "2026-12-08",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "消费电子"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "产能利用率高，显示行业需求旺盛"
+  },
+  {
+   "headline": "相关方辟谣Seedance3.0“首发权”：不存在“二选一”，即梦等多平台均接入阿里模型",
+   "date": "2026-12-08",
+   "sectors": [
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "多平台接入，竞争格局未变"
+  },
+  {
+   "headline": "中天火箭：拟对超码科技增资6.6亿元",
+   "date": "2026-12-08",
+   "sectors": [
+    "商业航天",
+    "卫星互联网",
+    "军工"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "增资显示行业前景良好"
+  },
+  {
+   "headline": "深海一号是否已经复产？中国海油回应",
+   "date": "2026-12-08",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "复产意味着产量恢复，利好相关板块"
+  },
+  {
+   "headline": "东吴证券芦哲：债务无法被“化解”，AI或成破解高杠杆困局的新变量",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商",
+    "AI",
+    "算力"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "AI可能成为解决债务问题的工具"
+  },
+  {
+   "headline": "中远海控：12月8日回购471.55万股H股股份",
+   "date": "2026-12-08",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "positive",
    "intensity": 0.4,
-   "reason": "事件影响尚不确定"
+   "reason": "回购股份显示公司信心"
   },
   {
-   "headline": "巴特尔任自然资源部党组书记",
-   "date": "2026-12-07",
+   "headline": "卧龙电驱：拟回购注销30万股限制性股票",
+   "date": "2026-12-08",
    "sectors": [
-    "建材",
-    "水泥",
-    "工程机械"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "人事变动对相关板块影响有限"
-  },
-  {
-   "headline": "众议院预计本周就两项限制议员股票交易的法案举行投票",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行",
-    "地产",
-    "基建"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "法案投票对相关板块影响尚不确定"
-  },
-  {
-   "headline": "突发利空！603359连续跌停，股价跌至0.83元，市值仅剩3.7亿元，多重退市警报拉响",
-   "date": "2026-12-07",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "个股退市对市场整体影响有限"
-  },
-  {
-   "headline": "应聘一线操作岗位需跑1千米，000858最新回应！公司去年人均年收入约31.51万元",
-   "date": "2026-12-07",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司内部人事变动对市场影响较小"
-  },
-  {
-   "headline": "独家 | 陈璐已任茅台进出口公司董事长，黄杰调任至茅台工会",
-   "date": "2026-12-07",
-   "sectors": [
-    "白酒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "公司内部人事变动对市场影响较小"
-  },
-  {
-   "headline": "摩根士丹利：维持4月以来最看涨美股的立场，若美联储利率决议引发抛售将是买入机会",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行",
-    "地产",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
     "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "机器人",
+    "工业母机"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "美股看涨预期利好A股市场"
+   "intensity": 0.3,
+   "reason": "回购注销可能提升公司价值"
   },
   {
-   "headline": "罕见一幕！天域生物拟起诉控股股东，追讨违规减持所得",
-   "date": "2026-12-07",
+   "headline": "章俊：AI时代，分析师的角色是什么？",
+   "date": "2026-12-08",
    "sectors": [
-    "医药",
-    "CXO",
-    "创新药",
-    "中药",
-    "医疗器械"
+    "AI",
+    "算力",
+    "券商"
    ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "公司内部纠纷可能影响行业信心"
-  },
-  {
-   "headline": "政策加力，A股稳了吗？",
-   "date": "2026-12-07",
-   "sectors": [],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "政策影响尚不确定，需进一步观察"
+   "reason": "探讨AI对分析师的影响，但未明确利好或利空"
   },
   {
-   "headline": "特斯拉与SpaceX终止合并谈判",
-   "date": "2026-12-07",
+   "headline": "江特电机：1亿元增资维他动力未按期交割",
+   "date": "2026-12-08",
    "sectors": [
+    "新能源汽车",
     "汽车",
-    "智能驾驶",
-    "军工",
-    "航发",
-    "船舶",
-    "化工",
-    "化肥",
-    "农药",
-    "钢铁",
-    "煤炭",
-    "有色",
-    "铜",
-    "铝",
-    "黄金",
-    "稀土",
-    "石油",
-    "石化",
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司合并谈判终止对市场影响有限"
-  },
-  {
-   "headline": "美联储本周即将加息，但它下一步的动向尚不明确。",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行",
-    "地产",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "neutral",
-   "intensity": 0.5,
-   "reason": "美联储加息动向尚不明确，市场影响待定"
-  },
-  {
-   "headline": "张奥平：127政治局会议，释放2027年八大关键信号",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行",
-    "地产",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "政治局会议释放积极信号，利好市场"
-  },
-  {
-   "headline": "牧原股份11月销售商品猪598.9万头，同比下降9.29%",
-   "date": "2026-12-07",
-   "sectors": [
-    "农业",
-    "种业",
-    "猪周期"
+    "智能驾驶"
    ],
    "direction": "negative",
-   "intensity": 0.5,
-   "reason": "生猪销售下降，影响行业预期"
+   "intensity": 0.4,
+   "reason": "未按期交割可能影响公司业绩"
   },
   {
-   "headline": "国家发改委组织召开2027年春运工作预备会议",
-   "date": "2026-12-07",
+   "headline": "华创证券荣获'第八届新浪财经金麒麟最佳分析师评选'23项大奖",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "分析师评选获奖，提升券商行业形象"
+  },
+  {
+   "headline": "最大多头撤退：摩根大通将韩国股市2027年目标点位下调42%",
+   "date": "2026-12-08",
    "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "春运工作对交通运输板块有一定影响，但尚不确定具体方向"
+   "reason": "韩国股市调整，对A股影响尚不确定"
   },
   {
-   "headline": "勤上股份：控股股东拟增持不低于6000万股公司股份",
-   "date": "2026-12-07",
-   "sectors": [],
+   "headline": "国信证券荣获'第八届新浪财经金麒麟最佳分析师评选'14项大奖",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "分析师评选获奖，提升券商行业形象"
+  },
+  {
+   "headline": "华福证券荣获'第八届新浪财经金麒麟最佳分析师评选'8项大奖",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商"
+   ],
    "direction": "positive",
    "intensity": 0.3,
-   "reason": "增持股份可能提升市场信心，利好证券板块"
+   "reason": "分析师评选获奖，提升券商行业形象"
   },
   {
-   "headline": "全面停止有偿进入中国天眼参观",
-   "date": "2026-12-07",
+   "headline": "国投证券荣获'第八届新浪财经金麒麟最佳分析师评选'3项大奖",
+   "date": "2026-12-08",
    "sectors": [
-    "旅游"
+    "券商"
    ],
-   "direction": "negative",
+   "direction": "positive",
    "intensity": 0.2,
-   "reason": "停止参观可能影响旅游板块收入"
+   "reason": "分析师评选获奖，提升券商行业形象"
   },
   {
-   "headline": "中船汉光：控股股东汉光重工100%股权无偿划转至中国船舶集团",
-   "date": "2026-12-07",
+   "headline": "华西证券荣获'第八届新浪财经金麒麟最佳分析师评选'3项大奖",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.2,
+   "reason": "分析师评选获奖，提升券商行业形象"
+  },
+  {
+   "headline": "华源证券荣获'第八届新浪财经金麒麟最佳分析师评选'11项大奖",
+   "date": "2026-12-08",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "分析师评选获奖，提升券商行业形象"
+  },
+  {
+   "headline": "海川轻量化申请用于轨道交通专用铝型材热处理的矫直装置专利，保证输送平稳",
+   "date": "2026-12-08",
+   "sectors": [
+    "铝"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "专利申请，提升公司技术实力"
+  },
+  {
+   "headline": "锦联铝材取得汽轮机中压汽阀卡涩故障处理方法专利",
+   "date": "2026-12-08",
+   "sectors": [
+    "铝"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "专利取得，提升公司技术实力"
+  },
+  {
+   "headline": "中国煤科太原研究院、山西天地煤机取得掘进机水路系统专利",
+   "date": "2026-12-08",
+   "sectors": [
+    "煤炭"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "专利取得，提升公司技术实力"
+  },
+  {
+   "headline": "湖南安广检验检测取得一种LNG系统安全阀螺纹锁紧防护罩专利，解决现有防护罩安装不稳、易松动的问题",
+   "date": "2026-12-08",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "专利涉及LNG系统安全阀，对化工行业有一定影响，但影响有限"
+  },
+  {
+   "headline": "普达特半导体设备取得半导体SiC晶圆电化学打磨抛光系统专利",
+   "date": "2026-12-08",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "光模块"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利涉及半导体设备，利好半导体行业"
+  },
+  {
+   "headline": "得润电子取得一种连接器及电子设备专利，降低连接器的制造成本",
+   "date": "2026-12-08",
+   "sectors": [
+    "消费电子",
+    "PCB"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "专利降低连接器制造成本，利好消费电子和PCB行业"
+  },
+  {
+   "headline": "南钢股份申请一种超快冷免调质钢的穿水冷却方法专利，显著降低了棒材近表面硬度极差",
+   "date": "2026-12-08",
+   "sectors": [
+    "钢铁",
+    "建材"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "专利降低棒材硬度极差，利好钢铁和建材行业"
+  },
+  {
+   "headline": "世纪互联取得水冷系统模式切换方法及装置专利",
+   "date": "2026-12-08",
+   "sectors": [
+    "数据中心",
+    "服务器"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "专利涉及水冷系统，利好数据中心和服务器行业"
+  },
+  {
+   "headline": "爱旭太阳能申请光伏电池膜色分选系统及分选方法专利，提升光伏电池膜色分选的准确性和一致性",
+   "date": "2026-12-08",
+   "sectors": [
+    "光伏",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利提升光伏电池膜色分选准确性，利好光伏和半导体行业"
+  },
+  {
+   "headline": "金田铜业取得5N级铜原料制备方法专利",
+   "date": "2026-12-08",
+   "sectors": [
+    "铜",
+    "铝"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "专利涉及铜原料制备，利好铜、铝等有色金属行业"
+  },
+  {
+   "headline": "华菱湘钢申请轧机轴承防护面密封处理工艺方法专利，实现了密封防护效能极致提升",
+   "date": "2026-12-08",
+   "sectors": [
+    "钢铁",
+    "建材"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "专利提升轧机轴承防护效能，利好钢铁和建材行业"
+  },
+  {
+   "headline": "中车唐山取得用于动车组电开水炉的漏水测试装置专利",
+   "date": "2026-12-08",
    "sectors": [
     "军工",
     "船舶"
    ],
    "direction": "positive",
-   "intensity": 0.5,
-   "reason": "股权划转可能增强军工和船舶板块实力"
+   "intensity": 0.4,
+   "reason": "专利涉及动车组漏水测试，利好军工和船舶行业"
   },
   {
-   "headline": "摩尔线程点亮预期",
-   "date": "2026-12-07",
+   "headline": "华为取得去中心化匿名通信系统专利",
+   "date": "2026-12-08",
    "sectors": [
-    "半导体",
-    "芯片",
-    "消费电子",
-    "AI",
-    "算力",
-    "光模块",
-    "PCB",
-    "数据中心",
-    "服务器"
+    "通信",
+    "网络安全"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "摩尔线程发展可能推动相关产业链板块利好"
+   "intensity": 0.5,
+   "reason": "专利涉及匿名通信系统，利好通信和网络安全行业"
   },
   {
-   "headline": "中国科学院再发情况通报",
-   "date": "2026-12-07",
+   "headline": "研中生物申请基于介电润湿数字微流控芯片的生化检测系统及方法专利，实现样本进、结果出的全自动快速检测",
+   "date": "2026-12-08",
    "sectors": [
-    "创新药",
-    "中药",
     "医疗器械",
     "半导体",
-    "芯片",
-    "消费电子",
-    "AI",
-    "算力",
-    "光模块",
-    "PCB",
-    "数据中心",
-    "服务器"
+    "芯片"
    ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "科学院情况通报对相关板块影响尚不确定"
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
   },
   {
-   "headline": "“神兵”天降！盘点中国航展十大“首秀”",
-   "date": "2026-12-07",
+   "headline": "西安航空制动科技取得一种剪切性能测试的夹具专利",
+   "date": "2026-12-08",
    "sectors": [
     "军工",
-    "航发",
-    "船舶",
-    "卫星互联网",
-    "商业航天",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "航空"
+    "航空",
+    "船舶"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "航展展示新技术可能利好相关板块"
+   "reason": "专利申请显示技术创新，利好相关板块"
   },
   {
-   "headline": "对话地瓜机器人CEO王丛：芯片出货破1000万颗，“不做明星，只做土壤”",
-   "date": "2026-12-07",
+   "headline": "中国江西国际取得水利水电工程用辅助埋线装置专利，提高对铺设后线缆的保护",
+   "date": "2026-12-08",
    "sectors": [
-    "半导体",
-    "芯片",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "商业航天",
-    "卫星互联网"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "芯片出货量增长利好相关板块"
-  },
-  {
-   "headline": "上海市召开全市领导干部会议，石泰峰宣布中央决定，张国清讲话",
-   "date": "2026-12-07",
-   "sectors": [
-    "地产",
     "基建",
     "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "领导干部会议对多个板块影响尚不确定"
-  },
-  {
-   "headline": "田野股份（920023）被预处罚，股民索赔可期",
-   "date": "2026-12-07",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "预处罚可能对证券板块产生负面影响"
-  },
-  {
-   "headline": "湘邮科技（600476）被预处罚，股民索赔可期",
-   "date": "2026-12-07",
-   "sectors": [
-    "通信"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司被预处罚，可能影响公司业绩和投资者信心"
-  },
-  {
-   "headline": "2026分析师大会12月8日启幕！重磅嘉宾齐聚，共寻中国资产估值锚点！谁将摘得金麒麟最佳分析师桂冠？",
-   "date": "2026-12-07",
-   "sectors": [
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "分析师大会对市场情绪有一定影响，但具体影响尚不确定"
-  },
-  {
-   "headline": "教育部部署做好2027届全国普通高校毕业生就业工作",
-   "date": "2026-12-07",
-   "sectors": [
-    "教育",
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "政策对教育行业有一定影响，但具体影响尚不确定"
-  },
-  {
-   "headline": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
-   "date": "2026-12-07",
-   "sectors": [
-    "半导体",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "芯片行业并购活动增加，可能推动行业整体发展"
-  },
-  {
-   "headline": "豪尔赛（002963）被预处罚，股民索赔可期",
-   "date": "2026-12-07",
-   "sectors": [
-    "半导体",
-    "芯片"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司被预处罚，可能影响公司业绩和投资者信心"
-  },
-  {
-   "headline": "中国科学院发布关于网传“中国天眼”付费参观的情况通报",
-   "date": "2026-12-07",
-   "sectors": [
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "情况通报对相关行业影响有限"
-  },
-  {
-   "headline": "CHTRP将于2026年12月7日召开会议路演",
-   "date": "2026-12-07",
-   "sectors": [
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "会议路演对市场情绪有一定影响，但具体影响尚不确定"
-  },
-  {
-   "headline": "可以盲买的勃艮第，罕见90年老藤村级，500档名家口粮",
-   "date": "2026-12-07",
-   "sectors": [
-    "食品饮料",
-    "白酒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "葡萄酒市场信息对白酒板块影响有限"
-  },
-  {
-   "headline": "李大霄：社保基金管理办法是稳定股市的重大利好",
-   "date": "2026-12-07",
-   "sectors": [
-    "传媒"
+    "水泥"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "社保基金管理办法可能稳定股市，提振市场信心"
+   "reason": "专利申请显示技术创新，利好相关板块"
   },
   {
-   "headline": "中际旭创：已完成50亿元回购股份注销 公司总股本降至11.72亿股",
-   "date": "2026-12-07",
+   "headline": "海天微电子取得全自动化光伏接线盒生产线专利",
+   "date": "2026-12-08",
    "sectors": [
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "回购股份注销对公司影响有限"
-  },
-  {
-   "headline": "苏南瑞丽航空：对当事乘务员在正常工作中遭受暴力侵害深感痛心，已同步联系外聘律所",
-   "date": "2026-12-07",
-   "sectors": [
-    "航空"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "事件涉及航空业，但影响有限"
-  },
-  {
-   "headline": "今夜利好！600673，拟最多12亿回购，全部注销！A股公司，密集公告！",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "回购注销利好券商板块"
-  },
-  {
-   "headline": "晚间利好！600673，拟最高12亿元回购，并全部注销",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "回购注销利好券商板块"
-  },
-  {
-   "headline": "科蓝软件（300663）被预处罚，股民索赔可期",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "预处罚对相关个股及板块不利"
-  },
-  {
-   "headline": "破净率上升、收益率下行，11月理财规模环比大减超6000亿元",
-   "date": "2026-12-07",
-   "sectors": [
-    "券商",
-    "银行",
-    "保险"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "理财规模减少对金融板块不利"
-  },
-  {
-   "headline": "特斯拉美股盘前一度跌超10%",
-   "date": "2026-12-07",
-   "sectors": [
-    "消费电子",
-    "苹果产业链",
-    "AI",
-    "算力",
-    "CPO",
-    "光模块",
-    "PCB",
-    "数据中心",
-    "服务器",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "商业航天",
-    "卫星互联网",
-    "固态电池",
-    "锂电",
-    "储能",
     "光伏",
     "风电",
-    "氢能源",
+    "储能"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "海曙恒通取得电动汽车用线束插接头专利，第一锁紧结构和第二锁紧结构互为备份",
+   "date": "2026-12-08",
+   "sectors": [
     "新能源汽车",
     "汽车",
-    "智能驾驶",
-    "军工",
-    "航发",
-    "船舶",
-    "化工",
-    "化肥",
-    "农药",
-    "钢铁",
-    "煤炭",
-    "有色",
-    "铜",
-    "铝",
-    "黄金",
-    "稀土",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "中国石化、中石化北京化工研究院申请负载型催化剂及其制备方法与烯烃氢甲酰化应用专利，提高了活性金属在载体表面的分散度",
+   "date": "2026-12-08",
+   "sectors": [
     "石油",
     "石化",
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
+    "燃气"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "中国十九冶取得用于悬索桥主缆除湿管线布设的施工方法专利",
+   "date": "2026-12-08",
+   "sectors": [
     "基建",
     "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "水泥"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "柔米科技取得一种防水连接器专利，有效提升了连接器在潮湿、多尘等恶劣环境下的防水防尘性能",
+   "date": "2026-12-08",
+   "sectors": [
+    "消费电子",
+    "苹果产业链",
+    "AI"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "海仞科技取得稳定套接的线缆橡胶密封组件专利，确保与锁紧环体连接的稳固性",
+   "date": "2026-12-08",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "消费电子"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "固纳材料取得一种用于电池隔膜的萃取刮液装置专利，确保膜材在刮液过程中始终保持平直无偏移状态",
+   "date": "2026-12-08",
+   "sectors": [
+    "固态电池",
+    "锂电",
+    "储能"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "专利申请显示技术创新，利好相关板块"
+  },
+  {
+   "headline": "美畅股份：拟以3000万元-6000万元回购公司股份",
+   "date": "2026-12-08",
+   "sectors": [
+    "半导体"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "特斯拉股价波动对相关产业链影响有限"
+   "reason": "回购股份对公司板块影响有限"
   },
   {
-   "headline": "瑞茂通（600180）被立案，股民索赔可期",
-   "date": "2026-12-07",
+   "headline": "财政部发布2026年记账式附息国债",
+   "date": "2026-12-08",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "国债发行对股市影响有限"
+  },
+  {
+   "headline": "豪江智能：首次回购股份3万股 成交金额30.16万元",
+   "date": "2026-12-08",
    "sectors": [
-    "物流",
-    "快递",
-    "港口"
+    "工业母机"
    ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "立案对相关个股及板块不利"
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "回购股份对公司板块影响有限"
   },
   {
-   "headline": "ST中路：12月8日起叠加实施其他风险警示，资金占用余额1023.92万元",
-   "date": "2026-12-07",
+   "headline": "裕兴股份：裕兴转债15个交易日触发，公司不向下修正转股价格",
+   "date": "2026-12-08",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "转债价格变动对股市影响有限"
+  },
+  {
+   "headline": "晶科科技：董事会9票同意变更回购股份用途并注销",
+   "date": "2026-12-08",
    "sectors": [
-    "券商",
-    "银行",
-    "保险"
+    "光伏"
    ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "风险警示对金融板块不利"
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "回购股份对公司板块影响有限"
   },
   {
-   "headline": "嘉和美康（688246）被立案，股民索赔可期",
-   "date": "2026-12-07",
+   "headline": "物产中大：拟以1亿元-2亿元回购公司股份",
+   "date": "2026-12-08",
    "sectors": [
-    "医药",
-    "CXO",
-    "创新药",
-    "中药",
-    "医疗器械"
+    "物流"
    ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "立案对相关个股及板块不利"
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "回购股份对公司板块影响有限"
   },
   {
-   "headline": "特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致",
-   "date": "2026-12-07",
+   "headline": "中自科技：拟6000万元-1亿元回购股份",
+   "date": "2026-12-08",
    "sectors": [
-    "苹果产业链",
+    "机器人"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "回购股份对公司板块影响有限"
+  },
+  {
+   "headline": "盛航股份：董事会通过2027年度不超30亿元融资额度",
+   "date": "2026-12-08",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "融资额度对公司板块影响有限"
+  },
+  {
+   "headline": "联创电子：股票交易异常波动，连续两个交易日收盘价格跌幅偏离值累计超过20% 不存在应披露未披露重大事项",
+   "date": "2026-12-08",
+   "sectors": [
     "消费电子"
    ],
    "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "合并谈判终止，对相关产业链影响有限"
-  },
-  {
-   "headline": "7个交易日斩获5板，深圳华强的华为算力概念成色几何？",
-   "date": "2026-12-07",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "华为算力概念热度提升，相关板块受提振"
-  },
-  {
-   "headline": "豪威集团拟斥资84亿“追光”，芯片大佬虞仁荣再开并购新局",
-   "date": "2026-12-07",
-   "sectors": [
-    "半导体",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "芯片行业并购活跃，板块受益"
-  },
-  {
-   "headline": "特斯拉与SpaceX正式终止合并谈判",
-   "date": "2026-12-07",
-   "sectors": [
-    "苹果产业链",
-    "消费电子"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "合并谈判终止，对相关产业链影响有限"
-  },
-  {
-   "headline": "新亚强（603155）被立案，股民索赔可期",
-   "date": "2026-12-07",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司被立案，可能影响股价及行业信心"
-  },
-  {
-   "headline": "ST中路：新增实控人关联方非经营性资金占用 公司股票将被叠加实施其他风险警示",
-   "date": "2026-12-07",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司风险增加，可能影响行业情绪"
-  },
-  {
-   "headline": "特斯拉终止与SpaceX合并谈判，盘前大跌超8%",
-   "date": "2026-12-07",
-   "sectors": [
-    "苹果产业链",
-    "消费电子"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "合并谈判终止，对相关产业链影响有限"
-  },
-  {
-   "headline": "天地源：拟2.6亿元收购高科物业100%股权",
-   "date": "2026-12-07",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "公司收购行为，对板块影响有限"
-  },
-  {
-   "headline": "翻倍牛股签下AI大单，公告回购注销，超级牛散夫妇重仓",
-   "date": "2026-12-07",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "AI领域订单增加，板块受提振"
-  },
-  {
-   "headline": "中核钛白（钛能化学，002145）投资者索赔再提交法院立案，此前已获立案",
-   "date": "2026-12-07",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司被立案，可能影响股价及行业信心"
+   "intensity": 0.2,
+   "reason": "股票波动对板块影响有限"
   }
  ],
  "scanned": 60,
- "scannedOk": 59,
+ "scannedOk": 58,
  "source": "sina-roll",
- "degraded": false,
- "blackTalk": "芯片涨嗨了，别上头，明天分化，小心点哦～😉",
- "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
+ "degraded": true,
+ "blackTalk": null,
+ "note": "⚠ 0 个分类批次整批失败、1 个批次部分损坏后抢救：板块情绪基于残缺样本（成功 58/60 条），不可作完整结论；已按 degraded 标记。"
 }

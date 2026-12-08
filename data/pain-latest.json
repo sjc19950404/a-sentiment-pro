@@ -1,107 +1,115 @@
 {
- "date": "2026-12-04",
- "prevZtCount": 37,
+ "date": "2026-12-07",
+ "prevZtCount": 51,
  "perf": {
-  "n": 37,
-  "universe": 37,
+  "n": 51,
+  "universe": 51,
   "missing": 0,
   "reliable": true,
-  "avg": 1.66,
-  "median": 3.41,
-  "lossRatio": 0.38,
-  "worst": -12.04,
-  "best": 13.08,
-  "limitUpAgain": 10,
-  "limitDown": 4,
-  "bigLoss": 6,
+  "avg": 3.51,
+  "median": 3.02,
+  "lossRatio": 0.24,
+  "worst": -6.9,
+  "best": 12.38,
+  "limitUpAgain": 13,
+  "limitDown": 0,
+  "bigLoss": 0,
   "note": null
  },
  "advance": {
   "n": 10,
-  "kept": 5,
-  "failed": 5,
-  "failRate": 0.5,
+  "kept": 4,
+  "failed": 6,
+  "failRate": 0.6,
   "byTier": {
    "2": {
-    "n": 7,
+    "n": 5,
     "kept": 3,
-    "failed": 4,
-    "failRate": 0.57
+    "failed": 2,
+    "failRate": 0.4
    },
    "3": {
     "n": 3,
-    "kept": 2,
-    "failed": 1,
-    "failRate": 0.33
+    "kept": 1,
+    "failed": 2,
+    "failRate": 0.67
    },
    "4+": {
-    "n": 0,
+    "n": 2,
     "kept": 0,
-    "failed": 0,
-    "failRate": null
+    "failed": 2,
+    "failRate": 1
    }
   },
   "reliable": true,
-  "maxLb": 3,
+  "maxLb": 4,
   "detail": [
    {
-    "code": "600198",
-    "lb": 3,
-    "chg": 4.12,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
     "code": "603232",
-    "lb": 3,
-    "chg": 10.02,
-    "kept": true,
+    "lb": 4,
+    "chg": 2.58,
+    "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
     "code": "000536",
+    "lb": 4,
+    "chg": 2.75,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "001255",
     "lb": 3,
-    "chg": 10.08,
+    "chg": -0.57,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "000555",
+    "lb": 3,
+    "chg": 3.39,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002268",
+    "lb": 3,
+    "chg": 10,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
-    "code": "002226",
+    "code": "603838",
     "lb": 2,
-    "chg": -10.05,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "000545",
-    "lb": 2,
-    "chg": -5.45,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "688489",
-    "lb": 2,
-    "chg": -5.06,
-    "kept": false,
-    "board": "star",
-    "boardLabel": "科创板"
-   },
-   {
-    "code": "603169",
-    "lb": 2,
-    "chg": -3.51,
+    "chg": 0.42,
     "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
-    "code": "002268",
+    "code": "603919",
+    "lb": 2,
+    "chg": 3.54,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "000521",
+    "lb": 2,
+    "chg": 9.96,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002855",
     "lb": 2,
     "chg": 9.99,
     "kept": true,
@@ -109,75 +117,42 @@
     "boardLabel": "深市主板"
    },
    {
-    "code": "000555",
+    "code": "603038",
     "lb": 2,
-    "chg": 10,
+    "chg": 10.02,
     "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "001255",
-    "lb": 2,
-    "chg": 10,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
+    "board": "shb",
+    "boardLabel": "沪市主板"
    }
   ],
   "note": null
  },
  "bigLoss": {
-  "n": 6,
-  "list": [
-   {
-    "code": "688709",
-    "name": "成都华微",
-    "chg": -12.04
-   },
-   {
-    "code": "002226",
-    "name": "江南化工",
-    "chg": -10.05
-   },
-   {
-    "code": "605018",
-    "name": "长华集团",
-    "chg": -10.03
-   },
-   {
-    "code": "002026",
-    "name": "山东威达",
-    "chg": -10.01
-   },
-   {
-    "code": "600895",
-    "name": "张江高科",
-    "chg": -9.99
-   },
-   {
-    "code": "300366",
-    "name": "创意信息",
-    "chg": -9.42
-   }
-  ]
+  "n": 0,
+  "list": []
  },
  "skyFloor": {
-  "n": 1,
+  "n": 2,
   "list": [
    {
-    "code": "603169",
-    "name": "兰石重装",
-    "chg": -3.51,
-    "amplitude": 16.8
+    "code": "001255",
+    "name": "博菲电气",
+    "chg": -0.57,
+    "amplitude": 19.1
+   },
+   {
+    "code": "003005",
+    "name": "竞业达",
+    "chg": -3.71,
+    "amplitude": 15.6
    }
   ]
  },
- "scanned": 37,
+ "scanned": 51,
  "verdict": {
   "level": "strong",
   "label": "接力顺畅",
-  "reason": "昨涨停今日翻绿仅 38%、高位板晋级失败 50%，赚钱效应占优"
+  "reason": "昨涨停今日翻绿仅 24%、高位板晋级失败 60%，赚钱效应占优"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -188,6 +163,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-07T13:02:48.511Z",
- "curDate": "2026-12-07"
+ "generatedAt": "2026-12-08T10:32:45.230Z",
+ "curDate": "2026-12-08"
 }
