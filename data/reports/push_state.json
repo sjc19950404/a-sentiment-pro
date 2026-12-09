@@ -2,6 +2,19 @@
  "schema_version": "1.0",
  "pushed": [
   {
+   "fingerprint": "12bb278789aef7d7_72d",
+   "type": "intraday",
+   "date": "2026-12-09",
+   "verified": {
+    "checked_at": "14:05",
+    "snapshot_at": "2026-12-09 14:05",
+    "removed": 0,
+    "degraded": false,
+    "skipped": true
+   },
+   "pushed_at": "2026-12-09T06:05:55.253Z"
+  },
+  {
    "fingerprint": "08fe4bb76e4bce2f_76e",
    "type": "intraday",
    "date": "2026-12-09",
@@ -1380,19 +1393,6 @@
    "date": "2026-11-09",
    "cfp": "84a800c8b99fe6b0_df",
    "pushed_at": "2026-11-09T10:51:12.894Z"
-  },
-  {
-   "fingerprint": "e17bae6f0953cd23_8c0",
-   "type": "intraday",
-   "date": "2026-11-09",
-   "verified": {
-    "checked_at": "14:05",
-    "snapshot_at": "2026-11-09 14:05",
-    "removed": 0,
-    "degraded": false,
-    "skipped": true
-   },
-   "pushed_at": "2026-11-09T06:05:05.485Z"
   }
  ]
 }
