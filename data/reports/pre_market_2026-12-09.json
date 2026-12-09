@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-09",
- "generated_at": "2026-12-09T00:55:06.070Z",
+ "generated_at": "2026-12-09T10:46:58.686Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -122,7 +122,7 @@
   }
  },
  "payload": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
@@ -133,9 +133,9 @@
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "climax",
-   "label": "高潮",
-   "score": 88.02,
+   "key": "ice",
+   "label": "冰点",
+   "score": 40.62,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 88.02
+   "score_adjusted": 40.62
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -155,10 +155,9 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": -0.000785,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,24 +169,23 @@
    }
   ],
   "externalStale": [
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.9412792782026769,
+  "prev_nav": 0.9451947303937555,
   "positions": {
    "targetPos": {
-    "上证指数": 0.6,
-    "深证成指": 0.2,
-    "创业板指": 0.2
+    "上证指数": 0.7,
+    "深证成指": 0.4,
+    "创业板指": 0.4
    },
-   "poolPos": 0.3333,
+   "poolPos": 0.5,
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": -0.000785,
-   "a50NightOpen": false,
-   "posGap": 0.2333,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
+   "posGap": 0.2,
    "us_close": {
     "dji": 0.006311,
     "spx": 0.004782,
@@ -197,10 +195,10 @@
     "hxc": 0.000572,
     "fxi": 0.001596
    },
-   "cnh_chgPct": -0.000105,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": 0.000315,
+   "usReady": false,
+   "usReason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -210,89 +208,89 @@
    "basis": "pain.advance.detail 昨收口径连板梯队（封板质量以晋级结果+近期上榜频次代理，个股级封单额无档案）；不含操作建议",
    "ladder": [
     {
-     "code": "603232",
-     "name": "格尔软件",
-     "lb": 4,
-     "kept": false,
-     "chg": 2.58,
-     "appearances": 28
-    },
-    {
-     "code": "000536",
-     "name": "华映科技",
-     "lb": 4,
-     "kept": false,
-     "chg": 2.75,
-     "appearances": 11
-    },
-    {
-     "code": "001255",
-     "name": "博菲电气",
-     "lb": 3,
-     "kept": false,
-     "chg": -0.57,
-     "appearances": 14
-    },
-    {
-     "code": "000555",
-     "name": "神州信息",
-     "lb": 3,
-     "kept": false,
-     "chg": 3.39,
-     "appearances": 9
-    },
-    {
      "code": "002268",
      "name": "电科网安",
+     "lb": 4,
+     "kept": true,
+     "chg": 10.02,
+     "appearances": 7
+    },
+    {
+     "code": "603038",
+     "name": "华立股份",
      "lb": 3,
-     "kept": true,
-     "chg": 10,
-     "appearances": 6
-    },
-    {
-     "code": "603838",
-     "name": "四通股份",
-     "lb": 2,
      "kept": false,
-     "chg": 0.42,
-     "appearances": 9
-    },
-    {
-     "code": "603919",
-     "name": "金徽酒",
-     "lb": 2,
-     "kept": false,
-     "chg": 3.54,
-     "appearances": 6
-    },
-    {
-     "code": "000521",
-     "name": "长虹美菱",
-     "lb": 2,
-     "kept": true,
-     "chg": 9.96,
+     "chg": -3.67,
      "appearances": 6
     },
     {
      "code": "002855",
      "name": "捷荣技术",
-     "lb": 2,
-     "kept": true,
-     "chg": 9.99,
+     "lb": 3,
+     "kept": false,
+     "chg": -1.94,
      "appearances": 16
     },
     {
-     "code": "603038",
-     "name": "华立股份",
-     "lb": 2,
+     "code": "000521",
+     "name": "长虹美菱",
+     "lb": 3,
      "kept": true,
-     "chg": 10.02,
+     "chg": 10.05,
+     "appearances": 7
+    },
+    {
+     "code": "600280",
+     "name": "中央商场",
+     "lb": 2,
+     "kept": false,
+     "chg": -2,
+     "appearances": 21
+    },
+    {
+     "code": "603080",
+     "name": "新疆火炬",
+     "lb": 2,
+     "kept": false,
+     "chg": -1.09,
      "appearances": 5
+    },
+    {
+     "code": "603273",
+     "name": "天元智能",
+     "lb": 2,
+     "kept": false,
+     "chg": 1.65,
+     "appearances": 4
+    },
+    {
+     "code": "603112",
+     "name": "华翔股份",
+     "lb": 2,
+     "kept": false,
+     "chg": 3.86,
+     "appearances": 3
+    },
+    {
+     "code": "001306",
+     "name": "夏厦精密",
+     "lb": 2,
+     "kept": false,
+     "chg": 4.77,
+     "appearances": 5
+    },
+    {
+     "code": "002868",
+     "name": "绿康生化",
+     "lb": 2,
+     "kept": false,
+     "chg": 7.82,
+     "appearances": 13
     }
    ],
    "overnight_sectors": null,
    "max_lb": 4,
-   "broken_limit_ratio": 0.18796992481203006
+   "broken_limit_ratio": 0.28378378378378377
   },
   "simulation_stock": null,
   "ma20_degraded": false,

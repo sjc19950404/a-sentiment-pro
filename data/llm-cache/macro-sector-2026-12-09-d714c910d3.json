@@ -1,0 +1,616 @@
+{
+ "kind": "llm-cache",
+ "name": "macro-sector",
+ "asOfDate": "2026-12-09",
+ "hash": "d714c910d3",
+ "cachedAt": "2026-12-09T10:37:08.840Z",
+ "events": [
+  {
+   "headline": "耐克森斥资44亿美元收购线缆厂商Viakable，股价大跌18%",
+   "date": "2026-12-09",
+   "sectors": [
+    "半导体"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "收购线缆厂商可能影响耐克森半导体业务投资"
+  },
+  {
+   "headline": "张津镭:美决议靴子将至 重点看沃什表态",
+   "date": "2026-12-09",
+   "sectors": [
+    "军工",
+    "石油"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "地缘政治紧张可能利好军工和石油板块"
+  },
+  {
+   "headline": "大众汽车发放现金奖金，鼓励员工主动离职",
+   "date": "2026-12-09",
+   "sectors": [
+    "汽车"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "员工离职对汽车行业影响有限"
+  },
+  {
+   "headline": "张尧浠:美联储12月利率决议来袭 金价反弹受阻待指引",
+   "date": "2026-12-09",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "美联储利率决议可能影响金价"
+  },
+  {
+   "headline": "途易：地缘局势严峻，公司依旧上调盈利预期",
+   "date": "2026-12-09",
+   "sectors": [
+    "航空",
+    "航运"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "地缘局势严峻可能利好航空和航运"
+  },
+  {
+   "headline": "特朗普过去24小时都忙了什么？",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "新闻内容与A股板块无直接关联"
+  },
+  {
+   "headline": "日本航空因设备故障取消逾百架国内航班",
+   "date": "2026-12-09",
+   "sectors": [
+    "航空"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "航班取消可能影响航空业"
+  },
+  {
+   "headline": "银行中期分红集中落地！红利低波ETF华泰柏瑞(512890)日成交6亿元居同类首位 机构:建议均衡配置",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "银行分红可能吸引投资者关注"
+  },
+  {
+   "headline": "胜华波IPO将于12月16日上会",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "IPO上会对相关板块影响有限"
+  },
+  {
+   "headline": "Salesforce的Claude“使用费”方案引发客户反弹",
+   "date": "2026-12-09",
+   "sectors": [
+    "软件"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "客户反弹可能影响软件行业"
+  },
+  {
+   "headline": "确成股份：拟向无锡同心慈善基金会捐赠100万元",
+   "date": "2026-12-09",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "捐赠行为对纺织服装板块影响轻微"
+  },
+  {
+   "headline": "这只港股，再跌超30%！近两天大跌近70%！",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "港股波动对A股影响不确定"
+  },
+  {
+   "headline": "南网科技：拟以5000万元—1亿元回购公司股份",
+   "date": "2026-12-09",
+   "sectors": [
+    "电力"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "回购股份可能提升公司价值，利好电力板块"
+  },
+  {
+   "headline": "多地公积金能交物业费了，你的“养房钱”有了新出处",
+   "date": "2026-12-09",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "公积金政策变化有利于地产板块"
+  },
+  {
+   "headline": "天康生物：11月生猪销售收入4.14亿元，同比下降22.47%",
+   "date": "2026-12-09",
+   "sectors": [
+    "农业",
+    "猪周期"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "生猪销售收入下降，利空农业和猪周期板块"
+  },
+  {
+   "headline": "拉加德称欧洲央行适度加息应对能源冲击 当前政策立场适宜",
+   "date": "2026-12-09",
+   "sectors": [
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "欧洲央行政策对A股金融、地产、基建板块影响尚不确定"
+  },
+  {
+   "headline": "总投资78.96亿元，文昌16个重大项目建设启动",
+   "date": "2026-12-09",
+   "sectors": [
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "重大项目建设启动，利好基建和建材板块"
+  },
+  {
+   "headline": "山路桥：子公司中标32.54亿元项目",
+   "date": "2026-12-09",
+   "sectors": [
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "中标项目有利于公司业绩，利好基建和建材板块"
+  },
+  {
+   "headline": "翘首以待！三大事件即将来袭",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻标题未明确指出事件内容，对A股影响尚不确定"
+  },
+  {
+   "headline": "南都电源：西澳100MW/200MWh储能电站并网",
+   "date": "2026-12-09",
+   "sectors": [
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "储能电站并网有利于储能行业发展，利好相关板块"
+  },
+  {
+   "headline": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
+   "date": "2026-12-09",
+   "sectors": [
+    "机器人",
+    "工业母机",
+    "低空经济"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "机器人产业链发展，相关板块受益"
+  },
+  {
+   "headline": "利好！600382，回购股份拟变更为注销！多家A股公司宣布",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司回购股份变更为注销，对A股板块影响不确定"
+  },
+  {
+   "headline": "视频|徐书楠：量化机构全球化或成必由之路，海外市场有望拓宽策略空间",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "量化机构全球化，相关板块受益"
+  },
+  {
+   "headline": "银河通用发布银河星仔ET1等多款产品，其太空舱已覆盖60城230余点位",
+   "date": "2026-12-09",
+   "sectors": [
+    "机器人",
+    "工业母机",
+    "低空经济"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "机器人产品发布，相关板块受益"
+  },
+  {
+   "headline": "鸣鸣很忙拟派特别股息，每股派息人民币9.18元",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司派发特别股息，对A股板块影响不确定"
+  },
+  {
+   "headline": "甲流药能治新冠？ 北上广30家药店调查：半数推荐错药，医生警告“可能加重病情”",
+   "date": "2026-12-09",
+   "sectors": [
+    "医药",
+    "创新药",
+    "医疗器械"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "药店推荐错药，医药板块受影响"
+  },
+  {
+   "headline": "中上协举办2026上市公司可持续发展工作交流会暨第二届可持续发展专委会成立会议",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "可持续发展会议，对A股板块影响不确定"
+  },
+  {
+   "headline": "A股新指数，明日发布",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新指数发布，对A股板块影响不确定"
+  },
+  {
+   "headline": "恒生电子中标华龙证券项目 获券商积极评价利好业务拓展",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "恒生电子中标，券商板块受益"
+  },
+  {
+   "headline": "恒生电子中标华龙证券项目 获券商积极评价股价稳升",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "恒生电子股价上涨，券商板块受益"
+  },
+  {
+   "headline": "国寿安保系统维护项目 恒生电子中标580万增厚业绩",
+   "date": "2026-12-09",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "恒生电子中标，利好相关软件及信创板块"
+  },
+  {
+   "headline": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围",
+   "date": "2026-12-09",
+   "sectors": [
+    "芯片",
+    "光模块",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "硅光芯片行业竞争加剧，利好相关芯片及光模块板块"
+  },
+  {
+   "headline": "中无人机：拟与关联方签订约37亿元无人机销售合同",
+   "date": "2026-12-09",
+   "sectors": [
+    "机器人",
+    "工业母机",
+    "低空经济"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "无人机销售合同签订，利好相关无人机及低空经济板块"
+  },
+  {
+   "headline": "图解热点：美联储将公布利率决议，高盛研判黄金走势",
+   "date": "2026-12-09",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "美联储利率决议及黄金走势研判，对黄金板块影响尚不确定"
+  },
+  {
+   "headline": "交通银行(03328)：周万阜辞任执行董事、副行长",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "高管变动，对银行板块影响尚不确定"
+  },
+  {
+   "headline": "重庆市委原常委、两江新区区委原书记罗蔺被“双开”",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "地方官员被处理，对A股板块影响有限"
+  },
+  {
+   "headline": "伊利股份：2026年中期拟每股派现0.42元",
+   "date": "2026-12-09",
+   "sectors": [
+    "食品饮料",
+    "白酒"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "伊利股份拟派现，利好食品饮料及白酒板块"
+  },
+  {
+   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
+   "date": "2026-12-09",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "君正股份营收增长，利好相关化工及化肥板块"
+  },
+  {
+   "headline": "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域",
+   "date": "2026-12-09",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片",
+    "数据中心",
+    "电力"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "阿波罗看好AI基建，利好相关AI、算力、芯片、数据中心及电力板块"
+  },
+  {
+   "headline": "华胜天成中标云数据中心磁盘扩容项目 有望巩固企业IT解决方案优势",
+   "date": "2026-12-09",
+   "sectors": [
+    "数据中心",
+    "服务器"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "数据中心和服务器需求增加，利好相关板块"
+  },
+  {
+   "headline": "华胜天成中标贵州电网项目 强化电力行业IT服务布局",
+   "date": "2026-12-09",
+   "sectors": [
+    "电力"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "电力行业IT服务需求增加，利好相关板块"
+  },
+  {
+   "headline": "图解热点：富国银行2027年看多黄金等稀缺大宗商品",
+   "date": "2026-12-09",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "看多黄金，利好黄金板块"
+  },
+  {
+   "headline": "天鸽互动(01980.HK)12月9日耗资4.56万港元回购8万股",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "回购行为，对板块影响有限"
+  },
+  {
+   "headline": "日海智能：选举陈恩为公司董事长",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司内部人事变动，对板块影响有限"
+  },
+  {
+   "headline": "Cloudflare回应网络服务故障报告：公司目前运营正常，系统未发生重大故障",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "网络服务故障已解决，对板块影响有限"
+  },
+  {
+   "headline": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
+   "date": "2026-12-09",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "生育保险参保人数增加，利好保险板块"
+  },
+  {
+   "headline": "图解热点：法兴银行预测年末黄金将迎季节性上涨",
+   "date": "2026-12-09",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "预测黄金上涨，利好黄金板块"
+  },
+  {
+   "headline": "财联社12月9日电，纳指ETF汇添富将于2026年12月10日开市起停牌，自2026年12月10日10:30起复牌，停牌期间赎回业务照常办理。",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "ETF停牌，对板块影响有限"
+  },
+  {
+   "headline": "赣锋锂业回购30.19万股A股",
+   "date": "2026-12-09",
+   "sectors": [
+    "锂电",
+    "新能源汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "回购行为，显示公司信心，利好相关板块"
+  },
+  {
+   "headline": "赣锋锂业回购30.19万股A股",
+   "date": "2026-12-09",
+   "sectors": [
+    "锂电",
+    "固态电池",
+    "稀土"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "锂业公司回购股份，显示对公司未来发展信心"
+  },
+  {
+   "headline": "华鑫股份：仪电集团签署股份转让协议，拟转让26.99%股份",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "股份转让协议，对具体板块影响尚不确定"
+  },
+  {
+   "headline": "我国元宇宙首个数字人身份标识强制国标立项",
+   "date": "2026-12-09",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "元宇宙国家标准立项，推动行业发展"
+  },
+  {
+   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
+   "date": "2026-12-09",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "公司业绩增长，利好相关板块"
+  },
+  {
+   "headline": "浪潮软件：拟续签关联交易协议及预计2027年关联交易",
+   "date": "2026-12-09",
+   "sectors": [
+    "软件",
+    "信创"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "续签关联交易协议，对具体板块影响尚不确定"
+  },
+  {
+   "headline": "安徽省政协原党组成员、副主席姚玉舟被开除党籍",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "政治事件，对股市影响有限"
+  },
+  {
+   "headline": "赣锋锂业(01772.HK)12月9日耗资1000万元回购30.19万股A股",
+   "date": "2026-12-09",
+   "sectors": [
+    "锂电",
+    "固态电池",
+    "稀土"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "锂业公司回购股份，显示对公司未来发展信心"
+  },
+  {
+   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
+   "date": "2026-12-09",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "公司业绩增长，利好相关板块"
+  },
+  {
+   "headline": "俞敏洪开课教做电商？新东方电商学堂官宣成立",
+   "date": "2026-12-09",
+   "sectors": [
+    "教育",
+    "传媒"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新东方成立电商学堂，对相关板块影响有限"
+  }
+ ],
+ "blackTalk": "军工、石油、AI今天又涨，别上头，题材高潮次日分歧大，悠着点，仓位别太满～",
+ "macro": {
+  "sentiment": 0.22,
+  "score100": 61,
+  "label": "偏多",
+  "confidence": 0.48,
+  "reason": "利好板块：军工(+0.7)、石油(+0.7)、AI(+0.7)、算力(+0.7)、芯片(+0.6)；利空板块：农业(-0.5)、猪周期(-0.5)、医药(-0.3)、创新药(-0.3)、医疗器械(-0.3)"
+ }
+}
