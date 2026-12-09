@@ -3,532 +3,145 @@
  "version": 1,
  "asOfDate": "2026-12-09",
  "newsDate": "2026-12-09",
- "generatedAt": "2026-12-09T18:37:08.839+08:00",
+ "generatedAt": "2026-12-09T21:07:49.048+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "macro": {
-  "sentiment": 0.22,
-  "score100": 61,
-  "label": "偏多",
-  "confidence": 0.48,
-  "reason": "利好板块：军工(+0.7)、石油(+0.7)、AI(+0.7)、算力(+0.7)、芯片(+0.6)；利空板块：农业(-0.5)、猪周期(-0.5)、医药(-0.3)、创新药(-0.3)、医疗器械(-0.3)"
+  "sentiment": 0.07,
+  "score100": 53,
+  "label": "中性",
+  "confidence": 0.39,
+  "reason": "利好板块：创新药(+0.5)、CXO(+0.5)、芯片(+0.38)、新能源汽车(+0.35)、智能驾驶(+0.35)；利空板块：地产(-0.5)"
  },
  "sectors": [
   {
-   "sector": "军工",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "张津镭:美决议靴子将至 重点看沃什表态"
-   ]
-  },
-  {
-   "sector": "石油",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "张津镭:美决议靴子将至 重点看沃什表态"
-   ]
-  },
-  {
-   "sector": "AI",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域"
-   ]
-  },
-  {
-   "sector": "算力",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域"
-   ]
-  },
-  {
-   "sector": "芯片",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围",
-    "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域"
-   ]
-  },
-  {
-   "sector": "数据中心",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域",
-    "华胜天成中标云数据中心磁盘扩容项目 有望巩固企业IT解决方案优势"
-   ]
-  },
-  {
-   "sector": "电力",
-   "score": 0.57,
-   "score100": 78,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南网科技：拟以5000万元—1亿元回购公司股份",
-    "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域",
-    "华胜天成中标贵州电网项目 强化电力行业IT服务布局"
-   ]
-  },
-  {
-   "sector": "机器人",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
-    "银河通用发布银河星仔ET1等多款产品，其太空舱已覆盖60城230余点位",
-    "中无人机：拟与关联方签订约37亿元无人机销售合同"
-   ]
-  },
-  {
-   "sector": "工业母机",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
-    "银河通用发布银河星仔ET1等多款产品，其太空舱已覆盖60城230余点位",
-    "中无人机：拟与关联方签订约37亿元无人机销售合同"
-   ]
-  },
-  {
-   "sector": "低空经济",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
-    "银河通用发布银河星仔ET1等多款产品，其太空舱已覆盖60城230余点位",
-    "中无人机：拟与关联方签订约37亿元无人机销售合同"
-   ]
-  },
-  {
-   "sector": "锂电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "赣锋锂业回购30.19万股A股",
-    "赣锋锂业回购30.19万股A股",
-    "赣锋锂业(01772.HK)12月9日耗资1000万元回购30.19万股A股"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "总投资78.96亿元，文昌16个重大项目建设启动",
-    "山路桥：子公司中标32.54亿元项目"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "总投资78.96亿元，文昌16个重大项目建设启动",
-    "山路桥：子公司中标32.54亿元项目"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "总投资78.96亿元，文昌16个重大项目建设启动",
-    "山路桥：子公司中标32.54亿元项目"
-   ]
-  },
-  {
-   "sector": "新能源汽车",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南都电源：西澳100MW/200MWh储能电站并网",
-    "赣锋锂业回购30.19万股A股"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "国寿安保系统维护项目 恒生电子中标580万增厚业绩",
-    "我国元宇宙首个数字人身份标识强制国标立项"
-   ]
-  },
-  {
-   "sector": "固态电池",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "赣锋锂业回购30.19万股A股",
-    "赣锋锂业(01772.HK)12月9日耗资1000万元回购30.19万股A股"
-   ]
-  },
-  {
-   "sector": "稀土",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "赣锋锂业回购30.19万股A股",
-    "赣锋锂业(01772.HK)12月9日耗资1000万元回购30.19万股A股"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "途易：地缘局势严峻，公司依旧上调盈利预期"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": -0.5,
-   "score100": 25,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "天康生物：11月生猪销售收入4.14亿元，同比下降22.47%"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": -0.5,
-   "score100": 25,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "天康生物：11月生猪销售收入4.14亿元，同比下降22.47%"
-   ]
-  },
-  {
-   "sector": "储能",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南都电源：西澳100MW/200MWh储能电站并网"
-   ]
-  },
-  {
-   "sector": "光伏",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南都电源：西澳100MW/200MWh储能电站并网"
-   ]
-  },
-  {
-   "sector": "风电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南都电源：西澳100MW/200MWh储能电站并网"
-   ]
-  },
-  {
-   "sector": "氢能源",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "南都电源：西澳100MW/200MWh储能电站并网"
-   ]
-  },
-  {
-   "sector": "光模块",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围"
-   ]
-  },
-  {
-   "sector": "服务器",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "华胜天成中标云数据中心磁盘扩容项目 有望巩固企业IT解决方案优势"
-   ]
-  },
-  {
-   "sector": "保险",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险"
-   ]
-  },
-  {
-   "sector": "化工",
-   "score": 0.47,
-   "score100": 73,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%"
-   ]
-  },
-  {
-   "sector": "化肥",
-   "score": 0.47,
-   "score100": 73,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%"
-   ]
-  },
-  {
-   "sector": "农药",
-   "score": 0.47,
-   "score100": 73,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-    "君正股份加速拓展利基市场 前三季度营收同比增长106.66%"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.33,
-   "score100": 67,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "拉加德称欧洲央行适度加息应对能源冲击 当前政策立场适宜",
-    "总投资78.96亿元，文昌16个重大项目建设启动",
-    "山路桥：子公司中标32.54亿元项目"
-   ]
-  },
-  {
-   "sector": "信创",
-   "score": 0.33,
-   "score100": 67,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "国寿安保系统维护项目 恒生电子中标580万增厚业绩",
-    "我国元宇宙首个数字人身份标识强制国标立项",
-    "浪潮软件：拟续签关联交易协议及预计2027年关联交易"
-   ]
-  },
-  {
-   "sector": "医药",
-   "score": -0.3,
-   "score100": 35,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "甲流药能治新冠？ 北上广30家药店调查：半数推荐错药，医生警告“可能加重病情”"
-   ]
-  },
-  {
    "sector": "创新药",
-   "score": -0.3,
-   "score100": 35,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "甲流药能治新冠？ 北上广30家药店调查：半数推荐错药，医生警告“可能加重病情”"
-   ]
-  },
-  {
-   "sector": "医疗器械",
-   "score": -0.3,
-   "score100": 35,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "甲流药能治新冠？ 北上广30家药店调查：半数推荐错药，医生警告“可能加重病情”"
-   ]
-  },
-  {
-   "sector": "食品饮料",
-   "score": 0.3,
-   "score100": 65,
+   "score": 0.5,
+   "score100": 75,
    "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "伊利股份：2026年中期拟每股派现0.42元"
+    "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光"
    ]
   },
   {
-   "sector": "白酒",
-   "score": 0.3,
-   "score100": 65,
+   "sector": "CXO",
+   "score": 0.5,
+   "score100": 75,
    "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "伊利股份：2026年中期拟每股派现0.42元"
-   ]
-  },
-  {
-   "sector": "券商",
-   "score": 0.28,
-   "score100": 64,
-   "newsCount": 4,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "视频|徐书楠：量化机构全球化或成必由之路，海外市场有望拓宽策略空间",
-    "恒生电子中标华龙证券项目 获券商积极评价利好业务拓展",
-    "恒生电子中标华龙证券项目 获券商积极评价股价稳升",
-    "华鑫股份：仪电集团签署股份转让协议，拟转让26.99%股份"
-   ]
-  },
-  {
-   "sector": "银行",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "银行中期分红集中落地！红利低波ETF华泰柏瑞(512890)日成交6亿元居同类首位 机构:建议均衡配置",
-    "交通银行(03328)：周万阜辞任执行董事、副行长"
+    "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光"
    ]
   },
   {
    "sector": "地产",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "负债超3400亿元，中国最大房地产企业重整案，进入表决倒计时"
+   ]
+  },
+  {
+   "sector": "芯片",
+   "score": 0.38,
+   "score100": 69,
+   "newsCount": 4,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+    "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常",
+    "量子科技牛股紧急提示，股价9日涨超100%",
+    "罕见！长进光子拟更换审计机构，头部大所立信发函恳请续聘，发生了什么？"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 4,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "智能驾驶",
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 4,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "半导体",
+   "score": 0.3,
+   "score100": 65,
+   "newsCount": 5,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "库克该出席白宫听证吗？美联储独立性面临检验",
+    "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+    "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常",
+    "量子科技牛股紧急提示，股价9日涨超100%"
+   ]
+  },
+  {
+   "sector": "AI",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 4,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+    "HappyWan发布，火山引擎被曝以Seedance 3.0首发权施压客户“二选一”？销售人士回应",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "算力",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 4,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+    "HappyWan发布，火山引擎被曝以Seedance 3.0首发权施压客户“二选一”？销售人士回应",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "固态电池",
    "score": 0.25,
    "score100": 63,
    "newsCount": 2,
@@ -536,68 +149,374 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "多地公积金能交物业费了，你的“养房钱”有了新出处",
-    "拉加德称欧洲央行适度加息应对能源冲击 当前政策立场适宜"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "德冠新材：正积极推进锂电池绝缘膜技术开发进程与送样认证进度"
    ]
   },
   {
-   "sector": "黄金",
-   "score": 0.22,
-   "score100": 61,
-   "newsCount": 4,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 1,
-   "headlines": [
-    "张尧浠:美联储12月利率决议来袭 金价反弹受阻待指引",
-    "图解热点：美联储将公布利率决议，高盛研判黄金走势",
-    "图解热点：富国银行2027年看多黄金等稀缺大宗商品",
-    "图解热点：法兴银行预测年末黄金将迎季节性上涨"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.18,
-   "score100": 59,
-   "newsCount": 4,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 1,
-   "headlines": [
-    "Salesforce的Claude“使用费”方案引发客户反弹",
-    "国寿安保系统维护项目 恒生电子中标580万增厚业绩",
-    "我国元宇宙首个数字人身份标识强制国标立项",
-    "浪潮软件：拟续签关联交易协议及预计2027年关联交易"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0.1,
-   "score100": 55,
+   "sector": "锂电",
+   "score": 0.25,
+   "score100": 63,
    "newsCount": 2,
    "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
+   "bearish": 0,
+   "neutral": 1,
    "headlines": [
-    "途易：地缘局势严峻，公司依旧上调盈利预期",
-    "日本航空因设备故障取消逾百架国内航班"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "德冠新材：正积极推进锂电池绝缘膜技术开发进程与送样认证进度"
    ]
   },
   {
-   "sector": "半导体",
-   "score": 0.05,
-   "score100": 53,
+   "sector": "储能",
+   "score": 0.25,
+   "score100": 63,
    "newsCount": 2,
    "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
+   "bearish": 0,
+   "neutral": 1,
    "headlines": [
-    "耐克森斥资44亿美元收购线缆厂商Viakable，股价大跌18%",
-    "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "德冠新材：正积极推进锂电池绝缘膜技术开发进程与送样认证进度"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "开创光伏新价值——爱旭董事长陈刚在2026全球BC峰会发表主题演讲"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "开创光伏新价值——爱旭董事长陈刚在2026全球BC峰会发表主题演讲"
    ]
   },
   {
    "sector": "汽车",
+   "score": 0.18,
+   "score100": 59,
+   "newsCount": 5,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "德国裁员力度加大，大众汽车监事会将审议奥迪美国建厂计划",
+    "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常",
+    "备胎正在从新车上消失，而车主往往不知情",
+    "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站"
+   ]
+  },
+  {
+   "sector": "保险",
+   "score": -0.18,
+   "score100": 41,
+   "newsCount": 5,
+   "bullish": 0,
+   "bearish": 3,
+   "neutral": 2,
+   "headlines": [
+    "Q披露倒计时：若再度逾期，公司将面临合规风险",
+    "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+    "以“顾问”名义收受财物，最高检披露原中国银保监会法规部副主任张劲松受贿一案细节",
+    "国寿寿险和田分公司等被罚11万元：销售业务管理不到位"
+   ]
+  },
+  {
+   "sector": "零售",
+   "score": -0.15,
+   "score100": 43,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "Lululemon关停鞋类业务、下调业绩指引，假日季销售疲软",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "化工",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "富淼科技：2026年上半年营收7.13亿元 净利同比增长"
+   ]
+  },
+  {
+   "sector": "化肥",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "富淼科技：2026年上半年营收7.13亿元 净利同比增长"
+   ]
+  },
+  {
+   "sector": "农药",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "富淼科技：2026年上半年营收7.13亿元 净利同比增长"
+   ]
+  },
+  {
+   "sector": "钢铁",
+   "score": 0.13,
+   "score100": 57,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "鞍钢股份：凌钢股份拟2717.27万元增资凌源绿金持股51%",
+    "鞍钢股份：通过绿金（凌源）再生资源增资扩股议案",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "Q披露倒计时：若再度逾期，公司将面临合规风险",
+    "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+    "最高100亿元！300442，拟用闲置自有资金委托理财"
+   ]
+  },
+  {
+   "sector": "银行",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 12,
+   "bullish": 3,
+   "bearish": 3,
+   "neutral": 6,
+   "headlines": [
+    "Q披露倒计时：若再度逾期，公司将面临合规风险",
+    "常熟银行：陆水琴董事任职资格获核准",
+    "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+    "苏农银行：华晓董事任职资格获核准"
+   ]
+  },
+  {
+   "sector": "通信",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "SpaceX称：AT&T、威瑞森与T‑Mobile对星链移动业务感到恐慌",
+    "海能达：法院判令2027年1月27日前支付9050万美元现金并配套资产",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "运营商",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "SpaceX称：AT&T、威瑞森与T‑Mobile对星链移动业务感到恐慌",
+    "海能达：法院判令2027年1月27日前支付9050万美元现金并配套资产",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "软件",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "甲骨文的三人领导架构如何分权",
+    "HappyWan发布，火山引擎被曝以Seedance 3.0首发权施压客户“二选一”？销售人士回应",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "张雪谈家电创新：当老外不再觉得我们“廉价”时，才能进入“正循环”",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "卫星互联网",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "SpaceX称：AT&T、威瑞森与T‑Mobile对星链移动业务感到恐慌",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "工业母机",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "德国裁员力度加大，大众汽车监事会将审议奥迪美国建厂计划",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "计算机",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "甲骨文的三人领导架构如何分权",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "旅游",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "罗里・麦克罗伊参股的高尔夫球场运营商达成近20亿美元交易",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "黄金",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "黄力晨:黄金保持区间震荡 等待利率决议指引方向",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "建材",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "鞍钢股份：凌钢股份拟2717.27万元增资凌源绿金持股51%",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "水泥",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "鞍钢股份：凌钢股份拟2717.27万元增资凌源绿金持股51%",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "农业",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "中国—玻利维亚经贸混委会第16次会议在京召开",
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "光模块",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "明阳电路：筹划发行H股并在香港联交所上市"
+   ]
+  },
+  {
+   "sector": "PCB",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里",
+    "明阳电路：筹划发行H股并在香港联交所上市"
+   ]
+  },
+  {
+   "sector": "消费电子",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -605,7 +524,319 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "大众汽车发放现金奖金，鼓励员工主动离职"
+    "库克该出席白宫听证吗？美联储独立性面临检验"
+   ]
+  },
+  {
+   "sector": "苹果产业链",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "库克该出席白宫听证吗？美联储独立性面临检验"
+   ]
+  },
+  {
+   "sector": "CPO",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "数据中心",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "服务器",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "机器人",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "低空经济",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "商业航天",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "氢能源",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "军工",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "航发",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "船舶",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "煤炭",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "有色",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "铜",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "铝",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "稀土",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "石油",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "石化",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "燃气",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "电力",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "火电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "水电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "核电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "绿电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "工程机械",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
    ]
   },
   {
@@ -617,11 +848,11 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "确成股份：拟向无锡同心慈善基金会捐赠100万元"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
    ]
   },
   {
-   "sector": "教育",
+   "sector": "种业",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -629,7 +860,19 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "俞敏洪开课教做电商？新东方电商学堂官宣成立"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "猪周期",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
    ]
   },
   {
@@ -641,546 +884,820 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "俞敏洪开课教做电商？新东方电商学堂官宣成立"
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "游戏",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "出版",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "教育",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "信创",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "网络安全",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "6G",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "快递",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "港口",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "航空",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "免税",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "美容护理",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "玉渊谭天：人工智能时代每个人的机遇在哪里"
+   ]
+  },
+  {
+   "sector": "食品饮料",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "大手笔分红！伊利股份10派4.2元，超26亿元中期红包下周到账"
+   ]
+  },
+  {
+   "sector": "白酒",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "大手笔分红！伊利股份10派4.2元，超26亿元中期红包下周到账"
    ]
   }
  ],
  "events": [
   {
-   "headline": "耐克森斥资44亿美元收购线缆厂商Viakable，股价大跌18%",
+   "headline": "张雪谈家电创新：当老外不再觉得我们“廉价”时，才能进入“正循环”",
    "date": "2026-12-09",
    "sectors": [
-    "半导体"
+    "家电"
    ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "收购线缆厂商可能影响耐克森半导体业务投资"
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "新闻涉及家电行业创新，但未明确提及具体影响"
   },
   {
-   "headline": "张津镭:美决议靴子将至 重点看沃什表态",
+   "headline": "SpaceX称：AT&T、威瑞森与T‑Mobile对星链移动业务感到恐慌",
    "date": "2026-12-09",
    "sectors": [
-    "军工",
-    "石油"
+    "通信",
+    "运营商",
+    "卫星互联网"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及卫星互联网领域，但未明确提及对A股影响"
+  },
+  {
+   "headline": "德国裁员力度加大，大众汽车监事会将审议奥迪美国建厂计划",
+   "date": "2026-12-09",
+   "sectors": [
+    "汽车",
+    "工业母机"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及汽车行业，但未明确提及对A股影响"
+  },
+  {
+   "headline": "Q披露倒计时：若再度逾期，公司将面临合规风险",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及金融行业，但未明确提及对A股影响"
+  },
+  {
+   "headline": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+   "date": "2026-12-09",
+   "sectors": [
+    "AI",
+    "算力",
+    "创新药",
+    "CXO"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "地缘政治紧张可能利好军工和石油板块"
+   "intensity": 0.5,
+   "reason": "新闻涉及创新领域，可能利好相关板块"
   },
   {
-   "headline": "大众汽车发放现金奖金，鼓励员工主动离职",
+   "headline": "常熟银行：陆水琴董事任职资格获核准",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及银行行业，但未明确提及对A股影响"
+  },
+  {
+   "headline": "库克该出席白宫听证吗？美联储独立性面临检验",
+   "date": "2026-12-09",
+   "sectors": [
+    "消费电子",
+    "苹果产业链",
+    "半导体"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及消费电子行业，但未明确提及对A股影响"
+  },
+  {
+   "headline": "谷歌量子AI论文估算：未来量子计算机约21秒即可还原比特币私钥",
+   "date": "2026-12-09",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "新闻涉及AI和半导体行业，可能利好相关板块"
+  },
+  {
+   "headline": "小鹏副总裁于涛回应芯片关切：两代图灵芯片均已获BIS的CCATS分类认证，当前生产及供应链一切正常",
+   "date": "2026-12-09",
+   "sectors": [
+    "汽车",
+    "芯片",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "新闻涉及汽车芯片行业，可能利好相关板块"
+  },
+  {
+   "headline": "一个大涨、一个跌停：*ST九鼎、*ST瑞茂同晚提示风险，退市警报都在响",
+   "date": "2026-12-09",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及金融行业，但未明确提及对A股影响"
+  },
+  {
+   "headline": "苏农银行：华晓董事任职资格获核准",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个别银行董事变动，对板块影响轻微"
+  },
+  {
+   "headline": "甲骨文的三人领导架构如何分权",
+   "date": "2026-12-09",
+   "sectors": [
+    "软件",
+    "计算机"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "企业内部架构调整，对相关板块影响有限"
+  },
+  {
+   "headline": "苏农银行：董事熊凛因工作变动辞任",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个别银行董事变动，对板块影响轻微"
+  },
+  {
+   "headline": "贵阳银行：拟向控股子公司广元市贵商村镇银行增资2.18亿元",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行增资扩股，显示积极发展态度"
+  },
+  {
+   "headline": "备胎正在从新车上消失，而车主往往不知情",
    "date": "2026-12-09",
    "sectors": [
     "汽车"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "员工离职对汽车行业影响有限"
+   "reason": "汽车行业技术变化，对板块影响有限"
   },
   {
-   "headline": "张尧浠:美联储12月利率决议来袭 金价反弹受阻待指引",
+   "headline": "量子科技牛股紧急提示，股价9日涨超100%",
    "date": "2026-12-09",
    "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "美联储利率决议可能影响金价"
-  },
-  {
-   "headline": "途易：地缘局势严峻，公司依旧上调盈利预期",
-   "date": "2026-12-09",
-   "sectors": [
-    "航空",
-    "航运"
+    "半导体",
+    "芯片"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "地缘局势严峻可能利好航空和航运"
+   "reason": "量子科技股价上涨，带动相关板块"
   },
   {
-   "headline": "特朗普过去24小时都忙了什么？",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "新闻内容与A股板块无直接关联"
-  },
-  {
-   "headline": "日本航空因设备故障取消逾百架国内航班",
+   "headline": "最高100亿元！300442，拟用闲置自有资金委托理财",
    "date": "2026-12-09",
    "sectors": [
-    "航空"
+    "券商",
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "企业理财行为，利好相关板块"
+  },
+  {
+   "headline": "HappyWan发布，火山引擎被曝以Seedance 3.0首发权施压客户“二选一”？销售人士回应",
+   "date": "2026-12-09",
+   "sectors": [
+    "AI",
+    "算力",
+    "软件"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "行业竞争动态，对板块影响有限"
+  },
+  {
+   "headline": "罗里・麦克罗伊参股的高尔夫球场运营商达成近20亿美元交易",
+   "date": "2026-12-09",
+   "sectors": [
+    "旅游"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "体育行业交易，对相关板块影响有限"
+  },
+  {
+   "headline": "Lululemon关停鞋类业务、下调业绩指引，假日季销售疲软",
+   "date": "2026-12-09",
+   "sectors": [
+    "零售"
    ],
    "direction": "negative",
    "intensity": 0.3,
-   "reason": "航班取消可能影响航空业"
+   "reason": "零售行业业绩下滑，对板块产生负面影响"
   },
   {
-   "headline": "银行中期分红集中落地！红利低波ETF华泰柏瑞(512890)日成交6亿元居同类首位 机构:建议均衡配置",
+   "headline": "北欧斯安银行（SEB）任命约纳斯・阿尔斯特伦为首席执行官",
    "date": "2026-12-09",
    "sectors": [
     "银行"
    ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "银行分红可能吸引投资者关注"
-  },
-  {
-   "headline": "胜华波IPO将于12月16日上会",
-   "date": "2026-12-09",
-   "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "IPO上会对相关板块影响有限"
+   "reason": "银行板块人事变动，影响有限"
   },
   {
-   "headline": "Salesforce的Claude“使用费”方案引发客户反弹",
+   "headline": "黄力晨:黄金保持区间震荡 等待利率决议指引方向",
    "date": "2026-12-09",
    "sectors": [
-    "软件"
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "黄金价格波动，影响有限"
+  },
+  {
+   "headline": "以“顾问”名义收受财物，最高检披露原中国银保监会法规部副主任张劲松受贿一案细节",
+   "date": "2026-12-09",
+   "sectors": [
+    "保险",
+    "银行"
    ],
    "direction": "negative",
    "intensity": 0.3,
-   "reason": "客户反弹可能影响软件行业"
+   "reason": "银保监会官员受贿，影响保险和银行业形象"
   },
   {
-   "headline": "确成股份：拟向无锡同心慈善基金会捐赠100万元",
-   "date": "2026-12-09",
-   "sectors": [
-    "纺织服装"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "捐赠行为对纺织服装板块影响轻微"
-  },
-  {
-   "headline": "这只港股，再跌超30%！近两天大跌近70%！",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "港股波动对A股影响不确定"
-  },
-  {
-   "headline": "南网科技：拟以5000万元—1亿元回购公司股份",
-   "date": "2026-12-09",
-   "sectors": [
-    "电力"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "回购股份可能提升公司价值，利好电力板块"
-  },
-  {
-   "headline": "多地公积金能交物业费了，你的“养房钱”有了新出处",
+   "headline": "负债超3400亿元，中国最大房地产企业重整案，进入表决倒计时",
    "date": "2026-12-09",
    "sectors": [
     "地产"
    ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "公积金政策变化有利于地产板块"
-  },
-  {
-   "headline": "天康生物：11月生猪销售收入4.14亿元，同比下降22.47%",
-   "date": "2026-12-09",
-   "sectors": [
-    "农业",
-    "猪周期"
-   ],
    "direction": "negative",
    "intensity": 0.5,
-   "reason": "生猪销售收入下降，利空农业和猪周期板块"
+   "reason": "房地产企业重整，影响地产板块"
   },
   {
-   "headline": "拉加德称欧洲央行适度加息应对能源冲击 当前政策立场适宜",
-   "date": "2026-12-09",
-   "sectors": [
-    "地产",
-    "基建"
-   ],
-   "direction": "neutral",
-   "intensity": 0.4,
-   "reason": "欧洲央行政策对A股金融、地产、基建板块影响尚不确定"
-  },
-  {
-   "headline": "总投资78.96亿元，文昌16个重大项目建设启动",
-   "date": "2026-12-09",
-   "sectors": [
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "重大项目建设启动，利好基建和建材板块"
-  },
-  {
-   "headline": "山路桥：子公司中标32.54亿元项目",
-   "date": "2026-12-09",
-   "sectors": [
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "中标项目有利于公司业绩，利好基建和建材板块"
-  },
-  {
-   "headline": "翘首以待！三大事件即将来袭",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "新闻标题未明确指出事件内容，对A股影响尚不确定"
-  },
-  {
-   "headline": "南都电源：西澳100MW/200MWh储能电站并网",
-   "date": "2026-12-09",
-   "sectors": [
-    "储能",
-    "光伏",
-    "风电",
-    "氢能源",
-    "新能源汽车"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "储能电站并网有利于储能行业发展，利好相关板块"
-  },
-  {
-   "headline": "银河通用王鹤：要做机器人界的“果链”，下游交给二次开发者",
-   "date": "2026-12-09",
-   "sectors": [
-    "机器人",
-    "工业母机",
-    "低空经济"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "机器人产业链发展，相关板块受益"
-  },
-  {
-   "headline": "利好！600382，回购股份拟变更为注销！多家A股公司宣布",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司回购股份变更为注销，对A股板块影响不确定"
-  },
-  {
-   "headline": "视频|徐书楠：量化机构全球化或成必由之路，海外市场有望拓宽策略空间",
-   "date": "2026-12-09",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "量化机构全球化，相关板块受益"
-  },
-  {
-   "headline": "银河通用发布银河星仔ET1等多款产品，其太空舱已覆盖60城230余点位",
-   "date": "2026-12-09",
-   "sectors": [
-    "机器人",
-    "工业母机",
-    "低空经济"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "机器人产品发布，相关板块受益"
-  },
-  {
-   "headline": "鸣鸣很忙拟派特别股息，每股派息人民币9.18元",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司派发特别股息，对A股板块影响不确定"
-  },
-  {
-   "headline": "甲流药能治新冠？ 北上广30家药店调查：半数推荐错药，医生警告“可能加重病情”",
-   "date": "2026-12-09",
-   "sectors": [
-    "医药",
-    "创新药",
-    "医疗器械"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "药店推荐错药，医药板块受影响"
-  },
-  {
-   "headline": "中上协举办2026上市公司可持续发展工作交流会暨第二届可持续发展专委会成立会议",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "可持续发展会议，对A股板块影响不确定"
-  },
-  {
-   "headline": "A股新指数，明日发布",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "新指数发布，对A股板块影响不确定"
-  },
-  {
-   "headline": "恒生电子中标华龙证券项目 获券商积极评价利好业务拓展",
-   "date": "2026-12-09",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "恒生电子中标，券商板块受益"
-  },
-  {
-   "headline": "恒生电子中标华龙证券项目 获券商积极评价股价稳升",
-   "date": "2026-12-09",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "恒生电子股价上涨，券商板块受益"
-  },
-  {
-   "headline": "国寿安保系统维护项目 恒生电子中标580万增厚业绩",
-   "date": "2026-12-09",
-   "sectors": [
-    "计算机",
-    "软件",
-    "信创"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "恒生电子中标，利好相关软件及信创板块"
-  },
-  {
-   "headline": "硅光芯片赛道暗战：中际旭创、新易盛自研，羲禾科技等第三方厂商突围",
-   "date": "2026-12-09",
-   "sectors": [
-    "芯片",
-    "光模块",
-    "半导体"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "硅光芯片行业竞争加剧，利好相关芯片及光模块板块"
-  },
-  {
-   "headline": "中无人机：拟与关联方签订约37亿元无人机销售合同",
-   "date": "2026-12-09",
-   "sectors": [
-    "机器人",
-    "工业母机",
-    "低空经济"
-   ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "无人机销售合同签订，利好相关无人机及低空经济板块"
-  },
-  {
-   "headline": "图解热点：美联储将公布利率决议，高盛研判黄金走势",
-   "date": "2026-12-09",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "美联储利率决议及黄金走势研判，对黄金板块影响尚不确定"
-  },
-  {
-   "headline": "交通银行(03328)：周万阜辞任执行董事、副行长",
+   "headline": "10家银行拿下最高评级 | ESG",
    "date": "2026-12-09",
    "sectors": [
     "银行"
    ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "高管变动，对银行板块影响尚不确定"
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行获得高评级，提升行业信心"
   },
   {
-   "headline": "重庆市委原常委、两江新区区委原书记罗蔺被“双开”",
+   "headline": "海能达：法院判令2027年1月27日前支付9050万美元现金并配套资产",
+   "date": "2026-12-09",
+   "sectors": [
+    "通信",
+    "运营商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "通信运营商支付款项，影响有限"
+  },
+  {
+   "headline": "视频 | 真没辙了！韩国男星自曝炒股赔光全部身家 “早知道不炒股了 ”准备打零工",
    "date": "2026-12-09",
    "sectors": [],
    "direction": "neutral",
    "intensity": 0.1,
-   "reason": "地方官员被处理，对A股板块影响有限"
+   "reason": "个人炒股亏损，对A股无直接影响"
   },
   {
-   "headline": "伊利股份：2026年中期拟每股派现0.42元",
+   "headline": "罕见！长进光子拟更换审计机构，头部大所立信发函恳请续聘，发生了什么？",
+   "date": "2026-12-09",
+   "sectors": [
+    "半导体",
+    "芯片"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "半导体企业更换审计机构，影响有限"
+  },
+  {
+   "headline": "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+   "date": "2026-12-09",
+   "sectors": [
+    "新能源汽车",
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "新能源汽车建设充电站，利好相关板块"
+  },
+  {
+   "headline": "鞍钢股份：凌钢股份拟2717.27万元增资凌源绿金持股51%",
+   "date": "2026-12-09",
+   "sectors": [
+    "钢铁",
+    "建材",
+    "水泥"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "钢铁企业增资，影响有限"
+  },
+  {
+   "headline": "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+   "date": "2026-12-09",
+   "sectors": [
+    "新能源汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "欧洲市场扩张，提升新能源汽车销量预期"
+  },
+  {
+   "headline": "鞍钢股份：通过绿金（凌源）再生资源增资扩股议案",
+   "date": "2026-12-09",
+   "sectors": [
+    "钢铁"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "增资扩股可能提升公司盈利能力"
+  },
+  {
+   "headline": "中国—玻利维亚经贸混委会第16次会议在京召开",
+   "date": "2026-12-09",
+   "sectors": [
+    "农业"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "会议内容尚不明确，影响尚不确定"
+  },
+  {
+   "headline": "图解热点：用户反映信用卡集中降额 系银行动态风控",
+   "date": "2026-12-09",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "信用卡降额可能影响银行业绩"
+  },
+  {
+   "headline": "温尼巴格实业将于2026年12月16日召开年度股东大会",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司内部事件，对A股影响有限"
+  },
+  {
+   "headline": "DVLT将于2026年12月16日召开年度股东大会",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司内部事件，对A股影响有限"
+  },
+  {
+   "headline": "Bel Fuse Inc将于2026年12月16日召开会议路演",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司内部事件，对A股影响有限"
+  },
+  {
+   "headline": "比亚迪：目标于2027年底前在欧洲30多个国家建设3000座闪充站",
+   "date": "2026-12-09",
+   "sectors": [
+    "新能源汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "欧洲市场扩张，提升新能源汽车销量预期"
+  },
+  {
+   "headline": "杰克亨利宣布每股派息0.61美元，除息日为2026年12月9日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "派息事件，对A股影响有限"
+  },
+  {
+   "headline": "百通公司宣布每股派息0.05美元，除息日为2026年12月10日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "伊士曼宣布每股派息0.85美元，除息日为2026年12月14日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "JBTM宣布每股派息0.1美元，除息日为2026年12月14日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "铱星通讯宣布每股派息0.16美元，除息日为2026年12月15日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "Northrim BanCorp Inc宣布每股派息0.17美元，除息日为2026年12月16日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "First Guaranty Bancshares  Inc宣布每股派息0.01美元，除息日为2026年12月28日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "美国电塔宣布每股派息1.79美元，除息日为2026年12月29日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "National Fuel Gas Co宣布每股派息0.555美元，除息日为2026年12月31日",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "派息对A股板块影响中性"
+  },
+  {
+   "headline": "玉渊谭天：人工智能时代每个人的机遇在哪里",
+   "date": "2026-12-09",
+   "sectors": [
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB",
+    "数据中心",
+    "服务器",
+    "机器人",
+    "工业母机",
+    "低空经济",
+    "商业航天",
+    "卫星互联网",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "neutral",
+   "intensity": 0.5,
+   "reason": "文章探讨AI时代机遇，对相关板块影响中性"
+  },
+  {
+   "headline": "大手笔分红！伊利股份10派4.2元，超26亿元中期红包下周到账",
    "date": "2026-12-09",
    "sectors": [
     "食品饮料",
     "白酒"
    ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "分红对伊利股份及食品饮料板块影响中性"
+  },
+  {
+   "headline": "德冠新材：正积极推进锂电池绝缘膜技术开发进程与送样认证进度",
+   "date": "2026-12-09",
+   "sectors": [
+    "固态电池",
+    "锂电",
+    "储能"
+   ],
    "direction": "positive",
+   "intensity": 0.5,
+   "reason": "锂电池技术进步，利好相关产业链"
+  },
+  {
+   "headline": "政治不确定性 + 预算博弈，法国债券市场重回震荡",
+   "date": "2026-12-09",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "法国债券市场波动，对A股影响有限"
+  },
+  {
+   "headline": "明阳电路：筹划发行H股并在香港联交所上市",
+   "date": "2026-12-09",
+   "sectors": [
+    "PCB",
+    "光模块"
+   ],
+   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "伊利股份拟派现，利好食品饮料及白酒板块"
+   "reason": "公司上市计划，对板块影响有限"
   },
   {
-   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-   "date": "2026-12-09",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "君正股份营收增长，利好相关化工及化肥板块"
-  },
-  {
-   "headline": "图解热点：阿波罗看好AI基建，重点布局芯片、数据中心及电力领域",
-   "date": "2026-12-09",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片",
-    "数据中心",
-    "电力"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "阿波罗看好AI基建，利好相关AI、算力、芯片、数据中心及电力板块"
-  },
-  {
-   "headline": "华胜天成中标云数据中心磁盘扩容项目 有望巩固企业IT解决方案优势",
-   "date": "2026-12-09",
-   "sectors": [
-    "数据中心",
-    "服务器"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "数据中心和服务器需求增加，利好相关板块"
-  },
-  {
-   "headline": "华胜天成中标贵州电网项目 强化电力行业IT服务布局",
-   "date": "2026-12-09",
-   "sectors": [
-    "电力"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "电力行业IT服务需求增加，利好相关板块"
-  },
-  {
-   "headline": "图解热点：富国银行2027年看多黄金等稀缺大宗商品",
-   "date": "2026-12-09",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "看多黄金，利好黄金板块"
-  },
-  {
-   "headline": "天鸽互动(01980.HK)12月9日耗资4.56万港元回购8万股",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "回购行为，对板块影响有限"
-  },
-  {
-   "headline": "日海智能：选举陈恩为公司董事长",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司内部人事变动，对板块影响有限"
-  },
-  {
-   "headline": "Cloudflare回应网络服务故障报告：公司目前运营正常，系统未发生重大故障",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "网络服务故障已解决，对板块影响有限"
-  },
-  {
-   "headline": "全国生育保险参保达2.6亿人 216个统筹区灵活就业人员纳入生育保险",
+   "headline": "国寿寿险和田分公司等被罚11万元：销售业务管理不到位",
    "date": "2026-12-09",
    "sectors": [
     "保险"
    ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "生育保险参保人数增加，利好保险板块"
-  },
-  {
-   "headline": "图解热点：法兴银行预测年末黄金将迎季节性上涨",
-   "date": "2026-12-09",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "预测黄金上涨，利好黄金板块"
-  },
-  {
-   "headline": "财联社12月9日电，纳指ETF汇添富将于2026年12月10日开市起停牌，自2026年12月10日10:30起复牌，停牌期间赎回业务照常办理。",
-   "date": "2026-12-09",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "ETF停牌，对板块影响有限"
-  },
-  {
-   "headline": "赣锋锂业回购30.19万股A股",
-   "date": "2026-12-09",
-   "sectors": [
-    "锂电",
-    "新能源汽车"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "回购行为，显示公司信心，利好相关板块"
-  },
-  {
-   "headline": "赣锋锂业回购30.19万股A股",
-   "date": "2026-12-09",
-   "sectors": [
-    "锂电",
-    "固态电池",
-    "稀土"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "锂业公司回购股份，显示对公司未来发展信心"
-  },
-  {
-   "headline": "华鑫股份：仪电集团签署股份转让协议，拟转让26.99%股份",
-   "date": "2026-12-09",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "neutral",
+   "direction": "negative",
    "intensity": 0.3,
-   "reason": "股份转让协议，对具体板块影响尚不确定"
+   "reason": "公司被罚，影响保险行业形象"
   },
   {
-   "headline": "我国元宇宙首个数字人身份标识强制国标立项",
+   "headline": "原和田市农村信用合作联社被罚35万元：信贷业务管理不到位",
    "date": "2026-12-09",
    "sectors": [
-    "计算机",
-    "软件",
-    "信创"
+    "银行"
    ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "元宇宙国家标准立项，推动行业发展"
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，影响银行业形象"
   },
   {
-   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
+   "headline": "中华财险策勒县支公司被罚20万元：财务业务数据不真实",
+   "date": "2026-12-09",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "公司被罚，影响保险行业形象"
+  },
+  {
+   "headline": "富淼科技：2026年上半年营收7.13亿元 净利同比增长",
    "date": "2026-12-09",
    "sectors": [
     "化工",
@@ -1188,68 +1705,33 @@
     "农药"
    ],
    "direction": "positive",
-   "intensity": 0.5,
-   "reason": "公司业绩增长，利好相关板块"
-  },
-  {
-   "headline": "浪潮软件：拟续签关联交易协议及预计2027年关联交易",
-   "date": "2026-12-09",
-   "sectors": [
-    "软件",
-    "信创"
-   ],
-   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "续签关联交易协议，对具体板块影响尚不确定"
+   "reason": "公司业绩增长，利好相关行业"
   },
   {
-   "headline": "安徽省政协原党组成员、副主席姚玉舟被开除党籍",
+   "headline": "美腾科技：获得政府补助180.4万元",
    "date": "2026-12-09",
    "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "政治事件，对股市影响有限"
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "获得政府补助，利好公司发展"
   },
   {
-   "headline": "赣锋锂业(01772.HK)12月9日耗资1000万元回购30.19万股A股",
+   "headline": "开创光伏新价值——爱旭董事长陈刚在2026全球BC峰会发表主题演讲",
    "date": "2026-12-09",
    "sectors": [
-    "锂电",
-    "固态电池",
-    "稀土"
+    "光伏",
+    "风电"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "锂业公司回购股份，显示对公司未来发展信心"
-  },
-  {
-   "headline": "君正股份加速拓展利基市场 前三季度营收同比增长106.66%",
-   "date": "2026-12-09",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "公司业绩增长，利好相关板块"
-  },
-  {
-   "headline": "俞敏洪开课教做电商？新东方电商学堂官宣成立",
-   "date": "2026-12-09",
-   "sectors": [
-    "教育",
-    "传媒"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "新东方成立电商学堂，对相关板块影响有限"
+   "reason": "光伏行业前景被看好，利好相关产业链"
   }
  ],
  "scanned": 60,
  "scannedOk": 58,
  "source": "sina-roll",
  "degraded": false,
- "blackTalk": "军工、石油、AI今天又涨，别上头，题材高潮次日分歧大，悠着点，仓位别太满～",
+ "blackTalk": "今儿多头唱戏，别让地产这出戏带跑了，稳点节奏，小心别上头！",
  "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
 }

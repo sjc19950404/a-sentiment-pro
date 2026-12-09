@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-09",
- "generated_at": "2026-12-09T10:46:58.686Z",
+ "generated_at": "2026-12-09T13:17:37.463Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -135,7 +135,7 @@
   "regime": {
    "key": "ice",
    "label": "冰点",
-   "score": 40.62,
+   "score": 40.94,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 40.62
+   "score_adjusted": 40.94
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -195,9 +195,9 @@
     "hxc": 0.000572,
     "fxi": 0.001596
    },
-   "cnh_chgPct": 0.000315,
+   "cnh_chgPct": 0.00006,
    "usReady": false,
-   "usReason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usReason": "美东 08:12 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
    "usPrevSessionClose": true
   },
   "key_levels": null,

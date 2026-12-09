@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-09",
- "generated_at": "2026-12-09T10:46:58.502Z",
+ "generated_at": "2026-12-09T13:17:37.277Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "ice",
    "label": "冰点",
-   "score": 40.62,
+   "score": 40.94,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 40.62
+   "score_adjusted": 40.94
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 40.6,
+   "emotion": 40.9,
    "pct_rank": 11.9,
    "indexes": {
     "上证指数": -0.12,

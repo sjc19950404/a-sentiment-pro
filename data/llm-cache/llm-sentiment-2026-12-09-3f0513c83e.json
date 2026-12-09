@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-09",
+ "hash": "3f0513c83e",
+ "cachedAt": "2026-12-09T13:03:56.323Z",
+ "parsed": {
+  "sentiment": 0.1,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，且炸板率相对较低，强势股多数涨幅较大。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "会稽山",
+    "tone": "positive",
+    "note": "中高档黄酒业务表现良好，带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人零部件",
+    "tone": "positive",
+    "note": "机器人零部件行业持续受到关注，相关个股表现活跃。"
+   },
+   {
+    "type": "行业催化",
+    "target": "量子通讯数据传输研究",
+    "tone": "positive",
+    "note": "量子通讯技术发展，相关个股如设计总院表现强劲。"
+   },
+   {
+    "type": "行业催化",
+    "target": "安全芯片",
+    "tone": "positive",
+    "note": "安全芯片需求增加，飞天诚信等个股受益。"
+   },
+   {
+    "type": "行业催化",
+    "target": "数字人民币",
+    "tone": "positive",
+    "note": "数字人民币推广，东信和平等个股表现突出。"
+   },
+   {
+    "type": "行业催化",
+    "target": "国产CPU",
+    "tone": "positive",
+    "note": "国产CPU发展，中国长城等个股上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "宠物经济",
+    "tone": "positive",
+    "note": "宠物经济持续增长，灵动股份等个股受益。"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人技术进步，友升股份等个股上涨。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
