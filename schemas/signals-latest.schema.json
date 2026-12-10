@@ -456,8 +456,8 @@
                 "pct_rank": { "type": ["number", "null"] },
                 "key": { "type": "string", "enum": ["ice", "recover", "climax", "ebb", "neutral", "shift", "unknown"] },
                 "label": { "type": "string" },
-                "level": { "type": "string" },
-                "dir": { "type": "string", "enum": ["up", "flat", "down"] },
+                "level": { "type": ["string", "null"] },
+                "dir": { "type": ["string", "null"], "enum": ["up", "flat", "down", null] },
                 "confidence": { "type": "string", "enum": ["low", "mid", "high"] },
                 "caution": { "type": ["string", "null"] },
                 "detail": { "type": ["object", "null"] }

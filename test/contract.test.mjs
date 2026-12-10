@@ -51,6 +51,22 @@ for (const [name, dataPath] of [
   });
 }
 
+// 2026-12-10 事故：12-10 判为 shift（切换期），src/regime.js 按设计给 level/dir=null，
+// 但真实契约把 dir 锁成 string → report-guard 拒绝落盘 signals-latest → 交易日停 12-09
+// → audit_lhb_caliber「signals 交易日=主档最新日」拦整条 EOD。用真实契约锁住合法态。
+test('契约锚定：regime shift/unknown 的 level/dir=null 是合法态，非法方向仍须拦', () => {
+  const latestSchema = load('schemas/signals-latest.schema.json').properties.regime.anyOf[1].properties.latest;
+  const shift = {
+    trade_date: '2026-12-10', value: 87.6, pct_rank: 93.2,
+    key: 'shift', label: '切换期', level: null, dir: null, confidence: 'mid',
+    caution: null, detail: null,
+  };
+  assert.deepEqual(validateContract(shift, latestSchema), [], '切换期双 null 必须过契约');
+  const normal = { ...shift, key: 'ice', label: '冰点', level: 'low', dir: 'down' };
+  assert.deepEqual(validateContract(normal, latestSchema), [], '常规态不受放宽影响');
+  assert.equal(validateContract({ ...shift, dir: 'sideways' }, latestSchema).length, 1, '未知方向枚举仍须拦');
+});
+
 // ── ② 校验器语义单元 ──────────────────────────────────────────────────────
 test('校验器：required 缺失报错且带 JSON Pointer 路径', () => {
   const errs = validateContract({}, { type: 'object', required: ['level'] });
