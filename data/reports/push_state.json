@@ -2,6 +2,19 @@
  "schema_version": "1.0",
  "pushed": [
   {
+   "fingerprint": "86d301b87ba09e4c_765",
+   "type": "intraday",
+   "date": "2026-12-10",
+   "verified": {
+    "checked_at": "14:05",
+    "snapshot_at": "2026-12-10 14:00",
+    "removed": 0,
+    "degraded": false,
+    "skipped": true
+   },
+   "pushed_at": "2026-12-10T06:05:43.939Z"
+  },
+  {
    "fingerprint": "b5000654eadfd80a_721",
    "type": "intraday",
    "date": "2026-12-10",
@@ -1385,19 +1398,6 @@
    "type": "post_market",
    "date": "2026-11-10",
    "pushed_at": "2026-11-10T13:21:27.130Z"
-  },
-  {
-   "fingerprint": "f3c1b7971e254e8b_805",
-   "type": "intraday",
-   "date": "2026-11-10",
-   "verified": {
-    "checked_at": "14:05",
-    "snapshot_at": "2026-11-10 14:05",
-    "removed": 0,
-    "degraded": false,
-    "skipped": true
-   },
-   "pushed_at": "2026-11-10T06:05:08.104Z"
   }
  ]
 }
