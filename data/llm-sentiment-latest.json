@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-09",
- "generatedAt": "2026-12-09T21:03:56.324+08:00",
+ "asOfDate": "2026-12-10",
+ "generatedAt": "2026-12-10T19:48:57.917+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.1,
- "confidence": 0.8,
- "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，且炸板率相对较低，强势股多数涨幅较大。",
+ "sentiment": 0.9,
+ "confidence": 0.95,
+ "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应低，强势股表现活跃。",
  "events": [
   {
    "type": "业绩预告",
    "target": "会稽山",
    "tone": "positive",
-   "note": "中高档黄酒业务表现良好，带动股价上涨。"
+   "note": "中高端黄酒业务增长带动股价上涨。"
+  },
+  {
+   "type": "政策",
+   "target": "量子科技",
+   "tone": "positive",
+   "note": "量子科技相关政策的推出刺激相关板块活跃。"
   },
   {
    "type": "行业催化",
-   "target": "机器人零部件",
+   "target": "AI算力",
    "tone": "positive",
-   "note": "机器人零部件行业持续受到关注，相关个股表现活跃。"
+   "note": "AI算力需求增长，相关股票表现强劲。"
   },
   {
-   "type": "行业催化",
-   "target": "量子通讯数据传输研究",
+   "type": "国企改革",
+   "target": "珠免集团",
    "tone": "positive",
-   "note": "量子通讯技术发展，相关个股如设计总院表现强劲。"
+   "note": "国企改革预期推动免税零售板块上涨。"
   },
   {
-   "type": "行业催化",
-   "target": "安全芯片",
+   "type": "并购重组",
+   "target": "恒宝股份",
    "tone": "positive",
-   "note": "安全芯片需求增加，飞天诚信等个股受益。"
+   "note": "网络安全和数字人民币业务推动股价上涨。"
   },
   {
-   "type": "行业催化",
-   "target": "数字人民币",
+   "type": "控股股东变更",
+   "target": "富奥股份",
    "tone": "positive",
-   "note": "数字人民币推广，东信和平等个股表现突出。"
+   "note": "控股股东变更可能带来公司治理结构优化。"
   },
   {
-   "type": "行业催化",
-   "target": "国产CPU",
+   "type": "产能投产",
+   "target": "海正生材",
    "tone": "positive",
-   "note": "国产CPU发展，中国长城等个股上涨。"
+   "note": "新产能投产预期提升市场对其业绩的预期。"
   },
   {
-   "type": "行业催化",
-   "target": "宠物经济",
+   "type": "新晋题材",
+   "target": "湖南国资",
    "tone": "positive",
-   "note": "宠物经济持续增长，灵动股份等个股受益。"
-  },
-  {
-   "type": "行业催化",
-   "target": "人形机器人",
-   "tone": "positive",
-   "note": "人形机器人技术进步，友升股份等个股上涨。"
+   "note": "新晋题材湖南国资受到市场关注。"
   }
  ],
  "inputDigest": {
-  "themes": 62,
+  "themes": 73,
   "hotListed": 15,
-  "ztCount": 53,
-  "emotionValue": 40.9,
-  "painVerdict": "多空拉锯（昨涨停今日翻绿 55%、高位板晋级失败 62%，追高盈亏各半）"
+  "ztCount": 59,
+  "emotionValue": 87.6,
+  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 38%、高位板晋级失败 60%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-10",
+ "hash": "a2b4a5d4d6",
+ "cachedAt": "2026-12-10T11:48:57.916Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.95,
+  "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应低，强势股表现活跃。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "会稽山",
+    "tone": "positive",
+    "note": "中高端黄酒业务增长带动股价上涨。"
+   },
+   {
+    "type": "政策",
+    "target": "量子科技",
+    "tone": "positive",
+    "note": "量子科技相关政策的推出刺激相关板块活跃。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力需求增长，相关股票表现强劲。"
+   },
+   {
+    "type": "国企改革",
+    "target": "珠免集团",
+    "tone": "positive",
+    "note": "国企改革预期推动免税零售板块上涨。"
+   },
+   {
+    "type": "并购重组",
+    "target": "恒宝股份",
+    "tone": "positive",
+    "note": "网络安全和数字人民币业务推动股价上涨。"
+   },
+   {
+    "type": "控股股东变更",
+    "target": "富奥股份",
+    "tone": "positive",
+    "note": "控股股东变更可能带来公司治理结构优化。"
+   },
+   {
+    "type": "产能投产",
+    "target": "海正生材",
+    "tone": "positive",
+    "note": "新产能投产预期提升市场对其业绩的预期。"
+   },
+   {
+    "type": "新晋题材",
+    "target": "湖南国资",
+    "tone": "positive",
+    "note": "新晋题材湖南国资受到市场关注。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

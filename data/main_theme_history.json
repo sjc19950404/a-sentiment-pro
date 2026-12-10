@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-12-09T13:16:27.528Z",
-  "days": 39,
-  "theme_days": 57,
+  "generatedAt": "2026-12-10T12:02:34.438Z",
+  "days": 40,
+  "theme_days": 58,
   "strength_dist": {
    "强主线": 16,
-   "弱主线": 26,
+   "弱主线": 27,
    "绝对主线": 15
   },
-  "rotation_days": 12,
+  "rotation_days": 13,
   "rules": "src/main_theme.js（板块≥3只且连板≥1家且板块均值fund>全市场均值；5/10分级；连续≥3天为持续主线；环比降>50%且新主线出现为轮动）",
   "caliber_note": "hybk 为东财行业口径，同一概念炒作散在多个板块，本模块会低估概念级集中度；概念合并需外部映射表（后续扩展）。阈值常量 MAIN_THEME_RULES，ztpool_history 积累满月后按实际分布复核"
  },
@@ -1380,7 +1380,7 @@
      "name": "计算机设",
      "zt_count": 3,
      "lb_count": 1,
-     "avg_fund": 194059971,
+     "avg_fund": 193745565,
      "stocks": [
       "002268",
       "000066",
@@ -1393,6 +1393,27 @@
    ],
    "rotation": true,
    "prev_main_theme": "通用设备"
+  },
+  {
+   "date": "20261210",
+   "main_themes": [
+    {
+     "name": "通信服务",
+     "zt_count": 3,
+     "lb_count": 1,
+     "avg_fund": 62338821,
+     "stocks": [
+      "002148",
+      "002123",
+      "002467"
+     ],
+     "strength": "弱主线",
+     "consecutive_days": 1,
+     "is_continuous": false
+    }
+   ],
+   "rotation": true,
+   "prev_main_theme": "计算机设"
   }
  ]
 }

@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-10",
+ "hash": "617dedd5c4",
+ "cachedAt": "2026-12-10T10:33:55.600Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.8,
+  "reason": "市场情绪整体积极，涨停家数远多于跌停家数，强势股表现活跃，成交额放大。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "会稽山",
+    "tone": "positive",
+    "note": "中高端黄酒业务增长带动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "量子科技",
+    "tone": "positive",
+    "note": "量子科技概念股电子城表现强劲"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力概念股设计总院涨停"
+   },
+   {
+    "type": "行业催化",
+    "target": "核电耐材",
+    "tone": "positive",
+    "note": "核电耐材概念股瑞泰科技涨停"
+   },
+   {
+    "type": "行业催化",
+    "target": "光刻机",
+    "tone": "positive",
+    "note": "光刻机概念股百傲化学涨停"
+   },
+   {
+    "type": "行业催化",
+    "target": "3D打印",
+    "tone": "positive",
+    "note": "3D打印概念股海正生材涨停"
+   },
+   {
+    "type": "政策",
+    "target": "免税零售",
+    "tone": "positive",
+    "note": "免税资产整合推动珠免集团股价上涨"
+   },
+   {
+    "type": "政策",
+    "target": "国企改革",
+    "tone": "positive",
+    "note": "国企改革概念股贝因美涨停"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
