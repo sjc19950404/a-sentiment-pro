@@ -1,7 +1,7 @@
 {
  "kind": "market-context-history",
  "version": 1,
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "meta": {
   "source": "eastmoney push2his klt=101 fqt=1",
   "window": 250,
@@ -13,7 +13,7 @@
    "只读留存，不产生信号，不触发交易；回场触发判定仍为人工/事件信号"
   ],
   "fallbackSource": "baostock daily close/amount adjustflag=3（东财 push2his 不可达时兜底）",
-  "fallbackAt": "2026-12-09T13:20:48+00:00"
+  "fallbackAt": "2026-12-10T12:06:56+00:00"
  },
  "rows": [
   {
@@ -74106,6 +74106,16 @@
    "vol20": 1.22,
    "vol20Pct": 86.8,
    "rangePosPct": 20.7
+  },
+  {
+   "date": "2026-12-10",
+   "shAmount": 803781366933.7,
+   "szAmount": 863494508115.157,
+   "totalAmount": 1667275875048.857,
+   "amountPct": 16.4,
+   "vol20": 1.22,
+   "vol20Pct": 86.0,
+   "rangePosPct": 23.0
   }
  ]
 }

@@ -3,8 +3,8 @@
     "created": "2026-11-07T13:53:17.263Z",
     "note": "妖股纯情绪标记历史（每日 EOD 留存，同日覆盖幂等）；验证脚本 scripts/dragon_purity_validation.mjs（T+1 续板率对照）",
     "source": "llm-dragon-logic-latest.json::dragons（连续连板口径 zt_lb）",
-    "updated": "2026-12-09T13:19:18.040Z",
-    "days": 24
+    "updated": "2026-12-10T12:05:31.543Z",
+    "days": 25
   },
   "days": [
     {
@@ -6471,6 +6471,292 @@
         }
       ],
       "savedAt": "2026-12-09T13:19:18.026Z"
+    },
+    {
+      "date": "20261210",
+      "marks": [
+        {
+          "code": "601579",
+          "name": "会稽山",
+          "lb": 4,
+          "is_pure": true,
+          "reason": "高位爆量分歧，情绪退潮"
+        },
+        {
+          "code": "000721",
+          "name": "西安饮食",
+          "lb": 4,
+          "is_pure": true,
+          "reason": "一字独食无换手，加速预期"
+        },
+        {
+          "code": "603316",
+          "name": "诚邦股份",
+          "lb": 3,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪稳定"
+        },
+        {
+          "code": "603360",
+          "name": "百傲化学",
+          "lb": 3,
+          "is_pure": true,
+          "reason": "炸板多，筹码松动，谨慎"
+        },
+        {
+          "code": "002786",
+          "name": "银宝山新",
+          "lb": 3,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪稳定"
+        },
+        {
+          "code": "002467",
+          "name": "二六三",
+          "lb": 3,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪稳定"
+        },
+        {
+          "code": "600749",
+          "name": "西藏旅游",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "高位震荡，情绪退潮"
+        },
+        {
+          "code": "603203",
+          "name": "快克智能",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "炸板，情绪不稳定"
+        },
+        {
+          "code": "603357",
+          "name": "设计总院",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "一字独食无换手，加速预期"
+        },
+        {
+          "code": "603370",
+          "name": "华新精科",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪稳定"
+        },
+        {
+          "code": "605366",
+          "name": "宏柏新材",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "002017",
+          "name": "东信和平",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "000888",
+          "name": "峨眉山A",
+          "lb": 2,
+          "is_pure": true,
+          "reason": "缩量硬板，情绪加速"
+        },
+        {
+          "code": "300859",
+          "name": "西域旅游",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600185",
+          "name": "珠免集团",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600381",
+          "name": "青海春天",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600622",
+          "name": "光大嘉宝",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600658",
+          "name": "电子城",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600702",
+          "name": "舍得酒业",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600712",
+          "name": "南宁百货",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板，情绪不明"
+        },
+        {
+          "code": "600797",
+          "name": "浙大网新",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "600983",
+          "name": "惠而浦",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603027",
+          "name": "千禾味业",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603166",
+          "name": "福达股份",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603185",
+          "name": "弘元绿能",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603191",
+          "name": "望变电气",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603324",
+          "name": "盛剑科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "603890",
+          "name": "春秋电子",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "605179",
+          "name": "一鸣食品",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "605577",
+          "name": "龙版传媒",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "新面孔，无题材，纯情绪炒作"
+        },
+        {
+          "code": "688203",
+          "name": "海正生材",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "688651",
+          "name": "盛邦安全",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "688797",
+          "name": "臻宝科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002248",
+          "name": "华东数控",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002685",
+          "name": "华东重机",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002148",
+          "name": "北纬科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002642",
+          "name": "荣联科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002123",
+          "name": "梦网科技",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "002696",
+          "name": "百洋股份",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        },
+        {
+          "code": "003004",
+          "name": "声迅股份",
+          "lb": 1,
+          "is_pure": true,
+          "reason": "首板无题材，纯情绪炒作，小心冲高回落"
+        }
+      ],
+      "savedAt": "2026-12-10T12:05:31.529Z"
     }
   ]
 }
