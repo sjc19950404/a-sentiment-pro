@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-11",
+ "hash": "a3b8311df2",
+ "cachedAt": "2026-12-11T13:03:56.913Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向正面，涨停家数多于跌停家数，强势股表现活跃，题材动量多，但部分题材出现退潮。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "悍高集团",
+    "tone": "positive",
+    "note": "可转债上会，带动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST华扬",
+    "tone": "positive",
+    "note": "AI营销和湖南国资背景助力股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "艾为电子",
+    "tone": "positive",
+    "note": "AI眼镜和端侧AI芯片概念推动股价上涨"
+   },
+   {
+    "type": "政策",
+    "target": "国光电器",
+    "tone": "positive",
+    "note": "股权激励和AI眼镜概念带动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "ST中路",
+    "tone": "positive",
+    "note": "永久自行车和高空风能概念助力股价上涨"
+   },
+   {
+    "type": "回购",
+    "target": "海翔药业",
+    "tone": "positive",
+    "note": "回购和特色原料药概念推动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "盛通股份",
+    "tone": "positive",
+    "note": "AI教育和机器人概念带动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "曲江文旅",
+    "tone": "positive",
+    "note": "景区运营和非遗文旅概念推动股价上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

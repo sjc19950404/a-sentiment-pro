@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-11",
- "generated_at": "2026-12-11T10:47:59.455Z",
+ "generated_at": "2026-12-11T13:19:50.263Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "ebb",
    "label": "退潮",
-   "score": 72.49,
+   "score": 72.65,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 72.49
+   "score_adjusted": 72.65
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 72.5,
+   "emotion": 72.6,
    "pct_rank": 69.5,
    "indexes": {
     "上证指数": -0.65,

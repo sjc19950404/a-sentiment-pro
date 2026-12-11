@@ -2,67 +2,67 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-11",
- "generatedAt": "2026-12-11T18:33:59.333+08:00",
+ "generatedAt": "2026-12-11T21:03:56.914+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "sentiment": 0.5,
  "confidence": 0.8,
- "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，但部分题材出现退潮。",
+ "reason": "市场整体情绪偏向正面，涨停家数多于跌停家数，强势股表现活跃，题材动量多，但部分题材出现退潮。",
  "events": [
   {
    "type": "业绩预告",
    "target": "悍高集团",
    "tone": "positive",
-   "note": "可转债上会及家居五金业务表现良好"
+   "note": "可转债上会，带动股价上涨"
   },
   {
    "type": "高管变动",
    "target": "ST华扬",
    "tone": "positive",
-   "note": "AI营销及人形机器人业务受湖南国资支持"
+   "note": "AI营销和湖南国资背景助力股价上涨"
   },
   {
-   "type": "并购重组",
+   "type": "行业催化",
    "target": "艾为电子",
    "tone": "positive",
-   "note": "AI眼镜及端侧AI芯片业务增长"
+   "note": "AI眼镜和端侧AI芯片概念推动股价上涨"
   },
   {
-   "type": "股权激励",
+   "type": "政策",
    "target": "国光电器",
    "tone": "positive",
-   "note": "股权激励及AI眼镜业务推动股价上涨"
+   "note": "股权激励和AI眼镜概念带动股价上涨"
   },
   {
-   "type": "资金占用追偿",
+   "type": "行业催化",
    "target": "ST中路",
    "tone": "positive",
-   "note": "资金占用追偿及高空风能业务增长"
+   "note": "永久自行车和高空风能概念助力股价上涨"
   },
   {
    "type": "回购",
    "target": "海翔药业",
    "tone": "positive",
-   "note": "回购及特色原料药业务表现良好"
+   "note": "回购和特色原料药概念推动股价上涨"
   },
   {
-   "type": "DeepSeek概念",
+   "type": "行业催化",
    "target": "盛通股份",
    "tone": "positive",
-   "note": "AI教育及机器人业务受市场关注"
+   "note": "AI教育和机器人概念带动股价上涨"
   },
   {
-   "type": "非遗文旅",
+   "type": "行业催化",
    "target": "曲江文旅",
    "tone": "positive",
-   "note": "景区运营及非遗文旅业务增长"
+   "note": "景区运营和非遗文旅概念推动股价上涨"
   }
  ],
  "inputDigest": {
   "themes": 68,
   "hotListed": 15,
   "ztCount": 57,
-  "emotionValue": 71.7,
+  "emotionValue": 72.9,
   "painVerdict": "接力顺畅（昨涨停今日翻绿仅 39%、高位板晋级失败 69%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

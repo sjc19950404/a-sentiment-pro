@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-11",
- "generated_at": "2026-12-11T10:47:59.551Z",
+ "generated_at": "2026-12-11T13:19:50.362Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -147,7 +147,7 @@
   "regime": {
    "key": "ebb",
    "label": "退潮",
-   "score": 72.49,
+   "score": 72.65,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -155,7 +155,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 72.49
+   "score_adjusted": 72.65
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -212,7 +212,7 @@
    {
     "date": "2026-12-11",
     "day_return": -0.00427,
-    "score": 72.49,
+    "score": 72.65,
     "regime": "ebb"
    }
   ],
@@ -252,7 +252,7 @@
      "date": "2026-12-11",
      "from": "切换期",
      "to": "退潮",
-     "value": 72.5
+     "value": 72.6
     }
    ],
    "shadow_note": "影子线（trackC 0.5 档）重放累计 -0.036482 vs 执行轨 -0.059778（T1 窗生效日 19，克隆保真锚点，非晋升门禁） · P2 实盘影子生效日 1/10，历史触发节奏约 7.0 个月攒满 10 个生效日，未沉寂，以 regime 转档为前提 · 参数晋升走 promote_params（params.train→live OOS 门禁），与本行无关联"
@@ -356,11 +356,11 @@
    }
   ],
   "factor_health": {
-   "status": "watch",
-   "headline": "⚠️ 观察：单周超额转负",
-   "week_alpha": -0.00453,
-   "alpha_win_rate_8w": 0.625,
-   "sharpe8_display": -0.675,
+   "status": "healthy",
+   "headline": "✅ 健康：超额正向、胜率 75% ≥52%、无连续负超额",
+   "week_alpha": 0.000038,
+   "alpha_win_rate_8w": 0.75,
+   "sharpe8_display": -0.763,
    "seat_alpha": 0.0333,
    "diverg_rate": 0,
    "regime_check": [
@@ -382,8 +382,8 @@
      "regime": "ebb",
      "label": "ebb",
      "weeks": 11,
-     "avg_alpha": 0.001279,
-     "win_rate": 0.545
+     "avg_alpha": 0.001694,
+     "win_rate": 0.636
     },
     {
      "regime": "neutral",
