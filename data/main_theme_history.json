@@ -1,14 +1,14 @@
 {
  "meta": {
-  "generatedAt": "2026-12-10T13:15:31.647Z",
-  "days": 40,
-  "theme_days": 58,
+  "generatedAt": "2026-12-11T10:46:46.710Z",
+  "days": 41,
+  "theme_days": 59,
   "strength_dist": {
    "强主线": 16,
-   "弱主线": 27,
+   "弱主线": 28,
    "绝对主线": 15
   },
-  "rotation_days": 13,
+  "rotation_days": 14,
   "rules": "src/main_theme.js（板块≥3只且连板≥1家且板块均值fund>全市场均值；5/10分级；连续≥3天为持续主线；环比降>50%且新主线出现为轮动）",
   "caliber_note": "hybk 为东财行业口径，同一概念炒作散在多个板块，本模块会低估概念级集中度；概念合并需外部映射表（后续扩展）。阈值常量 MAIN_THEME_RULES，ztpool_history 积累满月后按实际分布复核"
  },
@@ -1414,6 +1414,27 @@
    ],
    "rotation": true,
    "prev_main_theme": "计算机设"
+  },
+  {
+   "date": "20261211",
+   "main_themes": [
+    {
+     "name": "旅游及景",
+     "zt_count": 3,
+     "lb_count": 2,
+     "avg_fund": 89555811,
+     "stocks": [
+      "000888",
+      "000978",
+      "600706"
+     ],
+     "strength": "弱主线",
+     "consecutive_days": 1,
+     "is_continuous": false
+    }
+   ],
+   "rotation": true,
+   "prev_main_theme": "通信服务"
   }
  ]
 }

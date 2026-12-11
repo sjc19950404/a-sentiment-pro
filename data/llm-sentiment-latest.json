@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-10",
- "generatedAt": "2026-12-10T21:03:40.695+08:00",
- "cachedFrom": "2026-12-10T11:48:57.916Z",
+ "asOfDate": "2026-12-11",
+ "generatedAt": "2026-12-11T18:33:59.333+08:00",
+ "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.9,
- "confidence": 0.95,
- "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应低，强势股表现活跃。",
+ "sentiment": 0.5,
+ "confidence": 0.8,
+ "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，但部分题材出现退潮。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "会稽山",
+   "target": "悍高集团",
    "tone": "positive",
-   "note": "中高端黄酒业务增长带动股价上涨。"
+   "note": "可转债上会及家居五金业务表现良好"
   },
   {
-   "type": "政策",
-   "target": "量子科技",
+   "type": "高管变动",
+   "target": "ST华扬",
    "tone": "positive",
-   "note": "量子科技相关政策的推出刺激相关板块活跃。"
-  },
-  {
-   "type": "行业催化",
-   "target": "AI算力",
-   "tone": "positive",
-   "note": "AI算力需求增长，相关股票表现强劲。"
-  },
-  {
-   "type": "国企改革",
-   "target": "珠免集团",
-   "tone": "positive",
-   "note": "国企改革预期推动免税零售板块上涨。"
+   "note": "AI营销及人形机器人业务受湖南国资支持"
   },
   {
    "type": "并购重组",
-   "target": "恒宝股份",
+   "target": "艾为电子",
    "tone": "positive",
-   "note": "网络安全和数字人民币业务推动股价上涨。"
+   "note": "AI眼镜及端侧AI芯片业务增长"
   },
   {
-   "type": "控股股东变更",
-   "target": "富奥股份",
+   "type": "股权激励",
+   "target": "国光电器",
    "tone": "positive",
-   "note": "控股股东变更可能带来公司治理结构优化。"
+   "note": "股权激励及AI眼镜业务推动股价上涨"
   },
   {
-   "type": "产能投产",
-   "target": "海正生材",
+   "type": "资金占用追偿",
+   "target": "ST中路",
    "tone": "positive",
-   "note": "新产能投产预期提升市场对其业绩的预期。"
+   "note": "资金占用追偿及高空风能业务增长"
   },
   {
-   "type": "新晋题材",
-   "target": "湖南国资",
+   "type": "回购",
+   "target": "海翔药业",
    "tone": "positive",
-   "note": "新晋题材湖南国资受到市场关注。"
+   "note": "回购及特色原料药业务表现良好"
+  },
+  {
+   "type": "DeepSeek概念",
+   "target": "盛通股份",
+   "tone": "positive",
+   "note": "AI教育及机器人业务受市场关注"
+  },
+  {
+   "type": "非遗文旅",
+   "target": "曲江文旅",
+   "tone": "positive",
+   "note": "景区运营及非遗文旅业务增长"
   }
  ],
  "inputDigest": {
-  "themes": 73,
+  "themes": 68,
   "hotListed": 15,
-  "ztCount": 59,
-  "emotionValue": 87.6,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 38%、高位板晋级失败 60%，赚钱效应占优）"
+  "ztCount": 57,
+  "emotionValue": 71.7,
+  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 39%、高位板晋级失败 69%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

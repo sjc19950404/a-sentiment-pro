@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-11",
+ "hash": "7887a09552",
+ "cachedAt": "2026-12-11T10:33:59.332Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，但部分题材出现退潮。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "悍高集团",
+    "tone": "positive",
+    "note": "可转债上会及家居五金业务表现良好"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST华扬",
+    "tone": "positive",
+    "note": "AI营销及人形机器人业务受湖南国资支持"
+   },
+   {
+    "type": "并购重组",
+    "target": "艾为电子",
+    "tone": "positive",
+    "note": "AI眼镜及端侧AI芯片业务增长"
+   },
+   {
+    "type": "股权激励",
+    "target": "国光电器",
+    "tone": "positive",
+    "note": "股权激励及AI眼镜业务推动股价上涨"
+   },
+   {
+    "type": "资金占用追偿",
+    "target": "ST中路",
+    "tone": "positive",
+    "note": "资金占用追偿及高空风能业务增长"
+   },
+   {
+    "type": "回购",
+    "target": "海翔药业",
+    "tone": "positive",
+    "note": "回购及特色原料药业务表现良好"
+   },
+   {
+    "type": "DeepSeek概念",
+    "target": "盛通股份",
+    "tone": "positive",
+    "note": "AI教育及机器人业务受市场关注"
+   },
+   {
+    "type": "非遗文旅",
+    "target": "曲江文旅",
+    "tone": "positive",
+    "note": "景区运营及非遗文旅业务增长"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

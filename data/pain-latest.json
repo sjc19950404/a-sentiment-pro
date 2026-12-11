@@ -1,179 +1,173 @@
 {
- "date": "2026-12-09",
- "prevZtCount": 53,
+ "date": "2026-12-10",
+ "prevZtCount": 59,
  "perf": {
-  "n": 53,
-  "universe": 53,
+  "n": 59,
+  "universe": 59,
   "missing": 0,
   "reliable": true,
-  "avg": 2.82,
-  "median": 2.29,
-  "lossRatio": 0.38,
-  "worst": -10,
-  "best": 10.07,
-  "limitUpAgain": 13,
-  "limitDown": 1,
-  "bigLoss": 1,
+  "avg": 2.19,
+  "median": 1.94,
+  "lossRatio": 0.39,
+  "worst": -8.53,
+  "best": 10.11,
+  "limitUpAgain": 15,
+  "limitDown": 0,
+  "bigLoss": 3,
   "note": null
  },
  "advance": {
-  "n": 15,
-  "kept": 6,
+  "n": 13,
+  "kept": 4,
   "failed": 9,
-  "failRate": 0.6,
+  "failRate": 0.69,
   "byTier": {
    "2": {
-    "n": 10,
-    "kept": 4,
-    "failed": 6,
-    "failRate": 0.6
+    "n": 7,
+    "kept": 3,
+    "failed": 4,
+    "failRate": 0.57
    },
    "3": {
-    "n": 3,
-    "kept": 2,
-    "failed": 1,
-    "failRate": 0.33
+    "n": 4,
+    "kept": 0,
+    "failed": 4,
+    "failRate": 1
    },
    "4+": {
     "n": 2,
-    "kept": 0,
-    "failed": 2,
-    "failRate": 1
+    "kept": 1,
+    "failed": 1,
+    "failRate": 0.5
    }
   },
   "reliable": true,
-  "maxLb": 5,
+  "maxLb": 4,
   "detail": [
    {
-    "code": "002268",
-    "lb": 5,
-    "chg": 3.95,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "000521",
-    "lb": 4,
-    "chg": -4.79,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603040",
-    "lb": 3,
-    "chg": -2.16,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
     "code": "601579",
-    "lb": 3,
-    "chg": 9.98,
-    "kept": true,
+    "lb": 4,
+    "chg": -5.46,
+    "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
     "code": "000721",
-    "lb": 3,
-    "chg": 10.07,
+    "lb": 4,
+    "chg": 9.99,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
-   },
-   {
-    "code": "002338",
-    "lb": 2,
-    "chg": -5.04,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "600467",
-    "lb": 2,
-    "chg": -3.88,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
-    "code": "600255",
-    "lb": 2,
-    "chg": -3.53,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
-    "code": "600173",
-    "lb": 2,
-    "chg": -3.36,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
-    "code": "002164",
-    "lb": 2,
-    "chg": -2.72,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002456",
-    "lb": 2,
-    "chg": 1.26,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002786",
-    "lb": 2,
-    "chg": 9.94,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603316",
-    "lb": 2,
-    "chg": 9.97,
-    "kept": true,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
-    "code": "603360",
-    "lb": 2,
-    "chg": 10.04,
-    "kept": true,
-    "board": "shb",
-    "boardLabel": "沪市主板"
    },
    {
     "code": "002467",
+    "lb": 3,
+    "chg": -5.73,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "603360",
+    "lb": 3,
+    "chg": -3.92,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "603316",
+    "lb": 3,
+    "chg": -2.49,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "002786",
+    "lb": 3,
+    "chg": 1.94,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "603203",
     "lb": 2,
-    "chg": 10.06,
+    "chg": -3.55,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "603357",
+    "lb": 2,
+    "chg": -1.69,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "605366",
+    "lb": 2,
+    "chg": 1.95,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "600749",
+    "lb": 2,
+    "chg": 5.5,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "000888",
+    "lb": 2,
+    "chg": 9.99,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
+   },
+   {
+    "code": "002017",
+    "lb": 2,
+    "chg": 10,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "603370",
+    "lb": 2,
+    "chg": 10.01,
+    "kept": true,
+    "board": "shb",
+    "boardLabel": "沪市主板"
    }
   ],
   "note": null
  },
  "bigLoss": {
-  "n": 1,
+  "n": 3,
   "list": [
    {
-    "code": "001255",
-    "name": "博菲电气",
-    "chg": -10
+    "code": "002248",
+    "name": "华东数控",
+    "chg": -8.53
+   },
+   {
+    "code": "002579",
+    "name": "中京电子",
+    "chg": -7.67
+   },
+   {
+    "code": "603324",
+    "name": "盛剑科技",
+    "chg": -7.18
    }
   ]
  },
@@ -181,18 +175,18 @@
   "n": 1,
   "list": [
    {
-    "code": "001255",
-    "name": "博菲电气",
-    "chg": -10,
-    "amplitude": 15.4
+    "code": "003004",
+    "name": "声迅股份",
+    "chg": -1.4,
+    "amplitude": 16.6
    }
   ]
  },
- "scanned": 53,
+ "scanned": 59,
  "verdict": {
   "level": "strong",
   "label": "接力顺畅",
-  "reason": "昨涨停今日翻绿仅 38%、高位板晋级失败 60%，赚钱效应占优"
+  "reason": "昨涨停今日翻绿仅 39%、高位板晋级失败 69%，赚钱效应占优"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -203,6 +197,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-10T13:02:48.232Z",
- "curDate": "2026-12-10"
+ "generatedAt": "2026-12-11T10:32:44.804Z",
+ "curDate": "2026-12-11"
 }

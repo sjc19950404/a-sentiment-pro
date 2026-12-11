@@ -1,0 +1,457 @@
+{
+ "schema_version": "1.0",
+ "report_type": "weekly",
+ "trigger": "schedule",
+ "urgent": false,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T10:47:59.551Z",
+ "generated_by": "ci",
+ "status": "degraded",
+ "track": "A",
+ "data_health": {
+  "sources": {
+   "dual_track": "fresh",
+   "signals": "fresh",
+   "global": "fresh",
+   "backtest": "fresh",
+   "ops_alerts": "fresh",
+   "intraday": "fresh",
+   "paper_account": "live"
+  }
+ },
+ "data_completeness": {
+  "date": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "grid_triggers": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "counter_trend_losses": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "pnl_daily": {
+   "source": "live",
+   "confidence": "measured"
+  },
+  "pnl_cumulative": {
+   "source": "live",
+   "confidence": "measured"
+  },
+  "max_drawdown_daily": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "trend_switch_hits": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "cost_ratio": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "slippage_avg": {
+   "source": "assumed",
+   "confidence": "assumed"
+  },
+  "slippage_source": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "regime": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "circuit_breaker": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "overseas": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "externalStale": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "nav_realtime": {
+   "source": "live",
+   "confidence": "measured"
+  },
+  "nav_series": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "week_return": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "max_drawdown_week": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "win_rate": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "win_rate_note": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "profit_trade_ratio": {
+   "source": "live",
+   "confidence": "measured"
+  },
+  "cost_ratio_week": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "trend_switch_effect": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "shift_ledger": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "param_suggestions": {
+   "source": "archived",
+   "confidence": "measured"
+  },
+  "factor_health": {
+   "source": "derived",
+   "confidence": "measured"
+  },
+  "simulation_stock": {
+   "source": "missing",
+   "confidence": "missing"
+  },
+  "ma20_degraded": {
+   "source": "derived",
+   "confidence": "measured"
+  }
+ },
+ "payload": {
+  "date": "2026-12-11",
+  "grid_triggers": null,
+  "counter_trend_losses": null,
+  "pnl_daily": 0,
+  "pnl_cumulative": 0,
+  "max_drawdown_daily": null,
+  "trend_switch_hits": 5,
+  "cost_ratio": null,
+  "slippage_avg": 0.0002,
+  "slippage_source": "assumed_constant",
+  "regime": {
+   "key": "ebb",
+   "label": "退潮",
+   "score": 72.49,
+   "cap": null,
+   "position_range": null,
+   "positionReconcile": null,
+   "marketTierVersion": "marketTier/v5.3-alert_only",
+   "alertOnly": true,
+   "clustering_bubble": false,
+   "sentiment_penalty": 0,
+   "score_adjusted": 72.49
+  },
+  "circuit_breaker": {
+   "dd_tier": 0,
+   "hard_stop_triggered": false,
+   "risk_events": 6,
+   "note": "即时轨：运行回撤 0.00%，距档位边界见 drawdown_vs_threshold；单笔止损/风控拦截当日 无"
+  },
+  "overseas": [
+   {
+    "key": "a50",
+    "name": "富时中国A50期货",
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
+   },
+   {
+    "key": "sox",
+    "name": "费城半导体指数",
+    "chgPct": -0.046943,
+    "state": "ok",
+    "stale": false,
+    "cacheNote": null
+   }
+  ],
+  "externalStale": [
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
+  ],
+  "nav_realtime": 1000000,
+  "nav_series": [
+   {
+    "date": "2026-12-07",
+    "day_return": -0.003667,
+    "score": 50.03,
+    "regime": "ebb"
+   },
+   {
+    "date": "2026-12-08",
+    "day_return": 0.00416,
+    "score": 88.02,
+    "regime": "climax"
+   },
+   {
+    "date": "2026-12-09",
+    "day_return": -0.003417,
+    "score": 40.94,
+    "regime": "ice"
+   },
+   {
+    "date": "2026-12-10",
+    "day_return": 0.00243,
+    "score": 87.55,
+    "regime": "shift"
+   },
+   {
+    "date": "2026-12-11",
+    "day_return": -0.00427,
+    "score": 72.49,
+    "regime": "ebb"
+   }
+  ],
+  "week_return": -0.004785821528279333,
+  "max_drawdown_week": 0.0052610533648664365,
+  "win_rate": null,
+  "win_rate_note": "口径 = 模拟盘平仓胜率（reviewTrades，来自 data/paper/account.json 的 trades；P3 起绑定真实成交）；0 笔平仓 → null（样本不足，不降级为日收益口径）。原「剧本命中率」数据源 airpt_sim_bindings 仍缺席。（已平仓 0 笔）",
+  "profit_trade_ratio": 0.4,
+  "cost_ratio_week": null,
+  "trend_switch_effect": {
+   "turns": [
+    {
+     "date": "2026-12-07",
+     "from": "中性",
+     "to": "退潮",
+     "value": 50
+    },
+    {
+     "date": "2026-12-08",
+     "from": "退潮",
+     "to": "高潮",
+     "value": 88
+    },
+    {
+     "date": "2026-12-09",
+     "from": "高潮",
+     "to": "冰点",
+     "value": 40.9
+    },
+    {
+     "date": "2026-12-10",
+     "from": "冰点",
+     "to": "切换期",
+     "value": 87.6
+    },
+    {
+     "date": "2026-12-11",
+     "from": "切换期",
+     "to": "退潮",
+     "value": 72.5
+    }
+   ],
+   "shadow_note": "影子线（trackC 0.5 档）重放累计 -0.036482 vs 执行轨 -0.059778（T1 窗生效日 19，克隆保真锚点，非晋升门禁） · P2 实盘影子生效日 1/10，历史触发节奏约 7.0 个月攒满 10 个生效日，未沉寂，以 regime 转档为前提 · 参数晋升走 promote_params（params.train→live OOS 门禁），与本行无关联"
+  },
+  "shift_ledger": {
+   "week_turns": 5,
+   "total": 218,
+   "complete_windows": {
+    "3": 215,
+    "5": 213,
+    "10": 211
+   },
+   "n_eff_windows": {
+    "3": 95,
+    "5": 57,
+    "10": 28
+   },
+   "gate": 10,
+   "by_regime": [
+    {
+     "to": "climax",
+     "n": 53,
+     "avg_fwd5": 0.001699
+    },
+    {
+     "to": "ice",
+     "n": 45,
+     "avg_fwd5": -0.000304
+    },
+    {
+     "to": "ebb",
+     "n": 36,
+     "avg_fwd5": 0.001338
+    },
+    {
+     "to": "recover",
+     "n": 35,
+     "avg_fwd5": 0.000545
+    },
+    {
+     "to": "neutral",
+     "n": 26,
+     "avg_fwd5": 0.001653
+    },
+    {
+     "to": "shift",
+     "n": 18,
+     "avg_fwd5": -0.001456
+    }
+   ],
+   "recent": [
+    {
+     "date": "2026-12-07",
+     "from": "neutral",
+     "to": "ebb",
+     "fwd3": 0.003553,
+     "fwd5": null,
+     "fwd10": null
+    },
+    {
+     "date": "2026-12-08",
+     "from": "ebb",
+     "to": "climax",
+     "fwd3": -0.000877,
+     "fwd5": null,
+     "fwd10": null
+    },
+    {
+     "date": "2026-12-09",
+     "from": "climax",
+     "to": "ice",
+     "fwd3": null,
+     "fwd5": null,
+     "fwd10": null
+    },
+    {
+     "date": "2026-12-10",
+     "from": "ice",
+     "to": "shift",
+     "fwd3": null,
+     "fwd5": null,
+     "fwd10": null
+    },
+    {
+     "date": "2026-12-11",
+     "from": "shift",
+     "to": "ebb",
+     "fwd3": null,
+     "fwd5": null,
+     "fwd10": null
+    }
+   ],
+   "line": "翻档台账 218 笔 · 5 日窗独立样本上界 n_eff 57≥10 · 归属结论按 regime 分段（自由度按 n_eff 折算）见页面完整版",
+   "note": "翻档质量台账（降级版 2026-11-29，n_eff 修正同日）：只记不判；翻档事件窗高度重叠，事件计数≠样本量，归属结论一律按 n_eff（⌊账本天数/窗长⌋）折算自由度，样本够门槛才出结论并自动升级"
+  },
+  "param_suggestions": [
+   {
+    "topic": "posGap 阈值",
+    "fact": "分歧 >0.02 达 268/285 天，0.02/0.03 告警阈值仍是 [待确认] 状态",
+    "action": "提议进入确认流程，非本模块职责"
+   }
+  ],
+  "factor_health": {
+   "status": "watch",
+   "headline": "⚠️ 观察：单周超额转负",
+   "week_alpha": -0.00453,
+   "alpha_win_rate_8w": 0.625,
+   "sharpe8_display": -0.675,
+   "seat_alpha": 0.0333,
+   "diverg_rate": 0,
+   "regime_check": [
+    {
+     "regime": "ice",
+     "label": "ice",
+     "weeks": 25,
+     "avg_alpha": 0.004533,
+     "win_rate": 0.56
+    },
+    {
+     "regime": "climax",
+     "label": "climax",
+     "weeks": 14,
+     "avg_alpha": -0.006026,
+     "win_rate": 0.286
+    },
+    {
+     "regime": "ebb",
+     "label": "ebb",
+     "weeks": 11,
+     "avg_alpha": 0.001279,
+     "win_rate": 0.545
+    },
+    {
+     "regime": "neutral",
+     "label": "neutral",
+     "weeks": 5,
+     "avg_alpha": 0.001188,
+     "win_rate": 0.4
+    },
+    {
+     "regime": "recover",
+     "label": "recover",
+     "weeks": 4,
+     "avg_alpha": 0.005428,
+     "win_rate": 0.5
+    },
+    {
+     "regime": "unknown",
+     "label": "unknown",
+     "weeks": 1,
+     "avg_alpha": 0.010327,
+     "win_rate": 1
+    },
+    {
+     "regime": "shift",
+     "label": "shift",
+     "weeks": 1,
+     "avg_alpha": -0.001919,
+     "win_rate": 0
+    }
+   ],
+   "discipline": "仪表只读只报警；系统禁止自动改规则，重大调整人工评估后上线（docs/factor_health_gauge.md）"
+  },
+  "simulation_stock": null,
+  "ma20_degraded": false,
+  "status": "degraded"
+ },
+ "missing_notes": [
+  {
+   "field": "grid_triggers / grid_trigger_detail",
+   "reason": "系统无网格交易引擎（grid_parallel 是参数寻优并行器，非交易网格）",
+   "ref": "src/grid_parallel.js"
+  },
+  {
+   "field": "counter_trend_losses / counter_trend_loss_ratio",
+   "reason": "无逆势加仓/亏损记账；参考 divergence.posGap（保费敞口）",
+   "ref": "data/paper/dual_track_latest.json"
+  }
+ ],
+ "concepts": {
+  "trend_switch": "regime 状态机（src/regime.js）",
+  "circuit_breaker": "DD_TIERS + HARD_STOP_LOSS + ops-alerts（src/paper.js / src/opsalerts.js）"
+ },
+ "sources": {
+  "date": "data/paper/dual_track_latest.json::day.date",
+  "pnl_daily": "data/paper/dual_track_latest.json::day.dayReturns.A（即时轨覆盖为账本 nav 当日变化）",
+  "pnl_cumulative": "data/paper/dual_track_latest.json::summary.trackA.total（即时轨覆盖为 accountStats.ret）",
+  "close_drawdown": "live 实时账户当前回撤 accountStats.drawdown（决议 A：禁混双轨 trackA.maxDd）；空仓→null；归档轨回退 dual_track trackA.maxDd",
+  "max_drawdown_daily": "即时轨当日 equity 序列峰谷（S3-1 注入：opts.drawdownDaily ← window.__intradayLive.drawdownDaily ← src/intraday_live.js::dailyDrawdown）",
+  "trend_switch_hits": "data/signals-latest.json::regime.turns",
+  "overseas": "data/global.json::quotes（A50 + 费半；美股仅美东 16:30 后可信）",
+  "backtest_deviation": "data/backtest.json::v52 vs dual_track summary.trackA",
+  "market_context": "data/signals-latest.json::latest / breadth / pain / seats",
+  "circuit_breaker": "data/ops-alerts-latest.json::events + src/paper.js::DD_TIERS",
+  "regime": "data/paper/dual_track_latest.json::day.regime + signals.dailyReport（仓位区间）",
+  "slippage_avg": "src/paper.js::DEFAULT_SLIP（归档轨假设常量）/ orders×trades 逐笔实测（即时轨）",
+  "cost_ratio": "即时轨当日 trades 费用合计 / 成交额合计；归档轨无成交明细 → null",
+  "win_rate": "口径 = 模拟盘平仓胜率（reviewTrades，来自 data/paper/account.json 的 trades；P3 起绑定真实成交）；0 笔平仓 → null（样本不足，不降级为日收益口径）。原「剧本命中率」数据源 airpt_sim_bindings 仍缺席。"
+ },
+ "disclaimer": "本报告只描述系统状态与风险特征，不构成投资建议；缺失项标注未知而非补 0。",
+ "marketTierVersion": "marketTier/v5.3-alert_only"
+}
