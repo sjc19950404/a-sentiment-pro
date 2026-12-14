@@ -233,7 +233,13 @@ export async function fetchBoards(date) {
   const re = /thshy\/detail\/code\/(88\d{4})\/" target="_blank">([^<]+)</g;
   let m; const boards = []; const seen = new Set();
   while ((m = re.exec(html))) if (!seen.has(m[1])) { seen.add(m[1]); boards.push({ code: m[1], name: m[2].trim() }); }
-  if (boards.length < 50) throw new Error('板块列表异常: ' + boards.length);
+  // 2026-12-15 根治：板块列表偶发拉取不全时，旧逻辑直接 throw，而 fetchBoards 身处 fetchLive 的
+  //   Promise.all——一个源异常会连带废弃其余四个源的当日真值、整日回退旧档 + 误报 fetch-failed。
+  //   与其余软失败源对齐：返回空明细并披露，不整日回退；源健康由 smoke 的 s3 守卫独立判定。
+  if (boards.length < 50) {
+    console.warn(`[industry] 板块列表异常: ${boards.length} → 返回空行业明细并披露，不整日回退`);
+    return [];
+  }
   const ymdNum = date.replace(/-/g, '');
   const year = date.slice(0, 4);
   const rows = []; let fail = 0;
@@ -261,7 +267,13 @@ export async function fetchBoards(date) {
     }
   }
   await Promise.all(Array.from({ length: WORKERS }, () => boardWorker()));
-  if (rows.length < 50) throw new Error('行业日K 成功过少: ' + rows.length + '/' + boards.length);
+  // 2026-12-15 根治：行业日K 是「收盘后逐板块发布」的源，18:30 首抓常有部分板块当日 K 线尚未上线
+  //   （12-14 实测 49/90，21:00 补抓即 90/90）。旧逻辑 rows<50 直接 throw → 整日回退旧档 + 误报
+  //   fetch-failed；改为保留已取到的真实板块（未取到的不补造），覆盖率由 buildDay 写进
+  //   summary._missing 显式披露。相对强弱榜 computeRelative 自带 >=30 可信下限，残缺时自然缺席。
+  if (rows.length < boards.length) {
+    console.warn(`[industry] 当日行业K线部分覆盖 ${rows.length}/${boards.length}（收盘后逐板块发布，补抓会补齐）→ 保留真值并披露，不整日回退`);
+  }
   return rows.sort((a, b) => b.change_pct - a.change_pct);
 }
 
@@ -773,6 +785,9 @@ function buildDay(date, lhbRaw, hotRaw, industry, indexes, pools, amountYi, amou
   const ind_down = industry.filter((i) => i.change_pct < 0).length;
 
   const missing = [];
+  // 2026-12-15 根治配套：行业日K 部分覆盖（收盘后逐板块发布，首抓常不足）→ 显式披露覆盖率，
+  //   报告/前端据此标「部分」而非把残缺列表当成全量 90 个行业。保留已取到的真值，不补造缺失板块。
+  if (Array.isArray(industry) && industry.length < 50) missing.push(`industry_partial(${industry.length})`);
   // 强势股行情补全缺口：数据源未覆盖该代码段 → 该票 close/涨跌幅/换手留空（前端显「—」而非 0）
   const hot_quote_missing = hot.filter((h) => h.close == null).length;
   if (hot_quote_missing) missing.push(`hot_quotes(${hot_quote_missing})`);
