@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-14",
+ "hash": "17606950a9",
+ "cachedAt": "2026-12-14T13:19:24.106Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股多数涨幅较大，且涉及多个热门题材。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "东方海洋",
+    "tone": "positive",
+    "note": "董事会换届及“羊”字辈概念助力股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "液冷",
+    "tone": "positive",
+    "note": "液冷技术相关股票表现活跃"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念股票持续受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "医药工业",
+    "tone": "positive",
+    "note": "医药工业题材新晋市场"
+   },
+   {
+    "type": "行业催化",
+    "target": "房地产",
+    "tone": "positive",
+    "note": "房地产题材新晋市场"
+   },
+   {
+    "type": "行业催化",
+    "target": "国企改革",
+    "tone": "positive",
+    "note": "国企改革题材延续市场热度"
+   },
+   {
+    "type": "行业催化",
+    "target": "氢能",
+    "tone": "positive",
+    "note": "氢能概念股票表现强劲"
+   },
+   {
+    "type": "行业催化",
+    "target": "新能源转型",
+    "tone": "positive",
+    "note": "新能源转型概念股票受到市场追捧"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

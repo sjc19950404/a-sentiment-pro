@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-14",
- "generated_at": "2026-12-14T10:54:22.193Z",
+ "generated_at": "2026-12-14T13:31:37.411Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "shift",
    "label": "切换期",
-   "score": 77.02,
+   "score": 76.63,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 77.02
+   "score_adjusted": 76.63
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -185,15 +185,15 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 77,
-   "pct_rank": 76.3,
+   "emotion": 76.6,
+   "pct_rank": 74.6,
    "indexes": {
     "上证指数": 0.1,
     "深证成指": 0.6,
     "创业板指": 0.25
    },
    "up_down": "3487/1640/169",
-   "amount_yi": 14895.5,
+   "amount_yi": 14162.2,
    "zt_dt": "50/6",
    "breadth": "站上20日线 73.5%",
    "pain": "接力顺畅",

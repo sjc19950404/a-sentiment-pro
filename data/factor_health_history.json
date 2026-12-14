@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T13:21:31.108Z",
-  "status": "healthy",
-  "headline": "✅ 健康：超额正向、胜率 75% ≥52%、无连续负超额",
+  "updatedAt": "2026-12-14T10:56:04.367Z",
+  "status": "alarm",
+  "headline": "❌ 告警：4 周均值alpha -0.69% 低于全史 30 分位（5%）且为负——曲线拐头向下",
   "attribution": {
-    "type": "none",
-    "label": "无衰减归因",
-    "note": "本轮为健康/观察态，未触发衰减归因标签"
+    "type": "unclassified",
+    "label": "未归类",
+    "note": "劣化信号存在但不足以归入三分类——样本不足或形态混合，继续观察积累（如实标注，不强行归类）。"
   },
   "metrics": {
-    "alphaWinRate8": 0.75,
-    "negStreak": 0,
-    "ma4Pct": 0.7586206896551724,
-    "sharpe8": -0.763,
+    "alphaWinRate8": 0.625,
+    "negStreak": 1,
+    "ma4Pct": 0.05084745762711865,
+    "sharpe8": -0.621,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -52,18 +52,18 @@
       "winRate": 0.5
     },
     {
+      "regime": "shift",
+      "label": "shift",
+      "weeks": 2,
+      "avgAlpha": -0.00186,
+      "winRate": 0
+    },
+    {
       "regime": "unknown",
       "label": "unknown",
       "weeks": 1,
       "avgAlpha": 0.010327,
       "winRate": 1
-    },
-    {
-      "regime": "shift",
-      "label": "shift",
-      "weeks": 1,
-      "avgAlpha": -0.001919,
-      "winRate": 0
     }
   ],
   "weeks": [
@@ -1285,6 +1285,19 @@
         "rateSeat": 0.2,
         "rateBase": 0.1667
       },
+      "divergRate": 0
+    },
+    {
+      "week": "2026-12-14",
+      "end": "2026-12-14",
+      "days": 1,
+      "strat": 0.001367,
+      "mkt": 0.003167,
+      "alpha": -0.0018,
+      "regime": "shift",
+      "exposure": 0.5,
+      "seatAlpha": null,
+      "seatPool": null,
       "divergRate": 0
     }
   ]
