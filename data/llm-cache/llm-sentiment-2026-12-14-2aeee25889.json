@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-14",
+ "hash": "2aeee25889",
+ "cachedAt": "2026-12-14T10:31:57.131Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股多与行业催化和政策相关。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "东方海洋",
+    "tone": "positive",
+    "note": "董事会换届和“羊”字辈概念带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "液冷",
+    "tone": "positive",
+    "note": "液冷技术收购和数据中心液冷需求推动相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念持续活跃，带动相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体材料",
+    "tone": "positive",
+    "note": "半导体材料和高纯石英砂需求增加，推动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "复合铜箔",
+    "tone": "positive",
+    "note": "复合铜箔订单提升和固态电池技术推动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "水电",
+    "tone": "positive",
+    "note": "水电和绿电交易推动福建国资相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人材料",
+    "tone": "positive",
+    "note": "机器人材料产业化推动相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "风光储氢",
+    "tone": "positive",
+    "note": "风光储氢和储能并网推动相关股票上涨。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
