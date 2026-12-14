@@ -59,8 +59,12 @@ jobs:
         run: node scripts/freshness.mjs || true
 
       # 门禁⑤ 归档切片一致性
+      # 2026-12-14 补强：与上方 freshness 步骤同因——CI checkout 缺 data/archive.json
+      #   （11-09 B2 主档移出 git→R2，见 .gitignore:143），--check 必 exit 1。
+      #   本 job 定位是"合并前演练"、真门禁在 merge-staging-to-main，故显式吞掉退出码、
+      #   保留 stdout 供人工看，消除每周一固定的误导性 guard issue（#100 等）。
       - name: 归档切片一致性（--check 只读）
-        run: node scripts/split_archive.mjs --check
+        run: node scripts/split_archive.mjs --check || true
 
       - name: 跨档口径审计
         run: node scripts/audit_data_caliber.mjs
