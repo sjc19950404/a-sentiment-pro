@@ -10,7 +10,7 @@
     "accel": 0
    },
    "brokeToday": 1,
-   "chg": 7.25
+   "chg": 6.7
   },
   "600223": {
    "pos": "touched",
@@ -46,7 +46,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 0.78
+   "chg": -0.09
   },
   "600576": {
    "pos": "none",
@@ -58,7 +58,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -9.06
+   "chg": -8.7
   },
   "600726": {
    "pos": "none",
@@ -70,7 +70,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.3
+   "chg": 0
   },
   "600821": {
    "pos": "none",
@@ -82,7 +82,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -2.78
+   "chg": -3.7
   },
   "601633": {
    "pos": "none",
@@ -118,7 +118,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -6.2
+   "chg": -6.36
   },
   "603307": {
    "pos": "none",
@@ -130,10 +130,10 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 5
+   "chg": 4.72
   },
   "603448": {
-   "pos": "none",
+   "pos": "approaching",
    "counts": {
     "seal": 0,
     "break": 0,
@@ -142,7 +142,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 6.52
+   "chg": 9.8
   },
   "603595": {
    "pos": "none",
@@ -154,7 +154,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -0.17
+   "chg": -0.82
   },
   "603667": {
    "pos": "none",
@@ -166,7 +166,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 4.41
+   "chg": 2.97
   },
   "603915": {
    "pos": "none",
@@ -178,7 +178,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 4.89
+   "chg": 3.35
   },
   "605068": {
    "pos": "none",
@@ -190,7 +190,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -1.12
+   "chg": -1.59
   },
   "605099": {
    "pos": "none",
@@ -202,7 +202,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 0.69
+   "chg": -0.22
   },
   "001259": {
    "pos": "sealed",
@@ -226,7 +226,7 @@
     "accel": 0
    },
    "brokeToday": 1,
-   "chg": 5.75
+   "chg": 5.12
   },
   "001232": {
    "pos": "none",
@@ -238,7 +238,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 0.01
+   "chg": -0.33
   },
   "001201": {
    "pos": "none",
@@ -250,7 +250,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -7.09
+   "chg": -7.54
   },
   "002010": {
    "pos": "none",
@@ -262,7 +262,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.27
+   "chg": 0.42
   },
   "000533": {
    "pos": "none",
@@ -274,7 +274,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -3.05
+   "chg": -3.55
   },
   "000572": {
    "pos": "sealed",
@@ -298,7 +298,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -4.86
+   "chg": -6.99
   },
   "001896": {
    "pos": "none",
@@ -310,7 +310,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -3.52
+   "chg": -4.8
   },
   "002248": {
    "pos": "none",
@@ -322,7 +322,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -2.63
+   "chg": -3.61
   },
   "002467": {
    "pos": "sealed",
@@ -346,7 +346,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.17
+   "chg": 1.21
   },
   "000993": {
    "pos": "none",
@@ -358,7 +358,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 2.06
+   "chg": 0.23
   },
   "002992": {
    "pos": "touched",
@@ -370,7 +370,7 @@
     "accel": 0
    },
    "brokeToday": 1,
-   "chg": 6.3
+   "chg": 5.5
   },
   "001212": {
    "pos": "sealed",
@@ -388,25 +388,25 @@
  "notified": 1,
  "threshold_adjust": {
   "enabled": false,
-  "state": "冰点",
+  "state": "震荡",
   "items": [
    {
     "key": "approachPct",
     "base": 7,
-    "regime": "冰点",
-    "tier": "cold",
-    "multiplier": 0.85,
-    "final": 5.95,
-    "adjusted": true
+    "regime": "震荡",
+    "tier": "neutral",
+    "multiplier": 1,
+    "final": 7,
+    "adjusted": false
    },
    {
     "key": "sectorMinChg",
     "base": 2,
-    "regime": "冰点",
-    "tier": "cold",
-    "multiplier": 0.75,
-    "final": 1.5,
-    "adjusted": true
+    "regime": "震荡",
+    "tier": "neutral",
+    "multiplier": 1,
+    "final": 2,
+    "adjusted": false
    }
   ]
  },
