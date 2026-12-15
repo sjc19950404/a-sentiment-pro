@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-15",
- "generated_at": "2026-12-15T10:44:21.234Z",
+ "generated_at": "2026-12-15T13:16:49.561Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -133,9 +133,9 @@
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "ice",
+   "key": "shift",
    "label": "冰点",
-   "score": 35.41,
+   "score": 35.23,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 35.41
+   "score_adjusted": 35.23
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -195,9 +195,9 @@
     "hxc": -0.000765,
     "fxi": -0.012715
    },
-   "cnh_chgPct": 0.000582,
+   "cnh_chgPct": 0.0008060000000000001,
    "usReady": false,
-   "usReason": "美东 05:39 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usReason": "美东 08:11 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
    "usPrevSessionClose": true
   },
   "key_levels": null,
@@ -205,10 +205,91 @@
   "atr": null,
   "suggested_step": null,
   "watchlist": {
-   "basis": "昨收连板梯队缺席：pain 档缺失（fetch_pain 未产出或被陈旧闸拦截）——宁缺毋假，不用旧连板数冒充昨收梯队（2026-10-10 P0-2）",
-   "ladder": [],
+   "basis": "pain.advance.detail 昨收口径连板梯队（封板质量以晋级结果+近期上榜频次代理，个股级封单额无档案）；不含操作建议",
+   "ladder": [
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "lb": 6,
+     "kept": false,
+     "chg": -0.8,
+     "appearances": 10
+    },
+    {
+     "code": "603370",
+     "name": "华新精科",
+     "lb": 4,
+     "kept": true,
+     "chg": 10.02,
+     "appearances": 9
+    },
+    {
+     "code": "605179",
+     "name": "一鸣食品",
+     "lb": 3,
+     "kept": false,
+     "chg": -10.01,
+     "appearances": 26
+    },
+    {
+     "code": "603191",
+     "name": "望变电气",
+     "lb": 3,
+     "kept": false,
+     "chg": -0.59,
+     "appearances": 5
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "lb": 3,
+     "kept": false,
+     "chg": 2.24,
+     "appearances": 6
+    },
+    {
+     "code": "001230",
+     "name": "劲旅环境",
+     "lb": 2,
+     "kept": false,
+     "chg": -9.99,
+     "appearances": 6
+    },
+    {
+     "code": "000409",
+     "name": "云鼎科技",
+     "lb": 2,
+     "kept": false,
+     "chg": -9.97,
+     "appearances": 7
+    },
+    {
+     "code": "000818",
+     "name": "航锦科技",
+     "lb": 2,
+     "kept": false,
+     "chg": -9.25,
+     "appearances": 5
+    },
+    {
+     "code": "600126",
+     "name": "杭钢股份",
+     "lb": 2,
+     "kept": false,
+     "chg": -8.29,
+     "appearances": 5
+    },
+    {
+     "code": "002432",
+     "name": "九安医疗",
+     "lb": 2,
+     "kept": false,
+     "chg": -6.99,
+     "appearances": 17
+    }
+   ],
    "overnight_sectors": null,
-   "max_lb": null,
+   "max_lb": 6,
    "broken_limit_ratio": 0.4117647058823529
   },
   "simulation_stock": null,

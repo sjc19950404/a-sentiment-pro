@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-15",
- "generated_at": "2026-12-15T10:44:21.053Z",
+ "generated_at": "2026-12-15T13:16:49.378Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -129,9 +129,9 @@
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "ice",
+   "key": "shift",
    "label": "冰点",
-   "score": 35.41,
+   "score": 35.23,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 35.41
+   "score_adjusted": 35.23
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 35,
+   "emotion": 35.2,
    "pct_rank": 10.2,
    "indexes": {
     "上证指数": -0.14,
@@ -189,8 +189,8 @@
    "up_down": "2049/3077/170",
    "amount_yi": 13515.5,
    "zt_dt": "40/31",
-   "breadth": null,
-   "pain": null,
+   "breadth": "站上20日线 71.8%",
+   "pain": "多空拉锯",
    "seats": "游资/其他（营业部·分公司·自营）主导"
   },
   "slippage_total": null,

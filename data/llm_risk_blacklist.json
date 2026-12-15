@@ -2,11 +2,11 @@
  "kind": "llm-risk-blacklist",
  "version": 1,
  "asOfDate": "2026-12-15",
- "generatedAt": "2026-12-15T18:44:12.302+08:00",
+ "generatedAt": "2026-12-15T21:16:40.844+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 11,
- "scannedOk": 11,
+ "scanned": 15,
+ "scannedOk": 15,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
@@ -14,7 +14,7 @@
   {
    "code": "002674",
    "name": "兴业科技",
-   "riskLevel": "high",
+   "riskLevel": "medium",
    "reasons": [
     "收到行政处罚事先告知书"
    ],

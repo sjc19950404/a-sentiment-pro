@@ -2,8 +2,8 @@
   "kind": "crosscheck-latest",
   "version": 1,
   "asOfDate": "2026-12-15",
-  "fetchedAt": "2026-12-15T10:41:18.696Z",
-  "primaryCount": 89,
+  "fetchedAt": "2026-12-15T13:13:44.227Z",
+  "primaryCount": 88,
   "secondaryCount": 120,
   "rules": {
     "ABS_DIVERGE": 2.5,
@@ -18,7 +18,7 @@
   "primaryName": "同花顺行业(881xxx)",
   "secondaryName": "申万二级(腾讯)",
   "comparable": 70,
-  "coverage": 0.7865,
+  "coverage": 0.7955,
   "offset": -0.25,
   "offsetRaw": -0.25,
   "debiased": true,
@@ -745,19 +745,6 @@
       "level": "ok"
     },
     {
-      "industry": "电力",
-      "primaryRaw": "电力",
-      "primary": -1.08,
-      "secondary": -0.29,
-      "secondarySamples": 1,
-      "diff": -0.79,
-      "dev": -0.54,
-      "absDiff": 0.54,
-      "rel": 1.86,
-      "relMeasurable": false,
-      "level": "ok"
-    },
-    {
       "industry": "服装家纺",
       "primaryRaw": "服装家纺",
       "primary": -1.09,
@@ -901,6 +888,19 @@
       "level": "ok"
     },
     {
+      "industry": "食品加工制造",
+      "primaryRaw": "食品加工制造",
+      "primary": -1.99,
+      "secondary": -1.4,
+      "secondarySamples": 3,
+      "diff": -0.59,
+      "dev": -0.34,
+      "absDiff": 0.34,
+      "rel": 0.24,
+      "relMeasurable": true,
+      "level": "ok"
+    },
+    {
       "industry": "游戏",
       "primaryRaw": "游戏",
       "primary": -2.06,
@@ -980,5 +980,5 @@
     }
   ],
   "staleReason": "cross-source: 3 条超阈值差异（养殖业(-2.25% vs -1.1%)、饮料制造(-2.59% vs -1.21%)、旅游及酒店(-3.21% vs -1.34%)）",
-  "note": "可比的 70 个行业中发现偏离常态关系的离群（覆盖率 78.6%；当日两源常态偏移 -0.25pp（已扣除））——需人工复核是否源侧失真"
+  "note": "可比的 70 个行业中发现偏离常态关系的离群（覆盖率 79.5%；当日两源常态偏移 -0.25pp（已扣除））——需人工复核是否源侧失真"
 }

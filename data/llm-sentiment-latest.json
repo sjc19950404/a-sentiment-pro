@@ -2,18 +2,18 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-15",
- "generatedAt": "2026-12-15T18:32:36.228+08:00",
+ "generatedAt": "2026-12-15T21:04:10.964+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": -0.5,
+ "sentiment": -0.3,
  "confidence": 0.8,
- "reason": "市场涨停家数与跌停家数接近，炸板率较高，亏钱效应明显，市场情绪偏负面。",
+ "reason": "市场整体情绪偏弱，涨停数量少于跌停，炸板率高，亏钱效应明显。",
  "events": [
   {
    "type": "业绩预告",
    "target": "先导基电",
    "tone": "positive",
-   "note": "业绩预告推动股价上涨"
+   "note": "业绩增长带动股价上涨"
   },
   {
    "type": "高管变动",
@@ -25,44 +25,44 @@
    "type": "减持",
    "target": "诚邦股份",
    "tone": "negative",
-   "note": "减持可能预示着公司基本面出现问题"
+   "note": "减持可能引发市场担忧"
   },
   {
    "type": "政策",
-   "target": "汽车零部件",
+   "target": "银发康养",
    "tone": "positive",
-   "note": "政策支持推动相关板块上涨"
+   "note": "政策支持推动相关板块活跃"
   },
   {
    "type": "行业催化",
    "target": "人形机器人",
    "tone": "positive",
-   "note": "人形机器人概念持续受到市场关注"
+   "note": "行业催化推动相关个股上涨"
   },
   {
    "type": "行业催化",
    "target": "数据中心",
    "tone": "positive",
-   "note": "数据中心需求增长推动相关板块上涨"
+   "note": "数据中心需求增长带动相关个股活跃"
   },
   {
    "type": "行业催化",
-   "target": "网络安全",
+   "target": "机器人零部件",
    "tone": "positive",
-   "note": "网络安全事件频发，推动相关板块上涨"
+   "note": "机器人零部件需求增长带动相关个股上涨"
   },
   {
-   "type": "行业催化",
-   "target": "AI算力",
+   "type": "其他",
+   "target": "*ST美丽",
    "tone": "positive",
-   "note": "AI算力需求增长推动相关板块上涨"
+   "note": "增持计划及保壳预期提振股价"
   }
  ],
  "inputDigest": {
   "themes": 56,
   "hotListed": 15,
   "ztCount": 40,
-  "emotionValue": 35,
+  "emotionValue": 35.5,
   "painVerdict": "多空拉锯（昨涨停今日翻绿 60%、高位板晋级失败 87%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
