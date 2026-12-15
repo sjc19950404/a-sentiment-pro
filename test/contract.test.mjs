@@ -450,3 +450,18 @@ test('回滚横幅：buildTrackNote 六要素 + 双消费端逐字一致（防�
   // 全缺席 → 不炸
   assert.ok(buildTrackNote(null, null).includes('[未记录]'));
 });
+
+// ── 回归（2026-12-15）：detectDivergence 的 info 态（底部背离）必须契约合法 ──
+//   事故：12-15 首次出现「情绪低位 + 宽度扩张」→ detectDivergence 产出 level=info，
+//   但 schemas/signals-latest.schema.json 的 divergence.level 枚举漏列 info →
+//   assertSignalsContract 拒绝覆盖上一份好档 → split_archive/eod 重建失败，
+//   signals.dragonLogic 停留 null → 终端选股视图 4 项断言红。
+//   渲染器合法态见 src/regime.js::detectDivergence 与 test/regime.test.mjs::底部背离。
+test('契约：divergence.level 枚举覆盖 detectDivergence 全部合法态（含 info 底部背离）', () => {
+  const schema = load('schemas/signals-latest.schema.json');
+  const lv = schema.properties.divergence.anyOf[1].properties.level;
+  for (const level of ['ok', 'warn', 'info', 'unknown']) {
+    assert.equal(validateContract(level, lv).length, 0, 'divergence.level=' + level + ' 必须契约合法（渲染器可产出）');
+  }
+  assert.equal(validateContract('garbage', lv).length, 1, '非法 level 必须被契约拒绝');
+});

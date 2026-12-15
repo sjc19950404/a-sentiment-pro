@@ -496,7 +496,7 @@
           "required": ["diverged", "level", "label", "reason", "history"],
           "properties": {
             "diverged": { "type": "boolean" },
-            "level": { "type": "string", "enum": ["ok", "warn", "unknown"] },
+            "level": { "type": "string", "enum": ["ok", "warn", "info", "unknown"] },
             "kind": { "type": ["string", "null"] },
             "label": { "type": "string" },
             "reason": { "type": ["string", "null"] },
