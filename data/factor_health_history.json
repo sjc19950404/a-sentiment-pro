@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T13:33:18.577Z",
+  "updatedAt": "2026-12-15T10:47:46.375Z",
   "status": "alarm",
-  "headline": "❌ 告警：4 周均值alpha -0.69% 低于全史 30 分位（5%）且为负——曲线拐头向下",
+  "headline": "❌ 告警：4 周均值alpha -0.71% 低于全史 30 分位（5%）且为负——曲线拐头向下",
   "attribution": {
     "type": "unclassified",
     "label": "未归类",
@@ -11,7 +11,7 @@
     "alphaWinRate8": 0.625,
     "negStreak": 1,
     "ma4Pct": 0.05084745762711865,
-    "sharpe8": -0.621,
+    "sharpe8": -0.605,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -55,7 +55,7 @@
       "regime": "shift",
       "label": "shift",
       "weeks": 2,
-      "avgAlpha": -0.00186,
+      "avgAlpha": -0.002281,
       "winRate": 0
     },
     {
@@ -1289,11 +1289,11 @@
     },
     {
       "week": "2026-12-14",
-      "end": "2026-12-14",
-      "days": 1,
-      "strat": 0.001367,
-      "mkt": 0.003167,
-      "alpha": -0.0018,
+      "end": "2026-12-15",
+      "days": 2,
+      "strat": 0.001694,
+      "mkt": 0.004337,
+      "alpha": -0.002643,
       "regime": "shift",
       "exposure": 0.5,
       "seatAlpha": null,
