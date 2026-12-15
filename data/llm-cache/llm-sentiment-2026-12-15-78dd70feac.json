@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-15",
+ "hash": "78dd70feac",
+ "cachedAt": "2026-12-15T10:32:36.227Z",
+ "parsed": {
+  "sentiment": -0.5,
+  "confidence": 0.8,
+  "reason": "市场涨停家数与跌停家数接近，炸板率较高，亏钱效应明显，市场情绪偏负面。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "先导基电",
+    "tone": "positive",
+    "note": "业绩预告推动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "法尔胜",
+    "tone": "positive",
+    "note": "参股光纤业务可能带来业绩增长"
+   },
+   {
+    "type": "减持",
+    "target": "诚邦股份",
+    "tone": "negative",
+    "note": "减持可能预示着公司基本面出现问题"
+   },
+   {
+    "type": "政策",
+    "target": "汽车零部件",
+    "tone": "positive",
+    "note": "政策支持推动相关板块上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人概念持续受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "数据中心",
+    "tone": "positive",
+    "note": "数据中心需求增长推动相关板块上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全事件频发，推动相关板块上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力需求增长推动相关板块上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

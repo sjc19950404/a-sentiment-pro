@@ -1,8 +1,8 @@
 {
  "kind": "llm-dragon-logic",
  "version": 1,
- "asOfDate": "2026-12-14",
- "generatedAt": "2026-12-14T21:25:30.503+08:00",
+ "asOfDate": "2026-12-15",
+ "generatedAt": "2026-12-15T18:38:38.570+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "source": "ztpool+macro-sector-sentiment",
@@ -12,404 +12,404 @@
  "limit": 40,
  "dragons": [
   {
-   "code": "000721",
-   "name": "西安饮食",
-   "lb": 6,
-   "hybk": "酒店餐饮",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "高位爆量分歧，筹码松动，明日或跌停"
-  },
-  {
-   "code": "603370",
-   "name": "华新精科",
-   "lb": 4,
-   "hybk": "电机Ⅱ",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "缩量硬板，预期加速"
-  },
-  {
-   "code": "600797",
-   "name": "浙大网新",
-   "lb": 3,
-   "hybk": "IT服务Ⅱ",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "缩量硬板，预期加速"
-  },
-  {
-   "code": "603191",
-   "name": "望变电气",
-   "lb": 3,
-   "hybk": "电网设备",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "炸板一次，抛压重，谨慎"
-  },
-  {
-   "code": "605179",
-   "name": "一鸣食品",
-   "lb": 3,
-   "hybk": "饮料乳品",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.5,
-   "reason": "炸板多次，筹码松动，明日或跌"
-  },
-  {
-   "code": "301287",
-   "name": "康力源",
-   "lb": 2,
-   "hybk": "文娱用品",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.5,
-   "reason": "炸板多次，筹码松动，明日或跌"
-  },
-  {
-   "code": "600126",
-   "name": "杭钢股份",
-   "lb": 2,
-   "hybk": "普钢",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "无炸板，预期稳定"
-  },
-  {
-   "code": "600396",
-   "name": "华电辽能",
-   "lb": 2,
-   "hybk": "电力",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "无炸板，预期稳定"
-  },
-  {
    "code": "600719",
    "name": "大连热电",
-   "lb": 2,
+   "lb": 3,
    "hybk": "电力",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "无炸板，预期稳定"
-  },
-  {
-   "code": "605011",
-   "name": "杭州热电",
-   "lb": 2,
-   "hybk": "电力",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "无炸板，预期稳定"
-  },
-  {
-   "code": "000818",
-   "name": "航锦科技",
-   "lb": 2,
-   "hybk": "化学原料",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "缩量硬板，机构锁仓，预期加速"
-  },
-  {
-   "code": "002432",
-   "name": "九安医疗",
-   "lb": 2,
-   "hybk": "医疗器械",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.8,
-   "reason": "无炸板，游资接力，预期续板"
-  },
-  {
-   "code": "000409",
-   "name": "云鼎科技",
-   "lb": 2,
-   "hybk": "IT服务Ⅱ",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "炸板两次，筹码松动，明日或调整"
-  },
-  {
-   "code": "001230",
-   "name": "劲旅环境",
-   "lb": 2,
-   "hybk": "环境治理",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "炸板两次，抛压重，谨慎对待"
-  },
-  {
-   "code": "003039",
-   "name": "顺控发展",
-   "lb": 2,
-   "hybk": "环境治理",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "炸板一次，情绪分歧，谨慎"
-  },
-  {
-   "code": "300258",
-   "name": "精锻科技",
-   "lb": 1,
-   "hybk": "汽车零部",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "炸板三次，高位分歧，风险较大"
-  },
-  {
-   "code": "300977",
-   "name": "深圳瑞捷",
-   "lb": 1,
-   "hybk": "工程咨询",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "炸板一次，情绪分歧，谨慎"
-  },
-  {
-   "code": "301120",
-   "name": "新特电气",
-   "lb": 1,
-   "hybk": "电网设备",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "炸板一次，情绪分歧，谨慎"
-  },
-  {
-   "code": "600173",
-   "name": "卧龙新能",
-   "lb": 1,
-   "hybk": "房地产开",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.5,
-   "reason": "无炸板，游资活跃，预期续板"
-  },
-  {
-   "code": "600223",
-   "name": "福瑞达",
-   "lb": 1,
-   "hybk": "化妆品",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.5,
-   "reason": "无炸板，游资活跃，预期续板"
+   "reason": "缩量硬板，情绪稳定，预期加速"
   },
   {
    "code": "600376",
    "name": "首开股份",
-   "lb": 1,
+   "lb": 2,
    "hybk": "房地产开",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "低位一板，无利好，情绪炒作，明日或冲高回落"
-  },
-  {
-   "code": "600475",
-   "name": "华光环能",
-   "lb": 1,
-   "hybk": "电力",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "一板无炸板，缩量加速，但板块无利好，谨慎追高"
-  },
-  {
-   "code": "600576",
-   "name": "祥源文旅",
-   "lb": 1,
-   "hybk": "旅游及景",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.5,
-   "reason": "炸板多，筹码松动，高位风险大，明日或跌停"
-  },
-  {
-   "code": "600726",
-   "name": "华电能源",
-   "lb": 1,
-   "hybk": "电力",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "一板无炸板，缩量加速，板块无利好，谨慎追高"
-  },
-  {
-   "code": "600821",
-   "name": "金开新能",
-   "lb": 1,
-   "hybk": "电力",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "一板无炸板，缩量加速，板块无利好，谨慎追高"
-  },
-  {
-   "code": "601633",
-   "name": "长城汽车",
-   "lb": 1,
-   "hybk": "乘用车",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "一板无炸板，缩量加速，板块无利好，谨慎追高"
-  },
-  {
-   "code": "603158",
-   "name": "腾龙股份",
-   "lb": 1,
-   "hybk": "汽车零部",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
    "confidence": 0.6,
-   "reason": "炸板，筹码松动，高位风险大，明日或跌停"
-  },
-  {
-   "code": "603169",
-   "name": "兰石重装",
-   "lb": 1,
-   "hybk": "专用设备",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.4,
-   "reason": "炸板多，筹码松动，高位风险大，明日或跌停"
-  },
-  {
-   "code": "603307",
-   "name": "扬州金泉",
-   "lb": 1,
-   "hybk": "服装家纺",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.3,
-   "reason": "炸板多，筹码松动，高位风险大，明日或跌停"
-  },
-  {
-   "code": "603448",
-   "name": "天博智能",
-   "lb": 1,
-   "hybk": "汽车零部",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "一板无炸板，缩量加速，板块无利好，谨慎追高"
-  },
-  {
-   "code": "603595",
-   "name": "东尼电子",
-   "lb": 1,
-   "hybk": "消费电子",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板小盘，无题材，情绪炒作，谨慎追高"
-  },
-  {
-   "code": "603667",
-   "name": "五洲新春",
-   "lb": 1,
-   "hybk": "通用设备",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板炸板，筹码松动，预期不稳"
-  },
-  {
-   "code": "603915",
-   "name": "国茂股份",
-   "lb": 1,
-   "hybk": "通用设备",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "首板炸板多，抛压重，谨慎介入"
-  },
-  {
-   "code": "605068",
-   "name": "明新旭腾",
-   "lb": 1,
-   "hybk": "汽车零部",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板小盘，无题材，情绪炒作，谨慎追高"
-  },
-  {
-   "code": "605099",
-   "name": "共创草坪",
-   "lb": 1,
-   "hybk": "家居用品",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板小盘，无题材，情绪炒作，谨慎追高"
+   "reason": "炸板一次，筹码松动，明日或调整"
   },
   {
    "code": "001259",
    "name": "利仁科技",
-   "lb": 1,
+   "lb": 2,
    "hybk": "小家电",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板小盘，无题材，情绪炒作，谨慎追高"
+   "confidence": 0.7,
+   "reason": "小盘缩量板，游资行为，谨慎追高"
+  },
+  {
+   "code": "000572",
+   "name": "海马汽车",
+   "lb": 2,
+   "hybk": "乘用车",
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.5,
+   "reason": "炸板三次，分歧明显，谨慎参与"
+  },
+  {
+   "code": "001212",
+   "name": "中旗新材",
+   "lb": 2,
+   "hybk": "装修建材",
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.9,
+   "reason": "无炸板，缩量加速，情绪高涨"
   },
   {
    "code": "002364",
    "name": "中恒电气",
-   "lb": 1,
+   "lb": 2,
    "hybk": "其他电源",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "首板无题材，情绪炒作，谨慎追高"
+   "reason": "缩量硬板，情绪稳定，预期加速"
   },
   {
-   "code": "001232",
-   "name": "嘉立创",
+   "code": "300278",
+   "name": "300278",
    "lb": 1,
-   "hybk": "元件",
-   "logic_type": "情绪驱动",
-   "is_pure_sentiment": true,
-   "confidence": 0.6,
-   "reason": "首板炸板多，筹码松动，风险较大"
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": false,
+   "confidence": 0.3,
+   "reason": "信息缺失，无法判断"
   },
   {
-   "code": "001201",
-   "name": "东瑞股份",
+   "code": "301502",
+   "name": "华阳智能",
    "lb": 1,
-   "hybk": "养殖业",
-   "logic_type": "情绪驱动",
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": false,
+   "confidence": 0.3,
+   "reason": "信息缺失，无法判断"
+  },
+  {
+   "code": "301513",
+   "name": "尚水智能",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": false,
+   "confidence": 0.3,
+   "reason": "信息缺失，无法判断"
+  },
+  {
+   "code": "600171",
+   "name": "上海贝岭",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": false,
+   "confidence": 0.3,
+   "reason": "信息缺失，无法判断"
+  },
+  {
+   "code": "600375",
+   "name": "600375",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "首板小盘，无题材，情绪炒作，谨慎追高"
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
   },
   {
-   "code": "002010",
-   "name": "传化智联",
+   "code": "600403",
+   "name": "大有能源",
    "lb": 1,
-   "hybk": "物流",
-   "logic_type": "情绪驱动",
+   "hybk": "",
+   "logic_type": "未知",
    "is_pure_sentiment": true,
-   "confidence": 0.7,
-   "reason": "首板炸板，筹码松动，预期不稳"
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600641",
+   "name": "先导基电",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600658",
+   "name": "电子城",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600712",
+   "name": "南宁百货",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600854",
+   "name": "600854",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600877",
+   "name": "电科芯片",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "600903",
+   "name": "贵州燃气",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "601127",
+   "name": "赛力斯",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "603119",
+   "name": "浙江荣泰",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "603135",
+   "name": "中重科技",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603200",
+   "name": "上海洗霸",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603203",
+   "name": "快克智能",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603316",
+   "name": "诚邦股份",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603400",
+   "name": "华之杰",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603637",
+   "name": "镇海股份",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "603926",
+   "name": "铁流股份",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "605488",
+   "name": "福莱新材",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "605555",
+   "name": "605555",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "002480",
+   "name": "新筑股份",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "新面孔，无题材，纯情绪炒作"
+  },
+  {
+   "code": "003021",
+   "name": "兆威机电",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002031",
+   "name": "巨轮智能",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002058",
+   "name": "紫竹高科",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002674",
+   "name": "兴业科技",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "000593",
+   "name": "德龙汇能",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "000559",
+   "name": "万向钱潮",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002077",
+   "name": "大港股份",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002576",
+   "name": "通达动力",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "002133",
+   "name": "广宇集团",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+  },
+  {
+   "code": "000890",
+   "name": "法尔胜",
+   "lb": 1,
+   "hybk": "",
+   "logic_type": "未知",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无题材，纯情绪博弈，小心冲高回落"
   }
  ],
  "degraded": false,

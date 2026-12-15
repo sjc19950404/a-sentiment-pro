@@ -1,369 +1,299 @@
 {
- "date": "2026-12-14",
- "generatedAt": "2026-12-14T21:27:13.267+08:00",
+ "date": "2026-12-15",
+ "generatedAt": "2026-12-15T18:40:20.185+08:00",
  "source": "push2.eastmoney.com/api/qt/ulist.np（f20 总市值/f21 流通市值，元→亿）",
  "universe": {
   "kind": "涨停池（pools.zt_codes）",
-  "count": 50,
-  "fetched": 50,
+  "count": 40,
+  "fetched": 40,
   "misses": []
  },
  "stats": {
-  "circMvMedianYi": 68.01,
-  "circMvP25Yi": 38.66,
-  "circMvP75Yi": 104.58,
-  "smallCapPct": 36,
-  "bigCapPct": 2
+  "circMvMedianYi": 56.22,
+  "circMvP25Yi": 30.18,
+  "circMvP75Yi": 135.13,
+  "smallCapPct": 40,
+  "bigCapPct": 2.5
  },
  "stocks": [
   {
-   "code": "000721",
-   "name": "西安饮食",
-   "circMvYi": 51.49,
-   "totalMvYi": 57.68,
-   "lb": 6
-  },
-  {
-   "code": "000818",
-   "name": "航锦科技",
-   "circMvYi": 74.71,
-   "totalMvYi": 74.91,
-   "lb": 2
+   "code": "600719",
+   "name": "大连热电",
+   "circMvYi": 30.18,
+   "totalMvYi": 30.18,
+   "lb": 3
   },
   {
    "code": "001259",
    "name": "利仁科技",
-   "circMvYi": 17.58,
-   "totalMvYi": 27.21,
-   "lb": 1
-  },
-  {
-   "code": "002364",
-   "name": "中恒电气",
-   "circMvYi": 131.95,
-   "totalMvYi": 133.23,
-   "lb": 1
-  },
-  {
-   "code": "002432",
-   "name": "九安医疗",
-   "circMvYi": 281.75,
-   "totalMvYi": 282.13,
-   "lb": 2
-  },
-  {
-   "code": "600126",
-   "name": "杭钢股份",
-   "circMvYi": 219.86,
-   "totalMvYi": 219.86,
-   "lb": 2
-  },
-  {
-   "code": "600797",
-   "name": "浙大网新",
-   "circMvYi": 91.86,
-   "totalMvYi": 91.86,
-   "lb": 3
-  },
-  {
-   "code": "600719",
-   "name": "大连热电",
-   "circMvYi": 27.43,
-   "totalMvYi": 27.43,
-   "lb": 2
-  },
-  {
-   "code": "000409",
-   "name": "云鼎科技",
-   "circMvYi": 65.79,
-   "totalMvYi": 75.39,
-   "lb": 2
-  },
-  {
-   "code": "603667",
-   "name": "五洲新春",
-   "circMvYi": 233.88,
-   "totalMvYi": 233.88,
-   "lb": 1
-  },
-  {
-   "code": "603370",
-   "name": "华新精科",
-   "circMvYi": 28.08,
-   "totalMvYi": 58.17,
-   "lb": 4
-  },
-  {
-   "code": "603915",
-   "name": "国茂股份",
-   "circMvYi": 115.57,
-   "totalMvYi": 117.55,
-   "lb": 1
-  },
-  {
-   "code": "301287",
-   "name": "康力源",
-   "circMvYi": 8.94,
-   "totalMvYi": 35.32,
+   "circMvYi": 19.34,
+   "totalMvYi": 29.93,
    "lb": 2
   },
   {
    "code": "600376",
    "name": "首开股份",
-   "circMvYi": 67.58,
-   "totalMvYi": 67.58,
-   "lb": 1
-  },
-  {
-   "code": "001230",
-   "name": "劲旅环境",
-   "circMvYi": 17.96,
-   "totalMvYi": 30.44,
+   "circMvYi": 74.29,
+   "totalMvYi": 74.29,
    "lb": 2
-  },
-  {
-   "code": "001232",
-   "name": "嘉立创",
-   "circMvYi": 83.33,
-   "totalMvYi": 1047.23,
-   "lb": 1
-  },
-  {
-   "code": "603169",
-   "name": "兰石重装",
-   "circMvYi": 82.17,
-   "totalMvYi": 82.17,
-   "lb": 1
-  },
-  {
-   "code": "605099",
-   "name": "共创草坪",
-   "circMvYi": 128.52,
-   "totalMvYi": 128.69,
-   "lb": 1
-  },
-  {
-   "code": "601633",
-   "name": "长城汽车",
-   "circMvYi": 794.05,
-   "totalMvYi": 1096.29,
-   "lb": 1
-  },
-  {
-   "code": "001201",
-   "name": "东瑞股份",
-   "circMvYi": 47.35,
-   "totalMvYi": 57.43,
-   "lb": 1
-  },
-  {
-   "code": "600576",
-   "name": "祥源文旅",
-   "circMvYi": 37.18,
-   "totalMvYi": 59.37,
-   "lb": 1
-  },
-  {
-   "code": "605179",
-   "name": "一鸣食品",
-   "circMvYi": 104.58,
-   "totalMvYi": 104.58,
-   "lb": 3
-  },
-  {
-   "code": "002010",
-   "name": "传化智联",
-   "circMvYi": 130.44,
-   "totalMvYi": 130.74,
-   "lb": 1
-  },
-  {
-   "code": "300977",
-   "name": "深圳瑞捷",
-   "circMvYi": 20.09,
-   "totalMvYi": 32.14,
-   "lb": 1
-  },
-  {
-   "code": "000533",
-   "name": "顺钠股份",
-   "circMvYi": 69.52,
-   "totalMvYi": 70.12,
-   "lb": 1
-  },
-  {
-   "code": "600396",
-   "name": "华电辽能",
-   "circMvYi": 149.19,
-   "totalMvYi": 149.19,
-   "lb": 2
-  },
-  {
-   "code": "603191",
-   "name": "望变电气",
-   "circMvYi": 44.64,
-   "totalMvYi": 47.28,
-   "lb": 3
   },
   {
    "code": "000572",
    "name": "海马汽车",
-   "circMvYi": 50.91,
-   "totalMvYi": 50.98,
-   "lb": 1
-  },
-  {
-   "code": "603595",
-   "name": "东尼电子",
-   "circMvYi": 68.01,
-   "totalMvYi": 68.01,
-   "lb": 1
-  },
-  {
-   "code": "600475",
-   "name": "华光环能",
-   "circMvYi": 108.81,
-   "totalMvYi": 109.74,
-   "lb": 1
-  },
-  {
-   "code": "002086",
-   "name": "东方海洋",
-   "circMvYi": 104.03,
-   "totalMvYi": 128.9,
-   "lb": 1
-  },
-  {
-   "code": "600821",
-   "name": "金开新能",
-   "circMvYi": 100.98,
-   "totalMvYi": 100.98,
-   "lb": 1
-  },
-  {
-   "code": "001896",
-   "name": "豫能控股",
-   "circMvYi": 142.97,
-   "totalMvYi": 142.97,
-   "lb": 1
-  },
-  {
-   "code": "605011",
-   "name": "杭州热电",
-   "circMvYi": 70.26,
-   "totalMvYi": 70.26,
+   "circMvYi": 56,
+   "totalMvYi": 56.08,
    "lb": 2
   },
   {
-   "code": "301120",
-   "name": "新特电气",
-   "circMvYi": 31.58,
-   "totalMvYi": 52.2,
+   "code": "600712",
+   "name": "南宁百货",
+   "circMvYi": 29.73,
+   "totalMvYi": 30.06,
    "lb": 1
   },
   {
-   "code": "002248",
-   "name": "华东数控",
-   "circMvYi": 31.55,
-   "totalMvYi": 31.55,
+   "code": "600877",
+   "name": "电科芯片",
+   "circMvYi": 134.04,
+   "totalMvYi": 134.04,
    "lb": 1
   },
   {
-   "code": "600726",
-   "name": "华电能源",
-   "circMvYi": 343.87,
-   "totalMvYi": 363.74,
+   "code": "600375",
+   "name": "汉马科技",
+   "circMvYi": 46.22,
+   "totalMvYi": 50.66,
    "lb": 1
   },
   {
-   "code": "300258",
-   "name": "精锻科技",
-   "circMvYi": 58.13,
-   "totalMvYi": 59.67,
+   "code": "603400",
+   "name": "华之杰",
+   "circMvYi": 12.35,
+   "totalMvYi": 44.27,
    "lb": 1
   },
   {
-   "code": "605068",
-   "name": "明新旭腾",
-   "circMvYi": 30.54,
-   "totalMvYi": 30.54,
+   "code": "603119",
+   "name": "浙江荣泰",
+   "circMvYi": 292.51,
+   "totalMvYi": 292.51,
    "lb": 1
   },
   {
-   "code": "600223",
-   "name": "福瑞达",
-   "circMvYi": 62.32,
-   "totalMvYi": 62.32,
+   "code": "300278",
+   "name": "华昌达",
+   "circMvYi": 58.21,
+   "totalMvYi": 58.39,
    "lb": 1
   },
   {
-   "code": "603307",
-   "name": "扬州金泉",
-   "circMvYi": 24.1,
-   "totalMvYi": 24.33,
+   "code": "002480",
+   "name": "新筑股份",
+   "circMvYi": 43.29,
+   "totalMvYi": 43.38,
    "lb": 1
   },
   {
-   "code": "002467",
-   "name": "二六三",
-   "circMvYi": 79.2,
-   "totalMvYi": 80.21,
+   "code": "003021",
+   "name": "兆威机电",
+   "circMvYi": 208.1,
+   "totalMvYi": 267.76,
    "lb": 1
   },
   {
-   "code": "003039",
-   "name": "顺控发展",
-   "circMvYi": 81.45,
-   "totalMvYi": 81.45,
-   "lb": 2
-  },
-  {
-   "code": "600173",
-   "name": "卧龙新能",
-   "circMvYi": 38.66,
-   "totalMvYi": 38.67,
+   "code": "002031",
+   "name": "巨轮智能",
+   "circMvYi": 112.17,
+   "totalMvYi": 112.17,
    "lb": 1
   },
   {
-   "code": "002838",
-   "name": "道恩股份",
-   "circMvYi": 93.84,
-   "totalMvYi": 106.73,
+   "code": "603637",
+   "name": "镇海股份",
+   "circMvYi": 26.21,
+   "totalMvYi": 26.21,
    "lb": 1
   },
   {
-   "code": "000993",
-   "name": "闽东电力",
-   "circMvYi": 60.13,
-   "totalMvYi": 60.13,
+   "code": "002058",
+   "name": "紫竹高科",
+   "circMvYi": 30.84,
+   "totalMvYi": 30.86,
    "lb": 1
   },
   {
-   "code": "002992",
-   "name": "宝明科技",
-   "circMvYi": 45.73,
-   "totalMvYi": 52.27,
+   "code": "600403",
+   "name": "大有能源",
+   "circMvYi": 142.01,
+   "totalMvYi": 142.01,
+   "lb": 1
+  },
+  {
+   "code": "002674",
+   "name": "兴业科技",
+   "circMvYi": 50.17,
+   "totalMvYi": 50.69,
+   "lb": 1
+  },
+  {
+   "code": "600903",
+   "name": "贵州燃气",
+   "circMvYi": 71.59,
+   "totalMvYi": 71.59,
+   "lb": 1
+  },
+  {
+   "code": "600854",
+   "name": "春兰股份",
+   "circMvYi": 23.64,
+   "totalMvYi": 23.64,
+   "lb": 1
+  },
+  {
+   "code": "301513",
+   "name": "尚水智能",
+   "circMvYi": 12.47,
+   "totalMvYi": 58.68,
+   "lb": 1
+  },
+  {
+   "code": "603200",
+   "name": "上海洗霸",
+   "circMvYi": 81,
+   "totalMvYi": 81,
+   "lb": 1
+  },
+  {
+   "code": "000593",
+   "name": "德龙汇能",
+   "circMvYi": 73.6,
+   "totalMvYi": 73.63,
+   "lb": 1
+  },
+  {
+   "code": "603203",
+   "name": "快克智能",
+   "circMvYi": 135.13,
+   "totalMvYi": 136.68,
+   "lb": 1
+  },
+  {
+   "code": "600171",
+   "name": "上海贝岭",
+   "circMvYi": 181.06,
+   "totalMvYi": 181.06,
    "lb": 1
   },
   {
    "code": "001212",
    "name": "中旗新材",
-   "circMvYi": 48.79,
-   "totalMvYi": 54.28,
+   "circMvYi": 53.66,
+   "totalMvYi": 59.71,
+   "lb": 2
+  },
+  {
+   "code": "600658",
+   "name": "电子城",
+   "circMvYi": 46.64,
+   "totalMvYi": 46.64,
    "lb": 1
   },
   {
-   "code": "603448",
-   "name": "天博智能",
-   "circMvYi": 11.68,
-   "totalMvYi": 59.6,
+   "code": "000559",
+   "name": "万向钱潮",
+   "circMvYi": 402.24,
+   "totalMvYi": 402.48,
    "lb": 1
   },
   {
-   "code": "603158",
-   "name": "腾龙股份",
-   "circMvYi": 45,
-   "totalMvYi": 45,
+   "code": "002077",
+   "name": "大港股份",
+   "circMvYi": 81.66,
+   "totalMvYi": 81.66,
+   "lb": 1
+  },
+  {
+   "code": "603135",
+   "name": "中重科技",
+   "circMvYi": 56.22,
+   "totalMvYi": 56.76,
+   "lb": 1
+  },
+  {
+   "code": "605488",
+   "name": "福莱新材",
+   "circMvYi": 165.21,
+   "totalMvYi": 166.05,
+   "lb": 1
+  },
+  {
+   "code": "603926",
+   "name": "铁流股份",
+   "circMvYi": 53.09,
+   "totalMvYi": 53.59,
+   "lb": 1
+  },
+  {
+   "code": "002576",
+   "name": "通达动力",
+   "circMvYi": 23.77,
+   "totalMvYi": 24.22,
+   "lb": 1
+  },
+  {
+   "code": "002364",
+   "name": "中恒电气",
+   "circMvYi": 145.12,
+   "totalMvYi": 146.53,
+   "lb": 2
+  },
+  {
+   "code": "002133",
+   "name": "广宇集团",
+   "circMvYi": 19.4,
+   "totalMvYi": 19.51,
+   "lb": 1
+  },
+  {
+   "code": "301502",
+   "name": "华阳智能",
+   "circMvYi": 14.89,
+   "totalMvYi": 35.92,
+   "lb": 1
+  },
+  {
+   "code": "601127",
+   "name": "赛力斯",
+   "circMvYi": 706.66,
+   "totalMvYi": 790.51,
+   "lb": 1
+  },
+  {
+   "code": "605555",
+   "name": "德昌股份",
+   "circMvYi": 57.89,
+   "totalMvYi": 57.89,
+   "lb": 1
+  },
+  {
+   "code": "603316",
+   "name": "诚邦股份",
+   "circMvYi": 33.88,
+   "totalMvYi": 35.65,
+   "lb": 1
+  },
+  {
+   "code": "000890",
+   "name": "法尔胜",
+   "circMvYi": 27.14,
+   "totalMvYi": 27.14,
+   "lb": 1
+  },
+  {
+   "code": "600641",
+   "name": "先导基电",
+   "circMvYi": 309.06,
+   "totalMvYi": 315.91,
    "lb": 1
   }
  ],

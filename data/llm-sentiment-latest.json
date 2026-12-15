@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-14",
- "generatedAt": "2026-12-14T21:19:24.107+08:00",
+ "asOfDate": "2026-12-15",
+ "generatedAt": "2026-12-15T18:32:36.228+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.8,
- "confidence": 0.9,
- "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股多数涨幅较大，且涉及多个热门题材。",
+ "sentiment": -0.5,
+ "confidence": 0.8,
+ "reason": "市场涨停家数与跌停家数接近，炸板率较高，亏钱效应明显，市场情绪偏负面。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "东方海洋",
+   "target": "先导基电",
    "tone": "positive",
-   "note": "董事会换届及“羊”字辈概念助力股价上涨"
+   "note": "业绩预告推动股价上涨"
+  },
+  {
+   "type": "高管变动",
+   "target": "法尔胜",
+   "tone": "positive",
+   "note": "参股光纤业务可能带来业绩增长"
+  },
+  {
+   "type": "减持",
+   "target": "诚邦股份",
+   "tone": "negative",
+   "note": "减持可能预示着公司基本面出现问题"
+  },
+  {
+   "type": "政策",
+   "target": "汽车零部件",
+   "tone": "positive",
+   "note": "政策支持推动相关板块上涨"
   },
   {
    "type": "行业催化",
-   "target": "液冷",
+   "target": "人形机器人",
    "tone": "positive",
-   "note": "液冷技术相关股票表现活跃"
+   "note": "人形机器人概念持续受到市场关注"
   },
   {
    "type": "行业催化",
-   "target": "机器人",
+   "target": "数据中心",
    "tone": "positive",
-   "note": "机器人概念股票持续受到市场关注"
+   "note": "数据中心需求增长推动相关板块上涨"
   },
   {
    "type": "行业催化",
-   "target": "医药工业",
+   "target": "网络安全",
    "tone": "positive",
-   "note": "医药工业题材新晋市场"
+   "note": "网络安全事件频发，推动相关板块上涨"
   },
   {
    "type": "行业催化",
-   "target": "房地产",
+   "target": "AI算力",
    "tone": "positive",
-   "note": "房地产题材新晋市场"
-  },
-  {
-   "type": "行业催化",
-   "target": "国企改革",
-   "tone": "positive",
-   "note": "国企改革题材延续市场热度"
-  },
-  {
-   "type": "行业催化",
-   "target": "氢能",
-   "tone": "positive",
-   "note": "氢能概念股票表现强劲"
-  },
-  {
-   "type": "行业催化",
-   "target": "新能源转型",
-   "tone": "positive",
-   "note": "新能源转型概念股票受到市场追捧"
+   "note": "AI算力需求增长推动相关板块上涨"
   }
  ],
  "inputDigest": {
-  "themes": 79,
+  "themes": 56,
   "hotListed": 15,
-  "ztCount": 50,
-  "emotionValue": 77.1,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 28%、高位板晋级失败 67%，赚钱效应占优）"
+  "ztCount": 40,
+  "emotionValue": 35,
+  "painVerdict": "多空拉锯（昨涨停今日翻绿 60%、高位板晋级失败 87%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

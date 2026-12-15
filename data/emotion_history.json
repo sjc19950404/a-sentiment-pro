@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generatedAt": "2026-12-14T13:31:46.742Z",
-  "days": 286,
-  "exact_days": 38,
+  "generatedAt": "2026-12-15T10:44:29.359Z",
+  "days": 287,
+  "exact_days": 39,
   "approx_days": 248,
   "rules": "src/emotion_cycle.js（冰点>退潮>高潮>主升>复苏>震荡；score 六项加权 0-100）",
   "caliber_note": "approx=true 日子来自 archive.json 汇总字段：broken_rate/hard_board_rate 为触板口径（≠池内 zbc 口径）、theme_concentration 为 null（主升不触发）；精确数据自 ztpool_history.json 积累之日起覆盖（接口只能取最近交易日）",
@@ -10,7 +10,7 @@
    "震荡": 171,
    "复苏": 65,
    "冰点": 3,
-   "退潮": 16,
+   "退潮": 17,
    "高潮": 31
   }
  },
@@ -4550,6 +4550,21 @@
     "theme_concentration": 0.16,
     "theme_top": "电力",
     "hard_board_rate": 0.48,
+    "zbc_unknown": 0
+   }
+  },
+  {
+   "date": "20261215",
+   "emotion": "退潮",
+   "score": 28,
+   "metrics": {
+    "limit_up_count": 40,
+    "continuous_count": 6,
+    "broken_rate": 0.525,
+    "max_board": 3,
+    "theme_concentration": 0.125,
+    "theme_top": "半导体",
+    "hard_board_rate": 0.475,
     "zbc_unknown": 0
    }
   }
