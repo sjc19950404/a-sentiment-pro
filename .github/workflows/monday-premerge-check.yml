@@ -11,12 +11,13 @@ name: Monday Pre-merge Check
 #   归档切片），红则本次不合并并留记录。本 job 是**提前 50 分钟的演练**，
 #   把同样的红提前暴露给人，不是第二套判定：调用的命令与门禁同源。
 #
-# ★ schedule 只在**默认分支**生效（default_branch = main）。staging 落盘期间
-#   请用 workflow_dispatch 手动触发；ff 进 main 后 08:40 自动跑。
+# ★ 2026-12-15 方案 A：自动 schedule 已停用（陈旧 staging 周期性空转，每周固定假红）。
+#   本 job 仅保留 workflow_dispatch 手动入口；需要合并前演练时手动触发即可。
+#   原 08:40 自动窗（cron '40 0 * * 1'）仅留作历史记录，不再生效。
 
 on:
-  schedule:
-    - cron: '40 0 * * 1'   # 00:40 UTC = 北京 08:40，周一
+  # schedule:
+  #   - cron: '40 0 * * 1'   # 00:40 UTC = 北京 08:40，周一（2026-12-15 停用）
   workflow_dispatch:
 
 permissions:
