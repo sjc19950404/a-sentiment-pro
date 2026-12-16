@@ -46,11 +46,11 @@
    }
   },
   "603232": {
-   "pos": "red",
+   "pos": "sealed",
    "counts": {
     "lift": 0,
     "red": 1,
-    "seal": 0,
+    "seal": 1,
     "dtBreak": 0
    }
   },
@@ -163,7 +163,7 @@
    }
   },
   "000409": {
-   "pos": "red",
+   "pos": "lifted",
    "counts": {
     "lift": 1,
     "red": 1,
@@ -172,16 +172,16 @@
    }
   },
   "003029": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
-    "red": 0,
+    "red": 1,
     "seal": 0,
     "dtBreak": 0
    }
   },
   "000978": {
-   "pos": "lifted",
+   "pos": "dt",
    "counts": {
     "lift": 0,
     "red": 0,
@@ -226,7 +226,7 @@
    }
   },
   "000521": {
-   "pos": "lifted",
+   "pos": "dt",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -280,6 +280,6 @@
    }
   }
  },
- "notified": 19,
+ "notified": 21,
  "date": "2026-12-16"
 }
