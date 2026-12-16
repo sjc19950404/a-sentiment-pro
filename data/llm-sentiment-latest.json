@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-15",
- "generatedAt": "2026-12-15T21:04:10.964+08:00",
+ "asOfDate": "2026-12-16",
+ "generatedAt": "2026-12-16T18:34:12.401+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": -0.3,
+ "sentiment": 0.3,
  "confidence": 0.8,
- "reason": "市场整体情绪偏弱，涨停数量少于跌停，炸板率高，亏钱效应明显。",
+ "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股多与政策、行业催化相关。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "先导基电",
+   "target": "铁流股份",
    "tone": "positive",
-   "note": "业绩增长带动股价上涨"
-  },
-  {
-   "type": "高管变动",
-   "target": "法尔胜",
-   "tone": "positive",
-   "note": "参股光纤业务可能带来业绩增长"
-  },
-  {
-   "type": "减持",
-   "target": "诚邦股份",
-   "tone": "negative",
-   "note": "减持可能引发市场担忧"
+   "note": "三季报净利增长带动股价上涨"
   },
   {
    "type": "政策",
-   "target": "银发康养",
+   "target": "半导体设备",
    "tone": "positive",
-   "note": "政策支持推动相关板块活跃"
+   "note": "多晶硅涨价及半导体设备需求提升"
+  },
+  {
+   "type": "行业催化",
+   "target": "锂电池粘结剂",
+   "tone": "positive",
+   "note": "璞源材料产能扩张带动股价上涨"
+  },
+  {
+   "type": "行业催化",
+   "target": "网络安全",
+   "tone": "positive",
+   "note": "网络安全及数据中心业务推动二六三股价上涨"
   },
   {
    "type": "行业催化",
    "target": "人形机器人",
    "tone": "positive",
-   "note": "行业催化推动相关个股上涨"
+   "note": "人形机器人概念股如雷赛智能、天奇股份等表现强势"
   },
   {
    "type": "行业催化",
-   "target": "数据中心",
+   "target": "光储充一体化",
    "tone": "positive",
-   "note": "数据中心需求增长带动相关个股活跃"
+   "note": "森特股份募投项目终止后股价上涨"
   },
   {
    "type": "行业催化",
-   "target": "机器人零部件",
+   "target": "政府补助",
    "tone": "positive",
-   "note": "机器人零部件需求增长带动相关个股上涨"
+   "note": "宜宾纸业获得政府补助带动股价上涨"
   },
   {
-   "type": "其他",
-   "target": "*ST美丽",
+   "type": "行业催化",
+   "target": "AI算力调度",
    "tone": "positive",
-   "note": "增持计划及保壳预期提振股价"
+   "note": "卡莱特AI算力调度业务推动股价上涨"
   }
  ],
  "inputDigest": {
-  "themes": 56,
+  "themes": 46,
   "hotListed": 15,
-  "ztCount": 40,
-  "emotionValue": 35.5,
-  "painVerdict": "多空拉锯（昨涨停今日翻绿 60%、高位板晋级失败 87%，追高盈亏各半）"
+  "ztCount": 32,
+  "emotionValue": 51.7,
+  "painVerdict": "多空拉锯（昨涨停今日翻绿 55%、高位板晋级失败 83%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

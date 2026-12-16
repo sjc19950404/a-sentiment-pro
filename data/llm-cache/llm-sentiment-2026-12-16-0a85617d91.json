@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-16",
+ "hash": "0a85617d91",
+ "cachedAt": "2026-12-16T10:34:12.400Z",
+ "parsed": {
+  "sentiment": 0.3,
+  "confidence": 0.8,
+  "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股多与政策、行业催化相关。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "铁流股份",
+    "tone": "positive",
+    "note": "三季报净利增长带动股价上涨"
+   },
+   {
+    "type": "政策",
+    "target": "半导体设备",
+    "tone": "positive",
+    "note": "多晶硅涨价及半导体设备需求提升"
+   },
+   {
+    "type": "行业催化",
+    "target": "锂电池粘结剂",
+    "tone": "positive",
+    "note": "璞源材料产能扩张带动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全及数据中心业务推动二六三股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人概念股如雷赛智能、天奇股份等表现强势"
+   },
+   {
+    "type": "行业催化",
+    "target": "光储充一体化",
+    "tone": "positive",
+    "note": "森特股份募投项目终止后股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "政府补助",
+    "tone": "positive",
+    "note": "宜宾纸业获得政府补助带动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力调度",
+    "tone": "positive",
+    "note": "卡莱特AI算力调度业务推动股价上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

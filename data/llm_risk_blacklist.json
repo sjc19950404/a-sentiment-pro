@@ -1,26 +1,16 @@
 {
  "kind": "llm-risk-blacklist",
  "version": 1,
- "asOfDate": "2026-12-15",
- "generatedAt": "2026-12-15T21:16:40.844+08:00",
+ "asOfDate": "2026-12-16",
+ "generatedAt": "2026-12-16T18:46:56.569+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 15,
- "scannedOk": 15,
+ "scanned": 12,
+ "scannedOk": 12,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
- "blacklist": [
-  {
-   "code": "002674",
-   "name": "兴业科技",
-   "riskLevel": "medium",
-   "reasons": [
-    "收到行政处罚事先告知书"
-   ],
-   "evidence": "兴业科技：关于收到行政处罚事先告知书的公告"
-  }
- ],
+ "blacklist": [],
  "degraded": false,
  "note": "正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。"
 }
