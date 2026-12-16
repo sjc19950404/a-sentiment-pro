@@ -2,67 +2,67 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-16",
- "generatedAt": "2026-12-16T18:34:12.401+08:00",
+ "generatedAt": "2026-12-16T21:04:17.246+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.3,
+ "sentiment": -0.3,
  "confidence": 0.8,
- "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股多与政策、行业催化相关。",
+ "reason": "市场整体情绪偏弱，涨停数量与跌停数量接近，炸板率较高，亏钱效应明显。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "铁流股份",
+   "target": "*ST帅电",
    "tone": "positive",
-   "note": "三季报净利增长带动股价上涨"
-  },
-  {
-   "type": "政策",
-   "target": "半导体设备",
-   "tone": "positive",
-   "note": "多晶硅涨价及半导体设备需求提升"
+   "note": "重大资产重组和保壳预期推动股价上涨"
   },
   {
    "type": "行业催化",
-   "target": "锂电池粘结剂",
+   "target": "机器人",
    "tone": "positive",
-   "note": "璞源材料产能扩张带动股价上涨"
+   "note": "人形机器人概念持续发酵，带动相关个股上涨"
+  },
+  {
+   "type": "政策",
+   "target": "半导体",
+   "tone": "positive",
+   "note": "多晶硅涨价和半导体设备需求推动相关个股上涨"
   },
   {
    "type": "行业催化",
    "target": "网络安全",
    "tone": "positive",
-   "note": "网络安全及数据中心业务推动二六三股价上涨"
+   "note": "网络安全概念持续受到关注，推动相关个股上涨"
   },
   {
    "type": "行业催化",
-   "target": "人形机器人",
+   "target": "数据中心",
    "tone": "positive",
-   "note": "人形机器人概念股如雷赛智能、天奇股份等表现强势"
+   "note": "数据中心液冷技术推动相关个股上涨"
   },
   {
    "type": "行业催化",
-   "target": "光储充一体化",
+   "target": "锂电池",
    "tone": "positive",
-   "note": "森特股份募投项目终止后股价上涨"
+   "note": "锂电池粘结剂产能扩张推动相关个股上涨"
   },
   {
    "type": "行业催化",
-   "target": "政府补助",
+   "target": "光模块",
    "tone": "positive",
-   "note": "宜宾纸业获得政府补助带动股价上涨"
+   "note": "光模块需求增长推动相关个股上涨"
   },
   {
    "type": "行业催化",
-   "target": "AI算力调度",
+   "target": "电力光缆",
    "tone": "positive",
-   "note": "卡莱特AI算力调度业务推动股价上涨"
+   "note": "电力光缆业务推动相关个股上涨"
   }
  ],
  "inputDigest": {
   "themes": 46,
   "hotListed": 15,
   "ztCount": 32,
-  "emotionValue": 51.7,
+  "emotionValue": 49.2,
   "painVerdict": "多空拉锯（昨涨停今日翻绿 55%、高位板晋级失败 83%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

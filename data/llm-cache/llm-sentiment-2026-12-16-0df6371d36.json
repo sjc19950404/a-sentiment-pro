@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-16",
+ "hash": "0df6371d36",
+ "cachedAt": "2026-12-16T13:04:17.245Z",
+ "parsed": {
+  "sentiment": -0.3,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏弱，涨停数量与跌停数量接近，炸板率较高，亏钱效应明显。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "*ST帅电",
+    "tone": "positive",
+    "note": "重大资产重组和保壳预期推动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "人形机器人概念持续发酵，带动相关个股上涨"
+   },
+   {
+    "type": "政策",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "多晶硅涨价和半导体设备需求推动相关个股上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全概念持续受到关注，推动相关个股上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "数据中心",
+    "tone": "positive",
+    "note": "数据中心液冷技术推动相关个股上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "锂电池",
+    "tone": "positive",
+    "note": "锂电池粘结剂产能扩张推动相关个股上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "光模块",
+    "tone": "positive",
+    "note": "光模块需求增长推动相关个股上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "电力光缆",
+    "tone": "positive",
+    "note": "电力光缆业务推动相关个股上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
