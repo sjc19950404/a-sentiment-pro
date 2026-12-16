@@ -16,6 +16,7 @@
  * fail-open：任何异常只记日志，不落半档。
  */
 import { safeJson } from '../src/safe_json.mjs';
+import { fetchQuotes } from '../src/quote.js';
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join, dirname } from 'node:path';
@@ -40,6 +41,26 @@ function sessionOf() {
 
 const secid = (c) => (/^(6|9)/.test(c) ? '1.' : '0.') + c;
 
+// 东财 push2 被封/不可达时，用腾讯 gtimg 逐只报价兜底（物理独立源，与 intraday_node.mjs 同模式）。
+// 把 quote.js 的结构化报价映射成下方统一消费的东财字段形状，避免两套判定逻辑。
+// 缺失字段保留 undefined（宁缺毋假）：f124 缺席 → 状态 pending，不拿昨收冒充今日进程。
+function gtimgToQuote(q) {
+  if (!q || !Number.isFinite(q.price) || q.price <= 0
+    || !Number.isFinite(q.prevClose) || q.prevClose <= 0) return null;
+  const ts = q.tickTime
+    ? Math.floor(Date.parse(q.tickTime.replace(' ', 'T') + '+08:00') / 1000)
+    : NaN;
+  return {
+    f2: q.price,
+    f3: Number.isFinite(q.changePct) ? q.changePct : undefined,
+    f12: q.code,
+    f14: q.name,
+    f15: Number.isFinite(q.high) && q.high > 0 ? q.high : q.price,
+    f18: q.prevClose,
+    f124: Number.isFinite(ts) ? ts : undefined,
+  };
+}
+
 try {
   const zt = JSON.parse(readFileSync(join(ROOT, 'data/ztpool_history.json'), 'utf8'));
   const days = (Array.isArray(zt) ? zt : []).filter((d) => d && Array.isArray(d.pool));
@@ -51,15 +72,39 @@ try {
 
   const codes = firsts.map((p) => String(p.c));
   const quotes = new Map();
-  for (let i = 0; i < codes.length; i += 100) {
-    const batch = codes.slice(i, i + 100);
-    const url = 'https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=' +
-      batch.map(secid).join(',') + '&fields=f2,f3,f12,f14,f15,f16,f17,f18,f124&ut=fa5fd1943c7b386f172d6893dbfba10b';
-    const res = await fetch(url, { headers: { Referer: 'https://quote.eastmoney.com/' } });
-    const j = await safeJson(res);
-    for (const d of (j.data && j.data.diff) || []) quotes.set(String(d.f12), d);
+  let quoteSource = 'eastmoney';
+  try {
+    for (let i = 0; i < codes.length; i += 100) {
+      const batch = codes.slice(i, i + 100);
+      const url = 'https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&secids=' +
+        batch.map(secid).join(',') + '&fields=f2,f3,f12,f14,f15,f16,f17,f18,f124&ut=fa5fd1943c7b386f172d6893dbfba10b';
+      const res = await fetch(url, { headers: { Referer: 'https://quote.eastmoney.com/' } });
+      const j = await safeJson(res);
+      for (const d of (j.data && j.data.diff) || []) quotes.set(String(d.f12), d);
+    }
+  } catch (e) {
+    // 东财不可达（fetch failed/风控封禁）——不放弃整轮，转腾讯兜底
+    console.error('[fb-live] 东财主源失败，转腾讯 gtimg 兜底:', e && e.message);
   }
-  if (!quotes.size) { console.error('[fb-live] 报价为空（接口失败）——不落档'); process.exit(2); }
+  // 东财整批失败或返回空 → 腾讯 gtimg 逐只报价兜底（2026-12-16 东财被封实证）
+  if (quotes.size < codes.length) {
+    const missing = codes.filter((c) => !quotes.has(String(c)));
+    try {
+      const { quotes: qt, failed } = await fetchQuotes(missing);
+      let filled = 0;
+      for (const code of missing) {
+        const mapped = gtimgToQuote(qt[code]);
+        if (mapped) { quotes.set(code, mapped); filled++; }
+      }
+      if (filled) {
+        quoteSource = quotes.size === codes.length ? 'tencent-gtimg' : 'eastmoney+tencent-gtimg';
+        console.error(`[fb-live] 腾讯兜底补 ${filled}/${missing.length} 只（gtimg 失败 ${failed.length}）`);
+      }
+    } catch (e) {
+      console.error('[fb-live] 腾讯兜底异常:', e && e.message);
+    }
+  }
+  if (!quotes.size) { console.error('[fb-live] 报价为空（东财+腾讯均失败）——不落档'); process.exit(2); }
 
   const rows = [];
   let stale = 0;
@@ -96,13 +141,14 @@ try {
     pool: firsts.length,
     counts: cnt,
     approachPct: APPROACH_PCT,
+    quoteSource,
     rows,
     note: stale === rows.length
       ? '今日尚未开盘（行情日期非今日）——昨日首板今日进程待开盘后更新'
       : '昨日首板池今日进程：sealed=已晋级 broken=触板炸板 approaching=逼近（未晋级但可能）',
   };
   writeFileSync(OUT, JSON.stringify(rec, null, 1) + '\n');
-  console.log(`[fb-live] ${rec.bj} ${rec.session} | 昨日首板 ${rec.pool} 只 → 已晋级 ${cnt.sealed} / 触板炸板 ${cnt.broken} / 逼近 ${cnt.approaching} / 未启动 ${cnt.idle}`);
+  console.log(`[fb-live] ${rec.bj} ${rec.session} [${quoteSource}] | 昨日首板 ${rec.pool} 只 → 已晋级 ${cnt.sealed} / 触板炸板 ${cnt.broken} / 逼近 ${cnt.approaching} / 未启动 ${cnt.idle}`);
 } catch (e) {
   console.error('[fb-live] 异常（fail-open）:', e && e.message);
   process.exit(1);
