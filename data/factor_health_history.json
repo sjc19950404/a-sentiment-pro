@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T13:17:13.423Z",
+  "updatedAt": "2026-12-17T10:44:49.831Z",
   "status": "alarm",
-  "headline": "❌ 告警：4 周均值alpha -0.81% 低于全史 30 分位（5%）且为负——曲线拐头向下",
+  "headline": "❌ 告警：4 周均值alpha -0.83% 低于全史 30 分位（5%）且为负——曲线拐头向下",
   "attribution": {
     "type": "unclassified",
     "label": "未归类",
@@ -11,7 +11,7 @@
     "alphaWinRate8": 0.625,
     "negStreak": 1,
     "ma4Pct": 0.05084745762711865,
-    "sharpe8": -0.581,
+    "sharpe8": -0.574,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -33,9 +33,9 @@
     {
       "regime": "ebb",
       "label": "ebb",
-      "weeks": 11,
-      "avgAlpha": 0.001694,
-      "winRate": 0.636
+      "weeks": 12,
+      "avgAlpha": 0.000919,
+      "winRate": 0.583
     },
     {
       "regime": "neutral",
@@ -52,18 +52,18 @@
       "winRate": 0.5
     },
     {
-      "regime": "shift",
-      "label": "shift",
-      "weeks": 2,
-      "avgAlpha": -0.004413,
-      "winRate": 0
-    },
-    {
       "regime": "unknown",
       "label": "unknown",
       "weeks": 1,
       "avgAlpha": 0.010327,
       "winRate": 1
+    },
+    {
+      "regime": "shift",
+      "label": "shift",
+      "weeks": 1,
+      "avgAlpha": -0.001919,
+      "winRate": 0
     }
   ],
   "weeks": [
@@ -1289,21 +1289,21 @@
     },
     {
       "week": "2026-12-14",
-      "end": "2026-12-16",
-      "days": 3,
-      "strat": 0.002318,
-      "mkt": 0.009225,
-      "alpha": -0.006907,
-      "regime": "shift",
-      "exposure": 0.4333,
-      "seatAlpha": 0,
+      "end": "2026-12-17",
+      "days": 4,
+      "strat": 0.002323,
+      "mkt": 0.009931,
+      "alpha": -0.007608,
+      "regime": "ebb",
+      "exposure": 0.3875,
+      "seatAlpha": 0.25,
       "seatPool": {
         "passSeat": 2,
         "contSeat": 1,
-        "passBase": 2,
+        "passBase": 4,
         "contBase": 1,
         "rateSeat": 0.5,
-        "rateBase": 0.5
+        "rateBase": 0.25
       },
       "divergRate": 0
     }

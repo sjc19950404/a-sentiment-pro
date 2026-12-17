@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-17",
+ "hash": "6432c484d6",
+ "cachedAt": "2026-12-17T13:01:45.351Z",
+ "parsed": {
+  "sentiment": 0,
+  "confidence": 0.5,
+  "reason": "市场整体情绪中性，涨停与跌停数量接近，炸板率较高，多空双方力量均衡。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "华之杰",
+    "tone": "positive",
+    "note": "人形机器人概念带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念持续活跃。"
+   },
+   {
+    "type": "高管变动",
+    "target": "祖名股份",
+    "tone": "positive",
+    "note": "协议转让及人造肉概念推动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "核电材料",
+    "tone": "positive",
+    "note": "中广核技带动核电材料概念。"
+   },
+   {
+    "type": "行业催化",
+    "target": "IDC及云计算",
+    "tone": "positive",
+    "note": "证通电子带动IDC及云计算概念。"
+   },
+   {
+    "type": "行业催化",
+    "target": "汽车物流",
+    "tone": "positive",
+    "note": "三羊马带动汽车物流概念。"
+   },
+   {
+    "type": "行业催化",
+    "target": "算力服务",
+    "tone": "positive",
+    "note": "魅视科技带动算力服务概念。"
+   },
+   {
+    "type": "行业催化",
+    "target": "白酒",
+    "tone": "positive",
+    "note": "青海春天带动白酒概念。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
