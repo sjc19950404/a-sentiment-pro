@@ -1,38 +1,38 @@
 {
- "date": "2026-12-15",
- "prevZtCount": 40,
+ "date": "2026-12-16",
+ "prevZtCount": 32,
  "perf": {
-  "n": 40,
-  "universe": 40,
+  "n": 32,
+  "universe": 32,
   "missing": 0,
   "reliable": true,
-  "avg": 0.44,
-  "median": -1.09,
-  "lossRatio": 0.55,
-  "worst": -10.05,
-  "best": 10.07,
-  "limitUpAgain": 5,
-  "limitDown": 2,
-  "bigLoss": 3,
+  "avg": 2.84,
+  "median": 1.49,
+  "lossRatio": 0.41,
+  "worst": -5.28,
+  "best": 20,
+  "limitUpAgain": 8,
+  "limitDown": 0,
+  "bigLoss": 0,
   "note": null
  },
  "advance": {
-  "n": 6,
-  "kept": 1,
-  "failed": 5,
-  "failRate": 0.83,
+  "n": 5,
+  "kept": 2,
+  "failed": 3,
+  "failRate": 0.6,
   "byTier": {
    "2": {
-    "n": 5,
+    "n": 4,
     "kept": 1,
-    "failed": 4,
-    "failRate": 0.8
+    "failed": 3,
+    "failRate": 0.75
    },
    "3": {
     "n": 1,
-    "kept": 0,
-    "failed": 1,
-    "failRate": 1
+    "kept": 1,
+    "failed": 0,
+    "failRate": 0
    },
    "4+": {
     "n": 0,
@@ -45,49 +45,41 @@
   "maxLb": 3,
   "detail": [
    {
-    "code": "600719",
+    "code": "600376",
     "lb": 3,
-    "chg": 3.75,
+    "chg": 10.09,
+    "kept": true,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "002133",
+    "lb": 2,
+    "chg": -2.89,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "003021",
+    "lb": 2,
+    "chg": -0.79,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "603926",
+    "lb": 2,
+    "chg": 2.85,
     "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
-    "code": "001259",
+    "code": "600877",
     "lb": 2,
-    "chg": -7.28,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "000572",
-    "lb": 2,
-    "chg": -5.57,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002364",
-    "lb": 2,
-    "chg": -1.04,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "001212",
-    "lb": 2,
-    "chg": 4.01,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "600376",
-    "lb": 2,
-    "chg": 10.07,
+    "chg": 10.04,
     "kept": true,
     "board": "shb",
     "boardLabel": "沪市主板"
@@ -96,41 +88,18 @@
   "note": null
  },
  "bigLoss": {
-  "n": 3,
-  "list": [
-   {
-    "code": "000890",
-    "name": "法尔胜",
-    "chg": -10.05
-   },
-   {
-    "code": "600712",
-    "name": "南宁百货",
-    "chg": -9.96
-   },
-   {
-    "code": "001259",
-    "name": "利仁科技",
-    "chg": -7.28
-   }
-  ]
+  "n": 0,
+  "list": []
  },
  "skyFloor": {
-  "n": 1,
-  "list": [
-   {
-    "code": "001259",
-    "name": "利仁科技",
-    "chg": -7.28,
-    "amplitude": 15.6
-   }
-  ]
+  "n": 0,
+  "list": []
  },
- "scanned": 40,
+ "scanned": 32,
  "verdict": {
   "level": "normal",
   "label": "多空拉锯",
-  "reason": "昨涨停今日翻绿 55%、高位板晋级失败 83%，追高盈亏各半"
+  "reason": "昨涨停今日翻绿 41%、高位板晋级失败 60%，追高盈亏各半"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -141,6 +110,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-16T13:03:04.351Z",
- "curDate": "2026-12-16"
+ "generatedAt": "2026-12-17T10:30:29.898Z",
+ "curDate": "2026-12-17"
 }
