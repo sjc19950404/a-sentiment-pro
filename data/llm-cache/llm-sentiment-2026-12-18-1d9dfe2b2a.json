@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-18",
+ "hash": "1d9dfe2b2a",
+ "cachedAt": "2026-12-18T10:32:02.280Z",
+ "parsed": {
+  "sentiment": 0.3,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向中性，涨停与跌停家数接近，强势股多与行业相关，无重大负面事件。",
+  "events": [
+   {
+    "type": "增持",
+    "target": "*ST利源",
+    "tone": "positive",
+    "note": "控股股东增持提振市场信心"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "半导体行业相关股票表现活跃"
+   },
+   {
+    "type": "行业催化",
+    "target": "电力",
+    "tone": "positive",
+    "note": "电力行业相关股票因寒潮和热电联产因素表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "水电",
+    "tone": "positive",
+    "note": "水电行业相关股票因锑银矿和BPO因素表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "量子科技",
+    "tone": "positive",
+    "note": "量子科技相关股票因北京国资背景表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "算力租赁",
+    "tone": "positive",
+    "note": "算力租赁相关股票因数据安全和国资云因素表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天相关股票因太空算力因素表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全相关股票因华为昇腾和存储设备集采因素表现良好"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

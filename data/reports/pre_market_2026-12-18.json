@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-18",
- "generated_at": "2026-12-18T00:55:06.012Z",
+ "generated_at": "2026-12-18T10:43:18.393Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -122,20 +122,20 @@
   }
  },
  "payload": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
   "pnl_cumulative": 0,
   "max_drawdown_daily": null,
-  "trend_switch_hits": 0,
+  "trend_switch_hits": 1,
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "ebb",
-   "label": "退潮",
-   "score": 67.33,
+   "key": "recover",
+   "label": "回暖",
+   "score": 59.29,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 67.33
+   "score_adjusted": 59.29
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -155,10 +155,9 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": 0.005761,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,24 +169,23 @@
    }
   ],
   "externalStale": [
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.9424022879885601,
+  "prev_nav": 0.9424069333862722,
   "positions": {
    "targetPos": {
-    "上证指数": 0.35,
-    "深证成指": 0.2,
-    "创业板指": 0.2
+    "上证指数": 0.55,
+    "深证成指": 0.4,
+    "创业板指": 0.4
    },
-   "poolPos": 0.25,
+   "poolPos": 0.45,
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": 0.005761,
-   "a50NightOpen": false,
-   "posGap": 0.15,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
+   "posGap": 0.25,
    "us_close": {
     "dji": 0.022067,
     "spx": 0.031907,
@@ -197,10 +195,10 @@
     "hxc": 0.00337,
     "fxi": 0.0066159999999999995
    },
-   "cnh_chgPct": -0.000402,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": -0.000328,
+   "usReady": false,
+   "usReason": "美东 05:38 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -212,47 +210,71 @@
     {
      "code": "600376",
      "name": "首开股份",
-     "lb": 3,
-     "kept": true,
-     "chg": 10.09,
+     "lb": 4,
+     "kept": false,
+     "chg": 6.59,
      "appearances": 17
-    },
-    {
-     "code": "002133",
-     "name": "广宇集团",
-     "lb": 2,
-     "kept": false,
-     "chg": -2.89,
-     "appearances": 4
-    },
-    {
-     "code": "003021",
-     "name": "兆威机电",
-     "lb": 2,
-     "kept": false,
-     "chg": -0.79,
-     "appearances": 11
-    },
-    {
-     "code": "603926",
-     "name": "铁流股份",
-     "lb": 2,
-     "kept": false,
-     "chg": 2.85,
-     "appearances": 9
     },
     {
      "code": "600877",
      "name": "电科芯片",
+     "lb": 3,
+     "kept": false,
+     "chg": 3.36,
+     "appearances": 6
+    },
+    {
+     "code": "603728",
+     "name": "鸣志电器",
+     "lb": 2,
+     "kept": false,
+     "chg": -5.8,
+     "appearances": 7
+    },
+    {
+     "code": "601777",
+     "name": "千里科技",
+     "lb": 2,
+     "kept": false,
+     "chg": -2.95,
+     "appearances": 3
+    },
+    {
+     "code": "300608",
+     "name": "思特奇",
+     "lb": 2,
+     "kept": false,
+     "chg": -1.55,
+     "appearances": 4
+    },
+    {
+     "code": "002467",
+     "name": "二六三",
+     "lb": 2,
+     "kept": false,
+     "chg": 3.76,
+     "appearances": 13
+    },
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "lb": 2,
+     "kept": true,
+     "chg": 9.97,
+     "appearances": 10
+    },
+    {
+     "code": "000586",
+     "name": "汇源通信",
      "lb": 2,
      "kept": true,
      "chg": 10.04,
-     "appearances": 6
+     "appearances": 11
     }
    ],
    "overnight_sectors": null,
-   "max_lb": 3,
-   "broken_limit_ratio": 0.36
+   "max_lb": 4,
+   "broken_limit_ratio": 0.2537313432835821
   },
   "simulation_stock": null,
   "ma20_degraded": false,

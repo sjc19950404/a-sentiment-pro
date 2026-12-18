@@ -1,248 +1,61 @@
 {
  "kind": "macro-sector-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-17",
- "newsDate": "2026-12-17",
- "generatedAt": "2026-12-17T21:05:19.212+08:00",
+ "asOfDate": "2026-12-18",
+ "newsDate": "2026-12-18",
+ "generatedAt": "2026-12-18T18:35:53.200+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "macro": {
-  "sentiment": 0.15,
-  "score100": 57,
+  "sentiment": -0.01,
+  "score100": 49,
   "label": "中性",
-  "confidence": 0.53,
-  "reason": "利好板块：苹果产业链(+0.8)、半导体(+0.73)、消费电子(+0.73)、创新药(+0.7)、医药(+0.7)；利空板块：黄金(-0.4)"
+  "confidence": 0.48,
+  "reason": "利好板块：芯片(+0.73)、半导体(+0.21)；利空板块：锂电(-0.45)、储能(-0.45)、机器人(-0.4)、工业母机(-0.4)、低空经济(-0.4)"
  },
  "sectors": [
   {
-   "sector": "苹果产业链",
-   "score": 0.8,
-   "score100": 90,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力"
-   ]
-  },
-  {
-   "sector": "半导体",
-   "score": 0.73,
-   "score100": 87,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-    "Lynx Equity逆势上调美光目标价至1575美元，预计存储芯片涨价周期将延续至2028年",
-    "“国模国芯”接连传出大消息！智谱、MINIMAX携手大涨，港股通信息技术ETF华宝（159131）标的指数逆市五连阳"
-   ]
-  },
-  {
-   "sector": "消费电子",
-   "score": 0.73,
-   "score100": 87,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-    "Lynx Equity逆势上调美光目标价至1575美元，预计存储芯片涨价周期将延续至2028年",
-    "端侧AI，迎政策利好！科创人工智能ETF华宝（589520）跟踪指数最高涨近2.5%！机构：2027年或是端侧应用元年"
-   ]
-  },
-  {
-   "sector": "创新药",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Moderna盘前大涨40%：癌症疫苗早期试验数据展现积极前景",
-    "AI制药进入下半场？礼来、辉瑞等巨头集体下注！港股通医疗延续独立行情，159137逆市收红"
-   ]
-  },
-  {
-   "sector": "医药",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Moderna盘前大涨40%：癌症疫苗早期试验数据展现积极前景",
-    "AI制药进入下半场？礼来、辉瑞等巨头集体下注！港股通医疗延续独立行情，159137逆市收红"
-   ]
-  },
-  {
-   "sector": "CXO",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Moderna盘前大涨40%：癌症疫苗早期试验数据展现积极前景",
-    "AI制药进入下半场？礼来、辉瑞等巨头集体下注！港股通医疗延续独立行情，159137逆市收红"
-   ]
-  },
-  {
-   "sector": "光模块",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "海外映射与订单验证共振，光模块CPO延续修复！龙头承接二线领跑，高“光”159363标的指数再涨1%"
-   ]
-  },
-  {
-   "sector": "CPO",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "海外映射与订单验证共振，光模块CPO延续修复！龙头承接二线领跑，高“光”159363标的指数再涨1%"
-   ]
-  },
-  {
-   "sector": "军工",
-   "score": 0.55,
-   "score100": 78,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "特朗普和平委员会与埃及签约，为加沙培训新式警察部队",
-    "突破内部阻力 欧盟领导人同意启动乌克兰全部剩余入盟谈判"
-   ]
-  },
-  {
-   "sector": "石油",
-   "score": 0.55,
-   "score100": 78,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "特朗普和平委员会与埃及签约，为加沙培训新式警察部队",
-    "突破内部阻力 欧盟领导人同意启动乌克兰全部剩余入盟谈判"
-   ]
-  },
-  {
    "sector": "芯片",
-   "score": 0.52,
-   "score100": 76,
-   "newsCount": 6,
-   "bullish": 5,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
-    "“正常履职”四天后，AI算力新贵董事长全面辞任",
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-    "Lynx Equity逆势上调美光目标价至1575美元，预计存储芯片涨价周期将延续至2028年"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 4,
-   "bullish": 4,
+   "score": 0.73,
+   "score100": 87,
+   "newsCount": 3,
+   "bullish": 3,
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "英国央行行长贝利警示：AI 网络攻击未必总能防范",
-    "埃森哲第一财季营收与盈利均超预期，新签订单增至215亿美元并维持全年内生增长指引",
-    "中科闻歌H股回购授权获股东大会通过，拟以不超过1亿港元回购股份",
-    "海外算力链热度回归，高“光”指数四连涨！端侧AI+网络安全走强，港股“国模国芯”显韧性"
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "中芯国际：盈利能力进入修复阶段 第三季度产能利用率达97.3%",
+    "里昂：智能体AI推动Token分化 予台积电 “高度确信跑赢大市” 评级"
    ]
   },
   {
-   "sector": "通信",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "空中Wi-Fi使用人数同比翻倍，空地互联加速布局航空数字服务"
-   ]
-  },
-  {
-   "sector": "算力",
-   "score": 0.48,
-   "score100": 74,
-   "newsCount": 5,
-   "bullish": 4,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
-    "“正常履职”四天后，AI算力新贵董事长全面辞任",
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-    "端侧AI，迎政策利好！科创人工智能ETF华宝（589520）跟踪指数最高涨近2.5%！机构：2027年或是端侧应用元年"
-   ]
-  },
-  {
-   "sector": "AI",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 6,
-   "bullish": 4,
-   "bearish": 1,
-   "neutral": 1,
-   "headlines": [
-    "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
-    "“正常履职”四天后，AI算力新贵董事长全面辞任",
-    "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-    "劲牌宣布：因为AI全员涨薪6000元，每周工作四天半"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.4,
-   "score100": 70,
+   "sector": "锂电",
+   "score": -0.45,
+   "score100": 28,
    "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
+   "bullish": 0,
+   "bearish": 2,
    "neutral": 0,
    "headlines": [
-    "埃森哲第一财季营收与盈利均超预期，新签订单增至215亿美元并维持全年内生增长指引",
-    "中科闻歌H股回购授权获股东大会通过，拟以不超过1亿港元回购股份"
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "天奈科技20亿锂电项目止于“土地平整” 连续融资后产能消纳困局显现"
    ]
   },
   {
-   "sector": "信创",
-   "score": 0.4,
-   "score100": 70,
+   "sector": "储能",
+   "score": -0.45,
+   "score100": 28,
    "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
+   "bullish": 0,
+   "bearish": 2,
    "neutral": 0,
    "headlines": [
-    "埃森哲第一财季营收与盈利均超预期，新签订单增至215亿美元并维持全年内生增长指引",
-    "中科闻歌H股回购授权获股东大会通过，拟以不超过1亿港元回购股份"
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "三晖电气亏损扩大2亿现金加码储能 交易溢价304%7成收购资金来自借款"
    ]
   },
   {
-   "sector": "黄金",
+   "sector": "机器人",
    "score": -0.4,
    "score100": 30,
    "newsCount": 1,
@@ -250,79 +63,270 @@
    "bearish": 1,
    "neutral": 0,
    "headlines": [
-    "黄金料迎十多年最差年度行情，多重线索暗藏反弹机遇"
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
    ]
   },
   {
-   "sector": "航运",
-   "score": 0.37,
-   "score100": 68,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "应对美国海上封锁 伊朗谋求开辟贸易新通道",
-    "中美贸易谈判进展、如何健全海外综合服务体系⋯⋯商务部这场发布会回应了这些热点",
-    "反内卷+地缘溢价！石油石化全天强势，石油ETF华宝（159019）标的指数逆市收红"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": 0.27,
-   "score100": 63,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "英国央行维持利率不变",
-    "万亿云南农商行获批开业：超高注册资本何解？“神秘大股东”是谁？",
-    "10派256元！A股大手笔分红，就在明天"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.27,
-   "score100": 63,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "英国央行维持利率不变",
-    "万亿云南农商行获批开业：超高注册资本何解？“神秘大股东”是谁？",
-    "10派256元！A股大手笔分红，就在明天"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "空中Wi-Fi使用人数同比翻倍，空地互联加速布局航空数字服务",
-    "马姆达尼的亚马逊配送法案可能如何影响全美"
-   ]
-  },
-  {
-   "sector": "食品饮料",
-   "score": -0.2,
-   "score100": 40,
-   "newsCount": 2,
+   "sector": "工业母机",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
    "bullish": 0,
    "bearish": 1,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "贝因美34年首现女掌门，创始人谢宏退居二线",
-    "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办"
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "低空经济",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "商业航天",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "卫星互联网",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "固态电池",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "氢能源",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "汽车",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "智能驾驶",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "军工",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "航发",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "船舶",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
    ]
   },
   {
    "sector": "农业",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "大北农生猪销量收入连续两月同比大跌 猪价磨底期业绩承压"
+   ]
+  },
+  {
+   "sector": "种业",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "大北农生猪销量收入连续两月同比大跌 猪价磨底期业绩承压"
+   ]
+  },
+  {
+   "sector": "猪周期",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "大北农生猪销量收入连续两月同比大跌 猪价磨底期业绩承压"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": -0.25,
+   "score100": 38,
+   "newsCount": 6,
+   "bullish": 1,
+   "bearish": 4,
+   "neutral": 1,
+   "headlines": [
+    "东海证券投行评级降至C类 未来是否会拖累东吴证券整体评级？",
+    "突发！301259，遭证监会立案",
+    "渤海证券投行评级降至C类 保荐“独苗”疑点多 IPO之路困难重重",
+    "中航证券投行评级降至C类 连续两年无IPO保荐项目上市储备项目为0"
+   ]
+  },
+  {
+   "sector": "半导体",
+   "score": 0.21,
+   "score100": 61,
+   "newsCount": 7,
+   "bullish": 4,
+   "bearish": 3,
+   "neutral": 0,
+   "headlines": [
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "美光业绩大幅超预期，但高预期下股价仍下跌6%",
+    "中芯国际：盈利能力进入修复阶段 第三季度产能利用率达97.3%"
+   ]
+  },
+  {
+   "sector": "AI",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 7,
+   "bullish": 4,
+   "bearish": 3,
+   "neutral": 0,
+   "headlines": [
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "里昂：智能体AI推动Token分化 予台积电 “高度确信跑赢大市” 评级",
+    "微软在Copilot席位增速大幅放缓后隐去相关数据"
+   ]
+  },
+  {
+   "sector": "计算机",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "中国电子财务被罚35万元：置换贷款用途管控不严"
+   ]
+  },
+  {
+   "sector": "地产",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "指数化投资生态再添关键拼图！上证REITs指数下周亮相",
+    "瑞银削新世界目标价40%至2.4港元 维持“沽售”评级",
+    "金融监管总局：推动消费投诉处理从“被动响应”向“主动防控”转变"
+   ]
+  },
+  {
+   "sector": "化肥",
    "score": -0.2,
    "score100": 40,
    "newsCount": 2,
@@ -330,26 +334,431 @@
    "bearish": 1,
    "neutral": 1,
    "headlines": [
-    "贝因美34年首现女掌门，创始人谢宏退居二线",
-    "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办"
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
    ]
   },
   {
-   "sector": "航空",
-   "score": 0.17,
-   "score100": 58,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
+   "sector": "农药",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
    "headlines": [
-    "空中Wi-Fi使用人数同比翻倍，空地互联加速布局航空数字服务",
-    "中美贸易谈判进展、如何健全海外综合服务体系⋯⋯商务部这场发布会回应了这些热点",
-    "里尔喷气机坠毁前曾改变航线以躲避恶劣天气"
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "钢铁",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "煤炭",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "有色",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "铜",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "铝",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "稀土",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "石油",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "石化",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "燃气",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "电力",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "火电",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "水电",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "核电",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "绿电",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "建材",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "水泥",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "工程机械",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
    ]
   },
   {
    "sector": "纺织服装",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "游戏",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "出版",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "教育",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "通信",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "运营商",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "6G",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "港口",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "航空",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "旅游",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "免税",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "美容护理",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困"
+   ]
+  },
+  {
+   "sector": "算力",
+   "score": 0.18,
+   "score100": 59,
+   "newsCount": 5,
+   "bullish": 3,
+   "bearish": 2,
+   "neutral": 0,
+   "headlines": [
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "微软在Copilot席位增速大幅放缓后隐去相关数据",
+    "花旗：字节Volcengine Force 2026印证AI代理变现提速 利好腾讯 惟视频模型混战恐累及快手"
+   ]
+  },
+  {
+   "sector": "创新药",
+   "score": 0.17,
+   "score100": 58,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "诺和诺德股价上涨，下一代减重药获美国批准",
+    "国务院任免国家工作人员：任命樊卫东为国家医疗保障局副局长",
+    "先声药业：董事长任晋生正配合调查，执行董事王熙代为履行相关职责 ｜ 药财局"
+   ]
+  },
+  {
+   "sector": "食品饮料",
    "score": -0.15,
    "score100": 43,
    "newsCount": 2,
@@ -357,27 +766,251 @@
    "bearish": 1,
    "neutral": 1,
    "headlines": [
-    "美特斯邦威宣布2027年转型计划：收缩部分岗位，变化供应商结算节奏",
-    "贝因美34年首现女掌门，创始人谢宏退居二线"
+    "香飘飘泰国即饮基地完成主体注册 出海布局能否对冲盈利压力？",
+    "三全食品终止2026 年员工持股计划 三季度盈利承压"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "顾客嫌吵、员工喊累，名创优品高频喊口号再引争议，门店店员：“求你们去投诉”"
+   ]
+  },
+  {
+   "sector": "传媒",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "巨日禄创始人炮轰字节：既当裁判又当运动员，远离Seedance或是唯一出路"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争"
+   ]
+  },
+  {
+   "sector": "快递",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争"
+   ]
+  },
+  {
+   "sector": "零售",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "顾客嫌吵、员工喊累，名创优品高频喊口号再引争议，门店店员：“求你们去投诉”"
+   ]
+  },
+  {
+   "sector": "软件",
+   "score": -0.12,
+   "score100": 44,
+   "newsCount": 5,
+   "bullish": 1,
+   "bearish": 3,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "微软在Copilot席位增速大幅放缓后隐去相关数据",
+    "中国电子财务被罚35万元：置换贷款用途管控不严"
+   ]
+  },
+  {
+   "sector": "化工",
+   "score": -0.1,
+   "score100": 45,
+   "newsCount": 4,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 3,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "阿克苏诺贝尔聚焦私募股权买家出售业务部门",
+    "腾龙股份溢价507%跨界收购 标的公司股权结构存瑕疵"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": -0.1,
+   "score100": 45,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "泰国以安全及美国制裁风险为由拒绝向伊朗马汉航空发放降落许可",
+    "刘珺会见阿根廷国家石油公司董事长兼首席执行官奥拉西奥·马林"
+   ]
+  },
+  {
+   "sector": "苹果产业链",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "亚马逊考虑逃离纽约 参议院的英伟达董事会博弈"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "国电投（天津）电力公司多个风光项目落地 “十五五”瞄准百万千瓦装机"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "国电投（天津）电力公司多个风光项目落地 “十五五”瞄准百万千瓦装机"
+   ]
+  },
+  {
+   "sector": "医药",
+   "score": -0.1,
+   "score100": 45,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "国务院任免国家工作人员：任命樊卫东为国家医疗保障局副局长",
+    "先声药业：董事长任晋生正配合调查，执行董事王熙代为履行相关职责 ｜ 药财局"
+   ]
+  },
+  {
+   "sector": "CXO",
+   "score": -0.1,
+   "score100": 45,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "国务院任免国家工作人员：任命樊卫东为国家医疗保障局副局长",
+    "先声药业：董事长任晋生正配合调查，执行董事王熙代为履行相关职责 ｜ 药财局"
+   ]
+  },
+  {
+   "sector": "消费电子",
+   "score": 0.07,
+   "score100": 53,
+   "newsCount": 6,
+   "bullish": 3,
+   "bearish": 3,
+   "neutral": 0,
+   "headlines": [
+    "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+    "Chipotle不粘涂层风波给股价带来更大麻烦",
+    "招商证券升毛戈平目标价18.6%至70港元 并列中国美妆板块首选增持标的",
+    "花旗：字节Volcengine Force 2026印证AI代理变现提速 利好腾讯 惟视频模型混战恐累及快手"
    ]
   },
   {
    "sector": "银行",
-   "score": 0.1,
-   "score100": 55,
-   "newsCount": 8,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 6,
+   "score": 0.07,
+   "score100": 53,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
    "headlines": [
-    "双峰沪农商村镇银行获批吸收合并涟源沪农商村镇银行及衡阳县沪农商村镇银行",
-    "杜继东获批担任中山农村商业银行首席信息官",
-    "哈晓刚获批担任石嘴山银行副行长",
-    "宁夏银行股权变更获批，宁夏交投集团持股比例升至5.32%"
+    "A股指数“半日游”！3600点成关键支撑→",
+    "涉贷款“三查”不审慎等！农业银行榆林分行合计被罚95万元，2名员工遭禁业处罚",
+    "金融监管总局：推动消费投诉处理从“被动响应”向“主动防控”转变"
    ]
   },
   {
-   "sector": "券商",
+   "sector": "黄金",
+   "score": 0.05,
+   "score100": 53,
+   "newsCount": 8,
+   "bullish": 3,
+   "bearish": 2,
+   "neutral": 3,
+   "headlines": [
+    "CBCX:金银反弹考验美元回落持续性",
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "陆凯枫:再冲3800 黄金多头强势反击"
+   ]
+  },
+  {
+   "sector": "网络安全",
+   "score": -0.05,
+   "score100": 48,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "波兰总理称AI助长网络攻击 该国金融机构11月遇袭次数超过去两年总和",
+    "每日互动获评“最具创新力数字化场景”"
+   ]
+  },
+  {
+   "sector": "保险",
    "score": 0.04,
    "score100": 52,
    "newsCount": 5,
@@ -385,28 +1018,43 @@
    "bearish": 1,
    "neutral": 3,
    "headlines": [
-    "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
-    "300050，筹划重大资产重组",
-    "000826，锁定退市",
-    "10派256元！A股大手笔分红，就在明天"
+    "险企年内发债638亿元，永续债占比上升，中小寿险仍需补充核心资本",
+    "保司“开门红”对赌方案引争议",
+    "A股指数“半日游”！3600点成关键支撑→",
+    "因涉及刑事案件，中国人寿西安中心支公司14名原保险代理人被禁业"
    ]
   },
   {
-   "sector": "保险",
-   "score": 0,
-   "score100": 50,
+   "sector": "信创",
+   "score": -0.03,
+   "score100": 49,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "中国电子财务被罚35万元：置换贷款用途管控不严",
+    "每日互动获评“最具创新力数字化场景”"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0.03,
+   "score100": 52,
    "newsCount": 3,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
    "headlines": [
-    "耿方获批担任河北尚鸣保险代理有限公司董事长兼总经理",
-    "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
-    "国富人寿3000万股股权将被拍卖 起拍价2200万元"
+    "AXPM:实物需求为长期估值提供底座",
+    "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+    "金融监管总局：推动消费投诉处理从“被动响应”向“主动防控”转变"
    ]
   },
   {
-   "sector": "快递",
+   "sector": "白酒",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -414,393 +1062,40 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "马姆达尼的亚马逊配送法案可能如何影响全美"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "马姆达尼的亚马逊配送法案可能如何影响全美"
-   ]
-  },
-  {
-   "sector": "汽车",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "斯特兰蒂斯在美召回近8.8万辆公羊皮卡，涉制动系统与侧气帘隐患"
-   ]
-  },
-  {
-   "sector": "智能驾驶",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 1,
-   "bullish": 0,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "斯特兰蒂斯在美召回近8.8万辆公羊皮卡，涉制动系统与侧气帘隐患"
+    "珍酒旺季五款产品停货 释放什么信号？"
    ]
   }
  ],
  "events": [
   {
-   "headline": "双峰沪农商村镇银行获批吸收合并涟源沪农商村镇银行及衡阳县沪农商村镇银行",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "银行合并事件，对板块影响有限"
-  },
-  {
-   "headline": "杜继东获批担任中山农村商业银行首席信息官",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "个人任命，对板块影响有限"
-  },
-  {
-   "headline": "哈晓刚获批担任石嘴山银行副行长",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "个人任命，对板块影响有限"
-  },
-  {
-   "headline": "特朗普稳定币缩水30亿美元，其加密帝国再遭重创",
-   "date": "2026-12-17",
+   "headline": "耐克盘前跌3.2%，第二季度业绩不及预期，重申业绩展望",
+   "date": "2026-12-18",
    "sectors": [],
    "direction": "negative",
    "intensity": 0.5,
-   "reason": "加密货币市场波动，对相关板块利空"
+   "reason": "耐克业绩不及预期，影响体育用品行业信心"
   },
   {
-   "headline": "特朗普家族稳定币USD1规模缩水超30亿美元，较年内峰值下降逾六成",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "加密货币市场波动，对相关板块利空"
-  },
-  {
-   "headline": "美特斯邦威宣布2027年转型计划：收缩部分岗位，变化供应商结算节奏",
-   "date": "2026-12-17",
-   "sectors": [
-    "纺织服装"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "公司转型计划，对板块影响有限"
-  },
-  {
-   "headline": "宁夏银行股权变更获批，宁夏交投集团持股比例升至5.32%",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "股权变更事件，对板块影响有限"
-  },
-  {
-   "headline": "耿方获批担任河北尚鸣保险代理有限公司董事长兼总经理",
-   "date": "2026-12-17",
-   "sectors": [
-    "保险"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "个人任命，对板块影响有限"
-  },
-  {
-   "headline": "美联储哈马克预计2027年仍需多次加息，警告高通胀可能改变居民和企业行为",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.7,
-   "reason": "加息预期，对金融板块利空"
-  },
-  {
-   "headline": "英国央行行长贝利警示：AI 网络攻击未必总能防范",
-   "date": "2026-12-17",
-   "sectors": [
-    "网络安全"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "网络安全关注度提升，对相关板块利好"
-  },
-  {
-   "headline": "空中Wi-Fi使用人数同比翻倍，空地互联加速布局航空数字服务",
-   "date": "2026-12-17",
-   "sectors": [
-    "航空",
-    "通信",
-    "物流"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "空中Wi-Fi增长推动航空和通信行业需求"
-  },
-  {
-   "headline": "应对美国海上封锁 伊朗谋求开辟贸易新通道",
-   "date": "2026-12-17",
-   "sectors": [
-    "航运"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "新贸易通道可能增加航运和石油需求"
-  },
-  {
-   "headline": "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
-   "date": "2026-12-17",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "模型热度提升相关板块关注度"
-  },
-  {
-   "headline": "跌停，股价再破1元！ST龙元提示退市风险，股价年内跌了63%",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "个股退市风险对市场情绪有负面影响"
-  },
-  {
-   "headline": "董事、总经理、核心技术人员“三职”一并卸下，金天钛业樊凯辞职",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "高管变动对板块影响有限"
-  },
-  {
-   "headline": "朗源股份：公司董事、总经理及独立董事辞职",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "高管变动对板块影响有限"
-  },
-  {
-   "headline": "中美贸易谈判进展、如何健全海外综合服务体系⋯⋯商务部这场发布会回应了这些热点",
-   "date": "2026-12-17",
-   "sectors": [
-    "航运",
-    "航空"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "贸易谈判进展对相关行业有一定影响"
-  },
-  {
-   "headline": "6000亿国际巨头，盘前直线狂飙40%",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "国际巨头股价上涨可能带动市场情绪"
-  },
-  {
-   "headline": "“正常履职”四天后，AI算力新贵董事长全面辞任",
-   "date": "2026-12-17",
-   "sectors": [
-    "AI",
-    "算力",
-    "芯片"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "高管变动可能影响公司发展"
-  },
-  {
-   "headline": "老将杨盛升任，招商银行聘任近十年来首位专职董秘，上市银行“高管兼董秘”整改步入过渡期",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行",
-    "券商",
-    "保险"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "银行高管变动对板块影响有限"
-  },
-  {
-   "headline": "埃森哲第一财季营收与盈利均超预期，新签订单增至215亿美元并维持全年内生增长指引",
-   "date": "2026-12-17",
-   "sectors": [
-    "软件",
-    "信创",
-    "网络安全"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "埃森哲业绩超预期，利好相关软件和信息技术服务行业"
-  },
-  {
-   "headline": "贝因美34年首现女掌门，创始人谢宏退居二线",
-   "date": "2026-12-17",
-   "sectors": [
-    "食品饮料",
-    "农业",
-    "纺织服装"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司管理层变动，对行业影响有限"
-  },
-  {
-   "headline": "英国央行维持利率不变",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行",
-    "地产",
-    "基建"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "利率不变，对相关行业影响中性"
-  },
-  {
-   "headline": "300767，终止筹划重大资产重组",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "个股重组终止，对行业影响有限"
-  },
-  {
-   "headline": "黄金料迎十多年最差年度行情，多重线索暗藏反弹机遇",
-   "date": "2026-12-17",
+   "headline": "CBCX:金银反弹考验美元回落持续性",
+   "date": "2026-12-18",
    "sectors": [
     "黄金"
    ],
-   "direction": "negative",
+   "direction": "positive",
    "intensity": 0.4,
-   "reason": "黄金市场预期不佳，利空黄金板块"
+   "reason": "金银反弹，利好黄金板块"
   },
   {
-   "headline": "中科闻歌H股回购授权获股东大会通过，拟以不超过1亿港元回购股份",
-   "date": "2026-12-17",
-   "sectors": [
-    "软件",
-    "信创",
-    "网络安全"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "公司回购股份，利好相关行业"
-  },
-  {
-   "headline": "众议院委员会将调查特朗普就职典礼最大捐赠方",
-   "date": "2026-12-17",
+   "headline": "阿布扎比新古根海姆博物馆 藏满了艺术名作",
+   "date": "2026-12-18",
    "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "政治事件，对行业影响有限"
-  },
-  {
-   "headline": "涉重大资产重组！两家A股公司，一家开启一家终止",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "个股重组情况，对行业影响有限"
-  },
-  {
-   "headline": "万亿云南农商行获批开业：超高注册资本何解？“神秘大股东”是谁？",
-   "date": "2026-12-17",
-   "sectors": [
-    "银行",
-    "地产",
-    "基建"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "新银行开业，利好银行业和基建行业"
-  },
-  {
-   "headline": "马姆达尼的亚马逊配送法案可能如何影响全美",
-   "date": "2026-12-17",
-   "sectors": [
-    "物流",
-    "快递",
-    "港口"
-   ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "法案影响尚不确定，对行业影响中性"
+   "reason": "艺术博物馆展览，对相关板块影响有限"
   },
   {
-   "headline": "大牛股！600323，重要收购获新进展",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "个股收购进展利好相关个股"
-  },
-  {
-   "headline": "Moderna盘前大涨40%：癌症疫苗早期试验数据展现积极前景",
-   "date": "2026-12-17",
-   "sectors": [
-    "创新药",
-    "医药",
-    "CXO"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "创新药研发进展利好相关板块"
-  },
-  {
-   "headline": "特朗普和平委员会与埃及签约，为加沙培训新式警察部队",
-   "date": "2026-12-17",
-   "sectors": [
-    "军工",
-    "石油"
-   ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "地缘政治紧张利好军工和石油"
-  },
-  {
-   "headline": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办",
-   "date": "2026-12-17",
-   "sectors": [
-    "食品饮料",
-    "农业"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "食品安全事件利空相关板块"
-  },
-  {
-   "headline": "2026年全球并购交易额飙升至5.6万亿美元，AI巨型交易是主要驱动力",
-   "date": "2026-12-17",
+   "headline": "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+   "date": "2026-12-18",
    "sectors": [
     "AI",
     "算力",
@@ -810,262 +1105,703 @@
     "苹果产业链"
    ],
    "direction": "positive",
-   "intensity": 0.8,
-   "reason": "全球并购交易额增加，AI相关板块受益"
+   "intensity": 0.7,
+   "reason": "AI浪潮和产业升级预期，利好相关板块"
   },
   {
-   "headline": "基金风险等级，为何密集校准？",
-   "date": "2026-12-17",
-   "sectors": [],
+   "headline": "AXPM:实物需求为长期估值提供底座",
+   "date": "2026-12-18",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "基金风险等级调整对A股影响有限"
+   "reason": "AXPM实物需求，对多数板块影响有限"
   },
   {
-   "headline": "帝国品牌拒绝奥驰亚财团最新360亿美元收购要约",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "收购要约对A股影响有限"
-  },
-  {
-   "headline": "终止重大资产重组！A股公司最新公告",
-   "date": "2026-12-17",
-   "sectors": [],
+   "headline": "东海证券投行评级降至C类 未来是否会拖累东吴证券整体评级？",
+   "date": "2026-12-18",
+   "sectors": [
+    "券商"
+   ],
    "direction": "negative",
    "intensity": 0.5,
-   "reason": "终止重组利空相关个股"
+   "reason": "东海证券评级下降，影响券商行业信心"
   },
   {
-   "headline": "国富人寿3000万股股权将被拍卖 起拍价2200万元",
-   "date": "2026-12-17",
+   "headline": "ATFX:日本11月通胀率大增日央行如期加息 日元短线剧烈升值",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "日本通胀和加息，对金融板块影响有限"
+  },
+  {
+   "headline": "追觅科技十个月坍缩：欠薪、涉诉、股权冻结 生态公司接连遇困",
+   "date": "2026-12-18",
+   "sectors": [
+    "机器人",
+    "工业母机",
+    "低空经济",
+    "商业航天",
+    "卫星互联网",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "追觅科技困境，影响相关板块"
+  },
+  {
+   "headline": "陆凯枫:再冲3800 黄金多头强势反击",
+   "date": "2026-12-18",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "黄金多头强势，利好黄金板块"
+  },
+  {
+   "headline": "周睿金:黄金反复震荡 日内仍旧高空为主",
+   "date": "2026-12-18",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "黄金震荡，对板块影响有限"
+  },
+  {
+   "headline": "摩根资产管理举办2027权益投资策略会：全球视野把握产业升级与AI浪潮",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "AI浪潮推动相关板块发展"
+  },
+  {
+   "headline": "张津镭:多空轮转的一周 黄金今天该站哪一边",
+   "date": "2026-12-18",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "金价波动对板块影响不确定"
+  },
+  {
+   "headline": "特朗普过去24小时都忙了什么？（2026-12-18）",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "新闻与A股板块无直接关联"
+  },
+  {
+   "headline": "指数化投资生态再添关键拼图！上证REITs指数下周亮相",
+   "date": "2026-12-18",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "REITs指数推出利好地产板块"
+  },
+  {
+   "headline": "国电投（天津）电力公司多个风光项目落地 “十五五”瞄准百万千瓦装机",
+   "date": "2026-12-18",
+   "sectors": [
+    "光伏",
+    "风电"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "风光项目落地推动相关板块发展"
+  },
+  {
+   "headline": "Chipotle不粘涂层风波给股价带来更大麻烦",
+   "date": "2026-12-18",
+   "sectors": [
+    "消费电子"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "消费电子行业负面事件"
+  },
+  {
+   "headline": "张尧浠:科技股回暖减弱美元动力 金价短期维持调整格局",
+   "date": "2026-12-18",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "金价调整格局对板块不利"
+  },
+  {
+   "headline": "美光业绩大幅超预期，但高预期下股价仍下跌6%",
+   "date": "2026-12-18",
+   "sectors": [
+    "半导体"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "半导体行业业绩不及预期"
+  },
+  {
+   "headline": "珍酒旺季五款产品停货 释放什么信号？",
+   "date": "2026-12-18",
+   "sectors": [
+    "白酒"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "白酒行业动态对板块影响不确定"
+  },
+  {
+   "headline": "黄力晨:美元回落支撑金价 加息限制反弹高度",
+   "date": "2026-12-18",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "美元回落利好金价"
+  },
+  {
+   "headline": "突发！301259，遭证监会立案",
+   "date": "2026-12-18",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "监管处罚对券商板块产生负面影响"
+  },
+  {
+   "headline": "渤海证券投行评级降至C类 保荐“独苗”疑点多 IPO之路困难重重",
+   "date": "2026-12-18",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "投行评级下降影响券商业务"
+  },
+  {
+   "headline": "险企年内发债638亿元，永续债占比上升，中小寿险仍需补充核心资本",
+   "date": "2026-12-18",
    "sectors": [
     "保险"
    ],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "股权拍卖对保险板块影响有限"
+   "reason": "发债行为对保险板块影响有限"
   },
   {
-   "headline": "CarMax扭亏成效延续，利润增长",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "positive",
+   "headline": "香飘飘泰国即饮基地完成主体注册 出海布局能否对冲盈利压力？",
+   "date": "2026-12-18",
+   "sectors": [
+    "食品饮料"
+   ],
+   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "公司盈利增长利好相关板块"
+   "reason": "出海布局对食品饮料板块影响有限"
   },
   {
-   "headline": "劲牌宣布：因为AI全员涨薪6000元，每周工作四天半",
-   "date": "2026-12-17",
+   "headline": "大北农生猪销量收入连续两月同比大跌 猪价磨底期业绩承压",
+   "date": "2026-12-18",
    "sectors": [
-    "AI"
+    "农业",
+    "种业",
+    "猪周期"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "生猪销量下降影响农业板块"
+  },
+  {
+   "headline": "阿克苏诺贝尔聚焦私募股权买家出售业务部门",
+   "date": "2026-12-18",
+   "sectors": [
+    "化工"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "涨薪与工作时间调整对AI板块影响有限"
+   "reason": "业务部门出售对化工板块影响有限"
   },
   {
-   "headline": "力玄运动二度IPO！拟募资额“砍半”、家族色彩浓厚",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "IPO消息对体育用品板块影响有限"
-  },
-  {
-   "headline": "里尔喷气机坠毁前曾改变航线以躲避恶劣天气",
-   "date": "2026-12-17",
+   "headline": "市场监管总局公告批准美团收购麦芽田，美团：将继续开放合作，维护公平竞争",
+   "date": "2026-12-18",
    "sectors": [
-    "航空"
+    "物流",
+    "快递"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "单一事件对航空板块影响有限"
+   "reason": "收购行为对相关板块影响有限"
   },
   {
-   "headline": "Lynx Equity逆势上调美光目标价至1575美元，预计存储芯片涨价周期将延续至2028年",
-   "date": "2026-12-17",
+   "headline": "三全食品终止2026 年员工持股计划 三季度盈利承压",
+   "date": "2026-12-18",
    "sectors": [
-    "半导体",
-    "芯片",
-    "消费电子"
+    "食品饮料"
    ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "存储芯片涨价预期利好相关板块"
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "员工持股计划终止影响食品饮料板块"
   },
   {
-   "headline": "300050，筹划重大资产重组",
-   "date": "2026-12-17",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "重大资产重组消息对券商板块影响有限"
-  },
-  {
-   "headline": "000826，锁定退市",
-   "date": "2026-12-17",
+   "headline": "中航证券投行评级降至C类 连续两年无IPO保荐项目上市储备项目为0",
+   "date": "2026-12-18",
    "sectors": [
     "券商"
    ],
    "direction": "negative",
-   "intensity": 0.3,
-   "reason": "退市消息对券商板块有一定利空影响"
+   "intensity": 0.5,
+   "reason": "投行评级下降影响券商业务"
   },
   {
-   "headline": "突破内部阻力 欧盟领导人同意启动乌克兰全部剩余入盟谈判",
-   "date": "2026-12-17",
+   "headline": "中芯国际：盈利能力进入修复阶段 第三季度产能利用率达97.3%",
+   "date": "2026-12-18",
    "sectors": [
-    "军工",
-    "石油"
+    "半导体",
+    "芯片"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "盈利能力修复利好半导体板块"
+  },
+  {
+   "headline": "保司“开门红”对赌方案引争议",
+   "date": "2026-12-18",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "对保险行业整体影响有限"
+  },
+  {
+   "headline": "天奈科技20亿锂电项目止于“土地平整” 连续融资后产能消纳困局显现",
+   "date": "2026-12-18",
+   "sectors": [
+    "锂电"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "锂电行业产能过剩担忧"
+  },
+  {
+   "headline": "腾龙股份溢价507%跨界收购 标的公司股权结构存瑕疵",
+   "date": "2026-12-18",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "收购事件对化工板块影响有限"
+  },
+  {
+   "headline": "诺和诺德股价上涨，下一代减重药获美国批准",
+   "date": "2026-12-18",
+   "sectors": [
+    "创新药"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "创新药行业利好"
+  },
+  {
+   "headline": "招商证券升毛戈平目标价18.6%至70港元 并列中国美妆板块首选增持标的",
+   "date": "2026-12-18",
+   "sectors": [
+    "消费电子"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "美妆板块个股利好"
+  },
+  {
+   "headline": "A股指数“半日游”！3600点成关键支撑→",
+   "date": "2026-12-18",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "市场波动对金融板块影响有限"
+  },
+  {
+   "headline": "里昂：智能体AI推动Token分化 予台积电 “高度确信跑赢大市” 评级",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "半导体",
+    "芯片"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "AI和半导体行业利好"
+  },
+  {
+   "headline": "三晖电气亏损扩大2亿现金加码储能 交易溢价304%7成收购资金来自借款",
+   "date": "2026-12-18",
+   "sectors": [
+    "储能"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "储能行业盈利担忧"
+  },
+  {
+   "headline": "瑞银削新世界目标价40%至2.4港元 维持“沽售”评级",
+   "date": "2026-12-18",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "地产板块个股利空"
+  },
+  {
+   "headline": "微软在Copilot席位增速大幅放缓后隐去相关数据",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "算力",
+    "软件"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "AI行业增速放缓担忧"
+  },
+  {
+   "headline": "花旗：字节Volcengine Force 2026印证AI代理变现提速 利好腾讯 惟视频模型混战恐累及快手",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "算力",
+    "消费电子"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "地缘政治紧张利好军工和石油板块"
+   "reason": "AI技术发展，相关产业链受益"
   },
   {
-   "headline": "10派256元！A股大手笔分红，就在明天",
-   "date": "2026-12-17",
+   "headline": "顾客嫌吵、员工喊累，名创优品高频喊口号再引争议，门店店员：“求你们去投诉”",
+   "date": "2026-12-18",
+   "sectors": [
+    "零售",
+    "家电"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "事件影响有限，对相关板块影响不大"
+  },
+  {
+   "headline": "因涉及刑事案件，中国人寿西安中心支公司14名原保险代理人被禁业",
+   "date": "2026-12-18",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险行业负面事件，影响行业形象"
+  },
+  {
+   "headline": "国务院任免国家工作人员：任命樊卫东为国家医疗保障局副局长",
+   "date": "2026-12-18",
+   "sectors": [
+    "医药",
+    "CXO",
+    "创新药"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "政策支持，利好医药行业"
+  },
+  {
+   "headline": "波兰总理称AI助长网络攻击 该国金融机构11月遇袭次数超过去两年总和",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "网络安全"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "AI技术风险，网络安全板块受影响"
+  },
+  {
+   "headline": "视频 | 先礼后兵!美国商务部长卢特尼克作证前挨个问好",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "国际政治事件，对A股影响有限"
+  },
+  {
+   "headline": "中国电子财务被罚35万元：置换贷款用途管控不严",
+   "date": "2026-12-18",
+   "sectors": [
+    "计算机",
+    "软件",
+    "信创"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "公司违规，影响行业形象"
+  },
+  {
+   "headline": "A股本周20大牛熊股出炉",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "市场动态，对板块影响有限"
+  },
+  {
+   "headline": "涉贷款“三查”不审慎等！农业银行榆林分行合计被罚95万元，2名员工遭禁业处罚",
+   "date": "2026-12-18",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行违规，影响行业形象"
+  },
+  {
+   "headline": "巨日禄创始人炮轰字节：既当裁判又当运动员，远离Seedance或是唯一出路",
+   "date": "2026-12-18",
+   "sectors": [
+    "传媒"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司内部事件，对相关板块影响有限"
+  },
+  {
+   "headline": "每日互动获评“最具创新力数字化场景”",
+   "date": "2026-12-18",
+   "sectors": [
+    "软件",
+    "信创",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "数字化场景创新，利好相关软件和网络安全行业"
+  },
+  {
+   "headline": "离婚分割8.48亿元市值股权，65岁实控人“交权”给妻子儿子",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司股权变动，影响不确定"
+  },
+  {
+   "headline": "先声药业：董事长任晋生正配合调查，执行董事王熙代为履行相关职责 ｜ 药财局",
+   "date": "2026-12-18",
+   "sectors": [
+    "医药",
+    "创新药",
+    "CXO"
+   ],
+   "direction": "negative",
+   "intensity": 0.6,
+   "reason": "公司高层变动，可能影响公司运营和股价"
+  },
+  {
+   "headline": "泰国以安全及美国制裁风险为由拒绝向伊朗马汉航空发放降落许可",
+   "date": "2026-12-18",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "地缘政治紧张，影响石油和航运行业"
+  },
+  {
+   "headline": "OpenAI硬件时间表延后，公司转向企业应用场景",
+   "date": "2026-12-18",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体",
+    "消费电子"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "硬件时间表延后，可能影响相关产业链"
+  },
+  {
+   "headline": "美银策略师称股市发出逆向买入信号",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "股市信号，影响不确定"
+  },
+  {
+   "headline": "退市危机紧逼，000056突然迎来好消息",
+   "date": "2026-12-18",
+   "sectors": [],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "退市危机缓解，利好相关个股"
+  },
+  {
+   "headline": "亚马逊考虑逃离纽约 参议院的英伟达董事会博弈",
+   "date": "2026-12-18",
+   "sectors": [
+    "消费电子",
+    "苹果产业链",
+    "半导体"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "亚马逊考虑退出，可能影响相关产业链"
+  },
+  {
+   "headline": "刘珺会见阿根廷国家石油公司董事长兼首席执行官奥拉西奥·马林",
+   "date": "2026-12-18",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "国际合作，利好石油和航运行业"
+  },
+  {
+   "headline": "金融监管总局：推动消费投诉处理从“被动响应”向“主动防控”转变",
+   "date": "2026-12-18",
    "sectors": [
     "券商",
+    "保险",
     "银行",
     "地产",
     "基建"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "分红消息利好金融和基建板块"
-  },
-  {
-   "headline": "688076，申请撤销其他风险警示！尾盘股价异动",
-   "date": "2026-12-17",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "个股风险警示撤销对券商板块影响有限"
-  },
-  {
-   "headline": "18亿至23亿元，博迈科签海外大单，生效还差一道“启动通知”",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "海外大单利好机械设备板块"
-  },
-  {
-   "headline": "四只低价股同日失守1元面值，集体拉响退市警报！",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "低价股退市对市场整体影响有限"
-  },
-  {
-   "headline": "巴西央行腰斩2027年经济增长预期至0.7%，全线上调远期通胀展望",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "经济预期下降，市场情绪受影响"
-  },
-  {
-   "headline": "今夜，全线拉升！“大空头”，重大转向！",
-   "date": "2026-12-17",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "市场情绪转向积极，利好板块普遍上涨"
-  },
-  {
-   "headline": "海外映射与订单验证共振，光模块CPO延续修复！龙头承接二线领跑，高“光”159363标的指数再涨1%",
-   "date": "2026-12-17",
-   "sectors": [
-    "光模块",
-    "CPO",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "光模块CPO行业持续修复，利好相关板块"
-  },
-  {
-   "headline": "端侧AI，迎政策利好！科创人工智能ETF华宝（589520）跟踪指数最高涨近2.5%！机构：2027年或是端侧应用元年",
-   "date": "2026-12-17",
-   "sectors": [
-    "AI",
-    "算力",
-    "消费电子"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "端侧AI政策利好，推动相关板块上涨"
-  },
-  {
-   "headline": "AI制药进入下半场？礼来、辉瑞等巨头集体下注！港股通医疗延续独立行情，159137逆市收红",
-   "date": "2026-12-17",
-   "sectors": [
-    "创新药",
-    "CXO",
-    "医药"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "AI制药行业受巨头关注，利好相关板块"
-  },
-  {
-   "headline": "反内卷+地缘溢价！石油石化全天强势，石油ETF华宝（159019）标的指数逆市收红",
-   "date": "2026-12-17",
-   "sectors": [
-    "航运"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "石油石化行业受地缘溢价影响，股价上涨"
-  },
-  {
-   "headline": "“国模国芯”接连传出大消息！智谱、MINIMAX携手大涨，港股通信息技术ETF华宝（159131）标的指数逆市五连阳",
-   "date": "2026-12-17",
-   "sectors": [
-    "芯片",
-    "半导体"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "芯片行业受消息面推动，股价上涨"
-  },
-  {
-   "headline": "海外算力链热度回归，高“光”指数四连涨！端侧AI+网络安全走强，港股“国模国芯”显韧性",
-   "date": "2026-12-17",
-   "sectors": [
-    "算力",
-    "AI",
-    "网络安全"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "算力链和AI行业热度回升，利好相关板块"
-  },
-  {
-   "headline": "斯特兰蒂斯在美召回近8.8万辆公羊皮卡，涉制动系统与侧气帘隐患",
-   "date": "2026-12-17",
-   "sectors": [
-    "汽车",
-    "智能驾驶"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "汽车召回事件对市场整体影响有限"
+   "reason": "监管政策优化，利好金融和地产行业"
   }
  ],
  "scanned": 60,
  "scannedOk": 60,
  "source": "sina-roll",
  "degraded": false,
- "blackTalk": "多头热闹，小心黄金砸盘，别上头，稳点好！",
+ "blackTalk": "芯片半导体热闹，锂电储能冷清，别追高，仓位要稳点😉",
  "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
 }
