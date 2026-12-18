@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-18",
+ "hash": "e3656913bd",
+ "cachedAt": "2026-12-18T13:02:03.698Z",
+ "parsed": {
+  "sentiment": 0.3,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向中性，涨停家数多于跌停家数，但炸板率较高，显示市场情绪波动。",
+  "events": [
+   {
+    "type": "增持",
+    "target": "*ST利源",
+    "tone": "positive",
+    "note": "控股股东增持提振股价"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "半导体相关股票表现活跃"
+   },
+   {
+    "type": "行业催化",
+    "target": "电力",
+    "tone": "positive",
+    "note": "电力相关股票因寒潮和热电联产等因素上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "新能源",
+    "tone": "positive",
+    "note": "新能源相关股票因政策支持而上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "量子科技",
+    "tone": "positive",
+    "note": "量子科技相关股票因技术进步而上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "算力租赁",
+    "tone": "positive",
+    "note": "算力租赁相关股票因市场需求增加而上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "华为昇腾",
+    "tone": "positive",
+    "note": "华为昇腾相关股票因技术合作而上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "央企改革",
+    "tone": "positive",
+    "note": "央企改革相关股票因政策预期而上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-18",
- "generated_at": "2026-12-18T10:43:18.194Z",
+ "generated_at": "2026-12-18T13:13:40.178Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "recover",
    "label": "回暖",
-   "score": 59.29,
+   "score": 59.45,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 59.29
+   "score_adjusted": 59.45
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 59.3,
+   "emotion": 59.5,
    "pct_rank": 45.8,
    "indexes": {
     "上证指数": 0.1,

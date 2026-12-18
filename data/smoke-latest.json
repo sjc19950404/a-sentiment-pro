@@ -1,16 +1,14 @@
 {
-  "generatedAt": "2026-12-18T10:43:25.924Z",
+  "generatedAt": "2026-12-18T13:13:48.992Z",
   "tradeDateAnchored": "2026-12-18",
-  "allOk": false,
+  "allOk": true,
   "fatalError": null,
-  "hardFail": [
-    "s3"
-  ],
+  "hardFail": [],
   "softFail": [],
   "lhbNotPublished": false,
   "amountAnchor": {
     "date": "20261218",
-    "amountYi": 13466.4
+    "amountYi": 13466.4347
   },
   "note": "冒烟与生产同源实现（src/sources.js）。硬失败源(s1/s2/s3/s5/s6)→ CI needs 拦主跑，不污染生产档；s4(腾讯指数)为观测性次源，失败仅告警不拦 build（限流/锚点滞后误判不应 halt 全链路）。软失败（LHB 当日未公布）不算源故障。",
   "sources": [
@@ -18,7 +16,7 @@
       "id": "s1",
       "label": "同花顺强势股 getharden",
       "ok": true,
-      "latencyMs": 262,
+      "latencyMs": 170,
       "checks": [
         {
           "name": "HTTP 200 且 errocode=0（fetchHot 内建校验）",
@@ -47,7 +45,7 @@
       "id": "s2",
       "label": "东财龙虎榜 RPT_DAILYBILLBOARD",
       "ok": true,
-      "latencyMs": 250,
+      "latencyMs": 289,
       "checks": [
         {
           "name": "HTTP 200（fetchLhb 内建）",
@@ -75,8 +73,8 @@
     {
       "id": "s3",
       "label": "同花顺行业 881xxx 日K",
-      "ok": false,
-      "latencyMs": 4851,
+      "ok": true,
+      "latencyMs": 5961,
       "checks": [
         {
           "name": "HTTP 200（fetchBoards 内建）",
@@ -85,8 +83,8 @@
         },
         {
           "name": "板块数 ≥ 50",
-          "ok": false,
-          "detail": "46 个"
+          "ok": true,
+          "detail": "89 个"
         },
         {
           "name": "字段齐全（name/change_pct 数值）",
@@ -105,7 +103,7 @@
       "id": "s4",
       "label": "腾讯三大指数 qt.gtimg.cn",
       "ok": true,
-      "latencyMs": 74,
+      "latencyMs": 55,
       "checks": [
         {
           "name": "HTTP 200（fetchIndexes 内建）",
@@ -129,7 +127,7 @@
       "id": "s5",
       "label": "东财涨跌停/炸板池 push2ex",
       "ok": true,
-      "latencyMs": 547,
+      "latencyMs": 585,
       "checks": [
         {
           "name": "HTTP 200（fetchPools 内建重试）",
@@ -158,7 +156,7 @@
       "id": "s6",
       "label": "同花顺大盘日K（两市成交额）",
       "ok": true,
-      "latencyMs": 1457,
+      "latencyMs": 1464,
       "checks": [
         {
           "name": "HTTP 200（fetchAmountMap 内建）",
