@@ -1,7 +1,7 @@
 {
- "at": "2026-12-18T04:30:01.704Z",
- "bj": "12:30",
- "session": "offhours",
+ "at": "2026-12-18T05:00:01.648Z",
+ "bj": "13:00",
+ "session": "trading",
  "dataDate": "2026-12-18",
  "prevDate": "20261217",
  "pool": 37,
@@ -28,8 +28,8 @@
   {
    "code": "603051",
    "name": "鹿山新材",
-   "chg": 3.9,
-   "last": 33.6,
+   "chg": 4.05,
+   "last": 33.65,
    "high": 35.57,
    "limitPrice": 35.57,
    "status": "broken",
@@ -38,8 +38,8 @@
   {
    "code": "603266",
    "name": "天龙股份",
-   "chg": 3.23,
-   "last": 15.97,
+   "chg": 3.43,
+   "last": 16,
    "high": 17.02,
    "limitPrice": 17.02,
    "status": "broken",
@@ -48,8 +48,8 @@
   {
    "code": "003030",
    "name": "祖名股份",
-   "chg": 0.68,
-   "last": 26.65,
+   "chg": 0.79,
+   "last": 26.68,
    "high": 29.12,
    "limitPrice": 29.12,
    "status": "broken",
@@ -58,8 +58,8 @@
   {
    "code": "002268",
    "name": "电科网安",
-   "chg": 8.26,
-   "last": 28.17,
+   "chg": 7.92,
+   "last": 28.08,
    "high": 28.6,
    "limitPrice": 28.62,
    "status": "approaching",
@@ -178,8 +178,8 @@
   {
    "code": "001229",
    "name": "魅视科技",
-   "chg": 3.22,
-   "last": 32.37,
+   "chg": 3.19,
+   "last": 32.36,
    "high": 32.82,
    "limitPrice": 34.5,
    "status": "idle",
@@ -198,10 +198,20 @@
   {
    "code": "002197",
    "name": "证通电子",
-   "chg": 3,
-   "last": 9.27,
+   "chg": 2.78,
+   "last": 9.25,
    "high": 9.45,
    "limitPrice": 9.9,
+   "status": "idle",
+   "qDate": "2026-12-18"
+  },
+  {
+   "code": "600381",
+   "name": "青海春天",
+   "chg": 2.72,
+   "last": 5.66,
+   "high": 5.8,
+   "limitPrice": 6.06,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -212,16 +222,6 @@
    "last": 5.41,
    "high": 5.55,
    "limitPrice": 5.8,
-   "status": "idle",
-   "qDate": "2026-12-18"
-  },
-  {
-   "code": "600381",
-   "name": "青海春天",
-   "chg": 2.54,
-   "last": 5.65,
-   "high": 5.8,
-   "limitPrice": 6.06,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -248,8 +248,8 @@
   {
    "code": "002888",
    "name": "惠威科技",
-   "chg": 1.45,
-   "last": 17.47,
+   "chg": 1.28,
+   "last": 17.44,
    "high": 18.9,
    "limitPrice": 18.94,
    "status": "idle",
@@ -268,8 +268,8 @@
   {
    "code": "001382",
    "name": "新亚电缆",
-   "chg": 0.58,
-   "last": 15.63,
+   "chg": 0.51,
+   "last": 15.62,
    "high": 16.34,
    "limitPrice": 17.09,
    "status": "idle",
@@ -278,8 +278,8 @@
   {
    "code": "002935",
    "name": "天奥电子",
-   "chg": -0.2,
-   "last": 14.83,
+   "chg": -0.13,
+   "last": 14.84,
    "high": 15.29,
    "limitPrice": 16.35,
    "status": "idle",
@@ -288,8 +288,8 @@
   {
    "code": "002969",
    "name": "嘉美包装",
-   "chg": -0.79,
-   "last": 8.79,
+   "chg": -0.9,
+   "last": 8.78,
    "high": 9.19,
    "limitPrice": 9.75,
    "status": "idle",
@@ -298,8 +298,8 @@
   {
    "code": "002235",
    "name": "安妮股份",
-   "chg": -1.36,
-   "last": 6.53,
+   "chg": -1.21,
+   "last": 6.54,
    "high": 6.79,
    "limitPrice": 7.28,
    "status": "idle",
@@ -318,20 +318,10 @@
   {
    "code": "603758",
    "name": "秦安股份",
-   "chg": -2.69,
-   "last": 9.41,
+   "chg": -2.59,
+   "last": 9.42,
    "high": 10.63,
    "limitPrice": 10.64,
-   "status": "idle",
-   "qDate": "2026-12-18"
-  },
-  {
-   "code": "600201",
-   "name": "生物股份",
-   "chg": -2.92,
-   "last": 13.95,
-   "high": 14.48,
-   "limitPrice": 15.81,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -342,6 +332,16 @@
    "last": 38.07,
    "high": 40.38,
    "limitPrice": 43.19,
+   "status": "idle",
+   "qDate": "2026-12-18"
+  },
+  {
+   "code": "600201",
+   "name": "生物股份",
+   "chg": -3.06,
+   "last": 13.93,
+   "high": 14.48,
+   "limitPrice": 15.81,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -358,8 +358,8 @@
   {
    "code": "002881",
    "name": "美格智能",
-   "chg": -5.27,
-   "last": 40.78,
+   "chg": -5.34,
+   "last": 40.75,
    "high": 43.13,
    "limitPrice": 47.36,
    "status": "idle",
@@ -368,8 +368,8 @@
   {
    "code": "603009",
    "name": "北特科技",
-   "chg": -8.46,
-   "last": 73.1,
+   "chg": -8.45,
+   "last": 73.11,
    "high": 80.07,
    "limitPrice": 87.85,
    "status": "idle",
