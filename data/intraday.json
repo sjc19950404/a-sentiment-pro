@@ -2,8 +2,8 @@
   "version": 4,
   "kind": "intraday",
   "tradeDate": "2026-12-18",
-  "capturedAt": "2026-12-18T02:30:05.470Z",
-  "capturedAtBJ": "2026-12-18 10:30",
+  "capturedAt": "2026-12-18T02:35:06.656Z",
+  "capturedAtBJ": "2026-12-18 10:35",
   "phase": "live",
   "caliberNote": "盘中快照：数值为抓取时刻的实时值，未定盘；禁止用于情绪因子/分位/回测（那些一律用收盘口径的 archive.json）。",
   "hot": {
@@ -16,12 +16,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 2.74,
         "change_pct": 20.18,
-        "huanshou": 7.88,
+        "huanshou": 7.92,
         "pe_ttm": -30.69,
         "pb": 6.42,
-        "liangbi": 21.45,
+        "liangbi": 19.91,
         "avg_price": null,
-        "main_net": 67118234
+        "main_net": 68184916
       },
       {
         "code": "300086",
@@ -29,12 +29,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 5.5,
         "change_pct": 20.09,
-        "huanshou": 18.45,
+        "huanshou": 18.58,
         "pe_ttm": -11.96,
         "pb": 3.04,
-        "liangbi": 10.01,
+        "liangbi": 9.16,
         "avg_price": null,
-        "main_net": 104579799
+        "main_net": 106504249
       },
       {
         "code": "301030",
@@ -42,10 +42,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 2.96,
         "change_pct": 19.84,
-        "huanshou": 6.47,
+        "huanshou": 6.48,
         "pe_ttm": -0.31,
         "pb": -0.48,
-        "liangbi": 4.09,
+        "liangbi": 3.78,
         "avg_price": null,
         "main_net": null
       },
@@ -53,27 +53,27 @@
         "code": "688210",
         "name": "统联精密",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 30.99,
-        "change_pct": 18.78,
-        "huanshou": 10.4,
-        "pe_ttm": -44.91,
-        "pb": 4.16,
-        "liangbi": 11.19,
+        "close": 30.73,
+        "change_pct": 17.78,
+        "huanshou": 10.68,
+        "pe_ttm": -44.53,
+        "pb": 4.13,
+        "liangbi": 10.62,
         "avg_price": null,
-        "main_net": 43628422
+        "main_net": 40120095
       },
       {
-        "code": "300050",
-        "name": "世纪鼎利",
+        "code": "300667",
+        "name": "必创科技",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 6.3,
-        "change_pct": 15.6,
-        "huanshou": 16.49,
-        "pe_ttm": 213.83,
-        "pb": 8.08,
-        "liangbi": 7.57,
+        "close": 17.26,
+        "change_pct": 14.15,
+        "huanshou": 12.02,
+        "pe_ttm": -50.16,
+        "pb": 3.33,
+        "liangbi": 13,
         "avg_price": null,
-        "main_net": 42013702
+        "main_net": 42550262
       },
       {
         "code": "300056",
@@ -81,75 +81,36 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 8.83,
         "change_pct": 14.08,
-        "huanshou": 7.7,
+        "huanshou": 7.87,
         "pe_ttm": -30.05,
         "pb": 105.6,
-        "liangbi": 6.12,
+        "liangbi": 5.77,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "300667",
-        "name": "必创科技",
+        "code": "300050",
+        "name": "世纪鼎利",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 17.2,
-        "change_pct": 13.76,
-        "huanshou": 11.85,
-        "pe_ttm": -49.98,
-        "pb": 3.32,
-        "liangbi": 13.87,
+        "close": 6.21,
+        "change_pct": 13.94,
+        "huanshou": 16.87,
+        "pe_ttm": 210.78,
+        "pb": 7.96,
+        "liangbi": 7.16,
         "avg_price": null,
-        "main_net": 41295486
+        "main_net": null
       },
       {
         "code": "301608",
         "name": "博实结",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 56,
-        "change_pct": 12.9,
-        "huanshou": 7.39,
-        "pe_ttm": 30.23,
-        "pb": 3.28,
-        "liangbi": 9.05,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300730",
-        "name": "科创信息",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 10.4,
-        "change_pct": 11.71,
-        "huanshou": 7.22,
-        "pe_ttm": -21.37,
-        "pb": 18.94,
-        "liangbi": 15.84,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300709",
-        "name": "精研科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 40.46,
-        "change_pct": 10.73,
-        "huanshou": 12.5,
-        "pe_ttm": 208.6,
-        "pb": 3.2,
-        "liangbi": 8.61,
-        "avg_price": null,
-        "main_net": 57536513
-      },
-      {
-        "code": "300960",
-        "name": "通业科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 19.95,
-        "change_pct": 10.28,
-        "huanshou": 3.24,
-        "pe_ttm": 73.21,
-        "pb": 4.55,
-        "liangbi": 5.49,
+        "close": 54.89,
+        "change_pct": 10.67,
+        "huanshou": 7.63,
+        "pe_ttm": 29.63,
+        "pb": 3.21,
+        "liangbi": 8.64,
         "avg_price": null,
         "main_net": null
       },
@@ -162,7 +123,7 @@
         "huanshou": 1.97,
         "pe_ttm": -5.7,
         "pb": -12.13,
-        "liangbi": 2.69,
+        "liangbi": 2.48,
         "avg_price": null,
         "main_net": null
       },
@@ -172,12 +133,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 3.38,
         "change_pct": 10.1,
-        "huanshou": 3.31,
+        "huanshou": 3.33,
         "pe_ttm": 156.35,
         "pb": 6.16,
-        "liangbi": 3.76,
+        "liangbi": 3.49,
         "avg_price": null,
-        "main_net": 55348786
+        "main_net": 55961918
       },
       {
         "code": "000881",
@@ -185,12 +146,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 6.88,
         "change_pct": 10.08,
-        "huanshou": 3.87,
+        "huanshou": 3.88,
         "pe_ttm": -17.82,
         "pb": 1.34,
-        "liangbi": 13.77,
+        "liangbi": 12.53,
         "avg_price": null,
-        "main_net": 43001259
+        "main_net": 43374843
       },
       {
         "code": "002682",
@@ -198,12 +159,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 4.15,
         "change_pct": 10.08,
-        "huanshou": 4.89,
+        "huanshou": 4.96,
         "pe_ttm": -3.91,
         "pb": 5.09,
-        "liangbi": 7.33,
+        "liangbi": 6.88,
         "avg_price": null,
-        "main_net": 48857222
+        "main_net": 49615842
       },
       {
         "code": "002031",
@@ -211,12 +172,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 5.57,
         "change_pct": 10.08,
-        "huanshou": 8.4,
+        "huanshou": 8.51,
         "pe_ttm": -45.69,
         "pb": 6.62,
-        "liangbi": 3.86,
+        "liangbi": 3.61,
         "avg_price": null,
-        "main_net": 471474488
+        "main_net": 477367540
       },
       {
         "code": "603825",
@@ -227,7 +188,7 @@
         "huanshou": 0.28,
         "pe_ttm": -2.91,
         "pb": -13.63,
-        "liangbi": 0.79,
+        "liangbi": 0.72,
         "avg_price": null,
         "main_net": null
       },
@@ -237,12 +198,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 8.09,
         "change_pct": 10.07,
-        "huanshou": 9.42,
+        "huanshou": 9.5,
         "pe_ttm": 76.22,
         "pb": 7.71,
-        "liangbi": 7.52,
+        "liangbi": 7.01,
         "avg_price": null,
-        "main_net": 74146140
+        "main_net": 76345002
       },
       {
         "code": "002609",
@@ -250,12 +211,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 8.2,
         "change_pct": 10.07,
-        "huanshou": 3.97,
+        "huanshou": 5.04,
         "pe_ttm": 93.6,
         "pb": 2.2,
-        "liangbi": 15.65,
+        "liangbi": 18.36,
         "avg_price": null,
-        "main_net": 39462362
+        "main_net": 58606237
       },
       {
         "code": "000572",
@@ -263,12 +224,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 3.5,
         "change_pct": 10.06,
-        "huanshou": 10.05,
+        "huanshou": 10.07,
         "pe_ttm": -30.99,
         "pb": 3.85,
-        "liangbi": 4.55,
+        "liangbi": 4.22,
         "avg_price": null,
-        "main_net": 110508395
+        "main_net": 111661645
       },
       {
         "code": "002320",
@@ -276,12 +237,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 5.69,
         "change_pct": 10.06,
-        "huanshou": 2.01,
+        "huanshou": 2.03,
         "pe_ttm": 105.47,
         "pb": 3.14,
-        "liangbi": 12.64,
+        "liangbi": 11.8,
         "avg_price": null,
-        "main_net": 86716179
+        "main_net": 89074400
       },
       {
         "code": "603360",
@@ -289,12 +250,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 11.94,
         "change_pct": 10.05,
-        "huanshou": 3.19,
+        "huanshou": 3.23,
         "pe_ttm": 60.63,
         "pb": 6.04,
-        "liangbi": 2.02,
+        "liangbi": 1.85,
         "avg_price": null,
-        "main_net": 47842053
+        "main_net": 50840187
       },
       {
         "code": "605188",
@@ -302,25 +263,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 11.07,
         "change_pct": 10.04,
-        "huanshou": 1.67,
+        "huanshou": 1.68,
         "pe_ttm": 370.04,
         "pb": 4.56,
-        "liangbi": 2.32,
+        "liangbi": 2.11,
         "avg_price": null,
-        "main_net": 48747506
-      },
-      {
-        "code": "002617",
-        "name": "露笑科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 5.7,
-        "change_pct": 10.04,
-        "huanshou": 3.66,
-        "pe_ttm": 74.52,
-        "pb": 1.66,
-        "liangbi": 6.95,
-        "avg_price": null,
-        "main_net": 167127689
+        "main_net": 49056359
       },
       {
         "code": "600785",
@@ -328,10 +276,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 12.06,
         "change_pct": 10.04,
-        "huanshou": 8.3,
+        "huanshou": 8.33,
         "pe_ttm": 53.83,
         "pb": 1.73,
-        "liangbi": 4.82,
+        "liangbi": 4.47,
         "avg_price": null,
         "main_net": null
       },
@@ -341,23 +289,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 12.39,
         "change_pct": 10.04,
-        "huanshou": 19.05,
+        "huanshou": 19.07,
         "pe_ttm": -68.58,
         "pb": 7.84,
-        "liangbi": 18.28,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301318",
-        "name": "维海德",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 23.36,
-        "change_pct": 10.03,
-        "huanshou": 6.49,
-        "pe_ttm": 85.23,
-        "pb": 1.72,
-        "liangbi": 8.64,
+        "liangbi": 16.91,
         "avg_price": null,
         "main_net": null
       },
@@ -367,12 +302,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 10.43,
         "change_pct": 10.02,
-        "huanshou": 28.21,
+        "huanshou": 28.29,
         "pe_ttm": -51,
         "pb": 59.68,
-        "liangbi": 4.57,
+        "liangbi": 4.24,
         "avg_price": null,
-        "main_net": 332708189
+        "main_net": 336327373
       },
       {
         "code": "002242",
@@ -380,12 +315,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 36.03,
         "change_pct": 10.02,
-        "huanshou": 9.42,
+        "huanshou": 9.57,
         "pe_ttm": 416.22,
         "pb": 8.53,
-        "liangbi": 2.58,
+        "liangbi": 2.42,
         "avg_price": null,
-        "main_net": 388470800
+        "main_net": 418995408
       },
       {
         "code": "002660",
@@ -393,10 +328,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 8.02,
         "change_pct": 10.01,
-        "huanshou": 4.82,
+        "huanshou": 4.83,
         "pe_ttm": -14.38,
         "pb": 2.85,
-        "liangbi": 8.61,
+        "liangbi": 8.1,
         "avg_price": null,
         "main_net": null
       },
@@ -406,12 +341,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 32.42,
         "change_pct": 10.01,
-        "huanshou": 12.64,
+        "huanshou": 12.74,
         "pe_ttm": 23.15,
         "pb": 2.78,
-        "liangbi": 3.43,
+        "liangbi": 3.25,
         "avg_price": null,
-        "main_net": 46613599
+        "main_net": 48127832
       },
       {
         "code": "002258",
@@ -419,12 +354,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 13.52,
         "change_pct": 10.01,
-        "huanshou": 3,
+        "huanshou": 3.04,
         "pe_ttm": 24.39,
         "pb": 1.34,
-        "liangbi": 6.95,
+        "liangbi": 6.5,
         "avg_price": null,
-        "main_net": 59206663
+        "main_net": 61492354
       },
       {
         "code": "001317",
@@ -432,12 +367,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 44.96,
         "change_pct": 10.01,
-        "huanshou": 12.64,
+        "huanshou": 12.76,
         "pe_ttm": 362.44,
         "pb": 3.76,
-        "liangbi": 9.56,
+        "liangbi": 8.93,
         "avg_price": null,
-        "main_net": 74178287
+        "main_net": 77660394
       },
       {
         "code": "603109",
@@ -445,25 +380,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 17.92,
         "change_pct": 10.01,
-        "huanshou": 5.12,
+        "huanshou": 5.14,
         "pe_ttm": 76.95,
         "pb": 1.92,
-        "liangbi": 7.12,
+        "liangbi": 6.51,
         "avg_price": null,
-        "main_net": 58311149
-      },
-      {
-        "code": "688137",
-        "name": "近岸蛋白",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 108.21,
-        "change_pct": 10,
-        "huanshou": 7.49,
-        "pe_ttm": -78.14,
-        "pb": 3.82,
-        "liangbi": 5.72,
-        "avg_price": null,
-        "main_net": null
+        "main_net": 59061997
       },
       {
         "code": "603843",
@@ -474,7 +396,7 @@
         "huanshou": 2.78,
         "pe_ttm": -6.44,
         "pb": -8.94,
-        "liangbi": 3.55,
+        "liangbi": 3.28,
         "avg_price": null,
         "main_net": null
       },
@@ -484,12 +406,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 64.79,
         "change_pct": 10,
-        "huanshou": 2.45,
+        "huanshou": 2.46,
         "pe_ttm": 30.76,
         "pb": 5.34,
-        "liangbi": 4.27,
+        "liangbi": 3.91,
         "avg_price": null,
-        "main_net": 47892945
+        "main_net": 47983651
       },
       {
         "code": "000888",
@@ -497,12 +419,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 14.96,
         "change_pct": 10,
-        "huanshou": 9.9,
+        "huanshou": 9.92,
         "pe_ttm": 39.62,
         "pb": 2.82,
-        "liangbi": 1.6,
+        "liangbi": 1.48,
         "avg_price": null,
-        "main_net": 260530944
+        "main_net": 261727744
       },
       {
         "code": "603307",
@@ -510,10 +432,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 28.83,
         "change_pct": 10,
-        "huanshou": 3.06,
+        "huanshou": 3.07,
         "pe_ttm": 27.67,
         "pb": 2.04,
-        "liangbi": 3.14,
+        "liangbi": 2.87,
         "avg_price": null,
         "main_net": null
       },
@@ -523,25 +445,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 11.78,
         "change_pct": 9.99,
-        "huanshou": 1.06,
+        "huanshou": 1.07,
         "pe_ttm": -46.75,
         "pb": 5.13,
-        "liangbi": 2.58,
+        "liangbi": 2.31,
         "avg_price": null,
         "main_net": null
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 35.57,
-        "change_pct": 9.99,
-        "huanshou": 13.9,
-        "pe_ttm": -252.59,
-        "pb": 3.4,
-        "liangbi": 3.77,
-        "avg_price": null,
-        "main_net": 72088405
       },
       {
         "code": "002119",
@@ -549,12 +458,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 21.92,
         "change_pct": 9.98,
-        "huanshou": 16.82,
+        "huanshou": 17.32,
         "pe_ttm": 51.56,
         "pb": 5.88,
-        "liangbi": 4.76,
+        "liangbi": 4.53,
         "avg_price": null,
-        "main_net": 382774621
+        "main_net": 407300909
       },
       {
         "code": "002696",
@@ -562,12 +471,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 7.27,
         "change_pct": 9.98,
-        "huanshou": 13.88,
+        "huanshou": 13.92,
         "pe_ttm": -19.94,
         "pb": 2.02,
-        "liangbi": 2.78,
+        "liangbi": 2.53,
         "avg_price": null,
-        "main_net": 112336334
+        "main_net": 113439193
       },
       {
         "code": "002583",
@@ -575,12 +484,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 10.25,
         "change_pct": 9.98,
-        "huanshou": 1.35,
+        "huanshou": 1.36,
         "pe_ttm": -77.36,
         "pb": 8.22,
-        "liangbi": 1.56,
+        "liangbi": 1.45,
         "avg_price": null,
-        "main_net": 82586607
+        "main_net": 84023657
       },
       {
         "code": "000573",
@@ -588,10 +497,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 5.07,
         "change_pct": 9.98,
-        "huanshou": 12.16,
+        "huanshou": 12.17,
         "pe_ttm": 116.82,
         "pb": 2.03,
-        "liangbi": 7.81,
+        "liangbi": 7.34,
         "avg_price": null,
         "main_net": null
       },
@@ -601,12 +510,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 10.37,
         "change_pct": 9.97,
-        "huanshou": 12.8,
+        "huanshou": 12.9,
         "pe_ttm": 119.7,
         "pb": 25.85,
-        "liangbi": 3.35,
+        "liangbi": 3.12,
         "avg_price": null,
-        "main_net": 131828556
+        "main_net": 133826855
       },
       {
         "code": "002045",
@@ -614,12 +523,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 13.46,
         "change_pct": 9.97,
-        "huanshou": 2.5,
+        "huanshou": 2.55,
         "pe_ttm": -25.63,
         "pb": 1.86,
-        "liangbi": 0.97,
+        "liangbi": 0.94,
         "avg_price": null,
-        "main_net": 93796010
+        "main_net": 95397750
       },
       {
         "code": "002724",
@@ -627,12 +536,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 11.59,
         "change_pct": 9.96,
-        "huanshou": 10.09,
+        "huanshou": 10.11,
         "pe_ttm": 75.83,
         "pb": 3.26,
-        "liangbi": 2.44,
+        "liangbi": 2.26,
         "avg_price": null,
-        "main_net": 253216518
+        "main_net": 254562118
       },
       {
         "code": "603578",
@@ -640,10 +549,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 8.95,
         "change_pct": 9.95,
-        "huanshou": 7.82,
+        "huanshou": 7.87,
         "pe_ttm": -10.8,
         "pb": 1.54,
-        "liangbi": 13.66,
+        "liangbi": 12.68,
         "avg_price": null,
         "main_net": null
       },
@@ -653,12 +562,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 7.08,
         "change_pct": 9.94,
-        "huanshou": 3.55,
+        "huanshou": 3.57,
         "pe_ttm": 17.7,
         "pb": 1.26,
-        "liangbi": 10.13,
+        "liangbi": 9.43,
         "avg_price": null,
-        "main_net": 64326737
+        "main_net": 65349797
       },
       {
         "code": "603668",
@@ -666,10 +575,10 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 5.09,
         "change_pct": 9.94,
-        "huanshou": 2.34,
+        "huanshou": 2.35,
         "pe_ttm": -2.75,
         "pb": 1.81,
-        "liangbi": 2.31,
+        "liangbi": 2.17,
         "avg_price": null,
         "main_net": null
       },
@@ -679,12 +588,12 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 6.75,
         "change_pct": 9.93,
-        "huanshou": 5.45,
+        "huanshou": 5.5,
         "pe_ttm": -11.07,
         "pb": 3.65,
-        "liangbi": 3.11,
+        "liangbi": 2.91,
         "avg_price": null,
-        "main_net": 84482966
+        "main_net": 88338370
       },
       {
         "code": "002163",
@@ -692,25 +601,38 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 6.75,
         "change_pct": 9.93,
-        "huanshou": 3.82,
+        "huanshou": 3.84,
         "pe_ttm": -33.44,
         "pb": 10.65,
-        "liangbi": 6.25,
+        "liangbi": 5.71,
         "avg_price": null,
-        "main_net": 51621490
+        "main_net": 51948190
       },
       {
-        "code": "000566",
-        "name": "海南海药",
+        "code": "688137",
+        "name": "近岸蛋白",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 3.78,
-        "change_pct": 9.88,
-        "huanshou": 7.05,
-        "pe_ttm": -9.2,
-        "pb": -18.48,
-        "liangbi": 15.28,
+        "close": 107.95,
+        "change_pct": 9.74,
+        "huanshou": 7.53,
+        "pe_ttm": -77.95,
+        "pb": 3.81,
+        "liangbi": 5.31,
         "avg_price": null,
-        "main_net": 105966164
+        "main_net": null
+      },
+      {
+        "code": "000955",
+        "name": "欣龙控股",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 3.39,
+        "change_pct": 9.71,
+        "huanshou": 5.6,
+        "pe_ttm": -424.1,
+        "pb": 2.83,
+        "liangbi": 10.56,
+        "avg_price": null,
+        "main_net": null
       },
       {
         "code": "002547",
@@ -721,85 +643,111 @@
         "huanshou": 2.13,
         "pe_ttm": -3.01,
         "pb": -2.29,
-        "liangbi": 5.85,
+        "liangbi": 5.41,
         "avg_price": null,
         "main_net": null
+      },
+      {
+        "code": "301318",
+        "name": "维海德",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 23.26,
+        "change_pct": 9.56,
+        "huanshou": 6.55,
+        "pe_ttm": 84.87,
+        "pb": 1.71,
+        "liangbi": 8.06,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300730",
+        "name": "科创信息",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 10.2,
+        "change_pct": 9.56,
+        "huanshou": 7.42,
+        "pe_ttm": -20.96,
+        "pb": 18.57,
+        "liangbi": 15.05,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300960",
+        "name": "通业科技",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 19.8,
+        "change_pct": 9.45,
+        "huanshou": 3.33,
+        "pe_ttm": 72.66,
+        "pb": 4.52,
+        "liangbi": 5.21,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300709",
+        "name": "精研科技",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 39.77,
+        "change_pct": 8.84,
+        "huanshou": 12.64,
+        "pe_ttm": 205.04,
+        "pb": 3.15,
+        "liangbi": 8.05,
+        "avg_price": null,
+        "main_net": 58382415
+      },
+      {
+        "code": "000566",
+        "name": "海南海药",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 3.74,
+        "change_pct": 8.72,
+        "huanshou": 7.4,
+        "pe_ttm": -9.1,
+        "pb": -18.28,
+        "liangbi": 14.82,
+        "avg_price": null,
+        "main_net": 102853680
       },
       {
         "code": "301449",
         "name": "天溯计量",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 34.68,
-        "change_pct": 9.61,
-        "huanshou": 14.37,
-        "pe_ttm": 37.94,
-        "pb": 2.71,
-        "liangbi": 7.12,
+        "close": 34.38,
+        "change_pct": 8.66,
+        "huanshou": 14.47,
+        "pe_ttm": 37.61,
+        "pb": 2.69,
+        "liangbi": 6.73,
         "avg_price": null,
         "main_net": null
+      },
+      {
+        "code": "603051",
+        "name": "鹿山新材",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 35.04,
+        "change_pct": 8.35,
+        "huanshou": 14.67,
+        "pe_ttm": -248.83,
+        "pb": 3.35,
+        "liangbi": 3.68,
+        "avg_price": null,
+        "main_net": 64145227
       },
       {
         "code": "300611",
         "name": "美力科技",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 20.24,
-        "change_pct": 9.52,
-        "huanshou": 6.33,
-        "pe_ttm": 26.41,
-        "pb": 3.18,
-        "liangbi": 10.25,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "000955",
-        "name": "欣龙控股",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 3.38,
-        "change_pct": 9.39,
-        "huanshou": 5.4,
-        "pe_ttm": -422.85,
-        "pb": 2.83,
-        "liangbi": 11.02,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301368",
-        "name": "丰立智能",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 45.3,
-        "change_pct": 9.29,
-        "huanshou": 6.96,
-        "pe_ttm": -108.1,
-        "pb": 3.92,
-        "liangbi": 3.01,
-        "avg_price": null,
-        "main_net": 42198904
-      },
-      {
-        "code": "688478",
-        "name": "晶升股份",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 30.14,
-        "change_pct": 9.2,
-        "huanshou": 7.77,
-        "pe_ttm": -92.51,
-        "pb": 2.79,
-        "liangbi": 8.44,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "605189",
-        "name": "富春染织",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 16.38,
-        "change_pct": 8.48,
-        "huanshou": 4.76,
-        "pe_ttm": 9.61,
-        "pb": 1.42,
-        "liangbi": 6.39,
+        "close": 20.01,
+        "change_pct": 8.28,
+        "huanshou": 6.59,
+        "pe_ttm": 26.11,
+        "pb": 3.14,
+        "liangbi": 9.85,
         "avg_price": null,
         "main_net": null
       },
@@ -807,64 +755,12 @@
         "code": "300665",
         "name": "飞鹿股份",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 7,
-        "change_pct": 8.19,
-        "huanshou": 6.96,
-        "pe_ttm": -7.79,
-        "pb": 4.52,
-        "liangbi": 10.05,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301398",
-        "name": "星源卓镁",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 48.3,
-        "change_pct": 8.05,
-        "huanshou": 4.7,
-        "pe_ttm": -71.61,
-        "pb": 5.28,
-        "liangbi": 6.65,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "688068",
-        "name": "热景生物",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 63.02,
-        "change_pct": 7.98,
-        "huanshou": 4.15,
-        "pe_ttm": -19.54,
-        "pb": 2.48,
-        "liangbi": 7.06,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "688049",
-        "name": "炬芯科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 50.55,
-        "change_pct": 7.78,
-        "huanshou": 5.71,
-        "pe_ttm": 37.9,
-        "pb": 4.05,
-        "liangbi": 4.21,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "688593",
-        "name": "新相微",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 24.57,
-        "change_pct": 7.67,
-        "huanshou": 1.9,
-        "pe_ttm": 1347.42,
-        "pb": 7.33,
-        "liangbi": 4.49,
+        "close": 6.98,
+        "change_pct": 7.88,
+        "huanshou": 7.11,
+        "pe_ttm": -7.77,
+        "pb": 4.51,
+        "liangbi": 9.49,
         "avg_price": null,
         "main_net": null
       },
@@ -872,38 +768,64 @@
         "code": "002268",
         "name": "电科网安",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 28,
-        "change_pct": 7.61,
-        "huanshou": 13.08,
-        "pe_ttm": 406.38,
-        "pb": 4.37,
-        "liangbi": 2.96,
+        "close": 28.06,
+        "change_pct": 7.84,
+        "huanshou": 13.41,
+        "pe_ttm": 407.26,
+        "pb": 4.38,
+        "liangbi": 2.81,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "000710",
-        "name": "贝瑞基因",
+        "code": "002368",
+        "name": "太极股份",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 9.2,
-        "change_pct": 7.6,
-        "huanshou": 19.23,
-        "pe_ttm": -13.18,
-        "pb": 2.39,
-        "liangbi": 14.36,
+        "close": 14.04,
+        "change_pct": 7.83,
+        "huanshou": 7.75,
+        "pe_ttm": -7.14,
+        "pb": 2.46,
+        "liangbi": 11.5,
         "avg_price": null,
-        "main_net": 92455343
+        "main_net": null
       },
       {
-        "code": "688061",
-        "name": "灿瑞科技",
+        "code": "301368",
+        "name": "丰立智能",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 43.33,
-        "change_pct": 7.52,
-        "huanshou": 2.16,
-        "pe_ttm": -123.3,
-        "pb": 2.2,
-        "liangbi": 4.93,
+        "close": 44.63,
+        "change_pct": 7.67,
+        "huanshou": 7.18,
+        "pe_ttm": -106.5,
+        "pb": 3.86,
+        "liangbi": 2.87,
+        "avg_price": null,
+        "main_net": 41148283
+      },
+      {
+        "code": "002617",
+        "name": "露笑科技",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 5.57,
+        "change_pct": 7.53,
+        "huanshou": 4.2,
+        "pe_ttm": 72.82,
+        "pb": 1.62,
+        "liangbi": 7.37,
+        "avg_price": null,
+        "main_net": 168587558
+      },
+      {
+        "code": "605189",
+        "name": "富春染织",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 16.23,
+        "change_pct": 7.48,
+        "huanshou": 4.94,
+        "pe_ttm": 9.52,
+        "pb": 1.4,
+        "liangbi": 6.13,
         "avg_price": null,
         "main_net": null
       },
@@ -913,205 +835,36 @@
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
         "close": 2.88,
         "change_pct": 7.46,
-        "huanshou": 1.15,
+        "huanshou": 1.23,
         "pe_ttm": -13.61,
         "pb": 6.26,
-        "liangbi": 5.73,
+        "liangbi": 5.64,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "000886",
-        "name": "海南高速",
+        "code": "688478",
+        "name": "晶升股份",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 4,
-        "change_pct": 7.24,
-        "huanshou": 4.51,
-        "pe_ttm": 19.4,
-        "pb": 1.22,
-        "liangbi": 18.11,
+        "close": 29.63,
+        "change_pct": 7.36,
+        "huanshou": 7.9,
+        "pe_ttm": -90.94,
+        "pb": 2.74,
+        "liangbi": 7.94,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "600376",
-        "name": "首开股份",
+        "code": "688068",
+        "name": "热景生物",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 3.74,
-        "change_pct": 7.16,
-        "huanshou": 13.49,
-        "pe_ttm": -1.49,
-        "pb": 331.88,
-        "liangbi": 12.59,
-        "avg_price": null,
-        "main_net": 71425051
-      },
-      {
-        "code": "301387",
-        "name": "光大同创",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 39.78,
-        "change_pct": 6.94,
-        "huanshou": 1.99,
-        "pe_ttm": -128.43,
-        "pb": 2.65,
-        "liangbi": 5.96,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300877",
-        "name": "金春股份",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 29.13,
-        "change_pct": 6.9,
-        "huanshou": 1.71,
-        "pe_ttm": 106.01,
-        "pb": 2.13,
-        "liangbi": 6.12,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "688347",
-        "name": "华虹宏力",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 194,
-        "change_pct": 6.88,
-        "huanshou": 4.55,
-        "pe_ttm": 295.04,
-        "pb": 8.3,
-        "liangbi": 3.06,
-        "avg_price": null,
-        "main_net": 428976864
-      },
-      {
-        "code": "688835",
-        "name": "高凯技术",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 309.7,
-        "change_pct": 6.79,
-        "huanshou": 9.11,
-        "pe_ttm": 168.62,
-        "pb": 13.52,
-        "liangbi": 2.73,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "688679",
-        "name": "通源环境",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 27.6,
-        "change_pct": 6.77,
-        "huanshou": 1.3,
-        "pe_ttm": -148.96,
-        "pb": 3.31,
-        "liangbi": 3.65,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "000632",
-        "name": "ST三木",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 2.7,
-        "change_pct": 6.72,
-        "huanshou": 2.12,
-        "pe_ttm": -0.7,
-        "pb": -1.37,
-        "liangbi": 3.81,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300084",
-        "name": "海默科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 7.06,
-        "change_pct": 6.65,
-        "huanshou": 2.25,
-        "pe_ttm": -157.75,
-        "pb": 2.98,
-        "liangbi": 7.8,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300859",
-        "name": "西域旅游",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 22.63,
-        "change_pct": 6.49,
-        "huanshou": 8.16,
-        "pe_ttm": 94.42,
-        "pb": 4.39,
-        "liangbi": 2.71,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300963",
-        "name": "中洲特材",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 11.26,
-        "change_pct": 6.43,
-        "huanshou": 8.06,
-        "pe_ttm": 138.74,
-        "pb": 4.58,
-        "liangbi": 4.47,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "605099",
-        "name": "共创草坪",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 31.37,
-        "change_pct": 6.16,
-        "huanshou": 0.51,
-        "pe_ttm": 18.69,
-        "pb": 3.8,
-        "liangbi": 2.6,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301216",
-        "name": "万凯新材",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 15.65,
-        "change_pct": 6.1,
-        "huanshou": 3.11,
-        "pe_ttm": 9.03,
-        "pb": 1.31,
-        "liangbi": 3.69,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "000859",
-        "name": "国风新材",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 7.85,
-        "change_pct": 6.08,
-        "huanshou": 3.89,
-        "pe_ttm": -557.5,
-        "pb": 2.59,
-        "liangbi": 8.95,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "600984",
-        "name": "建设机械",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 2.97,
-        "change_pct": 6.07,
-        "huanshou": 1.79,
-        "pe_ttm": -1.8,
-        "pb": 3.01,
-        "liangbi": 10.59,
+        "close": 62.61,
+        "change_pct": 7.28,
+        "huanshou": 4.26,
+        "pe_ttm": -19.42,
+        "pb": 2.46,
+        "liangbi": 6.71,
         "avg_price": null,
         "main_net": null
       },
@@ -1119,168 +872,38 @@
         "code": "300518",
         "name": "新迅达",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 16.61,
-        "change_pct": 6.07,
-        "huanshou": 3.1,
-        "pe_ttm": -22.92,
-        "pb": 5.45,
-        "liangbi": 2.39,
+        "close": 16.8,
+        "change_pct": 7.28,
+        "huanshou": 3.49,
+        "pe_ttm": -23.18,
+        "pb": 5.51,
+        "liangbi": 2.49,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "688299",
-        "name": "长阳科技",
+        "code": "000886",
+        "name": "海南高速",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 10.56,
-        "change_pct": 6.02,
-        "huanshou": 2.85,
-        "pe_ttm": -22.83,
-        "pb": 1.57,
-        "liangbi": 5.75,
+        "close": 3.99,
+        "change_pct": 6.97,
+        "huanshou": 4.62,
+        "pe_ttm": 19.35,
+        "pb": 1.22,
+        "liangbi": 17.17,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "300402",
-        "name": "宝色股份",
+        "code": "301398",
+        "name": "星源卓镁",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 12.91,
-        "change_pct": 5.99,
-        "huanshou": 2.14,
-        "pe_ttm": 70.3,
-        "pb": 2.07,
-        "liangbi": 11.48,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "600261",
-        "name": "阳光照明",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 3.72,
-        "change_pct": 5.98,
-        "huanshou": 6.22,
-        "pe_ttm": 55.59,
-        "pb": 1.48,
-        "liangbi": 3.04,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "000530",
-        "name": "冰山冷热",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 10.81,
-        "change_pct": 5.98,
-        "huanshou": 15.96,
-        "pe_ttm": 278.97,
-        "pb": 2.87,
-        "liangbi": 2.21,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300902",
-        "name": "国安达",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 13.12,
-        "change_pct": 5.98,
-        "huanshou": 3.81,
-        "pe_ttm": -51.61,
-        "pb": 3.08,
-        "liangbi": 8.36,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "601886",
-        "name": "江河集团",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 16.68,
-        "change_pct": 5.9,
-        "huanshou": 0.71,
-        "pe_ttm": 20.06,
-        "pb": 2.6,
-        "liangbi": 1.56,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301076",
-        "name": "新瀚新材",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 21.97,
-        "change_pct": 5.88,
-        "huanshou": 6.75,
-        "pe_ttm": 76.52,
-        "pb": 4.17,
-        "liangbi": 7.19,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300909",
-        "name": "汇创达",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 43.09,
-        "change_pct": 5.85,
-        "huanshou": 2.46,
-        "pe_ttm": -359.16,
-        "pb": 3.7,
-        "liangbi": 3.68,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "300808",
-        "name": "久量股份",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 17.29,
-        "change_pct": 5.81,
-        "huanshou": 1.06,
-        "pe_ttm": -44.98,
-        "pb": 3.05,
-        "liangbi": 4.06,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "603809",
-        "name": "豪能股份",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 9.84,
-        "change_pct": 5.81,
-        "huanshou": 2.92,
-        "pe_ttm": 37.64,
-        "pb": 2.41,
-        "liangbi": 1.97,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "000056",
-        "name": "*ST皇庭",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 2.21,
-        "change_pct": 5.74,
-        "huanshou": 2.23,
-        "pe_ttm": -4.01,
-        "pb": -0.95,
-        "liangbi": 2.68,
-        "avg_price": null,
-        "main_net": null
-      },
-      {
-        "code": "301180",
-        "name": "万祥科技",
-        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 12.2,
-        "change_pct": 5.72,
-        "huanshou": 2.92,
-        "pe_ttm": 1272.3,
-        "pb": 3.68,
-        "liangbi": 5.76,
+        "close": 47.77,
+        "change_pct": 6.87,
+        "huanshou": 4.79,
+        "pe_ttm": -70.82,
+        "pb": 5.23,
+        "liangbi": 6.26,
         "avg_price": null,
         "main_net": null
       },
@@ -1288,36 +911,413 @@
         "code": "603727",
         "name": "博迈科",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 19.06,
-        "change_pct": 5.71,
-        "huanshou": 2.27,
-        "pe_ttm": -347.72,
-        "pb": 1.73,
-        "liangbi": 7.58,
+        "close": 19.26,
+        "change_pct": 6.82,
+        "huanshou": 2.38,
+        "pe_ttm": -351.37,
+        "pb": 1.75,
+        "liangbi": 7.33,
         "avg_price": null,
         "main_net": null
       },
       {
-        "code": "300420",
-        "name": "五洋自控",
+        "code": "688049",
+        "name": "炬芯科技",
         "reason": "全市场快照涨幅榜（Node 直连东财派生）",
-        "close": 5.61,
-        "change_pct": 5.65,
-        "huanshou": 4,
-        "pe_ttm": 292.04,
-        "pb": 2.58,
-        "liangbi": 4.06,
+        "close": 50.03,
+        "change_pct": 6.67,
+        "huanshou": 5.98,
+        "pe_ttm": 37.51,
+        "pb": 4,
+        "liangbi": 4.08,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "688593",
+        "name": "新相微",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 24.34,
+        "change_pct": 6.66,
+        "huanshou": 1.99,
+        "pe_ttm": 1334.81,
+        "pb": 7.26,
+        "liangbi": 4.36,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "688347",
+        "name": "华虹宏力",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 193.5,
+        "change_pct": 6.61,
+        "huanshou": 4.62,
+        "pe_ttm": 294.28,
+        "pb": 8.28,
+        "liangbi": 2.87,
+        "avg_price": null,
+        "main_net": 422264432
+      },
+      {
+        "code": "688061",
+        "name": "灿瑞科技",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 42.95,
+        "change_pct": 6.58,
+        "huanshou": 2.19,
+        "pe_ttm": -122.21,
+        "pb": 2.18,
+        "liangbi": 4.62,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300859",
+        "name": "西域旅游",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 22.64,
+        "change_pct": 6.54,
+        "huanshou": 8.25,
+        "pe_ttm": 94.46,
+        "pb": 4.39,
+        "liangbi": 2.49,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "603809",
+        "name": "豪能股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 9.89,
+        "change_pct": 6.34,
+        "huanshou": 3.33,
+        "pe_ttm": 37.83,
+        "pb": 2.42,
+        "liangbi": 2.08,
+        "avg_price": null,
+        "main_net": 49384369
+      },
+      {
+        "code": "300877",
+        "name": "金春股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 28.94,
+        "change_pct": 6.2,
+        "huanshou": 1.79,
+        "pe_ttm": 105.31,
+        "pb": 2.11,
+        "liangbi": 5.93,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "000710",
+        "name": "贝瑞基因",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 9.08,
+        "change_pct": 6.2,
+        "huanshou": 19.5,
+        "pe_ttm": -13.01,
+        "pb": 2.36,
+        "liangbi": 13.46,
+        "avg_price": null,
+        "main_net": 94388635
+      },
+      {
+        "code": "603316",
+        "name": "诚邦股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 13.91,
+        "change_pct": 6.18,
+        "huanshou": 14.25,
+        "pe_ttm": -36.69,
+        "pb": 5.97,
+        "liangbi": 2.81,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "601886",
+        "name": "江河集团",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 16.72,
+        "change_pct": 6.16,
+        "huanshou": 0.73,
+        "pe_ttm": 20.11,
+        "pb": 2.61,
+        "liangbi": 1.49,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 24.11,
+        "change_pct": 6.02,
+        "huanshou": 5.43,
+        "pe_ttm": 250.57,
+        "pb": 8.38,
+        "liangbi": 2.61,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "600376",
+        "name": "首开股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 3.7,
+        "change_pct": 6.02,
+        "huanshou": 13.82,
+        "pe_ttm": -1.48,
+        "pb": 328.33,
+        "liangbi": 11.92,
+        "avg_price": null,
+        "main_net": 67264683
+      },
+      {
+        "code": "688835",
+        "name": "高凯技术",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 307.4,
+        "change_pct": 6,
+        "huanshou": 9.37,
+        "pe_ttm": 167.37,
+        "pb": 13.42,
+        "liangbi": 2.6,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "002139",
+        "name": "拓邦股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 10.68,
+        "change_pct": 5.95,
+        "huanshou": 3.14,
+        "pe_ttm": 93.58,
+        "pb": 1.88,
+        "liangbi": 5.87,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300963",
+        "name": "中洲特材",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 11.2,
+        "change_pct": 5.86,
+        "huanshou": 8.18,
+        "pe_ttm": 138,
+        "pb": 4.55,
+        "liangbi": 4.19,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "688679",
+        "name": "通源环境",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 27.36,
+        "change_pct": 5.84,
+        "huanshou": 1.34,
+        "pe_ttm": -147.66,
+        "pb": 3.28,
+        "liangbi": 3.53,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "605080",
+        "name": "浙江自然",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 23.57,
+        "change_pct": 5.79,
+        "huanshou": 1.04,
+        "pe_ttm": 22.51,
+        "pb": 1.43,
+        "liangbi": 4.62,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "301387",
+        "name": "光大同创",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 39.31,
+        "change_pct": 5.67,
+        "huanshou": 2.31,
+        "pe_ttm": -126.91,
+        "pb": 2.62,
+        "liangbi": 6.41,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300808",
+        "name": "久量股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 17.26,
+        "change_pct": 5.63,
+        "huanshou": 1.09,
+        "pe_ttm": -44.9,
+        "pb": 3.04,
+        "liangbi": 3.92,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300402",
+        "name": "宝色股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 12.86,
+        "change_pct": 5.58,
+        "huanshou": 2.17,
+        "pe_ttm": 70.03,
+        "pb": 2.07,
+        "liangbi": 10.93,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "000632",
+        "name": "ST三木",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 2.67,
+        "change_pct": 5.53,
+        "huanshou": 2.17,
+        "pe_ttm": -0.69,
+        "pb": -1.36,
+        "liangbi": 3.67,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "301076",
+        "name": "新瀚新材",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 21.87,
+        "change_pct": 5.4,
+        "huanshou": 6.98,
+        "pe_ttm": 76.17,
+        "pb": 4.15,
+        "liangbi": 6.87,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "600984",
+        "name": "建设机械",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 2.95,
+        "change_pct": 5.36,
+        "huanshou": 1.87,
+        "pe_ttm": -1.79,
+        "pb": 2.99,
+        "liangbi": 10.23,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "000859",
+        "name": "国风新材",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 7.79,
+        "change_pct": 5.27,
+        "huanshou": 3.95,
+        "pe_ttm": -553.24,
+        "pb": 2.57,
+        "liangbi": 8.4,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "600444",
+        "name": "国机通用",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 14.51,
+        "change_pct": 5.22,
+        "huanshou": 9.8,
+        "pe_ttm": 37.42,
+        "pb": 2.78,
+        "liangbi": 8.14,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "605099",
+        "name": "共创草坪",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 31.09,
+        "change_pct": 5.21,
+        "huanshou": 0.53,
+        "pe_ttm": 18.52,
+        "pb": 3.77,
+        "liangbi": 2.5,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "300902",
+        "name": "国安达",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 13.02,
+        "change_pct": 5.17,
+        "huanshou": 3.9,
+        "pe_ttm": -51.22,
+        "pb": 3.06,
+        "liangbi": 7.89,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "600620",
+        "name": "天宸股份",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 3.28,
+        "change_pct": 5.13,
+        "huanshou": 0.76,
+        "pe_ttm": -319.32,
+        "pb": 1.59,
+        "liangbi": 2.72,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "600261",
+        "name": "阳光照明",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 3.69,
+        "change_pct": 5.13,
+        "huanshou": 6.84,
+        "pe_ttm": 55.15,
+        "pb": 1.46,
+        "liangbi": 3.08,
+        "avg_price": null,
+        "main_net": null
+      },
+      {
+        "code": "002172",
+        "name": "澳洋健康",
+        "reason": "全市场快照涨幅榜（Node 直连东财派生）",
+        "close": 4.75,
+        "change_pct": 5.09,
+        "huanshou": 11.72,
+        "pe_ttm": 94.07,
+        "pb": 17.04,
+        "liangbi": 3.21,
         "avg_price": null,
         "main_net": null
       }
     ]
   },
   "pools": {
-    "zt": 40,
-    "zb": 11,
-    "dt": 4,
+    "zt": 37,
+    "zb": 14,
+    "dt": 6,
     "max_lb": 3,
-    "lb2": 12,
+    "lb2": 11,
     "zt_codes": [
       "002045",
       "002583",
@@ -1328,7 +1328,6 @@
       "603069",
       "000796",
       "603169",
-      "002617",
       "002163",
       "300078",
       "000888",
@@ -1339,7 +1338,6 @@
       "002724",
       "603668",
       "603163",
-      "603051",
       "603080",
       "002031",
       "603109",
@@ -1349,7 +1347,6 @@
       "002320",
       "300086",
       "603360",
-      "000566",
       "000572",
       "002682",
       "603307",
@@ -1364,7 +1361,6 @@
       "300078": 1,
       "300086": 1,
       "600785": 2,
-      "603051": 2,
       "603069": 1,
       "603080": 1,
       "603109": 1,
@@ -1382,7 +1378,6 @@
       "000586": 3,
       "000881": 2,
       "000796": 1,
-      "002617": 1,
       "002163": 1,
       "000888": 1,
       "002255": 1,
@@ -1392,7 +1387,6 @@
       "002248": 1,
       "002696": 1,
       "002320": 1,
-      "000566": 1,
       "000572": 1,
       "002682": 1,
       "002693": 1,
@@ -1406,7 +1400,6 @@
       "300078": 1,
       "300086": 1,
       "600785": 2,
-      "603051": 2,
       "603069": 1,
       "603080": 1,
       "603109": 1,
@@ -1424,7 +1417,6 @@
       "000586": 3,
       "000881": 2,
       "000796": 1,
-      "002617": 1,
       "002163": 1,
       "000888": 1,
       "002255": 1,
@@ -1434,7 +1426,6 @@
       "002248": 2,
       "002696": 1,
       "002320": 1,
-      "000566": 1,
       "000572": 3,
       "002682": 1,
       "002693": 1,
@@ -1444,7 +1435,7 @@
       "002242": 1,
       "002609": 1
     },
-    "lbw2": 17,
+    "lbw2": 16,
     "max_lbw": 3,
     "zt_dtd": null,
     "dtd_count": 0,
@@ -1456,7 +1447,7 @@
         "zbc": 0,
         "hybk": "消费电子",
         "fbt": "092500",
-        "fund": 502237018
+        "fund": 494147558
       },
       {
         "c": "002583",
@@ -1465,7 +1456,7 @@
         "zbc": 0,
         "hybk": "通信设备",
         "fbt": "092500",
-        "fund": 482215042
+        "fund": 487809492
       },
       {
         "c": "002660",
@@ -1474,7 +1465,7 @@
         "zbc": 0,
         "hybk": "消费电子",
         "fbt": "093000",
-        "fund": 392752183
+        "fund": 391272493
       },
       {
         "c": "000573",
@@ -1483,7 +1474,7 @@
         "zbc": 4,
         "hybk": "房地产开",
         "fbt": "093003",
-        "fund": 38961859
+        "fund": 39366445
       },
       {
         "c": "000586",
@@ -1492,7 +1483,7 @@
         "zbc": 2,
         "hybk": "通信设备",
         "fbt": "093003",
-        "fund": 43305528
+        "fund": 42186711
       },
       {
         "c": "000881",
@@ -1501,7 +1492,7 @@
         "zbc": 0,
         "hybk": "化学制品",
         "fbt": "093009",
-        "fund": 88434832
+        "fund": 88350896
       },
       {
         "c": "603069",
@@ -1510,7 +1501,7 @@
         "zbc": 0,
         "hybk": "铁路公路",
         "fbt": "093032",
-        "fund": 143200036
+        "fund": 143244800
       },
       {
         "c": "000796",
@@ -1519,7 +1510,7 @@
         "zbc": 2,
         "hybk": "旅游及景",
         "fbt": "093051",
-        "fund": 166250370
+        "fund": 166864178
       },
       {
         "c": "603169",
@@ -1528,16 +1519,7 @@
         "zbc": 2,
         "hybk": "专用设备",
         "fbt": "093116",
-        "fund": 83306279
-      },
-      {
-        "c": "002617",
-        "lbc": 1,
-        "lbw": 1,
-        "zbc": 0,
-        "hybk": "电力",
-        "fbt": "093142",
-        "fund": 306666270
+        "fund": 68227454
       },
       {
         "c": "002163",
@@ -1546,7 +1528,7 @@
         "zbc": 0,
         "hybk": "装修装饰",
         "fbt": "093212",
-        "fund": 134723574
+        "fund": 129672549
       },
       {
         "c": "300078",
@@ -1555,7 +1537,7 @@
         "zbc": 3,
         "hybk": "IT服务Ⅱ",
         "fbt": "093227",
-        "fund": 55235386
+        "fund": 54117192
       },
       {
         "c": "000888",
@@ -1564,7 +1546,7 @@
         "zbc": 0,
         "hybk": "旅游及景",
         "fbt": "093239",
-        "fund": 483849784
+        "fund": 438918920
       },
       {
         "c": "600785",
@@ -1573,7 +1555,7 @@
         "zbc": 0,
         "hybk": "一般零售",
         "fbt": "093432",
-        "fund": 106197224
+        "fund": 104844092
       },
       {
         "c": "605188",
@@ -1582,7 +1564,7 @@
         "zbc": 0,
         "hybk": "一般零售",
         "fbt": "093433",
-        "fund": 174210804
+        "fund": 172859157
       },
       {
         "c": "002255",
@@ -1591,7 +1573,7 @@
         "zbc": 1,
         "hybk": "其他电源",
         "fbt": "093621",
-        "fund": 200312316
+        "fund": 185658840
       },
       {
         "c": "000721",
@@ -1600,7 +1582,7 @@
         "zbc": 2,
         "hybk": "酒店餐饮",
         "fbt": "093645",
-        "fund": 96013365
+        "fund": 109844588
       },
       {
         "c": "002724",
@@ -1609,7 +1591,7 @@
         "zbc": 0,
         "hybk": "照明设备",
         "fbt": "093733",
-        "fund": 270843059
+        "fund": 269716511
       },
       {
         "c": "603668",
@@ -1618,7 +1600,7 @@
         "zbc": 0,
         "hybk": "饲料",
         "fbt": "093833",
-        "fund": 86731925
+        "fund": 86607729
       },
       {
         "c": "603163",
@@ -1627,25 +1609,16 @@
         "zbc": 0,
         "hybk": "专业工程",
         "fbt": "094057",
-        "fund": 178791309
-      },
-      {
-        "c": "603051",
-        "lbc": 2,
-        "lbw": 2,
-        "zbc": 1,
-        "hybk": "化学制品",
-        "fbt": "094446",
-        "fund": 114077044
+        "fund": 173951496
       },
       {
         "c": "603080",
         "lbc": 1,
         "lbw": 1,
-        "zbc": 6,
+        "zbc": 7,
         "hybk": "燃气Ⅱ",
         "fbt": "094511",
-        "fund": 1419996
+        "fund": 53719940
       },
       {
         "c": "002031",
@@ -1654,7 +1627,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "094606",
-        "fund": 791719978
+        "fund": 645157682
       },
       {
         "c": "603109",
@@ -1663,7 +1636,7 @@
         "zbc": 4,
         "hybk": "通用设备",
         "fbt": "094712",
-        "fund": 86326016
+        "fund": 86008832
       },
       {
         "c": "603578",
@@ -1672,7 +1645,7 @@
         "zbc": 1,
         "hybk": "家电零部",
         "fbt": "094807",
-        "fund": 19018750
+        "fund": 18265160
       },
       {
         "c": "002248",
@@ -1681,7 +1654,7 @@
         "zbc": 0,
         "hybk": "通用设备",
         "fbt": "095021",
-        "fund": 193264653
+        "fund": 191092138
       },
       {
         "c": "002696",
@@ -1690,7 +1663,7 @@
         "zbc": 0,
         "hybk": "饲料",
         "fbt": "095106",
-        "fund": 186281391
+        "fund": 179200411
       },
       {
         "c": "002320",
@@ -1699,7 +1672,7 @@
         "zbc": 0,
         "hybk": "航运港口",
         "fbt": "095139",
-        "fund": 147039773
+        "fund": 142158038
       },
       {
         "c": "300086",
@@ -1708,7 +1681,7 @@
         "zbc": 1,
         "hybk": "化学制药",
         "fbt": "095236",
-        "fund": 143671011
+        "fund": 140775811
       },
       {
         "c": "603360",
@@ -1717,16 +1690,7 @@
         "zbc": 0,
         "hybk": "农化制品",
         "fbt": "095326",
-        "fund": 162463293
-      },
-      {
-        "c": "000566",
-        "lbc": 1,
-        "lbw": 1,
-        "zbc": 0,
-        "hybk": "化学制药",
-        "fbt": "095336",
-        "fund": 74407780
+        "fund": 160328421
       },
       {
         "c": "000572",
@@ -1735,7 +1699,7 @@
         "zbc": 0,
         "hybk": "乘用车",
         "fbt": "095521",
-        "fund": 279038809
+        "fund": 271890759
       },
       {
         "c": "002682",
@@ -1744,7 +1708,7 @@
         "zbc": 1,
         "hybk": "物流",
         "fbt": "095554",
-        "fund": 106237925
+        "fund": 106392720
       },
       {
         "c": "603307",
@@ -1753,7 +1717,7 @@
         "zbc": 0,
         "hybk": "服装家纺",
         "fbt": "095919",
-        "fund": 27262368
+        "fund": 26817233
       },
       {
         "c": "002693",
@@ -1762,7 +1726,7 @@
         "zbc": 1,
         "hybk": "化学制药",
         "fbt": "100830",
-        "fund": 145127319
+        "fund": 134534273
       },
       {
         "c": "002119",
@@ -1771,7 +1735,7 @@
         "zbc": 1,
         "hybk": "半导体",
         "fbt": "101306",
-        "fund": 697983216
+        "fund": 395315516
       },
       {
         "c": "001317",
@@ -1780,7 +1744,7 @@
         "zbc": 0,
         "hybk": "物流",
         "fbt": "102439",
-        "fund": 171855104
+        "fund": 136595268
       },
       {
         "c": "002258",
@@ -1789,7 +1753,7 @@
         "zbc": 0,
         "hybk": "农化制品",
         "fbt": "102439",
-        "fund": 309974648
+        "fund": 269804565
       },
       {
         "c": "002242",
@@ -1798,16 +1762,16 @@
         "zbc": 1,
         "hybk": "小家电",
         "fbt": "102536",
-        "fund": 958657416
+        "fund": 880284923
       },
       {
         "c": "002609",
         "lbc": 1,
         "lbw": 1,
-        "zbc": 0,
+        "zbc": 1,
         "hybk": "IT服务Ⅱ",
         "fbt": "102736",
-        "fund": 181513904
+        "fund": 92435730
       }
     ],
     "prev_zt_codes": [
@@ -1860,7 +1824,7 @@
       "003030",
       "603400"
     ],
-    "seal_pct": 78.4
+    "seal_pct": 72.5
   },
   "screener": {
     "count": 100,
@@ -1870,23 +1834,23 @@
         "name": "巨轮智能",
         "close": 5.57,
         "change_pct": 10.08,
-        "huanshou": 8.4,
-        "liangbi": 3.86,
+        "huanshou": 8.51,
+        "liangbi": 3.61,
         "pe_ttm": -45.69,
         "pb": 6.62,
-        "main_net": 471474488,
+        "main_net": 477367540,
         "industry": "专用设备"
       },
       {
         "code": "688347",
         "name": "华虹宏力",
-        "close": 194,
-        "change_pct": 6.88,
-        "huanshou": 4.55,
-        "liangbi": 3.06,
-        "pe_ttm": 295.04,
-        "pb": 8.3,
-        "main_net": 428976864,
+        "close": 193.5,
+        "change_pct": 6.61,
+        "huanshou": 4.62,
+        "liangbi": 2.87,
+        "pe_ttm": 294.28,
+        "pb": 8.28,
+        "main_net": 422264432,
         "industry": "半导体"
       },
       {
@@ -1894,35 +1858,35 @@
         "name": "九阳股份",
         "close": 36.03,
         "change_pct": 10.02,
-        "huanshou": 9.42,
-        "liangbi": 2.58,
+        "huanshou": 9.57,
+        "liangbi": 2.42,
         "pe_ttm": 416.22,
         "pb": 8.53,
-        "main_net": 388470800,
+        "main_net": 418995408,
         "industry": "小家电"
+      },
+      {
+        "code": "688825",
+        "name": "长鑫科技",
+        "close": 41.27,
+        "change_pct": 1.85,
+        "huanshou": 2.2,
+        "liangbi": 1.66,
+        "pe_ttm": 20.13,
+        "pb": 10.91,
+        "main_net": 408745488,
+        "industry": "半导体"
       },
       {
         "code": "002119",
         "name": "康强电子",
         "close": 21.92,
         "change_pct": 9.98,
-        "huanshou": 16.82,
-        "liangbi": 4.76,
+        "huanshou": 17.26,
+        "liangbi": 4.51,
         "pe_ttm": 51.56,
         "pb": 5.88,
-        "main_net": 382774621,
-        "industry": "半导体"
-      },
-      {
-        "code": "688825",
-        "name": "长鑫科技",
-        "close": 41.32,
-        "change_pct": 1.97,
-        "huanshou": 2.11,
-        "liangbi": 1.75,
-        "pe_ttm": 20.15,
-        "pb": 10.92,
-        "main_net": 379429888,
+        "main_net": 407300909,
         "industry": "半导体"
       },
       {
@@ -1930,47 +1894,35 @@
         "name": "西安饮食",
         "close": 10.43,
         "change_pct": 10.02,
-        "huanshou": 28.21,
-        "liangbi": 4.57,
+        "huanshou": 28.28,
+        "liangbi": 4.24,
         "pe_ttm": -51,
         "pb": 59.68,
-        "main_net": 332708189,
+        "main_net": 336327373,
         "industry": "酒店餐饮"
       },
       {
         "code": "002371",
         "name": "北方华创",
-        "close": 564.21,
-        "change_pct": 3.06,
-        "huanshou": 0.61,
-        "liangbi": 1.5,
-        "pe_ttm": 71.01,
-        "pb": 9.6,
-        "main_net": 323404816,
+        "close": 562,
+        "change_pct": 2.65,
+        "huanshou": 0.63,
+        "liangbi": 1.44,
+        "pe_ttm": 70.74,
+        "pb": 9.56,
+        "main_net": 318122928,
         "industry": "半导体"
-      },
-      {
-        "code": "300750",
-        "name": "宁德时代",
-        "close": 207.41,
-        "change_pct": 0.33,
-        "huanshou": 0.34,
-        "liangbi": 1.53,
-        "pe_ttm": 10.94,
-        "pb": 2.48,
-        "main_net": 278733632,
-        "industry": "电池"
       },
       {
         "code": "000888",
         "name": "峨眉山Ａ",
         "close": 14.96,
         "change_pct": 10,
-        "huanshou": 9.9,
-        "liangbi": 1.6,
+        "huanshou": 9.92,
+        "liangbi": 1.48,
         "pe_ttm": 39.62,
         "pb": 2.82,
-        "main_net": 260530944,
+        "main_net": 261727744,
         "industry": "旅游及景区"
       },
       {
@@ -1978,60 +1930,72 @@
         "name": "海洋王",
         "close": 11.59,
         "change_pct": 9.96,
-        "huanshou": 10.09,
-        "liangbi": 2.44,
+        "huanshou": 10.11,
+        "liangbi": 2.26,
         "pe_ttm": 75.83,
         "pb": 3.26,
-        "main_net": 253216518,
+        "main_net": 254562118,
         "industry": "照明设备Ⅱ"
+      },
+      {
+        "code": "300750",
+        "name": "宁德时代",
+        "close": 206.17,
+        "change_pct": -0.27,
+        "huanshou": 0.37,
+        "liangbi": 1.54,
+        "pe_ttm": 10.88,
+        "pb": 2.47,
+        "main_net": 244381328,
+        "industry": "电池"
       },
       {
         "code": "688498",
         "name": "源杰科技",
-        "close": 818.01,
-        "change_pct": 1.11,
-        "huanshou": 3.23,
-        "liangbi": 2,
-        "pe_ttm": 91.84,
-        "pb": 28.95,
-        "main_net": 172336704,
+        "close": 811.2,
+        "change_pct": 0.27,
+        "huanshou": 3.3,
+        "liangbi": 1.9,
+        "pe_ttm": 91.08,
+        "pb": 28.71,
+        "main_net": 174358016,
         "industry": "半导体"
       },
       {
         "code": "002617",
         "name": "露笑科技",
-        "close": 5.7,
-        "change_pct": 10.04,
-        "huanshou": 3.66,
-        "liangbi": 6.95,
-        "pe_ttm": 74.52,
-        "pb": 1.66,
-        "main_net": 167127689,
+        "close": 5.57,
+        "change_pct": 7.53,
+        "huanshou": 4.2,
+        "liangbi": 7.37,
+        "pe_ttm": 72.82,
+        "pb": 1.62,
+        "main_net": 168587558,
         "industry": "电力"
-      },
-      {
-        "code": "600641",
-        "name": "先导基电",
-        "close": 33.26,
-        "change_pct": 4.33,
-        "huanshou": 6.9,
-        "liangbi": 3.16,
-        "pe_ttm": -220.78,
-        "pb": 3.74,
-        "main_net": 154404280,
-        "industry": "半导体"
       },
       {
         "code": "300567",
         "name": "精测电子",
-        "close": 133.59,
-        "change_pct": 3.14,
-        "huanshou": 3.81,
-        "liangbi": 2.27,
-        "pe_ttm": 603.15,
-        "pb": 7.16,
-        "main_net": 145943303,
+        "close": 133.06,
+        "change_pct": 2.73,
+        "huanshou": 3.99,
+        "liangbi": 2.2,
+        "pe_ttm": 600.76,
+        "pb": 7.13,
+        "main_net": 155978749,
         "industry": "通用设备"
+      },
+      {
+        "code": "600641",
+        "name": "先导基电",
+        "close": 32.98,
+        "change_pct": 3.45,
+        "huanshou": 7.27,
+        "liangbi": 3.07,
+        "pe_ttm": -218.92,
+        "pb": 3.71,
+        "main_net": 153431803,
+        "industry": "半导体"
       },
       {
         "code": "601288",
@@ -2039,10 +2003,10 @@
         "close": 7.38,
         "change_pct": 0.82,
         "huanshou": 0.05,
-        "liangbi": 1.8,
+        "liangbi": 1.69,
         "pe_ttm": 8.42,
         "pb": 0.91,
-        "main_net": 136688728,
+        "main_net": 134475993,
         "industry": "银行Ⅱ"
       },
       {
@@ -2050,59 +2014,59 @@
         "name": "华东数控",
         "close": 10.37,
         "change_pct": 9.97,
-        "huanshou": 12.8,
-        "liangbi": 3.35,
+        "huanshou": 12.89,
+        "liangbi": 3.12,
         "pe_ttm": 119.7,
         "pb": 25.85,
-        "main_net": 131828556,
+        "main_net": 133826855,
         "industry": "通用设备"
-      },
-      {
-        "code": "600036",
-        "name": "招商银行",
-        "close": 42.4,
-        "change_pct": 0.38,
-        "huanshou": 0.11,
-        "liangbi": 1.05,
-        "pe_ttm": 6.99,
-        "pb": 0.9,
-        "main_net": 122604793,
-        "industry": "银行Ⅱ"
-      },
-      {
-        "code": "688041",
-        "name": "海光信息",
-        "close": 198.38,
-        "change_pct": 2.05,
-        "huanshou": 0.37,
-        "liangbi": 1.4,
-        "pe_ttm": 134.4,
-        "pb": 17.45,
-        "main_net": 122417111,
-        "industry": "半导体"
       },
       {
         "code": "003006",
         "name": "百亚股份",
-        "close": 18.69,
-        "change_pct": 2.75,
-        "huanshou": 4.63,
-        "liangbi": 1.71,
-        "pe_ttm": 79.85,
-        "pb": 5.85,
-        "main_net": 117419887,
+        "close": 18.93,
+        "change_pct": 4.07,
+        "huanshou": 5.15,
+        "liangbi": 1.76,
+        "pe_ttm": 80.87,
+        "pb": 5.92,
+        "main_net": 127006668,
         "industry": "个护用品"
+      },
+      {
+        "code": "688041",
+        "name": "海光信息",
+        "close": 198.51,
+        "change_pct": 2.11,
+        "huanshou": 0.39,
+        "liangbi": 1.35,
+        "pe_ttm": 134.49,
+        "pb": 17.46,
+        "main_net": 124575880,
+        "industry": "半导体"
+      },
+      {
+        "code": "600036",
+        "name": "招商银行",
+        "close": 42.46,
+        "change_pct": 0.52,
+        "huanshou": 0.11,
+        "liangbi": 1.01,
+        "pe_ttm": 7,
+        "pb": 0.91,
+        "main_net": 123716847,
+        "industry": "银行Ⅱ"
       },
       {
         "code": "002696",
         "name": "百洋股份",
         "close": 7.27,
         "change_pct": 9.98,
-        "huanshou": 13.88,
-        "liangbi": 2.78,
+        "huanshou": 13.92,
+        "liangbi": 2.53,
         "pe_ttm": -19.94,
         "pb": 2.02,
-        "main_net": 112336334,
+        "main_net": 113439193,
         "industry": "饲料"
       },
       {
@@ -2110,191 +2074,167 @@
         "name": "海马汽车",
         "close": 3.5,
         "change_pct": 10.06,
-        "huanshou": 10.05,
-        "liangbi": 4.55,
+        "huanshou": 10.07,
+        "liangbi": 4.22,
         "pe_ttm": -30.99,
         "pb": 3.85,
-        "main_net": 110508395,
+        "main_net": 111661645,
         "industry": "乘用车"
       },
       {
         "code": "688820",
         "name": "盛合晶微",
-        "close": 145.64,
-        "change_pct": 1.89,
-        "huanshou": 4.96,
-        "liangbi": 1.52,
-        "pe_ttm": 350.61,
-        "pb": 14.11,
-        "main_net": 106830556,
+        "close": 145.25,
+        "change_pct": 1.62,
+        "huanshou": 5.03,
+        "liangbi": 1.42,
+        "pe_ttm": 349.67,
+        "pb": 14.07,
+        "main_net": 107403854,
         "industry": "半导体"
-      },
-      {
-        "code": "000566",
-        "name": "海南海药",
-        "close": 3.78,
-        "change_pct": 9.88,
-        "huanshou": 7.05,
-        "liangbi": 15.28,
-        "pe_ttm": -9.2,
-        "pb": -18.48,
-        "main_net": 105966164,
-        "industry": "化学制药"
       },
       {
         "code": "300086",
         "name": "康芝药业",
         "close": 5.5,
         "change_pct": 20.09,
-        "huanshou": 18.45,
-        "liangbi": 10.01,
+        "huanshou": 18.58,
+        "liangbi": 9.16,
         "pe_ttm": -11.96,
         "pb": 3.04,
-        "main_net": 104579799,
+        "main_net": 106504249,
+        "industry": "化学制药"
+      },
+      {
+        "code": "000566",
+        "name": "海南海药",
+        "close": 3.75,
+        "change_pct": 9.01,
+        "huanshou": 7.39,
+        "liangbi": 14.81,
+        "pe_ttm": -9.13,
+        "pb": -18.33,
+        "main_net": 102853680,
         "industry": "化学制药"
       },
       {
         "code": "688795",
         "name": "摩尔线程-U",
-        "close": 329.52,
-        "change_pct": 3.34,
-        "huanshou": 2.6,
-        "liangbi": 1.91,
-        "pe_ttm": -646.53,
-        "pb": 12.92,
-        "main_net": 102946336,
+        "close": 328.02,
+        "change_pct": 2.87,
+        "huanshou": 2.63,
+        "liangbi": 1.79,
+        "pe_ttm": -643.59,
+        "pb": 12.86,
+        "main_net": 102234000,
         "industry": "半导体"
       },
       {
-        "code": "688783",
-        "name": "西安奕材-U",
-        "close": 15.66,
-        "change_pct": 3.78,
-        "huanshou": 2.43,
-        "liangbi": 2.98,
-        "pe_ttm": -2184.71,
-        "pb": 5.02,
-        "main_net": 100002269,
-        "industry": "半导体"
+        "code": "601919",
+        "name": "中远海控",
+        "close": 17.69,
+        "change_pct": 2.02,
+        "huanshou": 0.23,
+        "liangbi": 1.35,
+        "pe_ttm": 7.82,
+        "pb": 1.14,
+        "main_net": 100113542,
+        "industry": "航运港口"
       },
       {
         "code": "300456",
         "name": "赛微电子",
-        "close": 26.89,
-        "change_pct": 4.06,
-        "huanshou": 5.87,
-        "liangbi": 4.32,
-        "pe_ttm": 11.27,
-        "pb": 2.54,
-        "main_net": 97528435,
+        "close": 26.69,
+        "change_pct": 3.29,
+        "huanshou": 6.01,
+        "liangbi": 4.09,
+        "pe_ttm": 11.18,
+        "pb": 2.52,
+        "main_net": 97523481,
         "industry": "半导体"
       },
       {
         "code": "300548",
         "name": "长芯博创",
-        "close": 127.55,
-        "change_pct": -0.83,
-        "huanshou": 2.89,
-        "liangbi": 1.83,
-        "pe_ttm": 55.54,
-        "pb": 15.85,
-        "main_net": 95182416,
+        "close": 127.34,
+        "change_pct": -1,
+        "huanshou": 3,
+        "liangbi": 1.75,
+        "pe_ttm": 55.45,
+        "pb": 15.83,
+        "main_net": 96270629,
         "industry": "通信设备"
-      },
-      {
-        "code": "601919",
-        "name": "中远海控",
-        "close": 17.64,
-        "change_pct": 1.73,
-        "huanshou": 0.21,
-        "liangbi": 1.34,
-        "pe_ttm": 7.79,
-        "pb": 1.14,
-        "main_net": 94795256,
-        "industry": "航运港口"
       },
       {
         "code": "002045",
         "name": "国光电器",
         "close": 13.46,
         "change_pct": 9.97,
-        "huanshou": 2.5,
-        "liangbi": 0.97,
+        "huanshou": 2.55,
+        "liangbi": 0.94,
         "pe_ttm": -25.63,
         "pb": 1.86,
-        "main_net": 93796010,
+        "main_net": 95397750,
         "industry": "消费电子"
       },
       {
         "code": "000710",
         "name": "贝瑞基因",
-        "close": 9.2,
-        "change_pct": 7.6,
-        "huanshou": 19.23,
-        "liangbi": 14.36,
-        "pe_ttm": -13.18,
-        "pb": 2.39,
-        "main_net": 92455343,
+        "close": 9.08,
+        "change_pct": 6.2,
+        "huanshou": 19.5,
+        "liangbi": 13.46,
+        "pe_ttm": -13.01,
+        "pb": 2.36,
+        "main_net": 94388635,
         "industry": "医疗服务"
-      },
-      {
-        "code": "000063",
-        "name": "中兴通讯",
-        "close": 28.02,
-        "change_pct": 1.85,
-        "huanshou": 1.25,
-        "liangbi": 4.45,
-        "pe_ttm": 30.77,
-        "pb": 1.75,
-        "main_net": 91846254,
-        "industry": "通信设备"
       },
       {
         "code": "300568",
         "name": "星源材质",
-        "close": 12.57,
-        "change_pct": 3.03,
-        "huanshou": 4.18,
-        "liangbi": 3.33,
-        "pe_ttm": 68.32,
-        "pb": 1.72,
-        "main_net": 90378902,
+        "close": 12.46,
+        "change_pct": 2.13,
+        "huanshou": 4.34,
+        "liangbi": 3.19,
+        "pe_ttm": 67.73,
+        "pb": 1.71,
+        "main_net": 90192166,
         "industry": "电池"
+      },
+      {
+        "code": "688783",
+        "name": "西安奕材-U",
+        "close": 15.53,
+        "change_pct": 2.92,
+        "huanshou": 2.51,
+        "liangbi": 2.85,
+        "pe_ttm": -2166.57,
+        "pb": 4.98,
+        "main_net": 89476012,
+        "industry": "半导体"
       },
       {
         "code": "002320",
         "name": "海峡股份",
         "close": 5.69,
         "change_pct": 10.06,
-        "huanshou": 2.01,
-        "liangbi": 12.64,
+        "huanshou": 2.03,
+        "liangbi": 11.8,
         "pe_ttm": 105.47,
         "pb": 3.14,
-        "main_net": 86716179,
+        "main_net": 89074400,
         "industry": "航运港口"
-      },
-      {
-        "code": "688012",
-        "name": "中微公司",
-        "close": 273.92,
-        "change_pct": 1.08,
-        "huanshou": 0.66,
-        "liangbi": 1.28,
-        "pe_ttm": 52.12,
-        "pb": 8.35,
-        "main_net": 86592473,
-        "industry": "半导体"
       },
       {
         "code": "603169",
         "name": "兰石重装",
         "close": 6.75,
         "change_pct": 9.93,
-        "huanshou": 5.45,
-        "liangbi": 3.11,
+        "huanshou": 5.5,
+        "liangbi": 2.91,
         "pe_ttm": -11.07,
         "pb": 3.65,
-        "main_net": 84482966,
+        "main_net": 88338370,
         "industry": "专用设备"
       },
       {
@@ -2302,84 +2242,84 @@
         "name": "海能达",
         "close": 10.25,
         "change_pct": 9.98,
-        "huanshou": 1.35,
-        "liangbi": 1.56,
+        "huanshou": 1.36,
+        "liangbi": 1.45,
         "pe_ttm": -77.36,
         "pb": 8.22,
-        "main_net": 82586607,
+        "main_net": 84023657,
         "industry": "通信设备"
+      },
+      {
+        "code": "603259",
+        "name": "药明康德",
+        "close": 153.26,
+        "change_pct": 1.7,
+        "huanshou": 0.33,
+        "liangbi": 1.17,
+        "pe_ttm": 17.57,
+        "pb": 4.8,
+        "main_net": 77985544,
+        "industry": "医疗服务"
       },
       {
         "code": "001317",
         "name": "三羊马",
         "close": 44.96,
         "change_pct": 10.01,
-        "huanshou": 12.64,
-        "liangbi": 9.56,
+        "huanshou": 12.76,
+        "liangbi": 8.92,
         "pe_ttm": 362.44,
         "pb": 3.76,
-        "main_net": 74178287,
+        "main_net": 77660394,
         "industry": "物流"
+      },
+      {
+        "code": "000063",
+        "name": "中兴通讯",
+        "close": 27.89,
+        "change_pct": 1.38,
+        "huanshou": 1.31,
+        "liangbi": 4.28,
+        "pe_ttm": 30.63,
+        "pb": 1.75,
+        "main_net": 77594148,
+        "industry": "通信设备"
       },
       {
         "code": "002693",
         "name": "双成药业",
         "close": 8.09,
         "change_pct": 10.07,
-        "huanshou": 9.42,
-        "liangbi": 7.52,
+        "huanshou": 9.5,
+        "liangbi": 7.01,
         "pe_ttm": 76.22,
         "pb": 7.71,
-        "main_net": 74146140,
+        "main_net": 76345002,
         "industry": "化学制药"
       },
       {
-        "code": "603051",
-        "name": "鹿山新材",
-        "close": 35.57,
-        "change_pct": 9.99,
-        "huanshou": 13.9,
-        "liangbi": 3.77,
-        "pe_ttm": -252.59,
-        "pb": 3.4,
-        "main_net": 72088405,
-        "industry": "化学制品"
+        "code": "688012",
+        "name": "中微公司",
+        "close": 273.74,
+        "change_pct": 1.01,
+        "huanshou": 0.68,
+        "liangbi": 1.22,
+        "pe_ttm": 52.08,
+        "pb": 8.35,
+        "main_net": 73312081,
+        "industry": "半导体"
       },
       {
-        "code": "600376",
-        "name": "首开股份",
-        "close": 3.74,
-        "change_pct": 7.16,
-        "huanshou": 13.49,
-        "liangbi": 12.59,
-        "pe_ttm": -1.49,
-        "pb": 331.88,
-        "main_net": 71425051,
-        "industry": "房地产开发"
-      },
-      {
-        "code": "300078",
-        "name": "思创智联",
-        "close": 2.74,
-        "change_pct": 20.18,
-        "huanshou": 7.88,
-        "liangbi": 21.45,
-        "pe_ttm": -30.69,
-        "pb": 6.42,
-        "main_net": 67118234,
-        "industry": "IT服务Ⅱ"
-      },
-      {
-        "code": "002931",
-        "name": "锋龙股份",
-        "close": 52.76,
-        "change_pct": 3.67,
-        "huanshou": 8.3,
-        "liangbi": 3.02,
-        "pe_ttm": 585.34,
-        "pb": 11.23,
-        "main_net": 66934678,
-        "industry": "通用设备"
+        "code": "002017",
+        "name": "东信和平",
+        "close": 17.48,
+        "change_pct": 4.17,
+        "huanshou": 9.14,
+        "liangbi": 2.24,
+        "pe_ttm": 58.96,
+        "pb": 5.47,
+        "main_net": 70811586,
+        "industry": "通信设备"
       },
       {
         "code": "600028",
@@ -2387,658 +2327,214 @@
         "close": 5.66,
         "change_pct": 1.07,
         "huanshou": 0.08,
-        "liangbi": 1.42,
+        "liangbi": 1.36,
         "pe_ttm": 16.74,
         "pb": 0.81,
-        "main_net": 65741165,
+        "main_net": 68393224,
         "industry": "炼化及贸易"
       },
       {
-        "code": "002463",
-        "name": "沪电股份",
-        "close": 83.42,
-        "change_pct": 0.96,
-        "huanshou": 1.49,
-        "liangbi": 2.25,
-        "pe_ttm": 23.99,
-        "pb": 7.86,
-        "main_net": 65182832,
-        "industry": "元件"
+        "code": "300078",
+        "name": "思创智联",
+        "close": 2.74,
+        "change_pct": 20.18,
+        "huanshou": 7.92,
+        "liangbi": 19.91,
+        "pe_ttm": -30.69,
+        "pb": 6.42,
+        "main_net": 68184916,
+        "industry": "IT服务Ⅱ"
+      },
+      {
+        "code": "600376",
+        "name": "首开股份",
+        "close": 3.7,
+        "change_pct": 6.02,
+        "huanshou": 13.82,
+        "liangbi": 11.92,
+        "pe_ttm": -1.48,
+        "pb": 328.33,
+        "main_net": 67264683,
+        "industry": "房地产开发"
+      },
+      {
+        "code": "688008",
+        "name": "澜起科技",
+        "close": 149.89,
+        "change_pct": -0.04,
+        "huanshou": 0.78,
+        "liangbi": 1.17,
+        "pe_ttm": 47.64,
+        "pb": 8.35,
+        "main_net": 66639034,
+        "industry": "半导体"
+      },
+      {
+        "code": "002931",
+        "name": "锋龙股份",
+        "close": 52.31,
+        "change_pct": 2.79,
+        "huanshou": 8.47,
+        "liangbi": 2.84,
+        "pe_ttm": 580.35,
+        "pb": 11.14,
+        "main_net": 65684484,
+        "industry": "通用设备"
+      },
+      {
+        "code": "300395",
+        "name": "菲利华",
+        "close": 67.62,
+        "change_pct": 2.72,
+        "huanshou": 1.93,
+        "liangbi": 3.19,
+        "pe_ttm": 60.66,
+        "pb": 6.64,
+        "main_net": 65580604,
+        "industry": "航空装备Ⅱ"
       },
       {
         "code": "002255",
         "name": "海陆重工",
         "close": 7.08,
         "change_pct": 9.94,
-        "huanshou": 3.55,
-        "liangbi": 10.13,
+        "huanshou": 3.57,
+        "liangbi": 9.43,
         "pe_ttm": 17.7,
         "pb": 1.26,
-        "main_net": 64326737,
+        "main_net": 65349797,
         "industry": "其他电源设备Ⅱ"
+      },
+      {
+        "code": "002463",
+        "name": "沪电股份",
+        "close": 83.12,
+        "change_pct": 0.59,
+        "huanshou": 1.54,
+        "liangbi": 2.15,
+        "pe_ttm": 23.9,
+        "pb": 7.83,
+        "main_net": 65051440,
+        "industry": "元件"
       },
       {
         "code": "300604",
         "name": "长川科技",
-        "close": 222.87,
-        "change_pct": 2.94,
-        "huanshou": 1.42,
-        "liangbi": 1.36,
-        "pe_ttm": 64.84,
-        "pb": 15.33,
-        "main_net": 64113088,
+        "close": 221.6,
+        "change_pct": 2.36,
+        "huanshou": 1.47,
+        "liangbi": 1.31,
+        "pe_ttm": 64.47,
+        "pb": 15.24,
+        "main_net": 64815884,
         "industry": "半导体"
-      },
-      {
-        "code": "688008",
-        "name": "澜起科技",
-        "close": 150.24,
-        "change_pct": 0.19,
-        "huanshou": 0.76,
-        "liangbi": 1.22,
-        "pe_ttm": 47.75,
-        "pb": 8.37,
-        "main_net": 63901025,
-        "industry": "半导体"
-      },
-      {
-        "code": "300843",
-        "name": "胜蓝股份",
-        "close": 114.17,
-        "change_pct": 2.67,
-        "huanshou": 1.68,
-        "liangbi": 1.88,
-        "pe_ttm": 99.25,
-        "pb": 9.18,
-        "main_net": 62561832,
-        "industry": "消费电子"
-      },
-      {
-        "code": "603259",
-        "name": "药明康德",
-        "close": 153.36,
-        "change_pct": 1.77,
-        "huanshou": 0.3,
-        "liangbi": 1.13,
-        "pe_ttm": 17.58,
-        "pb": 4.81,
-        "main_net": 62538462,
-        "industry": "医疗服务"
       },
       {
         "code": "688313",
         "name": "仕佳光子",
-        "close": 96.31,
-        "change_pct": 0.12,
-        "huanshou": 2.11,
-        "liangbi": 1.59,
-        "pe_ttm": 66.13,
-        "pb": 21.4,
-        "main_net": 61439144,
+        "close": 95.7,
+        "change_pct": -0.51,
+        "huanshou": 2.18,
+        "liangbi": 1.52,
+        "pe_ttm": 65.71,
+        "pb": 21.27,
+        "main_net": 64328704,
         "industry": "通信设备"
       },
       {
-        "code": "601086",
-        "name": "国芳集团",
-        "close": 10.86,
-        "change_pct": 4.32,
-        "huanshou": 7.28,
-        "liangbi": 2.61,
-        "pe_ttm": 72.01,
-        "pb": 4.48,
-        "main_net": 60041896,
-        "industry": "一般零售"
+        "code": "603051",
+        "name": "鹿山新材",
+        "close": 35.04,
+        "change_pct": 8.35,
+        "huanshou": 14.67,
+        "liangbi": 3.68,
+        "pe_ttm": -248.83,
+        "pb": 3.35,
+        "main_net": 64145227,
+        "industry": "化学制品"
       },
       {
-        "code": "300395",
-        "name": "菲利华",
-        "close": 68.15,
-        "change_pct": 3.52,
-        "huanshou": 1.86,
-        "liangbi": 3.34,
-        "pe_ttm": 61.13,
-        "pb": 6.69,
-        "main_net": 59987299,
-        "industry": "航空装备Ⅱ"
+        "code": "300843",
+        "name": "胜蓝股份",
+        "close": 113.9,
+        "change_pct": 2.43,
+        "huanshou": 1.73,
+        "liangbi": 1.79,
+        "pe_ttm": 99.02,
+        "pb": 9.16,
+        "main_net": 62446972,
+        "industry": "消费电子"
       },
       {
-        "code": "301018",
-        "name": "申菱环境",
-        "close": 69.32,
-        "change_pct": 1.21,
-        "huanshou": 2.35,
-        "liangbi": 2.48,
-        "pe_ttm": 124.37,
-        "pb": 9.21,
-        "main_net": 59422104,
-        "industry": "通用设备"
+        "code": "688205",
+        "name": "德科立",
+        "close": 87.75,
+        "change_pct": -2.06,
+        "huanshou": 4.25,
+        "liangbi": 2.53,
+        "pe_ttm": 142.62,
+        "pb": 5.81,
+        "main_net": 62030580,
+        "industry": "通信设备"
       },
       {
         "code": "002258",
         "name": "利尔化学",
         "close": 13.52,
         "change_pct": 10.01,
-        "huanshou": 3,
-        "liangbi": 6.95,
+        "huanshou": 3.04,
+        "liangbi": 6.5,
         "pe_ttm": 24.39,
         "pb": 1.34,
-        "main_net": 59206663,
+        "main_net": 61492354,
         "industry": "农化制品"
+      },
+      {
+        "code": "601086",
+        "name": "国芳集团",
+        "close": 10.85,
+        "change_pct": 4.23,
+        "huanshou": 7.38,
+        "liangbi": 2.45,
+        "pe_ttm": 71.94,
+        "pb": 4.48,
+        "main_net": 59504618,
+        "industry": "一般零售"
+      },
+      {
+        "code": "301018",
+        "name": "申菱环境",
+        "close": 68.71,
+        "change_pct": 0.32,
+        "huanshou": 2.45,
+        "liangbi": 2.39,
+        "pe_ttm": 123.28,
+        "pb": 9.13,
+        "main_net": 59276334,
+        "industry": "通用设备"
       },
       {
         "code": "603109",
         "name": "神驰机电",
         "close": 17.92,
         "change_pct": 10.01,
-        "huanshou": 5.12,
-        "liangbi": 7.12,
+        "huanshou": 5.14,
+        "liangbi": 6.51,
         "pe_ttm": 76.95,
         "pb": 1.92,
-        "main_net": 58311149,
+        "main_net": 59061997,
         "industry": "通用设备"
       },
       {
         "code": "601939",
         "name": "建设银行",
-        "close": 11.49,
-        "change_pct": 0.61,
-        "huanshou": 0.69,
-        "liangbi": 1.46,
-        "pe_ttm": 8.45,
+        "close": 11.51,
+        "change_pct": 0.79,
+        "huanshou": 0.71,
+        "liangbi": 1.38,
+        "pe_ttm": 8.46,
         "pb": 0.83,
-        "main_net": 57837702,
-        "industry": "银行Ⅱ"
-      },
-      {
-        "code": "300709",
-        "name": "精研科技",
-        "close": 40.46,
-        "change_pct": 10.73,
-        "huanshou": 12.5,
-        "liangbi": 8.61,
-        "pe_ttm": 208.6,
-        "pb": 3.2,
-        "main_net": 57536513,
-        "industry": "消费电子"
-      },
-      {
-        "code": "688205",
-        "name": "德科立",
-        "close": 88.22,
-        "change_pct": -1.54,
-        "huanshou": 4.08,
-        "liangbi": 2.63,
-        "pe_ttm": 143.38,
-        "pb": 5.84,
-        "main_net": 56341738,
-        "industry": "通信设备"
-      },
-      {
-        "code": "000796",
-        "name": "凯撒旅业",
-        "close": 3.38,
-        "change_pct": 10.1,
-        "huanshou": 3.31,
-        "liangbi": 3.82,
-        "pe_ttm": 156.35,
-        "pb": 6.16,
-        "main_net": 55348786,
-        "industry": "旅游及景区"
-      },
-      {
-        "code": "301575",
-        "name": "艾芬达",
-        "close": 34.9,
-        "change_pct": 1.9,
-        "huanshou": 14.97,
-        "liangbi": 2.49,
-        "pe_ttm": 38.8,
-        "pb": 2.94,
-        "main_net": 53778846,
-        "industry": "家居用品"
-      },
-      {
-        "code": "688235",
-        "name": "百济神州",
-        "close": 293.04,
-        "change_pct": 1.86,
-        "huanshou": 0.92,
-        "liangbi": 1.82,
-        "pe_ttm": 70.87,
-        "pb": 11.45,
-        "main_net": 53694097,
-        "industry": "化学制药"
-      },
-      {
-        "code": "300666",
-        "name": "江丰电子",
-        "close": 227.82,
-        "change_pct": 2.83,
-        "huanshou": 2.45,
-        "liangbi": 1.5,
-        "pe_ttm": 69.11,
-        "pb": 8.29,
-        "main_net": 52500311,
-        "industry": "半导体"
-      },
-      {
-        "code": "002369",
-        "name": "卓翼科技",
-        "close": 5.35,
-        "change_pct": 5.11,
-        "huanshou": 10.04,
-        "liangbi": 13.6,
-        "pe_ttm": -13.56,
-        "pb": 35.14,
-        "main_net": 52439126,
-        "industry": "消费电子"
-      },
-      {
-        "code": "002149",
-        "name": "西部材料",
-        "close": 31.54,
-        "change_pct": 0.29,
-        "huanshou": 3.6,
-        "liangbi": 2.35,
-        "pe_ttm": 171.95,
-        "pb": 3.02,
-        "main_net": 52435017,
-        "industry": "小金属"
-      },
-      {
-        "code": "002163",
-        "name": "海南发展",
-        "close": 6.75,
-        "change_pct": 9.93,
-        "huanshou": 3.82,
-        "liangbi": 6.25,
-        "pe_ttm": -33.44,
-        "pb": 10.65,
-        "main_net": 51621490,
-        "industry": "装修装饰Ⅱ"
-      },
-      {
-        "code": "301660",
-        "name": "粤芯半导-U",
-        "close": 29.41,
-        "change_pct": 3.7,
-        "huanshou": 8.19,
-        "liangbi": 2.47,
-        "pe_ttm": -42.17,
-        "pb": 11.97,
-        "main_net": 51606145,
-        "industry": "半导体"
-      },
-      {
-        "code": "688485",
-        "name": "九州一轨",
-        "close": 89.28,
-        "change_pct": 4.38,
-        "huanshou": 3.74,
-        "liangbi": 3.77,
-        "pe_ttm": 3550.89,
-        "pb": 10.06,
-        "main_net": 50278306,
-        "industry": "环境治理"
-      },
-      {
-        "code": "603061",
-        "name": "金海通",
-        "close": 236.7,
-        "change_pct": 3.66,
-        "huanshou": 2.63,
-        "liangbi": 2.01,
-        "pe_ttm": 54.87,
-        "pb": 10.5,
-        "main_net": 49506772,
-        "industry": "半导体"
-      },
-      {
-        "code": "002682",
-        "name": "龙洲股份",
-        "close": 4.15,
-        "change_pct": 10.08,
-        "huanshou": 4.89,
-        "liangbi": 7.33,
-        "pe_ttm": -3.91,
-        "pb": 5.09,
-        "main_net": 48857222,
-        "industry": "物流"
-      },
-      {
-        "code": "605188",
-        "name": "国光连锁",
-        "close": 11.07,
-        "change_pct": 10.04,
-        "huanshou": 1.67,
-        "liangbi": 2.32,
-        "pe_ttm": 370.04,
-        "pb": 4.56,
-        "main_net": 48747506,
-        "industry": "一般零售"
-      },
-      {
-        "code": "688120",
-        "name": "华海清科",
-        "close": 222.17,
-        "change_pct": 2.25,
-        "huanshou": 0.74,
-        "liangbi": 1,
-        "pe_ttm": 88.01,
-        "pb": 9.34,
-        "main_net": 48197114,
-        "industry": "半导体"
-      },
-      {
-        "code": "603163",
-        "name": "圣晖集成",
-        "close": 64.79,
-        "change_pct": 10,
-        "huanshou": 2.45,
-        "liangbi": 4.27,
-        "pe_ttm": 30.76,
-        "pb": 5.34,
-        "main_net": 47892945,
-        "industry": "专业工程"
-      },
-      {
-        "code": "603360",
-        "name": "百傲化学",
-        "close": 11.94,
-        "change_pct": 10.05,
-        "huanshou": 3.19,
-        "liangbi": 2.02,
-        "pe_ttm": 60.63,
-        "pb": 6.04,
-        "main_net": 47842053,
-        "industry": "农化制品"
-      },
-      {
-        "code": "603080",
-        "name": "新疆火炬",
-        "close": 32.42,
-        "change_pct": 10.01,
-        "huanshou": 12.64,
-        "liangbi": 3.43,
-        "pe_ttm": 23.15,
-        "pb": 2.78,
-        "main_net": 46613599,
-        "industry": "燃气Ⅱ"
-      },
-      {
-        "code": "688025",
-        "name": "杰普特",
-        "close": 340,
-        "change_pct": -0.58,
-        "huanshou": 1.73,
-        "liangbi": 1.74,
-        "pe_ttm": 64.26,
-        "pb": 11.38,
-        "main_net": 46122557,
-        "industry": "自动化设备"
-      },
-      {
-        "code": "600673",
-        "name": "东阳光",
-        "close": 21.92,
-        "change_pct": 0.64,
-        "huanshou": 0.36,
-        "liangbi": 1.94,
-        "pe_ttm": 8545.83,
-        "pb": 6.39,
-        "main_net": 46085989,
-        "industry": "综合Ⅱ"
-      },
-      {
-        "code": "000977",
-        "name": "浪潮信息",
-        "close": 47.57,
-        "change_pct": 0.72,
-        "huanshou": 0.9,
-        "liangbi": 1.68,
-        "pe_ttm": 14.36,
-        "pb": 2.74,
-        "main_net": 45146519,
-        "industry": "计算机设备"
-      },
-      {
-        "code": "003021",
-        "name": "兆威机电",
-        "close": 110.98,
-        "change_pct": 1.82,
-        "huanshou": 4.28,
-        "liangbi": 2.56,
-        "pe_ttm": 152.06,
-        "pb": 5.83,
-        "main_net": 43663006,
-        "industry": "电机Ⅱ"
-      },
-      {
-        "code": "688210",
-        "name": "统联精密",
-        "close": 30.82,
-        "change_pct": 18.13,
-        "huanshou": 10.4,
-        "liangbi": 11.19,
-        "pe_ttm": -44.66,
-        "pb": 4.14,
-        "main_net": 43628422,
-        "industry": "消费电子"
-      },
-      {
-        "code": "688729",
-        "name": "屹唐股份",
-        "close": 28.66,
-        "change_pct": 0.74,
-        "huanshou": 0.74,
-        "liangbi": 0.57,
-        "pe_ttm": 68.99,
-        "pb": 8.65,
-        "main_net": 43516616,
-        "industry": "半导体"
-      },
-      {
-        "code": "300217",
-        "name": "东方电热",
-        "close": 4.15,
-        "change_pct": -3.49,
-        "huanshou": 6.35,
-        "liangbi": 7.07,
-        "pe_ttm": 147.29,
-        "pb": 1.45,
-        "main_net": 43386478,
-        "industry": "家电零部件Ⅱ"
-      },
-      {
-        "code": "002145",
-        "name": "钛能化学",
-        "close": 4.04,
-        "change_pct": 4.66,
-        "huanshou": 1.42,
-        "liangbi": 4.23,
-        "pe_ttm": 25.01,
-        "pb": 1.16,
-        "main_net": 43265974,
-        "industry": "化学原料"
-      },
-      {
-        "code": "688185",
-        "name": "康希诺",
-        "close": 58.69,
-        "change_pct": 3.09,
-        "huanshou": 4.98,
-        "liangbi": 10.28,
-        "pe_ttm": 489.26,
-        "pb": 2.89,
-        "main_net": 43003210,
-        "industry": "生物制品"
-      },
-      {
-        "code": "000881",
-        "name": "中广核技",
-        "close": 6.88,
-        "change_pct": 10.08,
-        "huanshou": 3.87,
-        "liangbi": 13.77,
-        "pe_ttm": -17.82,
-        "pb": 1.34,
-        "main_net": 43001259,
-        "industry": "化学制品"
-      },
-      {
-        "code": "600418",
-        "name": "江淮汽车",
-        "close": 18.03,
-        "change_pct": 0.39,
-        "huanshou": 1.1,
-        "liangbi": 1.21,
-        "pe_ttm": -28.84,
-        "pb": 3.39,
-        "main_net": 42658097,
-        "industry": "商用车"
-      },
-      {
-        "code": "600549",
-        "name": "厦门钨业",
-        "close": 34.02,
-        "change_pct": 1.49,
-        "huanshou": 0.89,
-        "liangbi": 2.42,
-        "pe_ttm": 14.36,
-        "pb": 2.84,
-        "main_net": 42605734,
-        "industry": "小金属"
-      },
-      {
-        "code": "300757",
-        "name": "罗博特科",
-        "close": 248.34,
-        "change_pct": -1.3,
-        "huanshou": 2.01,
-        "liangbi": 1.69,
-        "pe_ttm": 640.94,
-        "pb": 7.48,
-        "main_net": 42436346,
-        "industry": "自动化设备"
-      },
-      {
-        "code": "301368",
-        "name": "丰立智能",
-        "close": 45.3,
-        "change_pct": 9.29,
-        "huanshou": 6.96,
-        "liangbi": 3.01,
-        "pe_ttm": -108.1,
-        "pb": 3.92,
-        "main_net": 42198904,
-        "industry": "通用设备"
-      },
-      {
-        "code": "603667",
-        "name": "五洲新春",
-        "close": 66.18,
-        "change_pct": 2.91,
-        "huanshou": 8.61,
-        "liangbi": 2,
-        "pe_ttm": 25.99,
-        "pb": 5.17,
-        "main_net": 42080992,
-        "industry": "通用设备"
-      },
-      {
-        "code": "300050",
-        "name": "世纪鼎利",
-        "close": 6.3,
-        "change_pct": 15.6,
-        "huanshou": 16.49,
-        "liangbi": 7.57,
-        "pe_ttm": 213.83,
-        "pb": 8.08,
-        "main_net": 42013702,
-        "industry": "通信服务"
-      },
-      {
-        "code": "688702",
-        "name": "盛科通信-U",
-        "close": 212.41,
-        "change_pct": 0.2,
-        "huanshou": 1.14,
-        "liangbi": 1.06,
-        "pe_ttm": -483.13,
-        "pb": 38.42,
-        "main_net": 41896850,
-        "industry": "半导体"
-      },
-      {
-        "code": "002916",
-        "name": "深南电路",
-        "close": 222.22,
-        "change_pct": 1.66,
-        "huanshou": 1.12,
-        "liangbi": 2.06,
-        "pe_ttm": 29.8,
-        "pb": 7.55,
-        "main_net": 41758399,
-        "industry": "元件"
-      },
-      {
-        "code": "002256",
-        "name": "兆新股份",
-        "close": 2.38,
-        "change_pct": 4.39,
-        "huanshou": 3.59,
-        "liangbi": 12.23,
-        "pe_ttm": 207.44,
-        "pb": 3.56,
-        "main_net": 41380239,
-        "industry": "电力"
-      },
-      {
-        "code": "600637",
-        "name": "东方明珠",
-        "close": 8.14,
-        "change_pct": 2.13,
-        "huanshou": 1.01,
-        "liangbi": 1.35,
-        "pe_ttm": 58.09,
-        "pb": 0.92,
-        "main_net": 41377831,
-        "industry": "电视广播Ⅱ"
-      },
-      {
-        "code": "300667",
-        "name": "必创科技",
-        "close": 17.2,
-        "change_pct": 13.76,
-        "huanshou": 11.85,
-        "liangbi": 13.87,
-        "pe_ttm": -49.98,
-        "pb": 3.32,
-        "main_net": 41295486,
-        "industry": "通用设备"
-      },
-      {
-        "code": "688249",
-        "name": "晶合集成",
-        "close": 27.68,
-        "change_pct": 2.4,
-        "huanshou": 0.59,
-        "liangbi": 1.69,
-        "pe_ttm": 98.43,
-        "pb": 2.14,
-        "main_net": 41059954,
-        "industry": "半导体"
-      },
-      {
-        "code": "002142",
-        "name": "宁波银行",
-        "close": 34.61,
-        "change_pct": 0.09,
-        "huanshou": 0.17,
-        "liangbi": 1.66,
-        "pe_ttm": 7.13,
-        "pb": 0.93,
-        "main_net": 40213702,
+        "main_net": 58697562,
         "industry": "银行Ⅱ"
       },
       {
@@ -3046,31 +2542,499 @@
         "name": "捷顺科技",
         "close": 8.2,
         "change_pct": 10.07,
-        "huanshou": 3.97,
-        "liangbi": 15.65,
+        "huanshou": 5.04,
+        "liangbi": 18.36,
         "pe_ttm": 93.6,
         "pb": 2.2,
-        "main_net": 39462362,
+        "main_net": 58606237,
         "industry": "IT服务Ⅱ"
+      },
+      {
+        "code": "300709",
+        "name": "精研科技",
+        "close": 39.77,
+        "change_pct": 8.84,
+        "huanshou": 12.64,
+        "liangbi": 8.05,
+        "pe_ttm": 205.04,
+        "pb": 3.15,
+        "main_net": 58382415,
+        "industry": "消费电子"
+      },
+      {
+        "code": "301660",
+        "name": "粤芯半导-U",
+        "close": 29.28,
+        "change_pct": 3.24,
+        "huanshou": 8.72,
+        "liangbi": 2.43,
+        "pe_ttm": -41.99,
+        "pb": 11.92,
+        "main_net": 58081147,
+        "industry": "半导体"
+      },
+      {
+        "code": "688235",
+        "name": "百济神州",
+        "close": 291.32,
+        "change_pct": 1.26,
+        "huanshou": 0.97,
+        "liangbi": 1.78,
+        "pe_ttm": 70.45,
+        "pb": 11.38,
+        "main_net": 57835191,
+        "industry": "化学制药"
+      },
+      {
+        "code": "000796",
+        "name": "凯撒旅业",
+        "close": 3.38,
+        "change_pct": 10.1,
+        "huanshou": 3.33,
+        "liangbi": 3.49,
+        "pe_ttm": 156.35,
+        "pb": 6.16,
+        "main_net": 55961918,
+        "industry": "旅游及景区"
+      },
+      {
+        "code": "301575",
+        "name": "艾芬达",
+        "close": 34.61,
+        "change_pct": 1.05,
+        "huanshou": 15.27,
+        "liangbi": 2.35,
+        "pe_ttm": 38.48,
+        "pb": 2.92,
+        "main_net": 54685741,
+        "industry": "家居用品"
+      },
+      {
+        "code": "002149",
+        "name": "西部材料",
+        "close": 31.41,
+        "change_pct": -0.13,
+        "huanshou": 3.7,
+        "liangbi": 2.23,
+        "pe_ttm": 171.24,
+        "pb": 3.01,
+        "main_net": 54274109,
+        "industry": "小金属"
+      },
+      {
+        "code": "300666",
+        "name": "江丰电子",
+        "close": 226.5,
+        "change_pct": 2.23,
+        "huanshou": 2.55,
+        "liangbi": 1.44,
+        "pe_ttm": 68.71,
+        "pb": 8.24,
+        "main_net": 54068724,
+        "industry": "半导体"
+      },
+      {
+        "code": "002369",
+        "name": "卓翼科技",
+        "close": 5.34,
+        "change_pct": 4.91,
+        "huanshou": 10.12,
+        "liangbi": 12.67,
+        "pe_ttm": -13.54,
+        "pb": 35.08,
+        "main_net": 52439126,
+        "industry": "消费电子"
+      },
+      {
+        "code": "002163",
+        "name": "海南发展",
+        "close": 6.75,
+        "change_pct": 9.93,
+        "huanshou": 3.84,
+        "liangbi": 5.71,
+        "pe_ttm": -33.44,
+        "pb": 10.65,
+        "main_net": 51948190,
+        "industry": "装修装饰Ⅱ"
+      },
+      {
+        "code": "688485",
+        "name": "九州一轨",
+        "close": 88.09,
+        "change_pct": 2.99,
+        "huanshou": 3.79,
+        "liangbi": 3.54,
+        "pe_ttm": 3503.56,
+        "pb": 9.93,
+        "main_net": 51655953,
+        "industry": "环境治理"
+      },
+      {
+        "code": "603360",
+        "name": "百傲化学",
+        "close": 11.94,
+        "change_pct": 10.05,
+        "huanshou": 3.23,
+        "liangbi": 1.85,
+        "pe_ttm": 60.63,
+        "pb": 6.04,
+        "main_net": 50840187,
+        "industry": "农化制品"
+      },
+      {
+        "code": "688120",
+        "name": "华海清科",
+        "close": 222.39,
+        "change_pct": 2.35,
+        "huanshou": 0.76,
+        "liangbi": 0.95,
+        "pe_ttm": 88.1,
+        "pb": 9.35,
+        "main_net": 49893123,
+        "industry": "半导体"
+      },
+      {
+        "code": "002682",
+        "name": "龙洲股份",
+        "close": 4.15,
+        "change_pct": 10.08,
+        "huanshou": 4.96,
+        "liangbi": 6.88,
+        "pe_ttm": -3.91,
+        "pb": 5.09,
+        "main_net": 49615842,
+        "industry": "物流"
+      },
+      {
+        "code": "603809",
+        "name": "豪能股份",
+        "close": 9.89,
+        "change_pct": 6.34,
+        "huanshou": 3.33,
+        "liangbi": 2.08,
+        "pe_ttm": 37.83,
+        "pb": 2.42,
+        "main_net": 49384369,
+        "industry": "汽车零部件"
+      },
+      {
+        "code": "605188",
+        "name": "国光连锁",
+        "close": 11.07,
+        "change_pct": 10.04,
+        "huanshou": 1.68,
+        "liangbi": 2.11,
+        "pe_ttm": 370.04,
+        "pb": 4.56,
+        "main_net": 49056359,
+        "industry": "一般零售"
+      },
+      {
+        "code": "002916",
+        "name": "深南电路",
+        "close": 221.21,
+        "change_pct": 1.19,
+        "huanshou": 1.15,
+        "liangbi": 1.96,
+        "pe_ttm": 29.67,
+        "pb": 7.52,
+        "main_net": 48816098,
+        "industry": "元件"
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "close": 32.42,
+        "change_pct": 10.01,
+        "huanshou": 12.74,
+        "liangbi": 3.25,
+        "pe_ttm": 23.15,
+        "pb": 2.78,
+        "main_net": 48127832,
+        "industry": "燃气Ⅱ"
+      },
+      {
+        "code": "603163",
+        "name": "圣晖集成",
+        "close": 64.79,
+        "change_pct": 10,
+        "huanshou": 2.46,
+        "liangbi": 3.91,
+        "pe_ttm": 30.76,
+        "pb": 5.34,
+        "main_net": 47983651,
+        "industry": "专业工程"
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "close": 65.82,
+        "change_pct": 2.35,
+        "huanshou": 8.81,
+        "liangbi": 1.9,
+        "pe_ttm": 25.85,
+        "pb": 5.14,
+        "main_net": 46926160,
+        "industry": "通用设备"
+      },
+      {
+        "code": "600673",
+        "name": "东阳光",
+        "close": 21.82,
+        "change_pct": 0.18,
+        "huanshou": 0.37,
+        "liangbi": 1.86,
+        "pe_ttm": 8506.85,
+        "pb": 6.36,
+        "main_net": 46195033,
+        "industry": "综合Ⅱ"
       },
       {
         "code": "601857",
         "name": "中国石油",
-        "close": 12.26,
-        "change_pct": 1.32,
+        "close": 12.29,
+        "change_pct": 1.57,
         "huanshou": 0.03,
-        "liangbi": 1.46,
-        "pe_ttm": 12.11,
-        "pb": 1.37,
-        "main_net": 39235714,
+        "liangbi": 1.43,
+        "pe_ttm": 12.14,
+        "pb": 1.38,
+        "main_net": 46143275,
         "industry": "炼化及贸易"
+      },
+      {
+        "code": "003021",
+        "name": "兆威机电",
+        "close": 109.2,
+        "change_pct": 0.18,
+        "huanshou": 4.43,
+        "liangbi": 2.45,
+        "pe_ttm": 149.62,
+        "pb": 5.74,
+        "main_net": 46043178,
+        "industry": "电机Ⅱ"
+      },
+      {
+        "code": "688185",
+        "name": "康希诺",
+        "close": 58.41,
+        "change_pct": 2.6,
+        "huanshou": 5.09,
+        "liangbi": 9.72,
+        "pe_ttm": 486.93,
+        "pb": 2.87,
+        "main_net": 45301810,
+        "industry": "生物制品"
+      },
+      {
+        "code": "000977",
+        "name": "浪潮信息",
+        "close": 47.35,
+        "change_pct": 0.25,
+        "huanshou": 0.94,
+        "liangbi": 1.62,
+        "pe_ttm": 14.3,
+        "pb": 2.73,
+        "main_net": 45079098,
+        "industry": "计算机设备"
+      },
+      {
+        "code": "688729",
+        "name": "屹唐股份",
+        "close": 28.58,
+        "change_pct": 0.46,
+        "huanshou": 0.77,
+        "liangbi": 0.53,
+        "pe_ttm": 68.79,
+        "pb": 8.62,
+        "main_net": 44705134,
+        "industry": "半导体"
+      },
+      {
+        "code": "603061",
+        "name": "金海通",
+        "close": 234.34,
+        "change_pct": 2.62,
+        "huanshou": 2.83,
+        "liangbi": 2,
+        "pe_ttm": 54.33,
+        "pb": 10.4,
+        "main_net": 44280949,
+        "industry": "半导体"
+      },
+      {
+        "code": "688025",
+        "name": "杰普特",
+        "close": 339.01,
+        "change_pct": -0.87,
+        "huanshou": 1.8,
+        "liangbi": 1.68,
+        "pe_ttm": 64.07,
+        "pb": 11.34,
+        "main_net": 44005186,
+        "industry": "自动化设备"
+      },
+      {
+        "code": "000881",
+        "name": "中广核技",
+        "close": 6.88,
+        "change_pct": 10.08,
+        "huanshou": 3.88,
+        "liangbi": 12.73,
+        "pe_ttm": -17.82,
+        "pb": 1.34,
+        "main_net": 43374843,
+        "industry": "化学制品"
+      },
+      {
+        "code": "002145",
+        "name": "钛能化学",
+        "close": 4.04,
+        "change_pct": 4.66,
+        "huanshou": 1.47,
+        "liangbi": 4.05,
+        "pe_ttm": 25.01,
+        "pb": 1.16,
+        "main_net": 43322771,
+        "industry": "化学原料"
+      },
+      {
+        "code": "300667",
+        "name": "必创科技",
+        "close": 17.26,
+        "change_pct": 14.15,
+        "huanshou": 12.02,
+        "liangbi": 13,
+        "pe_ttm": -50.16,
+        "pb": 3.33,
+        "main_net": 42550262,
+        "industry": "通用设备"
+      },
+      {
+        "code": "600637",
+        "name": "东方明珠",
+        "close": 8.11,
+        "change_pct": 1.76,
+        "huanshou": 1.04,
+        "liangbi": 1.28,
+        "pe_ttm": 57.87,
+        "pb": 0.92,
+        "main_net": 41943134,
+        "industry": "电视广播Ⅱ"
+      },
+      {
+        "code": "002256",
+        "name": "兆新股份",
+        "close": 2.38,
+        "change_pct": 4.39,
+        "huanshou": 3.64,
+        "liangbi": 11.47,
+        "pe_ttm": 207.44,
+        "pb": 3.56,
+        "main_net": 41850289,
+        "industry": "电力"
+      },
+      {
+        "code": "601398",
+        "name": "工商银行",
+        "close": 8.69,
+        "change_pct": 0,
+        "huanshou": 0.06,
+        "liangbi": 1.46,
+        "pe_ttm": 8.06,
+        "pb": 0.78,
+        "main_net": 41749264,
+        "industry": "银行Ⅱ"
+      },
+      {
+        "code": "301368",
+        "name": "丰立智能",
+        "close": 44.63,
+        "change_pct": 7.67,
+        "huanshou": 7.18,
+        "liangbi": 2.87,
+        "pe_ttm": -106.5,
+        "pb": 3.86,
+        "main_net": 41148283,
+        "industry": "通用设备"
+      },
+      {
+        "code": "688249",
+        "name": "晶合集成",
+        "close": 27.6,
+        "change_pct": 2.11,
+        "huanshou": 0.6,
+        "liangbi": 1.58,
+        "pe_ttm": 98.14,
+        "pb": 2.14,
+        "main_net": 41047583,
+        "industry": "半导体"
+      },
+      {
+        "code": "600549",
+        "name": "厦门钨业",
+        "close": 33.9,
+        "change_pct": 1.13,
+        "huanshou": 0.93,
+        "liangbi": 2.33,
+        "pe_ttm": 14.31,
+        "pb": 2.83,
+        "main_net": 41040319,
+        "industry": "小金属"
+      },
+      {
+        "code": "002142",
+        "name": "宁波银行",
+        "close": 34.64,
+        "change_pct": 0.17,
+        "huanshou": 0.17,
+        "liangbi": 1.56,
+        "pe_ttm": 7.14,
+        "pb": 0.93,
+        "main_net": 40836461,
+        "industry": "银行Ⅱ"
+      },
+      {
+        "code": "688702",
+        "name": "盛科通信-U",
+        "close": 211.51,
+        "change_pct": -0.22,
+        "huanshou": 1.19,
+        "liangbi": 1.02,
+        "pe_ttm": -481.08,
+        "pb": 38.26,
+        "main_net": 40445271,
+        "industry": "半导体"
+      },
+      {
+        "code": "688210",
+        "name": "统联精密",
+        "close": 30.73,
+        "change_pct": 17.78,
+        "huanshou": 10.68,
+        "liangbi": 10.62,
+        "pe_ttm": -44.53,
+        "pb": 4.13,
+        "main_net": 40120095,
+        "industry": "消费电子"
+      },
+      {
+        "code": "601766",
+        "name": "中国中车",
+        "close": 6.84,
+        "change_pct": 1.48,
+        "huanshou": 0.15,
+        "liangbi": 0.91,
+        "pe_ttm": 14.49,
+        "pb": 1.14,
+        "main_net": 39243852,
+        "industry": "轨交设备Ⅱ"
       }
     ]
   },
   "breadth": {
-    "up": 3429,
-    "down": 1560,
-    "flat": 306
+    "up": 2694,
+    "down": 2262,
+    "flat": 339
   },
   "breadthCross": null,
   "ztDerived": null,
@@ -3081,15 +3045,15 @@
     "degradations": []
   },
   "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-18 10:00",
+  "prevCapturedAtBJ": "2026-12-18 10:30",
   "prevPools": {
-    "zt": 33,
+    "zt": 40,
     "zb": 11,
-    "seal_pct": 75
+    "seal_pct": 78.4
   },
   "rolling": {
-    "generatedAtBJ": "2026-12-18 10:30",
-    "minutes_to_close": 270,
+    "generatedAtBJ": "2026-12-18 10:35",
+    "minutes_to_close": 265,
     "trend_pool_mode": "trend",
     "streak_pool": [
       {
@@ -3099,7 +3063,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 1,
-        "seal_amount": 270843059,
+        "seal_amount": 269716511,
         "themes": [
           "照明设备Ⅱ"
         ],
@@ -3119,7 +3083,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +25322 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +25456 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3160,8 +3124,8 @@
         "board": "shb",
         "boardLabel": "沪市主板",
         "score": null,
-        "streak_score": 0.73,
-        "seal_amount": 83306279,
+        "streak_score": 0.74,
+        "seal_amount": 68227454,
         "themes": [
           "专用设备"
         ],
@@ -3181,7 +3145,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +8448 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +8834 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3223,7 +3187,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 0.72,
-        "seal_amount": 171855104,
+        "seal_amount": 136595268,
         "themes": [
           "物流"
         ],
@@ -3243,73 +3207,11 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +7418 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +7766 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
             "trigger_condition": "高开 >2% 或放量突破昨收上沿（001317，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "连板池盘中口径（封板/炸板状态随时变化，抓取时点实时值）",
-          "连板高度越高，晋级失败风险越大（断板负反馈）"
-        ]
-      },
-      {
-        "code": "603051",
-        "name": "鹿山新材",
-        "board": "shb",
-        "boardLabel": "沪市主板",
-        "score": null,
-        "streak_score": 0.71,
-        "seal_amount": 114077044,
-        "themes": [
-          "化学制品"
-        ],
-        "selection_reason": "2 连板",
-        "intraday_chg": 9.99,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": -252.59,
-          "pb": 3.4,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +7209 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（603051，即时轨实时价判定）",
             "position_ratio": 0,
             "stop_loss": -0.08,
             "take_profit": 0.16,
@@ -3347,7 +3249,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 0.67,
-        "seal_amount": 88434832,
+        "seal_amount": 88350896,
         "themes": [
           "化学制品"
         ],
@@ -3367,7 +3269,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +4300 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +4337 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3405,124 +3307,6 @@
     ],
     "trend_pool": [
       {
-        "code": "600641",
-        "name": "先导基电",
-        "board": "shb",
-        "boardLabel": "沪市主板",
-        "score": 0.66,
-        "themes": [
-          "半导体"
-        ],
-        "selection_reason": "量比 3.16",
-        "intraday_chg": 4.33,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": -220.78,
-          "pb": 3.74,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +15440 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（600641，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
-        ]
-      },
-      {
-        "code": "300456",
-        "name": "赛微电子",
-        "board": "gem",
-        "boardLabel": "创业板",
-        "score": 0.66,
-        "themes": [
-          "半导体"
-        ],
-        "selection_reason": "量比 4.32",
-        "intraday_chg": 4.06,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": 11.27,
-          "pb": 2.54,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +9753 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（300456，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
-        ]
-      },
-      {
         "code": "002369",
         "name": "卓翼科技",
         "board": "szb",
@@ -3531,14 +3315,14 @@
         "themes": [
           "消费电子"
         ],
-        "selection_reason": "量比 13.6",
-        "intraday_chg": 5.11,
+        "selection_reason": "量比 12.67",
+        "intraday_chg": 4.91,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": -13.56,
-          "pb": 35.14,
+          "pe": -13.54,
+          "pb": 35.08,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3586,18 +3370,18 @@
         "name": "华虹宏力",
         "board": "star",
         "boardLabel": "科创板",
-        "score": 0.6,
+        "score": 0.63,
         "themes": [
           "半导体"
         ],
-        "selection_reason": "量比 3.06",
-        "intraday_chg": 6.88,
+        "selection_reason": "量比 2.87",
+        "intraday_chg": 6.61,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": 295.04,
-          "pb": 8.3,
+          "pe": 294.28,
+          "pb": 8.28,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3606,7 +3390,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +42898 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +42226 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3650,7 +3434,7 @@
         "themes": [
           "电力"
         ],
-        "selection_reason": "量比 12.23",
+        "selection_reason": "量比 11.47",
         "intraday_chg": 4.39,
         "fundamentals": {
           "roe": null,
@@ -3666,7 +3450,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +4138 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +4185 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3701,22 +3485,22 @@
         ]
       },
       {
-        "code": "688783",
-        "name": "西安奕材-U",
-        "board": "star",
-        "boardLabel": "科创板",
+        "code": "300456",
+        "name": "赛微电子",
+        "board": "gem",
+        "boardLabel": "创业板",
         "score": 0.54,
         "themes": [
           "半导体"
         ],
-        "selection_reason": "量比 2.98",
-        "intraday_chg": 3.78,
+        "selection_reason": "量比 4.09",
+        "intraday_chg": 3.29,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": -2184.71,
-          "pb": 5.02,
+          "pe": 11.18,
+          "pb": 2.52,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3725,11 +3509,70 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +10000 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +9752 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（688783，即时轨实时价判定）",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（300456，即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": -0.08,
+            "take_profit": 0.16,
+            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
+            "script_source": "template"
+          },
+          {
+            "name": "B",
+            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": null,
+            "take_profit": null,
+            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
+            "script_source": "template"
+          },
+          {
+            "name": "C",
+            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
+            "position_ratio": 0,
+            "stop_loss": -0.05,
+            "take_profit": null,
+            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
+            "script_source": "template"
+          }
+        ],
+        "risks": [
+          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
+        ]
+      },
+      {
+        "code": "600641",
+        "name": "先导基电",
+        "board": "shb",
+        "boardLabel": "沪市主板",
+        "score": 0.52,
+        "themes": [
+          "半导体"
+        ],
+        "selection_reason": "量比 3.07",
+        "intraday_chg": 3.45,
+        "fundamentals": {
+          "roe": null,
+          "revenue_growth": null,
+          "net_profit_growth": null,
+          "pe": -218.92,
+          "pb": 3.71,
+          "peg": null,
+          "market_cap": null,
+          "moat_note": null
+        },
+        "data_completeness": {
+          "level": "full",
+          "missing": []
+        },
+        "fund_flow_note": "主力净流入 +15343 万（东财 push2 盘中实时）",
+        "scripts": [
+          {
+            "name": "A",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（600641，即时轨实时价判定）",
             "position_ratio": 0,
             "stop_loss": -0.08,
             "take_profit": 0.16,
@@ -3764,11 +3607,11 @@
         "name": "钛能化学",
         "board": "szb",
         "boardLabel": "深市主板",
-        "score": 0.53,
+        "score": 0.52,
         "themes": [
           "化学原料"
         ],
-        "selection_reason": "量比 4.23",
+        "selection_reason": "量比 4.05",
         "intraday_chg": 4.66,
         "fundamentals": {
           "roe": null,
@@ -3784,7 +3627,7 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +4327 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +4332 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3819,22 +3662,22 @@
         ]
       },
       {
-        "code": "301660",
-        "name": "粤芯半导-U",
-        "board": "gem",
-        "boardLabel": "创业板",
+        "code": "000710",
+        "name": "贝瑞基因",
+        "board": "szb",
+        "boardLabel": "深市主板",
         "score": 0.48,
         "themes": [
-          "半导体"
+          "医疗服务"
         ],
-        "selection_reason": "量比 2.47",
-        "intraday_chg": 3.7,
+        "selection_reason": "量比 13.46",
+        "intraday_chg": 6.2,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": -42.17,
-          "pb": 11.97,
+          "pe": -13.01,
+          "pb": 2.36,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3843,7 +3686,66 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +5161 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +9439 万（东财 push2 盘中实时）",
+        "scripts": [
+          {
+            "name": "A",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（000710，即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": -0.08,
+            "take_profit": 0.16,
+            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
+            "script_source": "template"
+          },
+          {
+            "name": "B",
+            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": null,
+            "take_profit": null,
+            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
+            "script_source": "template"
+          },
+          {
+            "name": "C",
+            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
+            "position_ratio": 0,
+            "stop_loss": -0.05,
+            "take_profit": null,
+            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
+            "script_source": "template"
+          }
+        ],
+        "risks": [
+          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
+        ]
+      },
+      {
+        "code": "301660",
+        "name": "粤芯半导-U",
+        "board": "gem",
+        "boardLabel": "创业板",
+        "score": 0.41,
+        "themes": [
+          "半导体"
+        ],
+        "selection_reason": "量比 2.43",
+        "intraday_chg": 3.24,
+        "fundamentals": {
+          "roe": null,
+          "revenue_growth": null,
+          "net_profit_growth": null,
+          "pe": -41.99,
+          "pb": 11.92,
+          "peg": null,
+          "market_cap": null,
+          "moat_note": null
+        },
+        "data_completeness": {
+          "level": "full",
+          "missing": []
+        },
+        "fund_flow_note": "主力净流入 +5808 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
@@ -3878,22 +3780,22 @@
         ]
       },
       {
-        "code": "688485",
-        "name": "九州一轨",
-        "board": "star",
-        "boardLabel": "科创板",
-        "score": 0.47,
+        "code": "002017",
+        "name": "东信和平",
+        "board": "szb",
+        "boardLabel": "深市主板",
+        "score": 0.4,
         "themes": [
-          "环境治理"
+          "通信设备"
         ],
-        "selection_reason": "量比 3.77",
-        "intraday_chg": 4.38,
+        "selection_reason": "量比 2.24",
+        "intraday_chg": 4.17,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": 3550.89,
-          "pb": 10.06,
+          "pe": 58.96,
+          "pb": 5.47,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3902,11 +3804,11 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +5028 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +7081 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（688485，即时轨实时价判定）",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（002017，即时轨实时价判定）",
             "position_ratio": 0,
             "stop_loss": -0.08,
             "take_profit": 0.16,
@@ -3937,22 +3839,22 @@
         ]
       },
       {
-        "code": "603061",
-        "name": "金海通",
+        "code": "601086",
+        "name": "国芳集团",
         "board": "shb",
         "boardLabel": "沪市主板",
-        "score": 0.44,
+        "score": 0.38,
         "themes": [
-          "半导体"
+          "一般零售"
         ],
-        "selection_reason": "量比 2.01",
-        "intraday_chg": 3.66,
+        "selection_reason": "量比 2.45",
+        "intraday_chg": 4.23,
         "fundamentals": {
           "roe": null,
           "revenue_growth": null,
           "net_profit_growth": null,
-          "pe": 54.87,
-          "pb": 10.5,
+          "pe": 71.94,
+          "pb": 4.48,
           "peg": null,
           "market_cap": null,
           "moat_note": null
@@ -3961,11 +3863,11 @@
           "level": "full",
           "missing": []
         },
-        "fund_flow_note": "主力净流入 +4951 万（东财 push2 盘中实时）",
+        "fund_flow_note": "主力净流入 +5950 万（东财 push2 盘中实时）",
         "scripts": [
           {
             "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（603061，即时轨实时价判定）",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（601086，即时轨实时价判定）",
             "position_ratio": 0,
             "stop_loss": -0.08,
             "take_profit": 0.16,
@@ -3996,20 +3898,20 @@
         ]
       }
     ],
-    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 48 只黑名单；扫 100 只，剔除——带外 45 / 量比不足 2 / 已涨停 29 / 跌停 0 / 昨日涨停 1 / 净流出或无源 0 / 字段缺失 0；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
-    "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 12 只，宇宙在榜 7 只，剔除——一字 2 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
+    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 48 只黑名单；扫 100 只，剔除——带外 55 / 量比不足 1 / 已涨停 25 / 跌停 0 / 昨日涨停 2 / 净流出或无源 0 / 字段缺失 0；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
+    "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 11 只，宇宙在榜 6 只，剔除——一字 2 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
     "emotion": {
       "date": "20261218",
-      "emotion": "震荡",
-      "score": 38,
+      "emotion": "退潮",
+      "score": 34,
       "metrics": {
-        "limit_up_count": 40,
-        "continuous_count": 12,
-        "broken_rate": 0.4,
+        "limit_up_count": 37,
+        "continuous_count": 11,
+        "broken_rate": 0.4324,
         "max_board": 3,
-        "theme_concentration": 0.075,
-        "theme_top": "化学制药",
-        "hard_board_rate": 0.6,
+        "theme_concentration": 0.0541,
+        "theme_top": "消费电子",
+        "hard_board_rate": 0.5676,
         "zbc_unknown": 0
       }
     }
