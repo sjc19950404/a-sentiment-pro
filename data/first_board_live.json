@@ -1,7 +1,7 @@
 {
- "at": "2026-12-18T07:00:02.077Z",
- "bj": "15:00",
- "session": "trading",
+ "at": "2026-12-18T07:30:02.050Z",
+ "bj": "15:30",
+ "session": "offhours",
  "dataDate": "2026-12-18",
  "prevDate": "20261217",
  "pool": 37,
@@ -68,8 +68,8 @@
   {
    "code": "603400",
    "name": "华之杰",
-   "chg": 6.95,
-   "last": 41.99,
+   "chg": 6.29,
+   "last": 41.73,
    "high": 42.2,
    "limitPrice": 43.19,
    "status": "approaching",
@@ -78,8 +78,8 @@
   {
    "code": "002268",
    "name": "电科网安",
-   "chg": 5.61,
-   "last": 27.48,
+   "chg": 5.96,
+   "last": 27.57,
    "high": 28.6,
    "limitPrice": 28.62,
    "status": "approaching",
@@ -216,22 +216,22 @@
    "qDate": "2026-12-18"
   },
   {
-   "code": "600776",
-   "name": "东方通信",
-   "chg": 2.22,
-   "last": 12.45,
-   "high": 12.65,
-   "limitPrice": 13.4,
-   "status": "idle",
-   "qDate": "2026-12-18"
-  },
-  {
    "code": "600444",
    "name": "国机通用",
    "chg": 2.18,
    "last": 14.09,
    "high": 15.1,
    "limitPrice": 15.17,
+   "status": "idle",
+   "qDate": "2026-12-18"
+  },
+  {
+   "code": "600776",
+   "name": "东方通信",
+   "chg": 2.13,
+   "last": 12.44,
+   "high": 12.65,
+   "limitPrice": 13.4,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -246,30 +246,30 @@
    "qDate": "2026-12-18"
   },
   {
-   "code": "002197",
-   "name": "证通电子",
-   "chg": -0.44,
-   "last": 8.96,
-   "high": 9.45,
-   "limitPrice": 9.9,
-   "status": "idle",
-   "qDate": "2026-12-18"
-  },
-  {
    "code": "002935",
    "name": "天奥电子",
-   "chg": -0.47,
-   "last": 14.79,
+   "chg": -0.4,
+   "last": 14.8,
    "high": 15.29,
    "limitPrice": 16.35,
    "status": "idle",
    "qDate": "2026-12-18"
   },
   {
+   "code": "002197",
+   "name": "证通电子",
+   "chg": -0.78,
+   "last": 8.93,
+   "high": 9.45,
+   "limitPrice": 9.9,
+   "status": "idle",
+   "qDate": "2026-12-18"
+  },
+  {
    "code": "001382",
    "name": "新亚电缆",
-   "chg": -0.71,
-   "last": 15.43,
+   "chg": -0.9,
+   "last": 15.4,
    "high": 16.8,
    "limitPrice": 17.09,
    "status": "idle",
@@ -358,10 +358,20 @@
   {
    "code": "002881",
    "name": "美格智能",
-   "chg": -6.83,
-   "last": 40.11,
+   "chg": -6.78,
+   "last": 40.13,
    "high": 43.13,
    "limitPrice": 47.36,
+   "status": "idle",
+   "qDate": "2026-12-18"
+  },
+  {
+   "code": "920876",
+   "name": "慧为智能",
+   "chg": -9.62,
+   "last": 17.39,
+   "high": 20,
+   "limitPrice": 25.01,
    "status": "idle",
    "qDate": "2026-12-18"
   },
@@ -372,16 +382,6 @@
    "last": 71.87,
    "high": 80.07,
    "limitPrice": 87.85,
-   "status": "idle",
-   "qDate": "2026-12-18"
-  },
-  {
-   "code": "920876",
-   "name": "慧为智能",
-   "chg": -10.91,
-   "last": 17.14,
-   "high": 20,
-   "limitPrice": 25.01,
    "status": "idle",
    "qDate": "2026-12-18"
   }
