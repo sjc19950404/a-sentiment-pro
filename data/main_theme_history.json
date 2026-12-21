@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generatedAt": "2026-12-18T13:12:19.356Z",
-  "days": 46,
-  "theme_days": 61,
+  "generatedAt": "2026-12-21T10:40:14.748Z",
+  "days": 47,
+  "theme_days": 63,
   "strength_dist": {
-   "强主线": 17,
-   "弱主线": 29,
+   "强主线": 18,
+   "弱主线": 30,
    "绝对主线": 15
   },
   "rotation_days": 15,
@@ -1500,6 +1500,46 @@
    ],
    "rotation": false,
    "prev_main_theme": null
+  },
+  {
+   "date": "20261221",
+   "main_themes": [
+    {
+     "name": "IT服务Ⅱ",
+     "zt_count": 8,
+     "lb_count": 1,
+     "avg_fund": 101386964,
+     "stocks": [
+      "002368",
+      "300674",
+      "603171",
+      "600536",
+      "600797",
+      "605398",
+      "000555",
+      "600446"
+     ],
+     "strength": "强主线",
+     "consecutive_days": 1,
+     "is_continuous": false
+    },
+    {
+     "name": "通信设备",
+     "zt_count": 3,
+     "lb_count": 1,
+     "avg_fund": 274479397,
+     "stocks": [
+      "002583",
+      "002491",
+      "002104"
+     ],
+     "strength": "弱主线",
+     "consecutive_days": 2,
+     "is_continuous": false
+    }
+   ],
+   "rotation": false,
+   "prev_main_theme": "通信设备"
   }
  ]
 }

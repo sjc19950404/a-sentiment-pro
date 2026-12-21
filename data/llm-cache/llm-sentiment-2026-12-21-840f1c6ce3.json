@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-21",
+ "hash": "840f1c6ce3",
+ "cachedAt": "2026-12-21T10:32:08.416Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应较低，题材动量活跃。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "中重科技",
+    "tone": "positive",
+    "note": "人形机器人概念股表现强劲，带动市场情绪。"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST西王",
+    "tone": "positive",
+    "note": "资金占用清偿和跨境电商概念助力股价上涨。"
+   },
+   {
+    "type": "政策",
+    "target": "贵州国资",
+    "tone": "positive",
+    "note": "贵州国资概念股新晋活跃，市场关注政策支持。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人概念",
+    "tone": "positive",
+    "note": "机器人概念股新晋活跃，行业前景被看好。"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体材料",
+    "tone": "positive",
+    "note": "半导体材料概念股新晋活跃，行业需求增长。"
+   },
+   {
+    "type": "行业催化",
+    "target": "汽车电子",
+    "tone": "positive",
+    "note": "汽车电子概念股新晋活跃，汽车行业升级推动。"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全概念股表现活跃，市场对信息安全重视。"
+   },
+   {
+    "type": "行业催化",
+    "target": "金融科技",
+    "tone": "positive",
+    "note": "金融科技概念股表现强劲，科技金融融合趋势明显。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

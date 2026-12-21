@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-18",
- "generatedAt": "2026-12-18T21:02:03.699+08:00",
+ "asOfDate": "2026-12-21",
+ "generatedAt": "2026-12-21T18:32:08.417+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.3,
- "confidence": 0.8,
- "reason": "市场整体情绪偏向中性，涨停家数多于跌停家数，但炸板率较高，显示市场情绪波动。",
+ "sentiment": 0.8,
+ "confidence": 0.9,
+ "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应较低，题材动量活跃。",
  "events": [
   {
-   "type": "增持",
-   "target": "*ST利源",
+   "type": "业绩预告",
+   "target": "中重科技",
    "tone": "positive",
-   "note": "控股股东增持提振股价"
+   "note": "人形机器人概念股表现强劲，带动市场情绪。"
+  },
+  {
+   "type": "高管变动",
+   "target": "ST西王",
+   "tone": "positive",
+   "note": "资金占用清偿和跨境电商概念助力股价上涨。"
+  },
+  {
+   "type": "政策",
+   "target": "贵州国资",
+   "tone": "positive",
+   "note": "贵州国资概念股新晋活跃，市场关注政策支持。"
   },
   {
    "type": "行业催化",
-   "target": "半导体",
+   "target": "机器人概念",
    "tone": "positive",
-   "note": "半导体相关股票表现活跃"
+   "note": "机器人概念股新晋活跃，行业前景被看好。"
   },
   {
    "type": "行业催化",
-   "target": "电力",
+   "target": "半导体材料",
    "tone": "positive",
-   "note": "电力相关股票因寒潮和热电联产等因素上涨"
+   "note": "半导体材料概念股新晋活跃，行业需求增长。"
   },
   {
    "type": "行业催化",
-   "target": "新能源",
+   "target": "汽车电子",
    "tone": "positive",
-   "note": "新能源相关股票因政策支持而上涨"
+   "note": "汽车电子概念股新晋活跃，汽车行业升级推动。"
   },
   {
    "type": "行业催化",
-   "target": "量子科技",
+   "target": "网络安全",
    "tone": "positive",
-   "note": "量子科技相关股票因技术进步而上涨"
+   "note": "网络安全概念股表现活跃，市场对信息安全重视。"
   },
   {
    "type": "行业催化",
-   "target": "算力租赁",
+   "target": "金融科技",
    "tone": "positive",
-   "note": "算力租赁相关股票因市场需求增加而上涨"
-  },
-  {
-   "type": "行业催化",
-   "target": "华为昇腾",
-   "tone": "positive",
-   "note": "华为昇腾相关股票因技术合作而上涨"
-  },
-  {
-   "type": "行业催化",
-   "target": "央企改革",
-   "tone": "positive",
-   "note": "央企改革相关股票因政策预期而上涨"
+   "note": "金融科技概念股表现强劲，科技金融融合趋势明显。"
   }
  ],
  "inputDigest": {
-  "themes": 74,
+  "themes": 98,
   "hotListed": 15,
-  "ztCount": 50,
-  "emotionValue": 59.1,
-  "painVerdict": "多空拉锯（昨涨停今日翻绿 44%、高位板晋级失败 75%，追高盈亏各半）"
+  "ztCount": 86,
+  "emotionValue": 83.1,
+  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 24%、高位板晋级失败 40%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

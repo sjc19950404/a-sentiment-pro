@@ -1,16 +1,27 @@
 {
  "kind": "llm-risk-blacklist",
  "version": 1,
- "asOfDate": "2026-12-18",
- "generatedAt": "2026-12-18T21:13:31.513+08:00",
+ "asOfDate": "2026-12-21",
+ "generatedAt": "2026-12-21T18:40:58.299+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 20,
- "scannedOk": 20,
+ "scanned": 8,
+ "scannedOk": 8,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
- "blacklist": [],
+ "blacklist": [
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "riskLevel": "high",
+   "reasons": [
+    "行政监管措施决定书",
+    "行政处罚事先告知书"
+   ],
+   "evidence": "百傲化学：关于股票交易异常波动的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政监管措施决定书》的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政处罚事先告知书》的公告"
+  }
+ ],
  "degraded": false,
  "note": "正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。"
 }
