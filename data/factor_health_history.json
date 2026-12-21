@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T13:15:23.325Z",
+  "updatedAt": "2026-12-21T10:42:50.953Z",
   "status": "alarm",
-  "headline": "❌ 告警：4 周均值alpha -0.73% 低于全史 30 分位（5%）且为负——曲线拐头向下",
+  "headline": "❌ 告警：连续 2 周负超额",
   "attribution": {
     "type": "unclassified",
     "label": "未归类",
     "note": "劣化信号存在但不足以归入三分类——样本不足或形态混合，继续观察积累（如实标注，不强行归类）。"
   },
   "metrics": {
-    "alphaWinRate8": 0.625,
-    "negStreak": 1,
-    "ma4Pct": 0.05084745762711865,
-    "sharpe8": -0.628,
+    "alphaWinRate8": 0.5,
+    "negStreak": 2,
+    "ma4Pct": 0.4,
+    "sharpe8": -0.041,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -26,9 +26,9 @@
     {
       "regime": "climax",
       "label": "climax",
-      "weeks": 14,
-      "avgAlpha": -0.006026,
-      "winRate": 0.286
+      "weeks": 15,
+      "avgAlpha": -0.006042,
+      "winRate": 0.267
     },
     {
       "regime": "ebb",
@@ -1305,6 +1305,19 @@
         "rateSeat": 0.2,
         "rateBase": 0.125
       },
+      "divergRate": 0
+    },
+    {
+      "week": "2026-12-21",
+      "end": "2026-12-21",
+      "days": 1,
+      "strat": 0.001393,
+      "mkt": 0.007667,
+      "alpha": -0.006273,
+      "regime": "climax",
+      "exposure": 0.25,
+      "seatAlpha": null,
+      "seatPool": null,
       "divergRate": 0
     }
   ]

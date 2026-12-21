@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-21",
+ "hash": "6e0e22ff39",
+ "cachedAt": "2026-12-21T13:01:39.829Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.8,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，多只股票涨幅超过10%，且市场成交额较大。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "中重科技",
+    "tone": "positive",
+    "note": "人形机器人概念带动股价上涨"
+   },
+   {
+    "type": "政策",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全政策推动南凌科技股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "金融科技",
+    "tone": "positive",
+    "note": "金融科技行业催化高伟达股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念带动金证股份股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "深圳国资",
+    "tone": "positive",
+    "note": "深圳国资概念推动深赛格股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST西王",
+    "tone": "positive",
+    "note": "资金占用清偿和跨境电商概念带动ST西王股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "量子科技",
+    "tone": "positive",
+    "note": "量子科技概念带动恒宝股份股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "光伏玻璃",
+    "tone": "positive",
+    "note": "光伏玻璃关停概念带动三星新材股价上涨"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

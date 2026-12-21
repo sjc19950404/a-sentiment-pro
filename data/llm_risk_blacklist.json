@@ -2,11 +2,11 @@
  "kind": "llm-risk-blacklist",
  "version": 1,
  "asOfDate": "2026-12-21",
- "generatedAt": "2026-12-21T18:40:58.299+08:00",
+ "generatedAt": "2026-12-21T21:11:53.476+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 8,
- "scannedOk": 8,
+ "scanned": 12,
+ "scannedOk": 12,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
@@ -16,10 +16,9 @@
    "name": "百傲化学",
    "riskLevel": "high",
    "reasons": [
-    "行政监管措施决定书",
-    "行政处罚事先告知书"
+    "实施其他风险警示暨停牌"
    ],
-   "evidence": "百傲化学：关于股票交易异常波动的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政监管措施决定书》的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政处罚事先告知书》的公告"
+   "evidence": "百傲化学：关于实施其他风险警示暨停牌的公告；百傲化学：关于股票交易异常波动的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政监管措施决定书》的公告；百傲化学：关于收到中国证券监督管理委员会大连监管局《行政处罚事先告知书》的公告"
   }
  ],
  "degraded": false,

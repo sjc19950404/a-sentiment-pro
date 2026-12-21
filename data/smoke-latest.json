@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:41:15.280Z",
+  "generatedAt": "2026-12-21T13:12:10.157Z",
   "tradeDateAnchored": "2026-12-21",
   "allOk": true,
   "fatalError": null,
@@ -8,7 +8,7 @@
   "lhbNotPublished": false,
   "amountAnchor": {
     "date": "20261221",
-    "amountYi": 13598.9
+    "amountYi": 13598.8732
   },
   "note": "冒烟与生产同源实现（src/sources.js）。硬失败源(s1/s2/s3/s5/s6)→ CI needs 拦主跑，不污染生产档；s4(腾讯指数)为观测性次源，失败仅告警不拦 build（限流/锚点滞后误判不应 halt 全链路）。软失败（LHB 当日未公布）不算源故障。",
   "sources": [
@@ -16,7 +16,7 @@
       "id": "s1",
       "label": "同花顺强势股 getharden",
       "ok": true,
-      "latencyMs": 177,
+      "latencyMs": 202,
       "checks": [
         {
           "name": "HTTP 200 且 errocode=0（fetchHot 内建校验）",
@@ -74,7 +74,7 @@
       "id": "s3",
       "label": "同花顺行业 881xxx 日K",
       "ok": true,
-      "latencyMs": 5135,
+      "latencyMs": 4625,
       "checks": [
         {
           "name": "HTTP 200（fetchBoards 内建）",
@@ -84,7 +84,7 @@
         {
           "name": "板块数 ≥ 50",
           "ok": true,
-          "detail": "82 个"
+          "detail": "89 个"
         },
         {
           "name": "字段齐全（name/change_pct 数值）",
@@ -127,7 +127,7 @@
       "id": "s5",
       "label": "东财涨跌停/炸板池 push2ex",
       "ok": true,
-      "latencyMs": 858,
+      "latencyMs": 1168,
       "checks": [
         {
           "name": "HTTP 200（fetchPools 内建重试）",
@@ -156,7 +156,7 @@
       "id": "s6",
       "label": "同花顺大盘日K（两市成交额）",
       "ok": true,
-      "latencyMs": 1460,
+      "latencyMs": 1463,
       "checks": [
         {
           "name": "HTTP 200（fetchAmountMap 内建）",
