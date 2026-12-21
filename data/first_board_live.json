@@ -1,6 +1,6 @@
 {
- "at": "2026-12-21T05:30:02.209Z",
- "bj": "13:30",
+ "at": "2026-12-21T06:00:02.149Z",
+ "bj": "14:00",
  "session": "trading",
  "dataDate": "2026-12-21",
  "prevDate": "20261218",
@@ -8,8 +8,8 @@
  "counts": {
   "sealed": 3,
   "broken": 4,
-  "approaching": 2,
-  "idle": 27,
+  "approaching": 1,
+  "idle": 28,
   "pending": 0
  },
  "approachPct": 5,
@@ -18,8 +18,8 @@
   {
    "code": "603109",
    "name": "神驰机电",
-   "chg": 7.14,
-   "last": 19.2,
+   "chg": 6.14,
+   "last": 19.02,
    "high": 19.71,
    "limitPrice": 19.71,
    "status": "broken",
@@ -28,8 +28,8 @@
   {
    "code": "002119",
    "name": "康强电子",
-   "chg": 4.38,
-   "last": 22.88,
+   "chg": 3.74,
+   "last": 22.74,
    "high": 24.11,
    "limitPrice": 24.11,
    "status": "broken",
@@ -38,8 +38,8 @@
   {
    "code": "603069",
    "name": "海汽集团",
-   "chg": 2.97,
-   "last": 12.13,
+   "chg": 3.23,
+   "last": 12.16,
    "high": 12.96,
    "limitPrice": 12.96,
    "status": "broken",
@@ -48,8 +48,8 @@
   {
    "code": "002682",
    "name": "龙洲股份",
-   "chg": -0.48,
-   "last": 4.13,
+   "chg": -0.96,
+   "last": 4.11,
    "high": 4.57,
    "limitPrice": 4.57,
    "status": "broken",
@@ -58,20 +58,10 @@
   {
    "code": "603307",
    "name": "扬州金泉",
-   "chg": 5.79,
-   "last": 30.5,
+   "chg": 6.69,
+   "last": 30.76,
    "high": 30.94,
    "limitPrice": 31.71,
-   "status": "approaching",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "600719",
-   "name": "大连热电",
-   "chg": 5.12,
-   "last": 8.62,
-   "high": 8.82,
-   "limitPrice": 9.02,
    "status": "approaching",
    "qDate": "2026-12-21"
   },
@@ -106,92 +96,102 @@
    "qDate": "2026-12-21"
   },
   {
-   "code": "002017",
-   "name": "东信和平",
-   "chg": 4.12,
-   "last": 19.22,
-   "high": 20.2,
-   "limitPrice": 20.31,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "002642",
-   "name": "荣联科技",
-   "chg": 4.06,
-   "last": 11.54,
-   "high": 11.58,
-   "limitPrice": 12.2,
+   "code": "000721",
+   "name": "西安饮食",
+   "chg": 4.51,
+   "last": 10.9,
+   "high": 11.33,
+   "limitPrice": 11.47,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
    "code": "600658",
    "name": "电子城",
-   "chg": 3.94,
-   "last": 4.48,
+   "chg": 3.48,
+   "last": 4.46,
    "high": 4.69,
    "limitPrice": 4.74,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
-   "code": "605188",
-   "name": "国光连锁",
-   "chg": 3.61,
-   "last": 11.47,
-   "high": 11.95,
-   "limitPrice": 12.18,
+   "code": "002642",
+   "name": "荣联科技",
+   "chg": 2.98,
+   "last": 11.42,
+   "high": 11.74,
+   "limitPrice": 12.2,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
    "code": "002617",
    "name": "露笑科技",
-   "chg": 2.98,
-   "last": 5.87,
+   "chg": 2.81,
+   "last": 5.86,
    "high": 5.96,
    "limitPrice": 6.27,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
+   "code": "002565",
+   "name": "顺灏股份",
+   "chg": 2.79,
+   "last": 9.57,
+   "high": 9.79,
+   "limitPrice": 10.24,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "600719",
+   "name": "大连热电",
+   "chg": 2.68,
+   "last": 8.42,
+   "high": 8.82,
+   "limitPrice": 9.02,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "chg": 2.6,
+   "last": 18.94,
+   "high": 20.2,
+   "limitPrice": 20.31,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "605188",
+   "name": "国光连锁",
+   "chg": 2.17,
+   "last": 11.31,
+   "high": 11.95,
+   "limitPrice": 12.18,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
    "code": "002163",
    "name": "海南发展",
-   "chg": 2.22,
-   "last": 6.9,
+   "chg": 1.93,
+   "last": 6.88,
    "high": 7.42,
    "limitPrice": 7.43,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
-   "code": "000721",
-   "name": "西安饮食",
-   "chg": 2.11,
-   "last": 10.65,
-   "high": 10.99,
-   "limitPrice": 11.47,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "002696",
-   "name": "百洋股份",
-   "chg": 1.24,
-   "last": 7.36,
-   "high": 7.55,
-   "limitPrice": 8,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "002258",
-   "name": "利尔化学",
-   "chg": 1.11,
-   "last": 13.67,
-   "high": 13.85,
-   "limitPrice": 14.87,
+   "code": "002031",
+   "name": "巨轮智能",
+   "chg": 1.44,
+   "last": 5.65,
+   "high": 5.74,
+   "limitPrice": 6.13,
    "status": "idle",
    "qDate": "2026-12-21"
   },
@@ -206,6 +206,16 @@
    "qDate": "2026-12-21"
   },
   {
+   "code": "002258",
+   "name": "利尔化学",
+   "chg": 1.04,
+   "last": 13.66,
+   "high": 13.85,
+   "limitPrice": 14.87,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
    "code": "600396",
    "name": "华电辽能",
    "chg": 1.02,
@@ -216,62 +226,52 @@
    "qDate": "2026-12-21"
   },
   {
-   "code": "002565",
-   "name": "顺灏股份",
-   "chg": 0.54,
-   "last": 9.36,
-   "high": 9.51,
-   "limitPrice": 10.24,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "603690",
-   "name": "至纯科技",
-   "chg": 0.24,
-   "last": 21.3,
-   "high": 22.1,
-   "limitPrice": 23.38,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "002031",
-   "name": "巨轮智能",
-   "chg": 0.18,
-   "last": 5.58,
-   "high": 5.65,
-   "limitPrice": 6.13,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
    "code": "002248",
    "name": "华东数控",
-   "chg": 0,
-   "last": 10.37,
+   "chg": 0.68,
+   "last": 10.44,
    "high": 10.85,
    "limitPrice": 11.41,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
-   "code": "002005",
-   "name": "德豪润达",
+   "code": "002696",
+   "name": "百洋股份",
    "chg": 0,
-   "last": 2.01,
-   "high": 2.06,
-   "limitPrice": 2.21,
+   "last": 7.27,
+   "high": 7.55,
+   "limitPrice": 8,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
    "code": "002693",
    "name": "双成药业",
-   "chg": -0.12,
-   "last": 8.08,
+   "chg": -0.25,
+   "last": 8.07,
    "high": 8.55,
    "limitPrice": 8.9,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "603690",
+   "name": "至纯科技",
+   "chg": -0.42,
+   "last": 21.16,
+   "high": 22.1,
+   "limitPrice": 23.38,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "002005",
+   "name": "德豪润达",
+   "chg": -0.5,
+   "last": 2,
+   "high": 2.06,
+   "limitPrice": 2.21,
    "status": "idle",
    "qDate": "2026-12-21"
   },
@@ -288,10 +288,20 @@
   {
    "code": "600868",
    "name": "梅雁吉祥",
-   "chg": -1.15,
-   "last": 2.57,
+   "chg": -1.54,
+   "last": 2.56,
    "high": 2.65,
    "limitPrice": 2.86,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "002255",
+   "name": "海陆重工",
+   "chg": -1.55,
+   "last": 6.97,
+   "high": 7.1,
+   "limitPrice": 7.79,
    "status": "idle",
    "qDate": "2026-12-21"
   },
@@ -306,40 +316,30 @@
    "qDate": "2026-12-21"
   },
   {
-   "code": "603668",
-   "name": "天马科技",
-   "chg": -1.96,
-   "last": 4.99,
-   "high": 5.31,
-   "limitPrice": 5.6,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "002255",
-   "name": "海陆重工",
-   "chg": -1.98,
-   "last": 6.94,
-   "high": 7.1,
-   "limitPrice": 7.79,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
    "code": "603316",
    "name": "诚邦股份",
-   "chg": -2.22,
-   "last": 14.09,
+   "chg": -2.71,
+   "last": 14.02,
    "high": 14.85,
    "limitPrice": 15.85,
    "status": "idle",
    "qDate": "2026-12-21"
   },
   {
+   "code": "603668",
+   "name": "天马科技",
+   "chg": -2.75,
+   "last": 4.95,
+   "high": 5.31,
+   "limitPrice": 5.6,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
    "code": "002609",
    "name": "捷顺科技",
-   "chg": -3.41,
-   "last": 7.92,
+   "chg": -3.17,
+   "last": 7.94,
    "high": 8.39,
    "limitPrice": 9.02,
    "status": "idle",
@@ -348,20 +348,10 @@
   {
    "code": "000635",
    "name": "英 力 特",
-   "chg": -3.73,
-   "last": 6.97,
+   "chg": -3.87,
+   "last": 6.96,
    "high": 7.16,
    "limitPrice": 7.96,
-   "status": "idle",
-   "qDate": "2026-12-21"
-  },
-  {
-   "code": "603163",
-   "name": "圣晖集成",
-   "chg": -4.4,
-   "last": 61.94,
-   "high": 64.12,
-   "limitPrice": 71.27,
    "status": "idle",
    "qDate": "2026-12-21"
   },
@@ -372,6 +362,16 @@
    "last": 3.25,
    "high": 3.34,
    "limitPrice": 3.74,
+   "status": "idle",
+   "qDate": "2026-12-21"
+  },
+  {
+   "code": "603163",
+   "name": "圣晖集成",
+   "chg": -4.49,
+   "last": 61.88,
+   "high": 64.12,
+   "limitPrice": 71.27,
    "status": "idle",
    "qDate": "2026-12-21"
   }
