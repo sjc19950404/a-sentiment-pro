@@ -234,8 +234,8 @@ export function buildAiBrief(report, signalsOverride) {
   return { text, cfp, dedupeContent: true, synthetic: { report_type: 'post_market_ai', date: report.date, trigger: report.trigger, status: report.status, generated_at: report.generated_at, payload: { text }, missing_notes: null } };
 }
 /** 副报文：盘后地天/天地板异动复盘（随 21:00 post_market 一起推；EOD 日频近似）。 */
-export function buildReversalAlert(report, now) {
-  const revs = detectReversals();
+export function buildReversalAlert(report, now, reversalsOverride) {
+  const revs = reversalsOverride !== undefined ? reversalsOverride : detectReversals();
   if (!revs.length) return null;
   const text = [
     '📉 【盘后极端异动复盘】',
@@ -395,7 +395,7 @@ export function buildSignalSyncReports({ date, buys = [], sells = [], stopLabel 
  *   永不 reject（告警纪律：推送失败不炸数据管线，错误进 results[].reason）。
  */
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-export async function pushReports(reports, { env = process.env, fetchImpl, stateFile = null, now = new Date(), delayMs = 0, suppressAiBrief = false, signalsOverride = undefined, firstBoardOverride = undefined } = {}) {
+export async function pushReports(reports, { env = process.env, fetchImpl, stateFile = null, now = new Date(), delayMs = 0, suppressAiBrief = false, signalsOverride = undefined, firstBoardOverride = undefined, reversalsOverride = undefined } = {}) {
   const list = (Array.isArray(reports) ? reports : [reports]).filter(Boolean);
   const rawWebhook = env?.[PUSH_CONSTS.WEBHOOK_ENV];
   // secret 值清洗（对齐 Worker push_proxy，2026-10-10 BOM 踩坑根治）：
@@ -431,7 +431,7 @@ export async function pushReports(reports, { env = process.env, fetchImpl, state
           //   候选每日重新生成、内容指纹必不同，重跑必双推；纯信息段随 EOD 主档推一次即可。
           const fb = buildFirstBoardBrief(report, now, firstBoardOverride); if (fb) messages.push(fb);
         }
-        const rev = buildReversalAlert(report, now); if (rev) messages.push(rev);
+        const rev = buildReversalAlert(report, now, reversalsOverride); if (rev) messages.push(rev);
         // 2026-10-27 用户指令：ETF 防守反击避险行（只读 data/etf_hedge_signal.json，绝不交易）
         const etf = buildEtfHedgeLine(report); if (etf) messages.push(etf);
       }

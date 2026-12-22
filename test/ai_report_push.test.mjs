@@ -289,7 +289,7 @@ test('pushReports：无 webhook 跳过 / 成功记指纹 / 二次去重 / 失败
     const calls = [];
     const fetchOk = { ok: true };
     // suppressAiBrief：本组测的是「去重/指纹/自愈」基础设施，隔离 AI 副报文展开（其另有专测）
-    const ok1 = await pushReports([r], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async (u, init) => { calls.push({ u, init }); return fetchOk; }, suppressAiBrief: true, stateFile, now: new Date('2026-10-06T13:00:00Z') });
+    const ok1 = await pushReports([r], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async (u, init) => { calls.push({ u, init }); return fetchOk; }, suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-06T13:00:00Z') });
     assert.equal(ok1.pushed, 1);
     assert.equal(calls.length, 1);
     assert.equal(calls[0].u, 'https://example.test/hook');
@@ -299,7 +299,7 @@ test('pushReports：无 webhook 跳过 / 成功记指纹 / 二次去重 / 失败
     assert.equal(loadPushState(stateFile).pushed.length, 1, '成功记指纹');
 
     // 同内容二次推送 → 指纹去重
-    const ok2 = await pushReports([r], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async () => fetchOk, suppressAiBrief: true, stateFile, now: new Date('2026-10-06T13:30:00Z') });
+    const ok2 = await pushReports([r], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async () => fetchOk, suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-06T13:30:00Z') });
     assert.equal(ok2.pushed, 0);
     assert.match(ok2.results[0].reason, /duplicate_fingerprint/);
 
@@ -315,7 +315,7 @@ test('pushReports：无 webhook 跳过 / 成功记指纹 / 二次去重 / 失败
     }
     // urgent 免防风暴：同内容已推过也直达
     const urgent = mkReport({ trigger: 'event:trend_switch', urgent: true });
-    const okU = await pushReports([urgent], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async () => fetchOk, suppressAiBrief: true, stateFile, now: new Date('2026-10-06T13:30:00Z') });
+    const okU = await pushReports([urgent], { env: { OPS_WEBHOOK: 'https://example.test/hook' }, fetchImpl: async () => fetchOk, suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-06T13:30:00Z') });
     assert.equal(okU.pushed, 1, 'urgent 同内容也直达（trigger 进指纹故本就为新；双保险）');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 });
@@ -332,7 +332,7 @@ test('pushReports：企微 HTTP 200 + errcode≠0 静默丢包 → 不记指纹�
       headers: { get: () => 'application/json' },
       json: async () => ({ errcode: 93000, errmsg: '机器人被移除，请先补群' }),
     });
-    const fail = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: failWechat, suppressAiBrief: true, stateFile, now: new Date('2026-10-08T13:30:00Z') });
+    const fail = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: failWechat, suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-08T13:30:00Z') });
     assert.equal(fail.pushed, 0, 'errcode≠0 → 不算成功');
     assert.match(fail.results[0].reason, /errcode=93000/, 'reason 暴露 errcode，便于排查（这是漏洞修复的核心证据）');
     assert.match(fail.results[0].reason, /未记指纹/, '同 HTTP 失败：失败不记指纹');
@@ -344,7 +344,7 @@ test('pushReports：企微 HTTP 200 + errcode≠0 静默丢包 → 不记指纹�
       headers: { get: () => 'application/json' },
       json: async () => ({ errcode: 0, errmsg: 'ok' }),
     });
-    const ok = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: okWechat, suppressAiBrief: true, stateFile, now: new Date('2026-10-08T13:30:00Z') });
+    const ok = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: okWechat, suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-08T13:30:00Z') });
     assert.equal(ok.pushed, 1, 'errcode=0 → 推送成功');
     assert.match(ok.results[0].reason, /new_content/);
     assert.equal(loadPushState(stateFile).pushed.length, 1, '记指纹');
@@ -362,7 +362,7 @@ test('pushReports：webhook 带 BOM 清洗自愈；清洗后非法 → 值非法
     const ok = await pushReports([r], {
       env: { OPS_WEBHOOK: '\uFEFF\uFEFFhttps://example.test/hook\u200B' },
       fetchImpl: async (u) => { calls.push(u); return { ok: true }; },
-      suppressAiBrief: true, stateFile, now: new Date('2026-10-08T13:30:00Z'),
+      suppressAiBrief: true, reversalsOverride: [], stateFile, now: new Date('2026-10-08T13:30:00Z'),
     });
     assert.equal(ok.pushed, 1, 'BOM 剥除后推送成功（消费端自愈）');
     assert.equal(calls[0], 'https://example.test/hook', 'fetch 收到清洗后的 URL');
@@ -387,12 +387,12 @@ test('pushReports：fetchImpl 返回 { ok, status } 无 body 方法时，行为�
   const dir = mkdtempSync(join(tmpdir(), 'airpt-legacy-mock-'));
   try {
     // 失败路径（先做，避免被后置成功去重）：{ ok:false, status:502 } → 走原 HTTP reason
-    const bad = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: async () => ({ ok: false, status: 502 }), suppressAiBrief: true, stateFile: join(dir, 'bad.json'), now: new Date('2026-10-08T13:30:00Z') });
+    const bad = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: async () => ({ ok: false, status: 502 }), suppressAiBrief: true, reversalsOverride: [], stateFile: join(dir, 'bad.json'), now: new Date('2026-10-08T13:30:00Z') });
     assert.equal(bad.pushed, 0);
     assert.match(bad.results[0].reason, /HTTP 502/, '无 body 方法时仍报 HTTP reason');
 
     // 成功路径（独立 stateFile）：{ ok: true } 无 .json → 仍应算成功（errcode 未暴露 → 不算失败）
-    const ok = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: async () => ({ ok: true }), suppressAiBrief: true, stateFile: join(dir, 'ok.json'), now: new Date('2026-10-08T13:30:00Z') });
+    const ok = await pushReports([r], { env: { OPS_WEBHOOK: 'https://x.test' }, fetchImpl: async () => ({ ok: true }), suppressAiBrief: true, reversalsOverride: [], stateFile: join(dir, 'ok.json'), now: new Date('2026-10-08T13:30:00Z') });
     assert.equal(ok.pushed, 1, '无 body 方法 + res.ok=true → 成功（与升级前兼容）');
     assert.equal(loadPushState(join(dir, 'ok.json')).pushed.length, 1);
   } finally { rmSync(dir, { recursive: true, force: true }); }
@@ -740,7 +740,7 @@ test('pushReports：post_market 展开 AI 副报文；skipped 按消息条数计
   const d1 = mkDir();
   try {
     const sf = join(d1, 's.json');
-    const full = await pushReports([r], { env, fetchImpl: fetchOk, stateFile: sf, now, signalsOverride: AI_FIXTURE, firstBoardOverride: null });
+    const full = await pushReports([r], { env, fetchImpl: fetchOk, stateFile: sf, now, signalsOverride: AI_FIXTURE, firstBoardOverride: null, reversalsOverride: [] });
     assert.equal(full.pushed, 2, '1 份 post_market → 2 条（主报文 + AI 副报文）');
     assert.ok(full.results.some((x) => x.type === 'post_market'), '主报文在场');
     assert.ok(full.results.some((x) => x.type === 'post_market_ai'), 'AI 副报文在场');
@@ -754,7 +754,7 @@ test('pushReports：post_market 展开 AI 副报文；skipped 按消息条数计
   const d2 = mkDir();
   try {
     const sf = join(d2, 's.json');
-    const sup = await pushReports([r], { env, fetchImpl: fetchOk, suppressAiBrief: true, stateFile: sf, now });
+    const sup = await pushReports([r], { env, fetchImpl: fetchOk, suppressAiBrief: true, reversalsOverride: [], stateFile: sf, now });
     assert.equal(sup.pushed, 1, 'suppressAiBrief → 仅主报文');
     assert.equal(sup.skipped, 0);
   } finally { rmSync(d2, { recursive: true, force: true }); }
@@ -763,7 +763,7 @@ test('pushReports：post_market 展开 AI 副报文；skipped 按消息条数计
   const d3 = mkDir();
   try {
     const sf = join(d3, 's.json');
-    const bad = await pushReports([r], { env, fetchImpl: async () => ({ ok: false, status: 500 }), stateFile: sf, now, signalsOverride: AI_FIXTURE, firstBoardOverride: null });
+    const bad = await pushReports([r], { env, fetchImpl: async () => ({ ok: false, status: 500 }), stateFile: sf, now, signalsOverride: AI_FIXTURE, firstBoardOverride: null, reversalsOverride: [] });
     assert.equal(bad.pushed, 0, '两条都未发出');
     assert.equal(bad.skipped, 2, 'skipped = 2（两条都未发出）');
     assert.equal(loadPushState(sf).pushed.length, 0, '失败不记指纹 → 下拍自愈');
