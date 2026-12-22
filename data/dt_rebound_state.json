@@ -1,18 +1,18 @@
 {
  "stocks": {
   "600606": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
-    "red": 0,
+    "red": 1,
     "seal": 0,
     "dtBreak": 0
    }
   },
   "603580": {
-   "pos": "dt",
+   "pos": "lifted",
    "counts": {
-    "lift": 0,
+    "lift": 1,
     "red": 0,
     "seal": 0,
     "dtBreak": 0
@@ -55,9 +55,9 @@
    }
   },
   "002289": {
-   "pos": "dt",
+   "pos": "lifted",
    "counts": {
-    "lift": 0,
+    "lift": 1,
     "red": 0,
     "seal": 0,
     "dtBreak": 0
@@ -82,6 +82,6 @@
    }
   }
  },
- "notified": 0,
+ "notified": 3,
  "date": "2026-12-22"
 }
