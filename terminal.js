@@ -586,7 +586,7 @@
       alerts.push(alertBanner('情绪高潮且历史分位 ≥90%，追高性价比下降',
         `regime ${esc(reg.label || '—')}｜分位 ${pct(L.pct_rank, 0)}｜执行仓位 ${esc(pr.finalRange || '—')}`, true));
     }
-    if (meta.stale === true) alerts.push(alertBanner(`数据滞后：${meta.staleReason || '存档交易日落后于最近已收盘交易日'}`, `当前展示 ${esc(meta.tradeDate || L.trade_date || '—')} 收盘数据`, false));
+    if (meta.stale === true) alerts.push(alertBanner(`数据日期 ${esc(meta.tradeDate || L.trade_date || '—')} 收盘`, `${meta.staleReason || ''}${meta.generatedAt ? ' · 生成 ' + new Date(new Date(meta.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) + ' 北京' : ''}`, false));
     if (alerts.length) g.appendChild(el('div', 't-c12', alerts.join('')));
 
     // ── AI 信息条（紫色）──
@@ -999,7 +999,9 @@
     </div>`));
 
     if (!secs.length) {
-      g.appendChild(panel('AI 板块情绪', '侧车未产出', '<div class="t-empty">当日无板块情绪侧车数据（非交易日或 GLM 未产出）</div>', 't-c12'));
+      const secAsOf = ss.asOfDate || '—';
+      const secGen = ss.generatedAt ? new Date(new Date(ss.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) : '—';
+      g.appendChild(panel('AI 板块情绪', '数据 ' + secAsOf, '<div class="t-empty">板块情绪数据日期 ' + esc(secAsOf) + ' · 生成 ' + esc(secGen) + '（北京）；该日无板块条目。</div>', 't-c12'));
     } else {
       // 双向条：左侧=看空（绿），右侧=看多（红），宽度按 |score| 相对最大值
       const mAbs = Math.max(0.01, ...secs.map((x) => Math.abs(+x.score || 0)));
@@ -1036,7 +1038,7 @@
     // ── ④ 板块事件流（GLM 从滚动新闻映射出的「哪条新闻影响了哪个板块」）──
     const evs = ss.events || [];
     const evPanel = panel('板块事件流', `GLM 新闻→板块 映射 · ${evs.length} 条`,
-      !evs.length ? '<div class="t-empty">当日无事件映射</div>'
+      !evs.length ? '<div class="t-empty">事件映射数据日期 ' + esc(ss.asOfDate || '—') + '；该日无事件映射。</div>'
         : `<div class="t-tbl-wrap"><table class="t-tbl"><thead><tr>
             <th>日期</th><th>方向</th><th>强度</th><th>影响板块</th><th>事件</th><th>判词</th>
           </tr></thead><tbody>${
@@ -1723,7 +1725,7 @@
 
     top.innerHTML = `<span class="t-brand">A股情绪 · 研究工作台</span>
       <span class="t-dot ${meta.stale ? 'is-off' : ''}"></span>
-      <span>${meta.stale ? '数据滞后' : '已收盘'}</span><span class="t-sep">│</span>
+      <span>${meta.stale ? '数据 ' + esc(meta.tradeDate || '—') : '已收盘'}</span><span class="t-sep">│</span>
       <span>数据 <b>${esc(meta.tradeDate || L.trade_date || '—')}</b></span><span class="t-sep">│</span>
       <span>regime 序列 <b>${((S.regime && S.regime.seriesCompact) || []).length}</b> 日</span><span class="t-sep">│</span>
       <span class="t-range" role="group" aria-label="时间窗">窗

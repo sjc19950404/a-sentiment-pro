@@ -128,7 +128,7 @@ test('pending（正常等待）不算故障，但仍要说清', () => {
   assert.equal(m.level, LEVEL.OK);
   assert.ok(m.chips.some((c) => c.kind === 'pending'));
   assert.ok(/正常等待/.test(m.lines.join(' ')));
-  // 不能出现"数据陈旧/加载失败"这类**定性为故障**的 chip；
+  // 不能出现「数据待核查/加载失败」这类**定性为故障**的 chip；
   // 文案里出现"（非故障）"是刻意的澄清，不算违规。
   assert.ok(!m.chips.some((c) => ['stale', 'fatal', 'degraded'].includes(c.kind)),
     '正常等待不该挂故障 chip');
@@ -185,7 +185,7 @@ test('renderBannerHtml: 输出 chip / 行 / 合规声明，且转义动态文本
   }, null, frame(), classifyLoadResults([]));
   const html = renderBannerHtml(m, (s) => String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c])));
   assert.ok(html.includes('ob-stale'));
-  assert.ok(html.includes('数据陈旧'));
+  assert.ok(html.includes('数据日期'));
   assert.ok(!html.includes('<script>'), '动态文本必须转义');
   assert.ok(html.includes('不构成投资建议'));
 });

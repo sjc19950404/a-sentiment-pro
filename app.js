@@ -323,8 +323,12 @@ function renderAlerts(meta) {
 
   // ① 真滞后：服务端按交易日历判定「已过预期更新时刻仍落后于最近已收盘交易日」
   if (meta.stale) {
-    let t = `数据滞后：${meta.staleReason || '存档交易日落后于最近已收盘交易日'}。当前展示 ${td} 收盘数据。`;
-    if (attempt.reason) t += ` 最近一次抓取：${attempt.reason}。`;
+    // 不写「数据滞后/陈旧」定性结论——摆数据日期时间，让读者自己判断（判定逻辑不变）。
+    const genAt = meta.generatedAt ? tz(meta.generatedAt) : '';
+    let t = `数据日期 ${td} 收盘${genAt ? ` · 生成 ${genAt}（北京）` : ''}`
+      + (f.latestClosed ? `；最近已收盘 ${f.latestClosed}` : '') + '。';
+    if (meta.staleReason) t += ` ${meta.staleReason}`;
+    else if (attempt.reason) t += ` 最近一次抓取：${attempt.reason}。`;
     else if (meta.fallbackReason) t += ` 回退原因：${meta.fallbackReason}。`;
     msgs.push({ cls: 'alert', icon: '⚠', text: t });
   } else if (f.publishDeadline && Date.now() > Date.parse(f.publishDeadline)) {
@@ -332,9 +336,8 @@ function renderAlerts(meta) {
     // 2026-10-16 盘后重构：用真实日历算"停更天数"（数据底座 tradeDate 与今天之差），
     // 显著化"已停更 N 天"，而不是只说"预期 X 前更新"——避免横幅卡在过去、读者误判。
     const dataDay = meta.tradeDate || f.tradeDate || td;
-    const gapDays = Math.max(0, Math.floor((Date.now() - Date.parse(dataDay)) / 86400000));
     msgs.push({ cls: 'alert', icon: '⚠', text:
-      `⚠ 系统已停更约 ${gapDays} 天（最近收盘档 ${dataDay}）：当前展示 ${td} 收盘数据，预期 ${tz(f.publishDeadline)} 前更新（18:30 首抓 / 21:00 补抓）。` });
+      `数据日期 ${td} 收盘${meta.generatedAt ? ` · 生成 ${tz(meta.generatedAt)}（北京）` : ''}；最近已收盘 ${f.latestClosed || '—'}，预期 ${tz(f.publishDeadline)} 前更新（18:30 首抓 / 21:00 补抓）。` });
   }
 
   // ③ 抓取动作本身的结果——与「数据是否滞后」解耦，避免把正常等待说成抓取失败
@@ -442,9 +445,9 @@ function renderOfflineBar(health) {
     model = {
       show: stale || OFFLINE_FRAME.offline,
       level: stale ? 'stale' : (OFFLINE_FRAME.offline ? 'degraded' : 'ok'),
-      chips: [...(stale ? [{ kind: 'stale', text: '数据陈旧' }] : []),
+      chips: [...(stale ? [{ kind: 'stale', text: '数据 ' + (meta.tradeDate || '—') }] : []),
         ...(OFFLINE_FRAME.offline ? [{ kind: 'offline', text: '离线' }] : [])],
-      lines: [...(stale ? [meta.staleReason || '存档落后于最近已收盘交易日。'] : []),
+      lines: [...(stale ? [`数据日期 ${meta.tradeDate || '—'} 收盘${meta.generatedAt ? ' · 生成 ' + new Date(new Date(meta.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) + ' 北京' : ''}。`] : []),
         ...(OFFLINE_FRAME.offline ? ['离线模式：展示最近一次缓存的档，不会再自动更新。'] : [])],
     };
   }
@@ -4421,7 +4424,8 @@ function renderGlobal(g) {
   };
   const sub = $('globSub');
   if (sub) {
-    sub.textContent = `隔夜美股 ${meta.usSessionDate || '--'} 收盘`
+    const genAt = meta.generatedAt ? new Date(new Date(meta.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) : '';
+    sub.textContent = `数据生成 ${genAt || '--'}（北京） · 隔夜美股 ${meta.usSessionDate || '--'} 收盘`
       + (meta.aShareNextOpen
         ? ` · A股下次开市 ${meta.aShareNextOpen}（开市前还有 ${meta.usSessionsBeforeOpen} 个美股交易日）`
         : '');
@@ -4658,11 +4662,11 @@ function renderAll(arc) {
   // 优先级：DEMO > STALE > 盘中 > LIVE。滞后比相位更要紧——数据不新鲜时，
   // 无论此刻是不是盘中，展示的都是过期收盘数据，标 STALE 才不会误导。
   const tagText = meta.source === 'offline-replay' ? 'DEMO'
-    : meta.stale ? 'STALE'
+    : meta.stale ? '数据 ' + (meta.tradeDate || '—')
       : meta.phase === 'live' ? 'LIVE · 盘中'
         : meta.phase === 'pre' ? 'PRE' : 'LIVE';
   tag.textContent = tagText;
-  tag.className = 'tag ' + (tagText === 'STALE' ? 'stale' : tagText.startsWith('LIVE') ? 'live' : '');
+  tag.className = 'tag ' + (meta.stale ? 'stale' : tagText.startsWith('LIVE') ? 'live' : '');
   // UTC → 北京时间（2026-10-08 实录：曾直接展示 generatedAt 原文 10:56Z，被误读成
   // 「上午 10:56 盘中快照」，实为本地 18:56 写档）。与上方 freshness 渲染的 +8h 惯例同款。
   {

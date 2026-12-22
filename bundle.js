@@ -7340,7 +7340,7 @@ var LEVEL = Object.freeze({
 var LEVEL_LABEL = Object.freeze({
   ok: "\u6B63\u5E38",
   degraded: "\u90E8\u5206\u964D\u7EA7",
-  stale: "\u6570\u636E\u9648\u65E7",
+  stale: "\u6570\u636E\u5F85\u6838\u67E5",
   fatal: "\u52A0\u8F7D\u5931\u8D25",
   unknown: "\u672A\u8BC4\u4F30"
 });
@@ -7410,8 +7410,11 @@ function staleBannerModel(meta = {}, health = null, frame = {}, loadState = {}) 
   const isStale = !!m.stale || f && f.state === "behind" || recompute && recompute.state === "behind";
   const unknownFresh = !m.tradeDate || !f;
   if (isStale) {
-    chips.push({ kind: "stale", text: "\u6570\u636E\u9648\u65E7" });
-    lines.push(m.staleReason || `\u26A0 \u5DF2\u505C\u66F4 ${behind} \u4E2A\u4EA4\u6613\u65E5\uFF08\u6700\u8FD1\u5DF2\u6536\u76D8\u4EA4\u6613\u65E5 ${recompute?.latestClosed || f.latestClosed || "\u672A\u77E5"}\uFF09\u3002\u6570\u636E\u9648\u65E7\u672A\u66F4\u65B0\uFF0C\u8BF7\u52FF\u636E\u6B64\u64CD\u4F5C\u3002`);
+    const dataDay = m.tradeDate || f.tradeDate || "\u672A\u77E5";
+    const latestClosed = recompute?.latestClosed || f.latestClosed || "\u672A\u77E5";
+    const genAt = m.generatedAt ? new Date(new Date(m.generatedAt).getTime() + 8 * 36e5).toISOString().replace("T", " ").slice(0, 16) : "";
+    chips.push({ kind: "stale", text: "\u6570\u636E " + dataDay });
+    lines.push(`\u6570\u636E\u65E5\u671F ${dataDay}\uFF08\u6700\u8FD1\u5DF2\u6536\u76D8 ${latestClosed}${genAt ? " \xB7 \u751F\u6210 " + genAt + " \u5317\u4EAC" : ""}\uFF09\u3002` + (m.staleReason ? ` \u539F\u56E0\uFF1A${m.staleReason}` : "\u8BF7\u6838\u5BF9\u540E\u518D\u7528\u3002"));
     if (f && f.publishDeadline) {
       lines.push(`\u9884\u671F\u66F4\u65B0\u65F6\u523B ${String(f.publishDeadline).replace("T", " ").slice(0, 16)}\uFF08UTC\uFF09\u3002`);
     }

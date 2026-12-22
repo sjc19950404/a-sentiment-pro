@@ -251,7 +251,8 @@
       return;
     }
     const meta = g.meta || {};
-    if (metaEl) metaEl.textContent = '隔夜美股 ' + (meta.usSessionDate || '—') + ' 收盘';
+    const genAt = meta.generatedAt ? new Date(new Date(meta.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) : '';
+    if (metaEl) metaEl.textContent = '数据生成 ' + (genAt || '—') + '（北京） · 隔夜美股 ' + (meta.usSessionDate || '—') + ' 收盘';
     const fmt = (v, pct) => v == null ? '—'
       : (pct ? (v > 0 ? '+' : '') + (+v).toFixed(2) + '%' : (+v).toFixed(2));
     const cls = (v) => v == null ? '' : v > 0 ? 's-num--up' : v < 0 ? 's-num--down' : '';
@@ -339,7 +340,7 @@
       /* 【时区修正 2026-11-19】toISOString 是 UTC——北京 22:00 后 UTC 日期已是次日，
        * 「今日已更新」判定在晚间整体漂移成「已收盘」。改本地日期。 */
       try { const n = new Date(); today = n.getFullYear() + '-' + ('0' + (n.getMonth() + 1)).slice(-2) + '-' + ('0' + n.getDate()).slice(-2); } catch (_) {}
-      ses.textContent = m.stale ? '数据滞后' : (m.tradeDate === today ? '今日已更新' : '已收盘');
+      ses.textContent = m.stale ? ('数据 ' + (m.tradeDate || '—')) : (m.tradeDate === today ? '今日已更新' : '已收盘');
     }
     const hl = document.getElementById('sPhHealth');
     if (hl) {

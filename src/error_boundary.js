@@ -34,7 +34,7 @@ export const LEVEL = Object.freeze({
 export const LEVEL_LABEL = Object.freeze({
   ok: '正常',
   degraded: '部分降级',
-  stale: '数据陈旧',
+  stale: '数据待核查',
   fatal: '加载失败',
   unknown: '未评估',
 });
@@ -150,8 +150,13 @@ export function staleBannerModel(meta = {}, health = null, frame = {}, loadState
   const unknownFresh = !m.tradeDate || !f;
 
   if (isStale) {
-    chips.push({ kind: 'stale', text: '数据陈旧' });
-    lines.push(m.staleReason || `⚠ 已停更 ${behind} 个交易日（最近已收盘交易日 ${recompute?.latestClosed || f.latestClosed || '未知'}）。数据陈旧未更新，请勿据此操作。`);
+    // 不写「陈旧/停更 N 天」这种定性结论——直接摆数据日期时间，让读者自己判断新旧。
+    // 判定逻辑（isStale/behind/颜色/是否挂横幅）完全不变，只换展示措辞。
+    const dataDay = m.tradeDate || f.tradeDate || '未知';
+    const latestClosed = recompute?.latestClosed || f.latestClosed || '未知';
+    const genAt = m.generatedAt ? new Date(new Date(m.generatedAt).getTime() + 8 * 3600e3).toISOString().replace('T', ' ').slice(0, 16) : '';
+    chips.push({ kind: 'stale', text: '数据 ' + dataDay });
+    lines.push(`数据日期 ${dataDay}（最近已收盘 ${latestClosed}${genAt ? ' · 生成 ' + genAt + ' 北京' : ''}）。` + (m.staleReason ? ` 原因：${m.staleReason}` : '请核对后再用。'));
     if (f && f.publishDeadline) {
       lines.push(`预期更新时刻 ${String(f.publishDeadline).replace('T', ' ').slice(0, 16)}（UTC）。`);
     }

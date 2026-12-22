@@ -635,7 +635,7 @@ runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板�
 
 // 回归（2026-12-03）：侧车降级 → 必须显示诚实空态，不得伪装成有数据的「AI 板块情绪榜」。
 //   12-02 21:00 补抓 GLM 批次解析失败即落此态；曾因上一条用例无条件要求榜单标题堵住 pre-push。
-runTest('terminal：板块情绪侧车降级 → 诚实空态（侧车未产出）', async () => {
+runTest('terminal：板块情绪侧车降级 → 诚实空态（带数据日期）', async () => {
   const base = readJsonSafe('data/signals-latest.json') || {};
   const S = { ...base, sectorSentiment: { asOfDate: '2026-12-02', degraded: true, sectors: [], events: [] } };
   const { w, errors } = makeDom();
@@ -654,7 +654,7 @@ runTest('terminal：板块情绪侧车降级 → 诚实空态（侧车未产出�
   const titles = [...root.querySelectorAll('.t-panel-h .t-pt')].map((n) => n.textContent.trim());
   assert.ok(titles.includes('AI 板块情绪'), '降级日显示空态标题「AI 板块情绪」');
   assert.ok(!titles.includes('AI 板块情绪榜'), '侧车无数据不得伪装成完整榜单');
-  assert.match(root.textContent, /侧车未产出/, '空态文案说明当日无板块情绪侧车数据');
+  assert.match(root.textContent, /板块情绪数据日期 2026-12-02/, '空态文案带数据日期，不写死定性词');
   assert.match(root.textContent, /⚠ 侧车降级/, '声明侧车已降级，结论可能不完整');
   assert.deepEqual(errors, [], `降级态不应有 JS 错误：${errors.join(' | ')}`);
 });
