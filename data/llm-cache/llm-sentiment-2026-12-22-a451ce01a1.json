@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-22",
+ "hash": "a451ce01a1",
+ "cachedAt": "2026-12-22T10:32:15.635Z",
+ "parsed": {
+  "sentiment": -0.3,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏弱，涨停数量少于跌停，炸板率较高，亏钱效应明显。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "埃泰克",
+    "tone": "positive",
+    "note": "汽车电子板块表现强劲，带动股价上涨。"
+   },
+   {
+    "type": "高管变动",
+    "target": "*ST利源",
+    "tone": "positive",
+    "note": "控股股东增持，提振市场信心。"
+   },
+   {
+    "type": "行业催化",
+    "target": "智能网",
+    "tone": "positive",
+    "note": "智能网题材延续，带动相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "网络安全",
+    "tone": "positive",
+    "note": "网络安全题材持续活跃，相关股票表现良好。"
+   },
+   {
+    "type": "行业催化",
+    "target": "数据中心",
+    "tone": "positive",
+    "note": "数据中心题材延续，部分股票表现强势。"
+   },
+   {
+    "type": "行业催化",
+    "target": "光通信",
+    "tone": "positive",
+    "note": "光通信题材新晋，部分股票表现强劲。"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天题材新晋，部分股票表现强势。"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人题材持续活跃，相关股票表现良好。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

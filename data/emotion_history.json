@@ -1,13 +1,13 @@
 {
  "meta": {
-  "generatedAt": "2026-12-21T13:12:11.387Z",
-  "days": 291,
-  "exact_days": 43,
+  "generatedAt": "2026-12-22T10:42:52.735Z",
+  "days": 292,
+  "exact_days": 44,
   "approx_days": 248,
   "rules": "src/emotion_cycle.js（冰点>退潮>高潮>主升>复苏>震荡；score 六项加权 0-100）",
   "caliber_note": "approx=true 日子来自 archive.json 汇总字段：broken_rate/hard_board_rate 为触板口径（≠池内 zbc 口径）、theme_concentration 为 null（主升不触发）；精确数据自 ztpool_history.json 积累之日起覆盖（接口只能取最近交易日）",
   "emotion_dist": {
-   "震荡": 172,
+   "震荡": 173,
    "复苏": 67,
    "冰点": 3,
    "退潮": 18,
@@ -4625,6 +4625,21 @@
     "theme_concentration": 0.1395,
     "theme_top": "软件开发",
     "hard_board_rate": 0.5116,
+    "zbc_unknown": 0
+   }
+  },
+  {
+   "date": "20261222",
+   "emotion": "震荡",
+   "score": 36,
+   "metrics": {
+    "limit_up_count": 32,
+    "continuous_count": 12,
+    "broken_rate": 0.5313,
+    "max_board": 4,
+    "theme_concentration": 0.1875,
+    "theme_top": "汽车零部",
+    "hard_board_rate": 0.4688,
     "zbc_unknown": 0
    }
   }

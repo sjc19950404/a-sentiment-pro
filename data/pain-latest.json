@@ -1,125 +1,117 @@
 {
- "date": "2026-12-18",
- "prevZtCount": 50,
+ "date": "2026-12-21",
+ "prevZtCount": 86,
  "perf": {
-  "n": 50,
-  "universe": 50,
+  "n": 86,
+  "universe": 86,
   "missing": 0,
   "reliable": true,
-  "avg": 3.01,
-  "median": 1.78,
-  "lossRatio": 0.24,
-  "worst": -3.24,
-  "best": 10.06,
-  "limitUpAgain": 9,
-  "limitDown": 0,
-  "bigLoss": 0,
+  "avg": -0.43,
+  "median": -1.11,
+  "lossRatio": 0.56,
+  "worst": -10,
+  "best": 10.31,
+  "limitUpAgain": 11,
+  "limitDown": 4,
+  "bigLoss": 10,
   "note": null
  },
  "advance": {
-  "n": 10,
-  "kept": 6,
-  "failed": 4,
-  "failRate": 0.4,
+  "n": 9,
+  "kept": 2,
+  "failed": 7,
+  "failRate": 0.78,
   "byTier": {
    "2": {
-    "n": 8,
-    "kept": 5,
-    "failed": 3,
-    "failRate": 0.38
+    "n": 3,
+    "kept": 1,
+    "failed": 2,
+    "failRate": 0.67
    },
    "3": {
-    "n": 2,
+    "n": 5,
     "kept": 1,
-    "failed": 1,
-    "failRate": 0.5
+    "failed": 4,
+    "failRate": 0.8
    },
    "4+": {
-    "n": 0,
+    "n": 1,
     "kept": 0,
-    "failed": 0,
-    "failRate": null
+    "failed": 1,
+    "failRate": 1
    }
   },
   "reliable": true,
-  "maxLb": 3,
+  "maxLb": 4,
   "detail": [
    {
-    "code": "000586",
-    "lb": 3,
-    "chg": 1.78,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
     "code": "002045",
+    "lb": 4,
+    "chg": -9.99,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "603578",
     "lb": 3,
-    "chg": 10.03,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
+    "chg": -4.57,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
    },
    {
-    "code": "002660",
-    "lb": 2,
-    "chg": 0.12,
+    "code": "002583",
+    "lb": 3,
+    "chg": -3.81,
     "kept": false,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
-    "code": "000881",
-    "lb": 2,
-    "chg": 2.62,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "001317",
-    "lb": 2,
-    "chg": 3.07,
+    "code": "002724",
+    "lb": 3,
+    "chg": 2.9,
     "kept": false,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
     "code": "002368",
-    "lb": 2,
-    "chg": 9.99,
+    "lb": 3,
+    "chg": 8.38,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "000573",
+    "lb": 3,
+    "chg": 10.04,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
-    "code": "002724",
+    "code": "603360",
     "lb": 2,
-    "chg": 10.01,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002583",
-    "lb": 2,
-    "chg": 10.05,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603578",
-    "lb": 2,
-    "chg": 10.06,
-    "kept": true,
+    "chg": 0,
+    "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
-    "code": "000573",
+    "code": "000888",
     "lb": 2,
-    "chg": 10.06,
+    "chg": 4.86,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "000796",
+    "lb": 2,
+    "chg": 9.95,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
@@ -128,18 +120,82 @@
   "note": null
  },
  "bigLoss": {
-  "n": 0,
-  "list": []
+  "n": 10,
+  "list": [
+   {
+    "code": "603232",
+    "name": "格尔软件",
+    "chg": -10
+   },
+   {
+    "code": "002045",
+    "name": "国光电器",
+    "chg": -9.99
+   },
+   {
+    "code": "000555",
+    "name": "神州信息",
+    "chg": -9.97
+   },
+   {
+    "code": "600797",
+    "name": "浙大网新",
+    "chg": -9.95
+   },
+   {
+    "code": "300465",
+    "name": "高伟达",
+    "chg": -9.15
+   },
+   {
+    "code": "603221",
+    "name": "爱丽家居",
+    "chg": -9.09
+   },
+   {
+    "code": "002491",
+    "name": "通鼎互联",
+    "chg": -8.9
+   },
+   {
+    "code": "003004",
+    "name": "声迅股份",
+    "chg": -8.6
+   },
+   {
+    "code": "002104",
+    "name": "恒宝股份",
+    "chg": -8.02
+   },
+   {
+    "code": "002212",
+    "name": "天融信",
+    "chg": -7.42
+   }
+  ]
  },
  "skyFloor": {
-  "n": 0,
-  "list": []
+  "n": 2,
+  "list": [
+   {
+    "code": "603232",
+    "name": "格尔软件",
+    "chg": -10,
+    "amplitude": 16.4
+   },
+   {
+    "code": "002583",
+    "name": "海能达",
+    "chg": -3.81,
+    "amplitude": 15.3
+   }
+  ]
  },
- "scanned": 50,
+ "scanned": 86,
  "verdict": {
-  "level": "strong",
-  "label": "接力顺畅",
-  "reason": "昨涨停今日翻绿仅 24%、高位板晋级失败 40%，赚钱效应占优"
+  "level": "normal",
+  "label": "多空拉锯",
+  "reason": "昨涨停今日翻绿 56%、高位板晋级失败 78%，追高盈亏各半"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -150,6 +206,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-21T13:00:31.815Z",
- "curDate": "2026-12-21"
+ "generatedAt": "2026-12-22T10:30:39.798Z",
+ "curDate": "2026-12-22"
 }
