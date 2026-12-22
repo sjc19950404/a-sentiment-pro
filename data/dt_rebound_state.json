@@ -1,6 +1,6 @@
 {
  "stocks": {
-  "600567": {
+  "600606": {
    "pos": "lifted",
    "counts": {
     "lift": 0,
@@ -9,7 +9,7 @@
     "dtBreak": 0
    }
   },
-  "600606": {
+  "603580": {
    "pos": "dt",
    "counts": {
     "lift": 0,
@@ -18,11 +18,20 @@
     "dtBreak": 0
    }
   },
-  "603009": {
-   "pos": "red",
+  "605255": {
+   "pos": "dt",
    "counts": {
     "lift": 0,
-    "red": 1,
+    "red": 0,
+    "seal": 0,
+    "dtBreak": 0
+   }
+  },
+  "003010": {
+   "pos": "lifted",
+   "counts": {
+    "lift": 0,
+    "red": 0,
     "seal": 0,
     "dtBreak": 0
    }
@@ -36,34 +45,16 @@
     "dtBreak": 0
    }
   },
-  "000811": {
-   "pos": "lifted",
-   "counts": {
-    "lift": 0,
-    "red": 1,
-    "seal": 0,
-    "dtBreak": 0
-   }
-  },
-  "000048": {
-   "pos": "lifted",
-   "counts": {
-    "lift": 0,
-    "red": 0,
-    "seal": 0,
-    "dtBreak": 0
-   }
-  },
-  "002482": {
-   "pos": "sealed",
-   "counts": {
-    "lift": 0,
-    "red": 0,
-    "seal": 1,
-    "dtBreak": 0
-   }
-  },
   "002269": {
+   "pos": "dt",
+   "counts": {
+    "lift": 0,
+    "red": 0,
+    "seal": 0,
+    "dtBreak": 0
+   }
+  },
+  "002289": {
    "pos": "dt",
    "counts": {
     "lift": 0,
@@ -81,15 +72,6 @@
     "dtBreak": 0
    }
   },
-  "002506": {
-   "pos": "sealed",
-   "counts": {
-    "lift": 0,
-    "red": 1,
-    "seal": 1,
-    "dtBreak": 0
-   }
-  },
   "000656": {
    "pos": "dt",
    "counts": {
@@ -100,6 +82,6 @@
    }
   }
  },
- "notified": 5,
- "date": "2026-12-21"
+ "notified": 0,
+ "date": "2026-12-22"
 }
