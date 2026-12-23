@@ -1313,52 +1313,97 @@
     ]
   },
   "pools": {
-    "zt": 10,
-    "zb": 7,
-    "dt": 7,
+    "zt": 22,
+    "zb": 12,
+    "dt": 5,
     "max_lb": 5,
     "lb2": 4,
     "zt_codes": [
+      "000795",
       "002005",
       "002969",
-      "603178",
       "000573",
       "002918",
       "002471",
       "603221",
       "002104",
-      "002490",
-      "002101"
+      "002101",
+      "605108",
+      "002584",
+      "002519",
+      "003043",
+      "002338",
+      "002197",
+      "301655",
+      "002191",
+      "001296",
+      "002086",
+      "600152",
+      "603307",
+      "600843"
     ],
     "zt_lb": {
-      "603178": 2,
+      "301655": 1,
+      "600152": 1,
+      "600843": 1,
       "603221": 1,
+      "603307": 1,
+      "605108": 1,
+      "000795": 2,
       "002005": 1,
       "002969": 1,
       "000573": 5,
       "002918": 2,
       "002471": 1,
       "002104": 1,
-      "002490": 1,
-      "002101": 2
+      "002101": 2,
+      "002584": 1,
+      "002519": 1,
+      "003043": 1,
+      "002338": 1,
+      "002197": 1,
+      "002191": 1,
+      "001296": 1,
+      "002086": 1
     },
     "zt_lbw": {
-      "603178": 2,
+      "301655": 1,
+      "600152": 1,
+      "600843": 1,
       "603221": 2,
+      "603307": 2,
+      "605108": 1,
+      "000795": 2,
       "002005": 2,
       "002969": 2,
       "000573": 5,
       "002918": 2,
       "002471": 1,
       "002104": 2,
-      "002490": 1,
-      "002101": 2
+      "002101": 2,
+      "002584": 1,
+      "002519": 1,
+      "003043": 1,
+      "002338": 1,
+      "002197": 2,
+      "002191": 1,
+      "001296": 1,
+      "002086": 1
     },
-    "lbw2": 8,
+    "lbw2": 10,
     "max_lbw": 5,
     "zt_dtd": null,
     "dtd_count": 0,
     "zt_detail": [
+      {
+        "c": "000795",
+        "lbc": 2,
+        "lbw": 2,
+        "zbc": 2,
+        "hybk": "金属新材",
+        "fbt": "092500",
+        "fund": 287189652
+      },
       {
         "c": "002005",
         "lbc": 1,
@@ -1366,7 +1411,7 @@
         "zbc": 0,
         "hybk": "小家电",
         "fbt": "092500",
-        "fund": 72181762
+        "fund": 64769762
       },
       {
         "c": "002969",
@@ -1375,16 +1420,7 @@
         "zbc": 0,
         "hybk": "包装印刷",
         "fbt": "092500",
-        "fund": 906941612
-      },
-      {
-        "c": "603178",
-        "lbc": 2,
-        "lbw": 2,
-        "zbc": 0,
-        "hybk": "汽车零部",
-        "fbt": "092502",
-        "fund": 136078093
+        "fund": 777469502
       },
       {
         "c": "000573",
@@ -1393,7 +1429,7 @@
         "zbc": 0,
         "hybk": "房地产开",
         "fbt": "093000",
-        "fund": 618378408
+        "fund": 483052734
       },
       {
         "c": "002918",
@@ -1402,7 +1438,7 @@
         "zbc": 2,
         "hybk": "家居用品",
         "fbt": "093000",
-        "fund": 316485877
+        "fund": 338296855
       },
       {
         "c": "002471",
@@ -1411,7 +1447,7 @@
         "zbc": 0,
         "hybk": "电网设备",
         "fbt": "093006",
-        "fund": 647378832
+        "fund": 346700642
       },
       {
         "c": "603221",
@@ -1420,7 +1456,7 @@
         "zbc": 0,
         "hybk": "家居用品",
         "fbt": "093019",
-        "fund": 66457248
+        "fund": 62975253
       },
       {
         "c": "002104",
@@ -1429,16 +1465,7 @@
         "zbc": 0,
         "hybk": "通信设备",
         "fbt": "093057",
-        "fund": 1101965753
-      },
-      {
-        "c": "002490",
-        "lbc": 1,
-        "lbw": 1,
-        "zbc": 0,
-        "hybk": "专用设备",
-        "fbt": "093236",
-        "fund": 292838761
+        "fund": 826824903
       },
       {
         "c": "002101",
@@ -1447,7 +1474,124 @@
         "zbc": 0,
         "hybk": "汽车零部",
         "fbt": "093403",
-        "fund": 252824904
+        "fund": 159029539
+      },
+      {
+        "c": "605108",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "酒店餐饮",
+        "fbt": "093452",
+        "fund": 72239674
+      },
+      {
+        "c": "002584",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "电子化学",
+        "fbt": "093457",
+        "fund": 309049136
+      },
+      {
+        "c": "002519",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 0,
+        "hybk": "军工电子",
+        "fbt": "093533",
+        "fund": 240592587
+      },
+      {
+        "c": "003043",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "半导体",
+        "fbt": "093536",
+        "fund": 250540560
+      },
+      {
+        "c": "002338",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "军工电子",
+        "fbt": "093603",
+        "fund": 232395172
+      },
+      {
+        "c": "002197",
+        "lbc": 1,
+        "lbw": 2,
+        "zbc": 0,
+        "hybk": "IT服务Ⅱ",
+        "fbt": "093815",
+        "fund": 751356
+      },
+      {
+        "c": "301655",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 2,
+        "hybk": "汽车零部",
+        "fbt": "094245",
+        "fund": 88628203
+      },
+      {
+        "c": "002191",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "包装印刷",
+        "fbt": "094251",
+        "fund": 145254126
+      },
+      {
+        "c": "001296",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "非金属材",
+        "fbt": "094324",
+        "fund": 66901702
+      },
+      {
+        "c": "002086",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "农产品加",
+        "fbt": "094330",
+        "fund": 513905060
+      },
+      {
+        "c": "600152",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 0,
+        "hybk": "电池",
+        "fbt": "094424",
+        "fund": 144782365
+      },
+      {
+        "c": "603307",
+        "lbc": 1,
+        "lbw": 2,
+        "zbc": 1,
+        "hybk": "服装家纺",
+        "fbt": "094852",
+        "fund": 19117016
+      },
+      {
+        "c": "600843",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "专用设备",
+        "fbt": "095641",
+        "fund": 97865690
       }
     ],
     "prev_zt_codes": [
@@ -1484,7 +1628,7 @@
       "603196",
       "603293"
     ],
-    "seal_pct": 58.8
+    "seal_pct": 64.7
   },
   "screener": {
     "count": 100,
@@ -2699,21 +2843,32 @@
   "breadthCross": null,
   "ztDerived": null,
   "dataHealth": {
-    "snapshotSource": "node-eastmoney",
-    "snapshotRows": 100,
-    "errors": [],
-    "degradations": []
+    "snapshotSource": "node-gtimg-backup",
+    "snapshotRows": 0,
+    "errors": [
+      "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+      "universe(hot/quotes)[gtimg]: 返回空"
+    ],
+    "degradations": [],
+    "fallbackUsed": [
+      "hot",
+      "screener",
+      "breadth"
+    ]
   },
-  "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-23 09:30",
+  "sourcesFailed": [
+    "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+    "universe(hot/quotes)[gtimg]: 返回空"
+  ],
+  "prevCapturedAtBJ": "2026-12-23 09:35",
   "prevPools": {
-    "zt": 7,
-    "zb": 0,
-    "seal_pct": 100
+    "zt": 10,
+    "zb": 7,
+    "seal_pct": 58.8
   },
   "rolling": {
-    "generatedAtBJ": "2026-12-23 09:35",
-    "minutes_to_close": 325,
+    "generatedAtBJ": "2026-12-23 10:00",
+    "minutes_to_close": 300,
     "trend_pool_mode": "trend",
     "streak_pool": [
       {
@@ -2723,7 +2878,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 1,
-        "seal_amount": 618378408,
+        "seal_amount": 483052734,
         "themes": [
           "房地产开发"
         ],
@@ -2785,7 +2940,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 0.51,
-        "seal_amount": 252824904,
+        "seal_amount": 159029539,
         "themes": [
           "汽车零部件"
         ],
@@ -2847,7 +3002,7 @@
         "name": "至纯科技",
         "board": "shb",
         "boardLabel": "沪市主板",
-        "score": 0.62,
+        "score": 0.76,
         "themes": [
           "半导体"
         ],
@@ -2902,11 +3057,70 @@
         ]
       },
       {
+        "code": "688498",
+        "name": "源杰科技",
+        "board": "star",
+        "boardLabel": "科创板",
+        "score": 0.74,
+        "themes": [
+          "半导体"
+        ],
+        "selection_reason": "量比 7.84",
+        "intraday_chg": 3.37,
+        "fundamentals": {
+          "roe": null,
+          "revenue_growth": null,
+          "net_profit_growth": null,
+          "pe": 80.95,
+          "pb": 25.51,
+          "peg": null,
+          "market_cap": null,
+          "moat_note": null
+        },
+        "data_completeness": {
+          "level": "full",
+          "missing": []
+        },
+        "fund_flow_note": "主力净流入 +5757 万（东财 push2 盘中实时）",
+        "scripts": [
+          {
+            "name": "A",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（688498，即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": -0.08,
+            "take_profit": 0.16,
+            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
+            "script_source": "template"
+          },
+          {
+            "name": "B",
+            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": null,
+            "take_profit": null,
+            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
+            "script_source": "template"
+          },
+          {
+            "name": "C",
+            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
+            "position_ratio": 0,
+            "stop_loss": -0.05,
+            "take_profit": null,
+            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
+            "script_source": "template"
+          }
+        ],
+        "risks": [
+          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
+        ]
+      },
+      {
         "code": "002139",
         "name": "拓邦股份",
         "board": "szb",
         "boardLabel": "深市主板",
-        "score": 0.62,
+        "score": 0.73,
         "themes": [
           "消费电子"
         ],
@@ -2965,7 +3179,7 @@
         "name": "华新精科",
         "board": "shb",
         "boardLabel": "沪市主板",
-        "score": 0.62,
+        "score": 0.7,
         "themes": [
           "电机Ⅱ"
         ],
@@ -3020,130 +3234,11 @@
         ]
       },
       {
-        "code": "688498",
-        "name": "源杰科技",
-        "board": "star",
-        "boardLabel": "科创板",
-        "score": 0.61,
-        "themes": [
-          "半导体"
-        ],
-        "selection_reason": "量比 7.84",
-        "intraday_chg": 3.37,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": 80.95,
-          "pb": 25.51,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +5757 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（688498，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
-        ]
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "board": "szb",
-        "boardLabel": "深市主板",
-        "score": 0.58,
-        "themes": [
-          "农产品加工"
-        ],
-        "selection_reason": "量比 10.67",
-        "intraday_chg": 6.68,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": -114.09,
-          "pb": 10.75,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +20564 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（002086，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化",
-          "贴近带内上沿（≥6.5%），追高风险放大"
-        ]
-      },
-      {
         "code": "603072",
         "name": "天和磁材",
         "board": "shb",
         "boardLabel": "沪市主板",
-        "score": 0.58,
+        "score": 0.62,
         "themes": [
           "金属新材料"
         ],
@@ -3198,70 +3293,11 @@
         ]
       },
       {
-        "code": "002338",
-        "name": "奥普光电",
-        "board": "szb",
-        "boardLabel": "深市主板",
-        "score": 0.55,
-        "themes": [
-          "军工电子Ⅱ"
-        ],
-        "selection_reason": "量比 21.56",
-        "intraday_chg": 5.97,
-        "fundamentals": {
-          "roe": null,
-          "revenue_growth": null,
-          "net_profit_growth": null,
-          "pe": 84.2,
-          "pb": 5.79,
-          "peg": null,
-          "market_cap": null,
-          "moat_note": null
-        },
-        "data_completeness": {
-          "level": "full",
-          "missing": []
-        },
-        "fund_flow_note": "主力净流入 +4064 万（东财 push2 盘中实时）",
-        "scripts": [
-          {
-            "name": "A",
-            "trigger_condition": "高开 >2% 或放量突破昨收上沿（002338，即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": -0.08,
-            "take_profit": 0.16,
-            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
-            "script_source": "template"
-          },
-          {
-            "name": "B",
-            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
-            "position_ratio": 0,
-            "stop_loss": null,
-            "take_profit": null,
-            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
-            "script_source": "template"
-          },
-          {
-            "name": "C",
-            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
-            "position_ratio": 0,
-            "stop_loss": -0.05,
-            "take_profit": null,
-            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
-            "script_source": "template"
-          }
-        ],
-        "risks": [
-          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
-        ]
-      },
-      {
         "code": "300829",
         "name": "金丹科技",
         "board": "gem",
         "boardLabel": "创业板",
-        "score": 0.55,
+        "score": 0.61,
         "themes": [
           "化学制品"
         ],
@@ -3316,11 +3352,70 @@
         ]
       },
       {
+        "code": "600467",
+        "name": "好当家",
+        "board": "shb",
+        "boardLabel": "沪市主板",
+        "score": 0.55,
+        "themes": [
+          "渔业"
+        ],
+        "selection_reason": "量比 11.27",
+        "intraday_chg": 3.58,
+        "fundamentals": {
+          "roe": null,
+          "revenue_growth": null,
+          "net_profit_growth": null,
+          "pe": 131.67,
+          "pb": 1.35,
+          "peg": null,
+          "market_cap": null,
+          "moat_note": null
+        },
+        "data_completeness": {
+          "level": "full",
+          "missing": []
+        },
+        "fund_flow_note": "主力净流入 +4582 万（东财 push2 盘中实时）",
+        "scripts": [
+          {
+            "name": "A",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（600467，即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": -0.08,
+            "take_profit": 0.16,
+            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
+            "script_source": "template"
+          },
+          {
+            "name": "B",
+            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": null,
+            "take_profit": null,
+            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
+            "script_source": "template"
+          },
+          {
+            "name": "C",
+            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
+            "position_ratio": 0,
+            "stop_loss": -0.05,
+            "take_profit": null,
+            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
+            "script_source": "template"
+          }
+        ],
+        "risks": [
+          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
+        ]
+      },
+      {
         "code": "002681",
         "name": "奋达科技",
         "board": "szb",
         "boardLabel": "深市主板",
-        "score": 0.53,
+        "score": 0.55,
         "themes": [
           "消费电子"
         ],
@@ -3379,7 +3474,7 @@
         "name": "税友股份",
         "board": "shb",
         "boardLabel": "沪市主板",
-        "score": 0.51,
+        "score": 0.53,
         "themes": [
           "IT服务Ⅱ"
         ],
@@ -3432,22 +3527,81 @@
         "risks": [
           "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
         ]
+      },
+      {
+        "code": "688077",
+        "name": "大地熊",
+        "board": "star",
+        "boardLabel": "科创板",
+        "score": 0.52,
+        "themes": [
+          "金属新材料"
+        ],
+        "selection_reason": "量比 33.49",
+        "intraday_chg": 4.05,
+        "fundamentals": {
+          "roe": null,
+          "revenue_growth": null,
+          "net_profit_growth": null,
+          "pe": 45.67,
+          "pb": 2.42,
+          "peg": null,
+          "market_cap": null,
+          "moat_note": null
+        },
+        "data_completeness": {
+          "level": "full",
+          "missing": []
+        },
+        "fund_flow_note": "主力净流入 +926 万（东财 push2 盘中实时）",
+        "scripts": [
+          {
+            "name": "A",
+            "trigger_condition": "高开 >2% 或放量突破昨收上沿（688077，即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": -0.08,
+            "take_profit": 0.16,
+            "invalid_condition": "低开 >3% 或午前跌破昨收 -2%",
+            "script_source": "template"
+          },
+          {
+            "name": "B",
+            "trigger_condition": "平开震荡：回踩 5 日线缩量企稳（即时轨实时价判定）",
+            "position_ratio": 0,
+            "stop_loss": null,
+            "take_profit": null,
+            "invalid_condition": "放量跌破 5 日线（止损为条件位，非固定百分比，故 stop_loss=null 不造数）",
+            "script_source": "template"
+          },
+          {
+            "name": "C",
+            "trigger_condition": "低开/竞价弱：观望或轻仓反核（情绪冰点逆势位）",
+            "position_ratio": 0,
+            "stop_loss": -0.05,
+            "take_profit": null,
+            "invalid_condition": "断板次日翻绿或 seats 转机构撤离",
+            "script_source": "template"
+          }
+        ],
+        "risks": [
+          "盘中快照口径（抓取时点实时值，未定盘），涨停/炸板状态随时变化"
+        ]
       }
     ],
-    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 32 只黑名单；扫 100 只，剔除——带外 71 / 量比不足 0 / 已涨停 7 / 跌停 0 / 昨日涨停 2 / 净流出或无源 0 / 字段缺失 1；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
+    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 32 只黑名单；扫 100 只，剔除——带外 69 / 量比不足 0 / 已涨停 12 / 跌停 0 / 昨日涨停 2 / 净流出或无源 0 / 字段缺失 1；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
     "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 4 只，宇宙在榜 2 只，剔除——一字 0 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
     "emotion": {
       "date": "20261223",
-      "emotion": "震荡",
-      "score": 46,
+      "emotion": "冰点",
+      "score": 25,
       "metrics": {
-        "limit_up_count": 10,
+        "limit_up_count": 22,
         "continuous_count": 4,
-        "broken_rate": 0.1,
+        "broken_rate": 0.5455,
         "max_board": 5,
-        "theme_concentration": 0.2,
-        "theme_top": "汽车零部",
-        "hard_board_rate": 0.9,
+        "theme_concentration": 0.0909,
+        "theme_top": "包装印刷",
+        "hard_board_rate": 0.4545,
         "zbc_unknown": 0
       }
     }
