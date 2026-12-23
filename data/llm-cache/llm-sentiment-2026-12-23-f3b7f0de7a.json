@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-23",
+ "hash": "f3b7f0de7a",
+ "cachedAt": "2026-12-23T10:34:24.140Z",
+ "parsed": {
+  "sentiment": 0,
+  "confidence": 0.8,
+  "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股涉及多个题材，市场整体情绪中性。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "中创环保",
+    "tone": "positive",
+    "note": "股权转让和算力租赁助力股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "东鹏控股",
+    "tone": "positive",
+    "note": "财务总监变更可能带来公司治理优化"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天题材受关注，ST联光等股票表现强势"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人题材延续强势，九阳股份等股票表现良好"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力题材持续活跃，合富中国等股票受益"
+   },
+   {
+    "type": "行业催化",
+    "target": "半导体",
+    "tone": "positive",
+    "note": "半导体题材表现强劲，一彬科技等股票涨幅显著"
+   },
+   {
+    "type": "行业催化",
+    "target": "户外用品",
+    "tone": "positive",
+    "note": "户外用品题材受关注，扬州金泉等股票表现强势"
+   },
+   {
+    "type": "行业催化",
+    "target": "水产加工",
+    "tone": "positive",
+    "note": "水产加工题材活跃，百洋股份等股票受益"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
