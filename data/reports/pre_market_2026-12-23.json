@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-23",
- "generated_at": "2026-12-23T10:47:45.885Z",
+ "generated_at": "2026-12-23T13:12:05.603Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -128,14 +128,14 @@
   "pnl_daily": 0,
   "pnl_cumulative": 0,
   "max_drawdown_daily": null,
-  "trend_switch_hits": 1,
+  "trend_switch_hits": 0,
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "neutral",
-   "label": "退潮",
-   "score": 50.87,
+   "key": "ice",
+   "label": "冰点",
+   "score": 47.65,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 50.87
+   "score_adjusted": 47.65
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -195,9 +195,9 @@
     "hxc": 0.012428,
     "fxi": 0.010036
    },
-   "cnh_chgPct": -0.000104,
+   "cnh_chgPct": 0.000104,
    "usReady": false,
-   "usReason": "美东 05:42 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usReason": "美东 08:06 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
    "usPrevSessionClose": true
   },
   "key_levels": null,

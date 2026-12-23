@@ -2,67 +2,67 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-23",
- "generatedAt": "2026-12-23T18:34:24.141+08:00",
+ "generatedAt": "2026-12-23T21:02:25.607+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0,
+ "sentiment": 0.1,
  "confidence": 0.8,
- "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股涉及多个题材，市场整体情绪中性。",
+ "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，且强势股多数因业绩或行业催化因素上涨。",
  "events": [
   {
    "type": "业绩预告",
    "target": "中创环保",
    "tone": "positive",
-   "note": "股权转让和算力租赁助力股价上涨"
+   "note": "股权转让和算力租赁业务推动股价上涨。"
   },
   {
    "type": "高管变动",
    "target": "东鹏控股",
    "tone": "positive",
-   "note": "财务总监变更可能带来公司治理优化"
+   "note": "财务总监变更可能带来公司管理优化。"
   },
   {
    "type": "行业催化",
    "target": "商业航天",
    "tone": "positive",
-   "note": "商业航天题材受关注，ST联光等股票表现强势"
+   "note": "商业航天题材受市场关注。"
   },
   {
    "type": "行业催化",
    "target": "机器人",
    "tone": "positive",
-   "note": "机器人题材延续强势，九阳股份等股票表现良好"
+   "note": "机器人题材延续上涨动力。"
   },
   {
    "type": "行业催化",
    "target": "AI算力",
    "tone": "positive",
-   "note": "AI算力题材持续活跃，合富中国等股票受益"
+   "note": "AI算力题材持续受到市场追捧。"
   },
   {
    "type": "行业催化",
-   "target": "半导体",
+   "target": "百洋股份",
    "tone": "positive",
-   "note": "半导体题材表现强劲，一彬科技等股票涨幅显著"
+   "note": "鱼粉涨价推动水产加工相关股票上涨。"
   },
   {
    "type": "行业催化",
-   "target": "户外用品",
+   "target": "一彬科技",
    "tone": "positive",
-   "note": "户外用品题材受关注，扬州金泉等股票表现强势"
+   "note": "半导体掩模基板业务增长。"
   },
   {
    "type": "行业催化",
-   "target": "水产加工",
+   "target": "扬州金泉",
    "tone": "positive",
-   "note": "水产加工题材活跃，百洋股份等股票受益"
+   "note": "户外用品需求增长推动股价上涨。"
   }
  ],
  "inputDigest": {
   "themes": 44,
   "hotListed": 15,
   "ztCount": 32,
-  "emotionValue": 50.9,
+  "emotionValue": 47.6,
   "painVerdict": "多空拉锯（昨涨停今日翻绿 41%、高位板晋级失败 92%，追高盈亏各半）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

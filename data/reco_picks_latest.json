@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "marketTierVersion": "marketTier/v5.3-alert_only",
-  "generated_at": "2026-12-23T10:47:54.659Z",
-  "emotionScore": 50.9,
+  "generated_at": "2026-12-23T13:12:14.782Z",
+  "emotionScore": 47.7,
   "ztpoolLoaded": true,
   "picks": [
     {
@@ -39,44 +39,6 @@
           "sealRatioPct": 0.72,
           "turnoverPct": 18.64,
           "forceNetWan": 8851,
-          "leaderTag": true
-        },
-        "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"
-      }
-    },
-    {
-      "code": "001278",
-      "name": "一彬科技",
-      "buyPoint": "⚠ 偏缩量硬板，次日易一字/秒板，实盘买点苛刻，谨慎",
-      "weakToStrong": false,
-      "probText": "中等（历史同特征组上涨占比 57%~65%）",
-      "probScore": 61,
-      "changePct": 10,
-      "streakText": "大概率连板 18.2%",
-      "streakTop": false,
-      "gateTags": [
-        "核心龙头"
-      ],
-      "suggestWeight": 0.2,
-      "note": "封单 0.31 亿；换手 5.72%；首封 13:00:03；非缩量硬板；合力：当日无龙虎榜席位明细（不猜机构/北向/游资）；标签 核心龙头；当日主线 并购重组",
-      "auction": null,
-      "overnight": {
-        "verdict": "❌禁止隔夜",
-        "label": "❌禁止隔夜（封板晚（首封 13:00:03 ≥ 10:00） / 封单弱（0.31 亿，占流通市值 2.43% ≤ 5%） / 换手高（5.72% ≥ 5%） / 合力不足（无当日龙虎榜逐票席位明细，不猜机构/北向/游资））",
-        "reasons": [
-          "封板晚（首封 13:00:03 ≥ 10:00）",
-          "封单弱（0.31 亿，占流通市值 2.43% ≤ 5%）",
-          "换手高（5.72% ≥ 5%）",
-          "合力不足（无当日龙虎榜逐票席位明细，不猜机构/北向/游资）"
-        ],
-        "checks": {
-          "ztInPool": true,
-          "firstSeal": "13:00:03",
-          "breakCount": 0,
-          "sealFundYi": 0.31,
-          "sealRatioPct": 2.43,
-          "turnoverPct": 5.72,
-          "forceNetWan": null,
           "leaderTag": true
         },
         "caliber": "判据复用 picks.js：封板晚≥10:00(LATE_SEAL_TIME)；封单占流通≤5%(lockedSeal反向)；换手≥5%(shrinkBoard反向)；炸板>0=烂板；合力=机构/北向/游资逐票净买合计>0；龙头=gateTags含核心龙头（前排支线无落档口径，不猜）。仅为盘面结构判定，不构成投资建议。"

@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-23",
+ "hash": "c5f48ec152",
+ "cachedAt": "2026-12-23T13:02:25.606Z",
+ "parsed": {
+  "sentiment": 0.1,
+  "confidence": 0.8,
+  "reason": "市场整体情绪偏向积极，涨停家数多于跌停家数，且强势股多数因业绩或行业催化因素上涨。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "中创环保",
+    "tone": "positive",
+    "note": "股权转让和算力租赁业务推动股价上涨。"
+   },
+   {
+    "type": "高管变动",
+    "target": "东鹏控股",
+    "tone": "positive",
+    "note": "财务总监变更可能带来公司管理优化。"
+   },
+   {
+    "type": "行业催化",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天题材受市场关注。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人题材延续上涨动力。"
+   },
+   {
+    "type": "行业催化",
+    "target": "AI算力",
+    "tone": "positive",
+    "note": "AI算力题材持续受到市场追捧。"
+   },
+   {
+    "type": "行业催化",
+    "target": "百洋股份",
+    "tone": "positive",
+    "note": "鱼粉涨价推动水产加工相关股票上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "一彬科技",
+    "tone": "positive",
+    "note": "半导体掩模基板业务增长。"
+   },
+   {
+    "type": "行业催化",
+    "target": "扬州金泉",
+    "tone": "positive",
+    "note": "户外用品需求增长推动股价上涨。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

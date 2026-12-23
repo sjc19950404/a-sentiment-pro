@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-23",
- "generated_at": "2026-12-23T10:47:45.700Z",
+ "generated_at": "2026-12-23T13:12:05.416Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -124,14 +124,14 @@
   "pnl_daily": 0,
   "pnl_cumulative": 0,
   "max_drawdown_daily": null,
-  "trend_switch_hits": 1,
+  "trend_switch_hits": 0,
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "neutral",
-   "label": "退潮",
-   "score": 50.87,
+   "key": "ice",
+   "label": "冰点",
+   "score": 47.65,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 50.87
+   "score_adjusted": 47.65
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,17 +179,17 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 50.9,
-   "pct_rank": 39,
+   "emotion": 47.7,
+   "pct_rank": 28.8,
    "indexes": {
     "上证指数": -0.68,
     "深证成指": -1.73,
     "创业板指": -2.52
    },
-   "up_down": null,
+   "up_down": "714/4522/56",
    "amount_yi": 13110.2,
    "zt_dt": "32/24",
-   "breadth": "站上20日线仅 35.9%",
+   "breadth": "站上20日线仅 31.9%",
    "pain": "多空拉锯",
    "seats": "机构专用主导"
   },
