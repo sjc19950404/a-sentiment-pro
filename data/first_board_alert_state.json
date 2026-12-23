@@ -10,7 +10,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 2.32
+   "chg": 3.22
   },
   "603178": {
    "pos": "touched",
@@ -34,7 +34,7 @@
     "accel": 0
    },
    "brokeToday": 1,
-   "chg": 3.9
+   "chg": 3.78
   },
   "603352": {
    "pos": "none",
@@ -46,10 +46,10 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.09
+   "chg": 1.05
   },
   "603395": {
-   "pos": "approaching",
+   "pos": "touched",
    "counts": {
     "seal": 0,
     "break": 0,
@@ -57,8 +57,8 @@
     "approach": 0,
     "accel": 0
    },
-   "brokeToday": 0,
-   "chg": 8.08
+   "brokeToday": 1,
+   "chg": 9.96
   },
   "603677": {
    "pos": "touched",
@@ -70,7 +70,7 @@
     "accel": 0
    },
    "brokeToday": 1,
-   "chg": 3.31
+   "chg": 3.44
   },
   "603696": {
    "pos": "sealed",
@@ -94,7 +94,7 @@
     "accel": 0
    },
    "brokeToday": 2,
-   "chg": 6.42
+   "chg": 6.61
   },
   "603755": {
    "pos": "none",
@@ -106,7 +106,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 3.38
+   "chg": 3.31
   },
   "000908": {
    "pos": "touched",
@@ -130,7 +130,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -3.24
+   "chg": -3.07
   },
   "002101": {
    "pos": "sealed",
@@ -154,7 +154,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -8.14
+   "chg": -7.1
   },
   "002662": {
    "pos": "none",
@@ -166,7 +166,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -3.97
+   "chg": -3.61
   },
   "002918": {
    "pos": "sealed",
@@ -202,7 +202,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": -3.47
+   "chg": -3.29
   },
   "002642": {
    "pos": "none",
@@ -214,7 +214,7 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.08
+   "chg": -0.85
   },
   "002406": {
    "pos": "none",
@@ -226,31 +226,31 @@
     "accel": 0
    },
    "brokeToday": 0,
-   "chg": 1.97
+   "chg": 1.41
   }
  },
  "notified": 1,
  "threshold_adjust": {
   "enabled": false,
-  "state": "冰点",
+  "state": "震荡",
   "items": [
    {
     "key": "approachPct",
     "base": 7,
-    "regime": "冰点",
-    "tier": "cold",
-    "multiplier": 0.85,
-    "final": 5.95,
-    "adjusted": true
+    "regime": "震荡",
+    "tier": "neutral",
+    "multiplier": 1,
+    "final": 7,
+    "adjusted": false
    },
    {
     "key": "sectorMinChg",
     "base": 2,
-    "regime": "冰点",
-    "tier": "cold",
-    "multiplier": 0.75,
-    "final": 1.5,
-    "adjusted": true
+    "regime": "震荡",
+    "tier": "neutral",
+    "multiplier": 1,
+    "final": 2,
+    "adjusted": false
    }
   ]
  },
