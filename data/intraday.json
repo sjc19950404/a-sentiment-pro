@@ -1313,11 +1313,11 @@
     ]
   },
   "pools": {
-    "zt": 26,
+    "zt": 27,
     "zb": 13,
     "dt": 5,
     "max_lb": 5,
-    "lb2": 4,
+    "lb2": 5,
     "zt_codes": [
       "000795",
       "002005",
@@ -1344,7 +1344,8 @@
       "002889",
       "603880",
       "603650",
-      "600467"
+      "600467",
+      "603696"
     ],
     "zt_lb": {
       "301655": 1,
@@ -1354,6 +1355,7 @@
       "603221": 1,
       "603307": 1,
       "603650": 1,
+      "603696": 2,
       "603880": 1,
       "605108": 1,
       "000795": 2,
@@ -1382,6 +1384,7 @@
       "603221": 2,
       "603307": 2,
       "603650": 1,
+      "603696": 2,
       "603880": 1,
       "605108": 1,
       "000795": 2,
@@ -1402,7 +1405,7 @@
       "002017": 2,
       "002889": 1
     },
-    "lbw2": 11,
+    "lbw2": 12,
     "max_lbw": 5,
     "zt_dtd": null,
     "dtd_count": 0,
@@ -1414,7 +1417,7 @@
         "zbc": 2,
         "hybk": "金属新材",
         "fbt": "092500",
-        "fund": 217378960
+        "fund": 211172601
       },
       {
         "c": "002005",
@@ -1423,7 +1426,7 @@
         "zbc": 0,
         "hybk": "小家电",
         "fbt": "092500",
-        "fund": 60830493
+        "fund": 61828061
       },
       {
         "c": "002969",
@@ -1432,7 +1435,7 @@
         "zbc": 0,
         "hybk": "包装印刷",
         "fbt": "092500",
-        "fund": 756377516
+        "fund": 756445250
       },
       {
         "c": "000573",
@@ -1441,7 +1444,7 @@
         "zbc": 0,
         "hybk": "房地产开",
         "fbt": "093000",
-        "fund": 433608309
+        "fund": 429665634
       },
       {
         "c": "002918",
@@ -1450,7 +1453,7 @@
         "zbc": 2,
         "hybk": "家居用品",
         "fbt": "093000",
-        "fund": 347857451
+        "fund": 348018934
       },
       {
         "c": "603221",
@@ -1459,7 +1462,7 @@
         "zbc": 0,
         "hybk": "家居用品",
         "fbt": "093019",
-        "fund": 61363764
+        "fund": 61090788
       },
       {
         "c": "002104",
@@ -1468,7 +1471,7 @@
         "zbc": 0,
         "hybk": "通信设备",
         "fbt": "093057",
-        "fund": 699592707
+        "fund": 688359507
       },
       {
         "c": "002101",
@@ -1477,7 +1480,7 @@
         "zbc": 0,
         "hybk": "汽车零部",
         "fbt": "093403",
-        "fund": 128959247
+        "fund": 122783437
       },
       {
         "c": "605108",
@@ -1486,7 +1489,7 @@
         "zbc": 1,
         "hybk": "酒店餐饮",
         "fbt": "093452",
-        "fund": 60984724
+        "fund": 60887524
       },
       {
         "c": "002584",
@@ -1495,7 +1498,7 @@
         "zbc": 1,
         "hybk": "电子化学",
         "fbt": "093457",
-        "fund": 257766388
+        "fund": 261855264
       },
       {
         "c": "002519",
@@ -1504,7 +1507,7 @@
         "zbc": 0,
         "hybk": "军工电子",
         "fbt": "093533",
-        "fund": 170872551
+        "fund": 167553391
       },
       {
         "c": "003043",
@@ -1513,7 +1516,7 @@
         "zbc": 1,
         "hybk": "半导体",
         "fbt": "093536",
-        "fund": 218415150
+        "fund": 216909630
       },
       {
         "c": "002338",
@@ -1522,7 +1525,7 @@
         "zbc": 1,
         "hybk": "军工电子",
         "fbt": "093603",
-        "fund": 202164226
+        "fund": 202626518
       },
       {
         "c": "002197",
@@ -1531,7 +1534,7 @@
         "zbc": 1,
         "hybk": "IT服务Ⅱ",
         "fbt": "093815",
-        "fund": 252267048
+        "fund": 249665004
       },
       {
         "c": "301655",
@@ -1540,7 +1543,7 @@
         "zbc": 4,
         "hybk": "汽车零部",
         "fbt": "094245",
-        "fund": 50031530
+        "fund": 47681868
       },
       {
         "c": "002191",
@@ -1549,7 +1552,7 @@
         "zbc": 1,
         "hybk": "包装印刷",
         "fbt": "094251",
-        "fund": 126599451
+        "fund": 125255809
       },
       {
         "c": "001296",
@@ -1558,7 +1561,7 @@
         "zbc": 2,
         "hybk": "非金属材",
         "fbt": "094324",
-        "fund": 21178280
+        "fund": 18182304
       },
       {
         "c": "002086",
@@ -1567,7 +1570,7 @@
         "zbc": 1,
         "hybk": "农产品加",
         "fbt": "094330",
-        "fund": 468119316
+        "fund": 463364570
       },
       {
         "c": "600152",
@@ -1576,7 +1579,7 @@
         "zbc": 0,
         "hybk": "电池",
         "fbt": "094424",
-        "fund": 108278372
+        "fund": 93372451
       },
       {
         "c": "002017",
@@ -1585,7 +1588,7 @@
         "zbc": 3,
         "hybk": "通信设备",
         "fbt": "094636",
-        "fund": 234271943
+        "fund": 229673184
       },
       {
         "c": "603307",
@@ -1594,7 +1597,7 @@
         "zbc": 1,
         "hybk": "服装家纺",
         "fbt": "094852",
-        "fund": 31280791
+        "fund": 33160669
       },
       {
         "c": "600843",
@@ -1603,7 +1606,7 @@
         "zbc": 1,
         "hybk": "专用设备",
         "fbt": "095641",
-        "fund": 32880100
+        "fund": 29526322
       },
       {
         "c": "002889",
@@ -1612,7 +1615,7 @@
         "zbc": 2,
         "hybk": "物流",
         "fbt": "095727",
-        "fund": 161489103
+        "fund": 163272542
       },
       {
         "c": "603880",
@@ -1621,7 +1624,7 @@
         "zbc": 2,
         "hybk": "医疗器械",
         "fbt": "100458",
-        "fund": 29310123
+        "fund": 28474869
       },
       {
         "c": "603650",
@@ -1630,7 +1633,7 @@
         "zbc": 1,
         "hybk": "橡胶",
         "fbt": "101434",
-        "fund": 625889803
+        "fund": 583960153
       },
       {
         "c": "600467",
@@ -1639,7 +1642,16 @@
         "zbc": 0,
         "hybk": "渔业",
         "fbt": "102159",
-        "fund": 372728486
+        "fund": 353401646
+      },
+      {
+        "c": "603696",
+        "lbc": 2,
+        "lbw": 2,
+        "zbc": 0,
+        "hybk": "调味发酵",
+        "fbt": "103207",
+        "fund": 120959516
       }
     ],
     "prev_zt_codes": [
@@ -1676,7 +1688,7 @@
       "603196",
       "603293"
     ],
-    "seal_pct": 66.7
+    "seal_pct": 67.5
   },
   "screener": {
     "count": 100,
@@ -2891,21 +2903,32 @@
   "breadthCross": null,
   "ztDerived": null,
   "dataHealth": {
-    "snapshotSource": "node-eastmoney",
-    "snapshotRows": 100,
-    "errors": [],
-    "degradations": []
+    "snapshotSource": "node-gtimg-backup",
+    "snapshotRows": 0,
+    "errors": [
+      "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+      "universe(hot/quotes)[gtimg]: 返回空"
+    ],
+    "degradations": [],
+    "fallbackUsed": [
+      "hot",
+      "screener",
+      "breadth"
+    ]
   },
-  "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-23 09:35",
+  "sourcesFailed": [
+    "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+    "universe(hot/quotes)[gtimg]: 返回空"
+  ],
+  "prevCapturedAtBJ": "2026-12-23 10:30",
   "prevPools": {
-    "zt": 22,
-    "zb": 12,
-    "seal_pct": 64.7
+    "zt": 26,
+    "zb": 13,
+    "seal_pct": 66.7
   },
   "rolling": {
-    "generatedAtBJ": "2026-12-23 10:30",
-    "minutes_to_close": 270,
+    "generatedAtBJ": "2026-12-23 10:35",
+    "minutes_to_close": 265,
     "trend_pool_mode": "trend",
     "streak_pool": [
       {
@@ -2915,7 +2938,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 1,
-        "seal_amount": 433608309,
+        "seal_amount": 429665634,
         "themes": [
           "房地产开发"
         ],
@@ -2977,7 +3000,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 0.6,
-        "seal_amount": 128959247,
+        "seal_amount": 122783437,
         "themes": [
           "汽车零部件"
         ],
@@ -3626,19 +3649,19 @@
       }
     ],
     "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 32 只黑名单；扫 100 只，剔除——带外 46 / 量比不足 4 / 已涨停 21 / 跌停 0 / 昨日涨停 0 / 净流出或无源 0 / 字段缺失 1；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
-    "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 4 只，宇宙在榜 2 只，剔除——一字 0 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
+    "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 5 只，宇宙在榜 2 只，剔除——一字 0 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
     "emotion": {
       "date": "20261223",
       "emotion": "冰点",
-      "score": 24,
+      "score": 26,
       "metrics": {
-        "limit_up_count": 26,
-        "continuous_count": 4,
-        "broken_rate": 0.6538,
+        "limit_up_count": 27,
+        "continuous_count": 5,
+        "broken_rate": 0.6296,
         "max_board": 5,
-        "theme_concentration": 0.0769,
+        "theme_concentration": 0.0741,
         "theme_top": "包装印刷",
-        "hard_board_rate": 0.3462,
+        "hard_board_rate": 0.3704,
         "zbc_unknown": 0
       }
     }
