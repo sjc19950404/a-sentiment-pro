@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-24",
+ "hash": "cae2d80ced",
+ "cachedAt": "2026-12-24T10:37:28.882Z",
+ "parsed": {
+  "sentiment": 0,
+  "confidence": 0.5,
+  "reason": "市场情绪多空拉锯，涨停与跌停家数接近，炸板率较高，显示市场情绪较为谨慎。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "东方海洋",
+    "tone": "positive",
+    "note": "海洋养殖和海洋工程照明板块表现强劲"
+   },
+   {
+    "type": "政策",
+    "target": "流感用药",
+    "tone": "positive",
+    "note": "流感用药需求增加，带动相关股票上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "汽车零部件",
+    "tone": "positive",
+    "note": "汽车零部件板块延续强势"
+   },
+   {
+    "type": "回购",
+    "target": "回购概念股",
+    "tone": "positive",
+    "note": "回购概念股表现活跃"
+   },
+   {
+    "type": "并购重组",
+    "target": "中化装备",
+    "tone": "positive",
+    "note": "并购重组概念股活跃，中化装备涨停"
+   },
+   {
+    "type": "新晋题材",
+    "target": "控股股东增持",
+    "tone": "positive",
+    "note": "新晋题材控股股东增持概念受到市场关注"
+   },
+   {
+    "type": "新晋题材",
+    "target": "小家电",
+    "tone": "positive",
+    "note": "小家电概念股新晋受到市场关注"
+   },
+   {
+    "type": "新晋题材",
+    "target": "太空算力",
+    "tone": "positive",
+    "note": "太空算力概念股新晋受到市场关注"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

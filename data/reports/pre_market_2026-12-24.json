@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-24",
- "generated_at": "2026-12-24T00:55:05.925Z",
+ "generated_at": "2026-12-24T10:54:59.712Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -122,20 +122,20 @@
   }
  },
  "payload": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
   "pnl_cumulative": 0,
   "max_drawdown_daily": null,
-  "trend_switch_hits": 0,
+  "trend_switch_hits": 1,
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "ice",
-   "label": "冰点",
-   "score": 47.65,
+   "key": "ebb",
+   "label": "退潮",
+   "score": 48.01,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 47.65
+   "score_adjusted": 48.01
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -155,10 +155,9 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": 0.003054,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,11 +169,10 @@
    }
   ],
   "externalStale": [
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.9334352567274962,
+  "prev_nav": 0.929863111708001,
   "positions": {
    "targetPos": {
     "上证指数": 0.35,
@@ -185,9 +183,9 @@
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": 0.003054,
-   "a50NightOpen": false,
-   "posGap": 0.0167,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
+   "posGap": 0.15,
    "us_close": {
     "dji": 0.006533,
     "spx": 0.008249,
@@ -197,10 +195,10 @@
     "hxc": -0.00021999999999999998,
     "fxi": 0.010256000000000001
    },
-   "cnh_chgPct": -0.000089,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": -0.0037719999999999997,
+   "usReady": false,
+   "usReason": "美东 05:49 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -212,87 +210,47 @@
     {
      "code": "000573",
      "name": "粤宏远A",
-     "lb": 4,
-     "kept": true,
-     "chg": 9.93,
-     "appearances": 10
-    },
-    {
-     "code": "000796",
-     "name": "凯撒旅业",
-     "lb": 3,
+     "lb": 5,
      "kept": false,
-     "chg": -2.93,
-     "appearances": 5
+     "chg": 9.04,
+     "appearances": 11
     },
     {
-     "code": "603360",
-     "name": "百傲化学",
-     "lb": 2,
-     "kept": false,
-     "chg": -9.98,
-     "appearances": 12
-    },
-    {
-     "code": "605118",
-     "name": "力鼎光电",
-     "lb": 2,
-     "kept": false,
-     "chg": -6.93,
-     "appearances": 9
-    },
-    {
-     "code": "000736",
-     "name": "中交发展",
-     "lb": 2,
-     "kept": false,
-     "chg": -6.39,
-     "appearances": 6
-    },
-    {
-     "code": "603777",
-     "name": "来伊份",
+     "code": "002918",
+     "name": "蒙娜丽莎",
      "lb": 2,
      "kept": false,
      "chg": -3.79,
-     "appearances": 5
+     "appearances": 11
     },
     {
-     "code": "000525",
-     "name": "红太阳",
+     "code": "603696",
+     "name": "安记食品",
      "lb": 2,
      "kept": false,
-     "chg": -2.81,
-     "appearances": 16
+     "chg": -1.85,
+     "appearances": 23
     },
     {
-     "code": "603293",
-     "name": "埃泰克",
+     "code": "000795",
+     "name": "英洛华",
      "lb": 2,
      "kept": false,
-     "chg": -1.94,
-     "appearances": 8
-    },
-    {
-     "code": "603712",
-     "name": "七一二",
-     "lb": 2,
-     "kept": false,
-     "chg": 2.6,
+     "chg": 5.25,
      "appearances": 2
     },
     {
-     "code": "002482",
-     "name": "广田集团",
+     "code": "002101",
+     "name": "广东鸿图",
      "lb": 2,
-     "kept": false,
-     "chg": 2.8,
-     "appearances": 4
+     "kept": true,
+     "chg": 9.99,
+     "appearances": 3
     }
    ],
    "overnight_sectors": null,
-   "max_lb": 4,
-   "broken_limit_ratio": 0.36
+   "max_lb": 5,
+   "broken_limit_ratio": 0.27058823529411763
   },
   "simulation_stock": null,
   "ma20_degraded": false,
