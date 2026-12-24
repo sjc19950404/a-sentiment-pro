@@ -3,270 +3,844 @@
  "version": 1,
  "asOfDate": "2026-12-24",
  "newsDate": "2026-12-24",
- "generatedAt": "2026-12-24T18:41:11.160+08:00",
+ "generatedAt": "2026-12-24T21:10:37.420+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "macro": {
-  "sentiment": -0.1,
-  "score100": 45,
+  "sentiment": 0.07,
+  "score100": 53,
   "label": "中性",
-  "confidence": 0.42,
-  "reason": "利好板块：AI(+0.52)、医药(+0.47)、算力(+0.47)、基建(+0.43)、军工(+0.4)；利空板块：无"
+  "confidence": 0.48,
+  "reason": "利好板块：军工(+0.7)、低空经济(+0.7)、商业航天(+0.7)、固态电池(+0.7)、储能(+0.7)；利空板块：地产(-0.7)"
  },
  "sectors": [
   {
-   "sector": "AI",
-   "score": 0.52,
-   "score100": 76,
-   "newsCount": 4,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "300056，2天经历“涨停→跌停”！AI制药加速应用落地，布局公司曝光，股息率最高近15%",
-    "大摩发布《2027机器人年鉴》第一卷：AI进入原子世界 2050年全球机器人销量或达14亿台"
-   ]
-  },
-  {
-   "sector": "医药",
-   "score": 0.47,
-   "score100": 73,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "300056，2天经历“涨停→跌停”！AI制药加速应用落地，布局公司曝光，股息率最高近15%"
-   ]
-  },
-  {
-   "sector": "算力",
-   "score": 0.47,
-   "score100": 73,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "300056，2天经历“涨停→跌停”！AI制药加速应用落地，布局公司曝光，股息率最高近15%"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.43,
-   "score100": 72,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "日本计划五年投入2350亿美元，以刺激经济增长"
-   ]
-  },
-  {
    "sector": "军工",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "俄罗斯称未就延长节日停火进行任何谈判"
+    "俄罗斯与乌克兰开始实施节日停火",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
    ]
   },
   {
-   "sector": "石油",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "俄罗斯称未就延长节日停火进行任何谈判"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0.37,
-   "score100": 68,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕"
-   ]
-  },
-  {
-   "sector": "CXO",
-   "score": 0.35,
-   "score100": 68,
+   "sector": "地产",
+   "score": -0.7,
+   "score100": 15,
    "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 0,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "创新药",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "中药",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "医疗器械",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "苹果产业链",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "CPO",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "光模块",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "PCB",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "数据中心",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "服务器",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
+    "实控人千万增持也救不住！昔日千亿房企荣盛发展5连跌停，提前锁定退市",
+    "金科股份之后，荣盛发展、*ST发展两只房企股锁定退市"
    ]
   },
   {
    "sector": "低空经济",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
    ]
   },
   {
    "sector": "商业航天",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
    "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "固态电池",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "储能",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "氢能源",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "智能驾驶",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "航发",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "船舶",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "化工",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "化肥",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "农药",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "钢铁",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "煤炭",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "铜",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "铝",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "稀土",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "石油",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "石化",
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "芯片",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "301611，拟并购半导体公司！明天复牌，此前股价大涨",
+    "刚刚，暴涨54%！一则收购公告，突然引爆！"
+   ]
+  },
+  {
+   "sector": "锂电",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”"
+   ]
+  },
+  {
+   "sector": "有色",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”"
+   ]
+  },
+  {
+   "sector": "燃气",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "电力",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "火电",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "水电",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "核电",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "绿电",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "建材",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "水泥",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "工程机械",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "农业",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "种业",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "猪周期",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "计算机",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "软件",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "信创",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "运营商",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "6G",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "快递",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "港口",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "航空",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "旅游",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "免税",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "零售",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "美容护理",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "医药",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
+   ]
+  },
+  {
+   "sector": "CXO",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
+   ]
+  },
+  {
+   "sector": "创新药",
+   "score": 0.6,
+   "score100": 80,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
+   ]
+  },
+  {
+   "sector": "工业母机",
+   "score": 0.55,
+   "score100": 78,
+   "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": 0.53,
+   "score100": 77,
+   "newsCount": 3,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
+    "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务"
+   ]
+  },
+  {
+   "sector": "机器人",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 3,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务"
+   ]
+  },
+  {
+   "sector": "传媒",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
+    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "游戏",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "出版",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "教育",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "网络安全",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "策略师看好三只网络安全概念股 提醒板块估值偏高",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+   ]
+  },
+  {
+   "sector": "通信",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 3,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
+    "SpaceX称曾限制乌克兰的星链网络服务"
    ]
   },
   {
@@ -278,1384 +852,219 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "固态电池",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "锂电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "储能",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "光伏",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "氢能源",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "新能源汽车",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "智能驾驶",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "航发",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "船舶",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "化肥",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "农药",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "钢铁",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "煤炭",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "有色",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "铜",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "铝",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "稀土",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "石化",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "燃气",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "电力",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "火电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "水电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "核电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "绿电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "家电",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "纺织服装",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "种业",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "传媒",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "游戏",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "出版",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "教育",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "信创",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "通信",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "运营商",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "6G",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "快递",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "旅游",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "免税",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "零售",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "美容护理",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级"
-   ]
-  },
-  {
-   "sector": "风电",
-   "score": 0.33,
-   "score100": 67,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "金风科技：12月24日回购307.69万股A股股份"
-   ]
-  },
-  {
-   "sector": "机器人",
-   "score": 0.28,
-   "score100": 64,
-   "newsCount": 5,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 3,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "舞肌保密递表港交所：一只“灵巧手”背后的资本竞速与生死考验",
-    "追觅融资金额众说纷纭，IFC拟向追觅提供6000万美元贷款传闻存疑"
-   ]
-  },
-  {
-   "sector": "工业母机",
-   "score": 0.28,
-   "score100": 64,
-   "newsCount": 5,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 3,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "舞肌保密递表港交所：一只“灵巧手”背后的资本竞速与生死考验",
-    "追觅融资金额众说纷纭，IFC拟向追觅提供6000万美元贷款传闻存疑"
-   ]
-  },
-  {
-   "sector": "券商",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "浦发银行薛宏立：金融的发展不是独立于实体经济的自我循环，而是始终内嵌于产业演进的进程中",
-    "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈"
-   ]
-  },
-  {
-   "sector": "黄金",
-   "score": -0.19,
-   "score100": 40,
-   "newsCount": 21,
-   "bullish": 1,
-   "bearish": 12,
-   "neutral": 8,
-   "headlines": [
-    "金祥国际:新房价格分布难定黄金方向",
-    "高汇平台:耐用品订单回落影响黄金定价",
-    "欧洲股市在节日缩量交易中创五周新高",
-    "WeTrade:白银超卖信号仍需价格配合"
-   ]
-  },
-  {
-   "sector": "保险",
-   "score": 0.18,
-   "score100": 59,
-   "newsCount": 4,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 3,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "浦发银行薛宏立：金融的发展不是独立于实体经济的自我循环，而是始终内嵌于产业演进的进程中",
-    "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
-    "罕见！工行软开中心副总高鸿升拟平调工银安盛人寿副总经理"
-   ]
-  },
-  {
-   "sector": "银行",
-   "score": 0.14,
-   "score100": 57,
-   "newsCount": 5,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 4,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "浦发银行薛宏立：金融的发展不是独立于实体经济的自我循环，而是始终内嵌于产业演进的进程中",
-    "云投集团控股子公司获批受让富滇银行1.78%股权 注册资本将增至75亿元"
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "SpaceX称曾限制乌克兰的星链网络服务"
    ]
   },
   {
    "sector": "汽车",
-   "score": 0.14,
-   "score100": 57,
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "女子称贷款买二手车签下“融资租赁”合同，逾期未还款被强行拖车"
+   ]
+  },
+  {
+   "sector": "半导体",
+   "score": 0.28,
+   "score100": 64,
+   "newsCount": 6,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "301611，拟并购半导体公司！明天复牌，此前股价大涨",
+    "刚刚，暴涨54%！一则收购公告，突然引爆！",
+    "最新的AI减速方案：“脉冲式推进”",
+    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌"
+   ]
+  },
+  {
+   "sector": "保险",
+   "score": 0.23,
+   "score100": 62,
+   "newsCount": 6,
+   "bullish": 3,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "中国人保：完成向特定对象发行A股股票，募资150亿元",
+    "招商仁和人寿拟发行7亿元资本补充债券",
+    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
+    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿"
+   ]
+  },
+  {
+   "sector": "消费电子",
+   "score": 0.23,
+   "score100": 62,
+   "newsCount": 6,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 3,
+   "headlines": [
+    "刚刚，暴涨54%！一则收购公告，突然引爆！",
+    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
+    "最新的AI减速方案：“脉冲式推进”",
+    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌"
+   ]
+  },
+  {
+   "sector": "银行",
+   "score": 0.19,
+   "score100": 59,
+   "newsCount": 9,
+   "bullish": 3,
+   "bearish": 0,
+   "neutral": 6,
+   "headlines": [
+    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
+    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
+    "浦发银行：提名田轩为独立董事候选人",
+    "首批5年期养老理财今天全部到期，仅一只年化收益超过3%"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.18,
+   "score100": 59,
    "newsCount": 5,
    "bullish": 2,
    "bearish": 1,
    "neutral": 2,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "小鹏集团副董事长顾宏地减持200万股，套现1012万美元",
-    "上海打车迎新变化！50辆六人座出租今上路，2027春节前计划新增约 1 万辆运力"
+    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
+    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
+    "刚刚，暴涨54%！一则收购公告，突然引爆！",
+    "首批5年期养老理财今天全部到期，仅一只年化收益超过3%"
    ]
   },
   {
-   "sector": "消费电子",
-   "score": 0.13,
+   "sector": "黄金",
+   "score": 0.15,
    "score100": 57,
-   "newsCount": 3,
+   "newsCount": 2,
    "bullish": 1,
    "bearish": 1,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "大客户依赖研究|赛维达IPO：对第一大客户收入占比超50% 上半年增收不增利"
+    "黄力晨:黄金短线探底回升 反弹高度仍受限制",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
    ]
   },
   {
-   "sector": "半导体",
-   "score": 0.1,
-   "score100": 55,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 1,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "大模型加速入局芯片设计，EDA厂商的护城河还稳吗？"
-   ]
-  },
-  {
-   "sector": "化工",
-   "score": -0.08,
-   "score100": 46,
-   "newsCount": 6,
-   "bullish": 1,
-   "bearish": 3,
-   "neutral": 2,
-   "headlines": [
-    "鹰眼排雷|鼎际得立案调查背后：公司资金曾被实控人占用 POE产品放量但盈利待释放",
-    "欧洲股市在节日缩量交易中创五周新高",
-    "鹰眼排雷|神马股份立案调查背后：年报季临时换审计机构 暴雷前夕会计差错调整",
-    "鹰眼排雷|万辰集团遭立案调查背后：王健坤体外公司与上市公司关联交易持续膨胀"
-   ]
-  },
-  {
-   "sector": "芯片",
-   "score": -0.05,
-   "score100": 48,
+   "sector": "AI",
+   "score": 0.13,
+   "score100": 56,
    "newsCount": 4,
    "bullish": 1,
-   "bearish": 2,
-   "neutral": 1,
-   "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "艾布鲁遭立案调查背后：是否参与中昊芯英财务造假？",
-    "大模型加速入局芯片设计，EDA厂商的护城河还稳吗？"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": 0.04,
-   "score100": 52,
-   "newsCount": 5,
-   "bullish": 1,
-   "bearish": 1,
+   "bearish": 0,
    "neutral": 3,
    "headlines": [
-    "金祥国际:新房价格分布难定黄金方向",
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "荣盛发展锁定面值退市 一场注定失败的内卷式自救"
+    "最新的AI减速方案：“脉冲式推进”",
+    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
+    "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
+    "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限"
    ]
   },
   {
-   "sector": "白酒",
-   "score": 0.04,
-   "score100": 52,
-   "newsCount": 5,
+   "sector": "算力",
+   "score": 0.13,
+   "score100": 56,
+   "newsCount": 4,
    "bullish": 1,
-   "bearish": 2,
-   "neutral": 2,
+   "bearish": 0,
+   "neutral": 3,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "十年投入、对折离场：明治旗舰店闭店背后的高端溢价陷阱",
-    "娃哈哈一员工正常上班21天，实发工资8.61元"
+    "最新的AI减速方案：“脉冲式推进”",
+    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
+    "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
+    "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限"
    ]
   },
   {
-   "sector": "食品饮料",
-   "score": 0.04,
-   "score100": 52,
+   "sector": "纺织服装",
+   "score": 0.06,
+   "score100": 53,
    "newsCount": 5,
-   "bullish": 1,
-   "bearish": 2,
-   "neutral": 2,
+   "bullish": 2,
+   "bearish": 3,
+   "neutral": 0,
    "headlines": [
-    "欧洲股市在节日缩量交易中创五周新高",
-    "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-    "十年投入、对折离场：明治旗舰店闭店背后的高端溢价陷阱",
-    "娃哈哈一员工正常上班21天，实发工资8.61元"
+    "朗源股份控股股东“内讧”：俞敏洪参股平台被要求除名，并遭索赔逾2562万元",
+    "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
+    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
+    "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产"
    ]
   }
  ],
  "events": [
   {
-   "headline": "金祥国际:新房价格分布难定黄金方向",
+   "headline": "中国人保：完成向特定对象发行A股股票，募资150亿元",
    "date": "2026-12-24",
    "sectors": [
-    "地产",
-    "黄金"
+    "保险"
    ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "新房价格分布对地产板块影响不确定，黄金方向尚不明确"
-  },
-  {
-   "headline": "高汇平台:耐用品订单回落影响黄金定价",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
+   "direction": "positive",
    "intensity": 0.5,
-   "reason": "耐用品订单回落，黄金定价受影响"
+   "reason": "募资增加公司资本实力"
   },
   {
-   "headline": "鹰眼排雷|鼎际得立案调查背后：公司资金曾被实控人占用 POE产品放量但盈利待释放",
+   "headline": "招商仁和人寿拟发行7亿元资本补充债券",
    "date": "2026-12-24",
    "sectors": [
-    "化工"
+    "保险"
    ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司资金问题影响化工板块"
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "资本补充增强公司抗风险能力"
   },
   {
-   "headline": "欧洲股市在节日缩量交易中创五周新高",
+   "headline": "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
    "date": "2026-12-24",
    "sectors": [
     "券商",
     "保险",
-    "银行",
-    "地产",
-    "白酒",
-    "食品饮料",
-    "医药",
-    "CXO",
-    "创新药",
-    "中药",
-    "医疗器械",
-    "半导体",
-    "芯片",
-    "消费电子",
-    "苹果产业链",
-    "AI",
-    "算力",
-    "CPO",
-    "光模块",
-    "PCB",
-    "数据中心",
-    "服务器",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "商业航天",
-    "卫星互联网",
-    "固态电池",
-    "锂电",
-    "储能",
-    "光伏",
-    "风电",
-    "氢能源",
-    "新能源汽车",
-    "汽车",
-    "智能驾驶",
-    "军工",
-    "航发",
-    "船舶",
-    "化工",
-    "化肥",
-    "农药",
-    "钢铁",
-    "煤炭",
-    "有色",
-    "铜",
-    "铝",
-    "黄金",
-    "稀土",
-    "石油",
-    "石化",
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "银行"
    ],
    "direction": "positive",
    "intensity": 0.7,
-   "reason": "欧洲股市上涨，全球市场情绪改善"
+   "reason": "加强监管有利于金融行业稳定发展"
   },
   {
-   "headline": "鹰眼排雷|神马股份立案调查背后：年报季临时换审计机构 暴雷前夕会计差错调整",
+   "headline": "ST云网“1元线”失守：股价报0.91元 退市警报拉响",
    "date": "2026-12-24",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司财务问题影响化工板块"
-  },
-  {
-   "headline": "WeTrade:白银超卖信号仍需价格配合",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "白银超卖信号需价格配合，影响尚不确定"
-  },
-  {
-   "headline": "鹰眼排雷|万辰集团遭立案调查背后：王健坤体外公司与上市公司关联交易持续膨胀",
-   "date": "2026-12-24",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司关联交易问题影响化工板块"
-  },
-  {
-   "headline": "大客户依赖研究|上海超导IPO：对第一大客户收入占比超50% 显著高于同行均值",
-   "date": "2026-12-24",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "大客户依赖对化工板块影响尚不明确"
-  },
-  {
-   "headline": "OEXN:白银反抽失利加重技术压力",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "白银反抽失利，黄金市场压力增加"
-  },
-  {
-   "headline": "希腊央行行长：希腊需削减债务、提升竞争力，以重获A级信用评级",
-   "date": "2026-12-24",
-   "sectors": [
-    "银行",
-    "地产",
-    "白酒",
-    "食品饮料",
-    "医药",
-    "CXO",
-    "创新药",
-    "中药",
-    "医疗器械",
-    "半导体",
-    "芯片",
-    "消费电子",
-    "苹果产业链",
-    "AI",
-    "算力",
-    "CPO",
-    "光模块",
-    "PCB",
-    "数据中心",
-    "服务器",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "商业航天",
-    "卫星互联网",
-    "固态电池",
-    "锂电",
-    "储能",
-    "光伏",
-    "风电",
-    "氢能源",
-    "新能源汽车",
-    "汽车",
-    "智能驾驶",
-    "军工",
-    "航发",
-    "船舶",
-    "化工",
-    "化肥",
-    "农药",
-    "钢铁",
-    "煤炭",
-    "有色",
-    "铜",
-    "铝",
-    "黄金",
-    "稀土",
-    "石油",
-    "石化",
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
+   "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "希腊经济政策对全球市场影响有限"
+   "reason": "单一公司事件对市场影响有限"
   },
   {
-   "headline": "艾布鲁遭立案调查背后：是否参与中昊芯英财务造假？",
+   "headline": "美股期指微升，标普500有望迎9月来首次两周连涨",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "美股表现对A股影响有限"
+  },
+  {
+   "headline": "301611，拟并购半导体公司！明天复牌，此前股价大涨",
    "date": "2026-12-24",
    "sectors": [
+    "半导体",
     "芯片"
    ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "财务造假事件可能影响芯片行业信誉"
-  },
-  {
-   "headline": "希腊央行行长：欧洲央行下一次会议可能暂停加息",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "加息暂停对股市影响不确定"
-  },
-  {
-   "headline": "Moneta Markets外汇:增长修订结构改变黄金权衡",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "增长修订可能影响黄金需求"
-  },
-  {
-   "headline": "“赵薇概念股”上法拍架，“胡润富豪”俞发祥末路",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "影视行业负面事件可能影响相关股票"
-  },
-  {
-   "headline": "大客户依赖研究|赛维达IPO：对第一大客户收入占比超50% 上半年增收不增利",
-   "date": "2026-12-24",
-   "sectors": [
-    "消费电子"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "客户依赖度高可能影响公司业绩"
-  },
-  {
-   "headline": "黑客盯上圣诞购物季 亚太银行召回员工、加固防线、提醒客户保持警惕",
-   "date": "2026-12-24",
-   "sectors": [
-    "网络安全"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "网络安全事件增加对安全产品需求"
-  },
-  {
-   "headline": "300056，2天经历“涨停→跌停”！AI制药加速应用落地，布局公司曝光，股息率最高近15%",
-   "date": "2026-12-24",
-   "sectors": [
-    "AI",
-    "算力",
-    "医药"
-   ],
    "direction": "positive",
    "intensity": 0.7,
-   "reason": "AI制药加速应用利好相关板块"
+   "reason": "并购预期提升板块关注度"
   },
   {
-   "headline": "日本计划五年投入2350亿美元，以刺激经济增长",
-   "date": "2026-12-24",
-   "sectors": [
-    "基建"
-   ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "大规模投资刺激基建板块"
-  },
-  {
-   "headline": "Mhmarkets迈汇:新房销售降温未能托起金价",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "新房销售降温影响黄金需求"
-  },
-  {
-   "headline": "小鹏集团副董事长顾宏地减持200万股，套现1012万美元",
-   "date": "2026-12-24",
-   "sectors": [
-    "汽车"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "高管减持可能影响投资者信心"
-  },
-  {
-   "headline": "帝国品牌同意310亿英镑美国收购，将退出伦敦市场",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "收购事件对A股板块影响有限"
-  },
-  {
-   "headline": "Mega安汇:新房库存与销售牵动黄金预期",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "新房库存与销售影响黄金预期，利空黄金板块"
-  },
-  {
-   "headline": "M4Markets:低位初请数据延续黄金约束",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "初请数据影响黄金价格，利空黄金板块"
-  },
-  {
-   "headline": "荣盛发展锁定面值退市 一场注定失败的内卷式自救",
-   "date": "2026-12-24",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "退市事件对地产板块构成利空"
-  },
-  {
-   "headline": "帝国品牌跻身富时100涨幅榜首，奥驰亚与日本烟草收购接近落地",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "收购事件对A股板块影响有限"
-  },
-  {
-   "headline": "GTC泽汇资本:月度通胀放缓未解黄金压力",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "通胀放缓影响黄金价格，利空黄金板块"
-  },
-  {
-   "headline": "一年被盗100亿美元！加密资产的“安全神话”正在碎裂，监管收紧压实平台资产保护责任",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "监管收紧对加密货币板块构成利空"
-  },
-  {
-   "headline": "跨境理财通累计汇划突破1500亿关口！“南强北弱”延续，市场静待3.0优化",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "跨境理财通发展对A股板块影响有限"
-  },
-  {
-   "headline": "中国人民银行广东省分行系统协同多部门打击黑恶组织洗钱",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "打击洗钱对金融板块影响有限"
-  },
-  {
-   "headline": "GLG Markets:金银同步走弱仍有幅度差异",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "金银价格走弱，利空黄金和白银板块"
-  },
-  {
-   "headline": "FPG财盛国际:铂金跳空反弹仍待趋势确认",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "铂金价格波动对黄金板块影响有限"
-  },
-  {
-   "headline": "ELX Prime:订单回落提示黄金增长信号分化",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "黄金需求减弱，对黄金板块构成利空"
-  },
-  {
-   "headline": "俄罗斯称未就延长节日停火进行任何谈判",
-   "date": "2026-12-24",
-   "sectors": [
-    "军工",
-    "石油"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "地缘政治紧张，军工和石油板块受益"
-  },
-  {
-   "headline": "浦发银行薛宏立：金融的发展不是独立于实体经济的自我循环，而是始终内嵌于产业演进的进程中",
+   "headline": "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
    "date": "2026-12-24",
    "sectors": [
     "券商",
@@ -1664,276 +1073,582 @@
    ],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "言论对金融板块影响有限"
+   "reason": "信托新规对金融板块影响有限"
   },
   {
-   "headline": "EasyMarkets易信:黄金近端支撑面临新一轮测试",
+   "headline": "俄罗斯与乌克兰开始实施节日停火",
    "date": "2026-12-24",
    "sectors": [
-    "黄金"
+    "军工"
    ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "黄金价格面临压力，对黄金板块构成利空"
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "地缘紧张局势缓解，相关板块受益"
   },
   {
-   "headline": "比特币从6万美元上方暴跌后形成“紧密三角形”走势，接下来会发生什么？",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "比特币走势对相关板块影响有限"
-  },
-  {
-   "headline": "CPT Market:续请回落为黄金带来不同线索",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "黄金价格回落，对黄金板块构成利空"
-  },
-  {
-   "headline": "大模型加速入局芯片设计，EDA厂商的护城河还稳吗？",
-   "date": "2026-12-24",
-   "sectors": [
-    "半导体",
-    "芯片"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "大模型入局可能影响EDA厂商的竞争优势"
-  },
-  {
-   "headline": "云投集团控股子公司获批受让富滇银行1.78%股权 注册资本将增至75亿元",
+   "headline": "浦发银行：提名田轩为独立董事候选人",
    "date": "2026-12-24",
    "sectors": [
     "银行"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "银行股权变动对板块影响有限"
+   "reason": "独立董事提名对银行板块影响有限"
   },
   {
-   "headline": "标普500ETF国泰：因交易价格溢价 12月25日起临时停牌",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "ETF停牌对相关板块影响有限"
-  },
-  {
-   "headline": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+   "headline": "刚刚，暴涨54%！一则收购公告，突然引爆！",
    "date": "2026-12-24",
    "sectors": [
     "券商",
-    "银行",
-    "保险"
+    "消费电子",
+    "芯片",
+    "半导体"
    ],
-   "direction": "neutral",
+   "direction": "positive",
    "intensity": 0.5,
-   "reason": "会谈内容尚不明确，对板块影响尚不确定"
+   "reason": "收购公告利好相关板块"
   },
   {
-   "headline": "舞肌保密递表港交所：一只“灵巧手”背后的资本竞速与生死考验",
+   "headline": "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
    "date": "2026-12-24",
    "sectors": [
+    "消费电子",
     "机器人",
     "工业母机"
    ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "具体影响需待公司上市后分析"
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "概念股上涨，相关板块受益"
   },
   {
-   "headline": "CPT Markets:续请回落为黄金带来不同线索",
+   "headline": "002306，股价跌停！公司紧急公告",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "个股跌停，对板块影响不确定"
+  },
+  {
+   "headline": "首批5年期养老理财今天全部到期，仅一只年化收益超过3%",
+   "date": "2026-12-24",
+   "sectors": [
+    "保险",
+    "银行",
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "养老理财到期对金融板块影响有限"
+  },
+  {
+   "headline": "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易",
+   "date": "2026-12-24",
+   "sectors": [
+    "医药",
+    "CXO",
+    "创新药"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "医药并购交易利好相关板块"
+  },
+  {
+   "headline": "兰州银行：选举贾正晞为董事长",
+   "date": "2026-12-24",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行董事长变动对板块影响有限"
+  },
+  {
+   "headline": "黄力晨:黄金短线探底回升 反弹高度仍受限制",
    "date": "2026-12-24",
    "sectors": [
     "黄金"
    ],
    "direction": "negative",
    "intensity": 0.4,
-   "reason": "金价下跌，对黄金板块利空"
+   "reason": "金价反弹高度受限，利空黄金板块"
   },
   {
-   "headline": "十年投入、对折离场：明治旗舰店闭店背后的高端溢价陷阱",
+   "headline": "朗源股份控股股东“内讧”：俞敏洪参股平台被要求除名，并遭索赔逾2562万元",
    "date": "2026-12-24",
    "sectors": [
-    "食品饮料",
-    "白酒"
+    "纺织服装"
    ],
    "direction": "negative",
    "intensity": 0.3,
-   "reason": "高端品牌闭店，对白酒板块利空"
+   "reason": "公司内讧影响公司经营，对纺织服装板块产生负面影响"
   },
   {
-   "headline": "追觅融资金额众说纷纭，IFC拟向追觅提供6000万美元贷款传闻存疑",
+   "headline": "美股今晚提前3小时收盘 12月25日休市",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "美股休市对A股影响有限，尚不确定"
+  },
+  {
+   "headline": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
    "date": "2026-12-24",
    "sectors": [
-    "机器人",
-    "工业母机"
+    "纺织服装"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "破产事件对纺织服装板块产生负面影响"
+  },
+  {
+   "headline": "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
+   "date": "2026-12-24",
+   "sectors": [
+    "传媒",
+    "游戏",
+    "出版",
+    "教育"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "融资传闻，具体影响待定"
+   "reason": "预测事件对相关板块影响尚不确定"
   },
   {
-   "headline": "安宁股份：持股5%以上股东所持全部股份被司法冻结",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.6,
-   "reason": "股东股份被冻结，对安宁股份利空"
-  },
-  {
-   "headline": "CBCX:增长韧性使黄金利率博弈延续",
+   "headline": "紫金银行：1.09亿股限售股2027年1月4日解禁，占总股本2.99%",
    "date": "2026-12-24",
    "sectors": [
-    "黄金"
+    "银行"
    ],
    "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "黄金利率博弈，对黄金板块影响尚不确定"
+   "intensity": 0.2,
+   "reason": "限售股解禁对银行板块影响有限"
   },
   {
-   "headline": "大摩发布《2027机器人年鉴》第一卷：AI进入原子世界 2050年全球机器人销量或达14亿台",
+   "headline": "昔日百亿私募陷兑付危机",
+   "date": "2026-12-24",
+   "sectors": [
+    "券商",
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "兑付危机影响相关板块投资者信心"
+  },
+  {
+   "headline": "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
    "date": "2026-12-24",
    "sectors": [
     "机器人",
     "工业母机",
-    "AI"
+    "低空经济",
+    "商业航天",
+    "卫星互联网",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
    ],
    "direction": "positive",
    "intensity": 0.7,
-   "reason": "机器人销量预期增长，对机器人板块利好"
+   "reason": "机器人主题ETF走强，带动相关板块上涨"
   },
   {
-   "headline": "AXPM:核心通胀同比抬升压住黄金",
+   "headline": "策略师看好三只网络安全概念股 提醒板块估值偏高",
    "date": "2026-12-24",
    "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "核心通胀上升，对黄金板块利空"
-  },
-  {
-   "headline": "娃哈哈一员工正常上班21天，实发工资8.61元",
-   "date": "2026-12-24",
-   "sectors": [
-    "食品饮料",
-    "白酒"
-   ],
-   "direction": "negative",
-   "intensity": 0.2,
-   "reason": "低工资事件，对白酒板块利空"
-  },
-  {
-   "headline": "最新案例！走私3.08公斤黄金被查，涉案黄金全部上缴国库",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
+    "网络安全"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "走私黄金被查，对黄金市场影响有限"
+   "reason": "看好网络安全概念股，但估值偏高提醒风险"
   },
   {
-   "headline": "日辰股份：股票交易异常波动 无应披露未披露重大事项",
+   "headline": "辽宁省委书记许昆林、省长王新伟会见中国银行董事长葛海蛟",
    "date": "2026-12-24",
    "sectors": [
-    "食品饮料"
+    "银行"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "个股事件，对板块影响有限"
+   "reason": "会见事件对银行板块影响有限"
   },
   {
-   "headline": "上海打车迎新变化！50辆六人座出租今上路，2027春节前计划新增约 1 万辆运力",
+   "headline": "提醒：今日美股提前收盘，明日休市一日",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "美股休市对A股影响中性"
+  },
+  {
+   "headline": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
    "date": "2026-12-24",
    "sectors": [
-    "汽车"
+    "纺织服装"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "破产事件对纺织服装板块利空"
+  },
+  {
+   "headline": "最新的AI减速方案：“脉冲式推进”",
+   "date": "2026-12-24",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体",
+    "消费电子"
    ],
    "direction": "positive",
-   "intensity": 0.3,
-   "reason": "打车行业运力增加，利好相关板块"
+   "intensity": 0.5,
+   "reason": "AI技术进步利好相关板块"
   },
   {
-   "headline": "翁富豪:黄金初步走出双底 但3635不站稳就还只是反弹",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "分析师观点，对黄金市场影响有限"
-  },
-  {
-   "headline": "罕见！工行软开中心副总高鸿升拟平调工银安盛人寿副总经理",
-   "date": "2026-12-24",
-   "sectors": [
-    "保险"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "人事变动，对保险板块影响有限"
-  },
-  {
-   "headline": "保利发展：拟变更回购股份用途并注销 减少注册资本",
+   "headline": "实控人千万增持也救不住！昔日千亿房企荣盛发展5连跌停，提前锁定退市",
    "date": "2026-12-24",
    "sectors": [
     "地产"
    ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "公司回购股份，对地产板块影响有限"
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "房企退市对地产板块利空"
   },
   {
-   "headline": "6.8亿买卡车资产，739亿“客车之王”图什么？",
+   "headline": "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
+   "date": "2026-12-24",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "美股AI龙头涨跌对A股影响中性"
+  },
+  {
+   "headline": "美股今晚提前3小时休市",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "美股休市对A股影响中性"
+  },
+  {
+   "headline": "ETF日报：近期市场整体缩量震荡，热点轮动速度较快，单一行业主题的波动和择时难度均有所上升",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "市场缩量震荡对A股影响中性"
+  },
+  {
+   "headline": "万辰集团：王丽卿辞任董事长 李博接任",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司人事变动对A股影响中性"
+  },
+  {
+   "headline": "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
+   "date": "2026-12-24",
+   "sectors": [
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "天然气价格下跌利好相关板块"
+  },
+  {
+   "headline": "金科股份之后，荣盛发展、*ST发展两只房企股锁定退市",
+   "date": "2026-12-24",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "房企退市对地产板块利空"
+  },
+  {
+   "headline": "ETF日报：近期市场整体缩量震荡，热点轮动速度较快，单一行业主题的波动和择时难度均有所上升",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "市场整体缩量震荡，热点轮动快，影响不确定"
+  },
+  {
+   "headline": "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”",
+   "date": "2026-12-24",
+   "sectors": [
+    "锂电",
+    "有色"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "收购动作可能提升公司业绩和市场地位"
+  },
+  {
+   "headline": "“好想来”母公司被罚230万元：1.31亿元超额关联交易及7000万元额外收益信批“迟到”",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公司违规操作，影响市场信心"
+  },
+  {
+   "headline": "*ST春兴：股票交易异常波动 提示终止上市等风险",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "股票交易异常波动，存在退市风险"
+  },
+  {
+   "headline": "ST易购：股价首次低于1元 存面值退市风险",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "股价低于1元，存在退市风险"
+  },
+  {
+   "headline": "*ST国中：董事刘国虎完成30万元增持计划",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "增持计划显示对公司信心"
+  },
+  {
+   "headline": "提醒：今日美股提前收盘，明日休市一日",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "美股休市，对A股影响有限"
+  },
+  {
+   "headline": "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务",
+   "date": "2026-12-24",
+   "sectors": [
+    "机器人",
+    "家电"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "公司业务表现良好，提升板块关注度"
+  },
+  {
+   "headline": "万辰集团收行政处罚事先告知书，公司董事长、财务总监双双辞任",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公司高层变动，影响市场信心"
+  },
+  {
+   "headline": "美股期指涨幅扩大，道琼斯指数期货涨0.25%",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "美股期指上涨，可能提振A股市场"
+  },
+  {
+   "headline": "工商银行、农业银行同日宣布！向特定对象发行A股股票完成",
+   "date": "2026-12-24",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "银行股融资增加，提振市场信心"
+  },
+  {
+   "headline": "中国老基会声明：所谓“知青文化基金”未满足设立条件，即刻终止商洽",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "基金设立终止，对市场影响有限"
+  },
+  {
+   "headline": "明天复牌！002382，控制权拟变更",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "个股控制权变更，对板块影响有限"
+  },
+  {
+   "headline": "再申请债务豁免，金额拟不超过2.97亿元！*ST中岩净资产能转正吗？",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "债务豁免申请，对个股影响较大，板块影响有限"
+  },
+  {
+   "headline": "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
+   "date": "2026-12-24",
+   "sectors": [
+    "AI",
+    "算力",
+    "半导体",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "AI领域动态，对相关板块影响有限"
+  },
+  {
+   "headline": "女子称贷款买二手车签下“融资租赁”合同，逾期未还款被强行拖车",
    "date": "2026-12-24",
    "sectors": [
     "汽车"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "公司收购行为，对汽车板块影响有限"
+   "reason": "个人金融事件，对板块影响有限"
   },
   {
-   "headline": "金风科技：12月24日回购307.69万股A股股份",
+   "headline": "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限",
    "date": "2026-12-24",
    "sectors": [
-    "风电"
+    "AI",
+    "算力",
+    "半导体",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "AI监管政策讨论，对相关板块影响有限"
+  },
+  {
+   "headline": "工商银行成功向特定对象发行A股股票",
+   "date": "2026-12-24",
+   "sectors": [
+    "银行"
    ],
    "direction": "positive",
-   "intensity": 0.3,
-   "reason": "公司回购股份，利好风电板块"
+   "intensity": 0.5,
+   "reason": "银行股融资增加，提振市场信心"
   },
   {
-   "headline": "洋河股份：老版海之蓝目前仍有少量生产",
+   "headline": "投诉平台哪个处理效率最高？先搞清自己要的是“快”还是“管用”",
+   "date": "2026-12-24",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "投诉处理效率问题，对市场影响有限"
+  },
+  {
+   "headline": "SpaceX称曾限制乌克兰的星链网络服务",
    "date": "2026-12-24",
    "sectors": [
-    "白酒"
+    "通信",
+    "卫星互联网"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "公司生产情况，对白酒板块影响有限"
-  },
-  {
-   "headline": "张津镭:平安夜轻仓操作 黄金围绕3600震荡",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "分析师观点，对黄金市场影响有限"
+   "reason": "SpaceX政策调整，对相关板块影响有限"
   }
  ],
  "scanned": 60,
- "scannedOk": 60,
+ "scannedOk": 55,
  "source": "sina-roll",
  "degraded": false,
- "blackTalk": "今儿AI带头嗨，医药算力也来凑热闹，可别追高啊，这波情绪像坐过山车，小心腰包不保~",
+ "blackTalk": "军工、光伏这些板块火得一批，别上头，明天分化是常事，悠着点，别满仓！",
  "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
 }

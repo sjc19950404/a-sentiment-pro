@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-24",
+ "hash": "15e7060fe4",
+ "cachedAt": "2026-12-24T13:07:48.210Z",
+ "parsed": {
+  "sentiment": 0.5,
+  "confidence": 0.8,
+  "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股涉及多个题材，市场整体情绪偏中性。",
+  "events": [
+   {
+    "type": "增持",
+    "target": "控股股东增持",
+    "tone": "positive",
+    "note": "新晋题材之一，可能带动相关板块活跃。"
+   },
+   {
+    "type": "行业催化",
+    "target": "小家电",
+    "tone": "positive",
+    "note": "新晋题材，可能因行业基本面改善而受到关注。"
+   },
+   {
+    "type": "行业催化",
+    "target": "太空算力",
+    "tone": "positive",
+    "note": "新晋题材，可能因技术进步和市场需求增长而受到关注。"
+   },
+   {
+    "type": "行业催化",
+    "target": "海南自贸区",
+    "tone": "positive",
+    "note": "新晋题材，可能因政策支持而受到关注。"
+   },
+   {
+    "type": "行业催化",
+    "target": "外销",
+    "tone": "positive",
+    "note": "新晋题材，可能因国际市场需求增长而受到关注。"
+   },
+   {
+    "type": "业绩预告",
+    "target": "东方海洋",
+    "tone": "positive",
+    "note": "公司业绩增长，带动股价上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "汽车零部件",
+    "tone": "positive",
+    "note": "延续题材，汽车行业复苏可能带动相关板块。"
+   },
+   {
+    "type": "行业催化",
+    "target": "回购",
+    "tone": "positive",
+    "note": "回购题材延续，可能反映公司对未来发展的信心。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

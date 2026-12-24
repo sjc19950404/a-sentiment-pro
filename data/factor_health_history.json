@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:13:49.706Z",
+  "updatedAt": "2026-12-24T11:05:11.557Z",
   "status": "healthy",
   "headline": "✅ 健康：超额正向、胜率 63% ≥52%、无连续负超额",
   "attribution": {
@@ -10,8 +10,8 @@
   "metrics": {
     "alphaWinRate8": 0.625,
     "negStreak": 0,
-    "ma4Pct": 0.75,
-    "sharpe8": -0.343,
+    "ma4Pct": 0.7166666666666667,
+    "sharpe8": -0.32,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -20,7 +20,7 @@
       "regime": "ice",
       "label": "ice",
       "weeks": 26,
-      "avgAlpha": 0.005042,
+      "avgAlpha": 0.004944,
       "winRate": 0.577
     },
     {
@@ -1309,13 +1309,13 @@
     },
     {
       "week": "2026-12-21",
-      "end": "2026-12-23",
-      "days": 3,
-      "strat": -0.010715,
-      "mkt": -0.028484,
-      "alpha": 0.017768,
+      "end": "2026-12-24",
+      "days": 4,
+      "strat": -0.00998,
+      "mkt": -0.025213,
+      "alpha": 0.015233,
       "regime": "ice",
-      "exposure": 0.3167,
+      "exposure": 0.3,
       "seatAlpha": 0,
       "seatPool": {
         "passSeat": 6,
@@ -1325,7 +1325,7 @@
         "rateSeat": 0,
         "rateBase": 0
       },
-      "divergRate": 0
+      "divergRate": 0.25
     }
   ]
 }
