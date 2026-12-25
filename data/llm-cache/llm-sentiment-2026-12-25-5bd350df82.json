@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-25",
+ "hash": "5bd350df82",
+ "cachedAt": "2026-12-25T10:37:55.953Z",
+ "parsed": {
+  "sentiment": -0.5,
+  "confidence": 0.8,
+  "reason": "市场涨停家数远少于跌停家数，炸板率较高，亏钱效应显著，显示市场情绪偏负面。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "格尔软件",
+    "tone": "positive",
+    "note": "抗量子密码和AI安全概念带动股价上涨。"
+   },
+   {
+    "type": "高管变动",
+    "target": "*ST开元",
+    "tone": "negative",
+    "note": "职业教育和退市风险叠加，股价大幅上涨。"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人",
+    "tone": "positive",
+    "note": "机器人概念股表现活跃，中化装备等股价上涨。"
+   },
+   {
+    "type": "政策",
+    "target": "金融科技",
+    "tone": "positive",
+    "note": "金融科技题材新晋市场，部分个股如科恒股份表现强势。"
+   },
+   {
+    "type": "并购重组",
+    "target": "中化装备",
+    "tone": "positive",
+    "note": "并购重组预期推动股价上涨。"
+   },
+   {
+    "type": "司法拍卖",
+    "target": "*ST宝馨",
+    "tone": "negative",
+    "note": "司法拍卖流拍和退市风险警示影响股价。"
+   },
+   {
+    "type": "资金占用",
+    "target": "ST海王",
+    "tone": "positive",
+    "note": "资金占用偿付消息提振股价。"
+   },
+   {
+    "type": "合作",
+    "target": "榕基软件",
+    "tone": "positive",
+    "note": "华为合作消息带动股价上涨。"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

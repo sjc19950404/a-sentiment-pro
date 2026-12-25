@@ -1,140 +1,187 @@
 {
- "date": "2026-12-23",
- "prevZtCount": 32,
+ "date": "2026-12-24",
+ "prevZtCount": 62,
  "perf": {
-  "n": 32,
-  "universe": 32,
+  "n": 62,
+  "universe": 62,
   "missing": 0,
   "reliable": true,
-  "avg": 1.58,
-  "median": 1.98,
-  "lossRatio": 0.41,
-  "worst": -19.97,
-  "best": 10.09,
-  "limitUpAgain": 8,
-  "limitDown": 3,
-  "bigLoss": 3,
+  "avg": -1.43,
+  "median": -2.09,
+  "lossRatio": 0.66,
+  "worst": -10.02,
+  "best": 10.02,
+  "limitUpAgain": 7,
+  "limitDown": 5,
+  "bigLoss": 11,
   "note": null
  },
  "advance": {
-  "n": 5,
-  "kept": 1,
-  "failed": 4,
-  "failRate": 0.8,
+  "n": 8,
+  "kept": 3,
+  "failed": 5,
+  "failRate": 0.63,
   "byTier": {
    "2": {
-    "n": 4,
-    "kept": 1,
-    "failed": 3,
-    "failRate": 0.75
+    "n": 7,
+    "kept": 2,
+    "failed": 5,
+    "failRate": 0.71
    },
    "3": {
+    "n": 1,
+    "kept": 1,
+    "failed": 0,
+    "failRate": 0
+   },
+   "4+": {
     "n": 0,
     "kept": 0,
     "failed": 0,
     "failRate": null
-   },
-   "4+": {
-    "n": 1,
-    "kept": 0,
-    "failed": 1,
-    "failRate": 1
    }
   },
   "reliable": true,
-  "maxLb": 5,
+  "maxLb": 3,
   "detail": [
    {
-    "code": "000573",
-    "lb": 5,
-    "chg": 9.04,
+    "code": "002101",
+    "lb": 3,
+    "chg": 10.01,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002086",
+    "lb": 2,
+    "chg": -7.23,
     "kept": false,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
-    "code": "002918",
+    "code": "603122",
     "lb": 2,
-    "chg": -3.79,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603696",
-    "lb": 2,
-    "chg": -1.85,
+    "chg": -0.5,
     "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
-    "code": "000795",
+    "code": "002017",
     "lb": 2,
-    "chg": 5.25,
+    "chg": 0.57,
     "kept": false,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
-    "code": "002101",
+    "code": "002005",
+    "lb": 2,
+    "chg": 2.5,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002969",
+    "lb": 2,
+    "chg": 6.29,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002104",
     "lb": 2,
     "chg": 9.99,
     "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
+   },
+   {
+    "code": "603221",
+    "lb": 2,
+    "chg": 10.02,
+    "kept": true,
+    "board": "shb",
+    "boardLabel": "沪市主板"
    }
   ],
   "note": null
  },
  "bigLoss": {
-  "n": 3,
+  "n": 11,
   "list": [
    {
-    "code": "300056",
-    "name": "中创环保",
-    "chg": -19.97
+    "code": "603135",
+    "name": "中重科技",
+    "chg": -10.02
    },
    {
-    "code": "002242",
-    "name": "九阳股份",
+    "code": "002870",
+    "name": "香山股份",
+    "chg": -10.01
+   },
+   {
+    "code": "605288",
+    "name": "凯迪股份",
     "chg": -9.99
    },
    {
-    "code": "603578",
-    "name": "三星新材",
-    "chg": -9.96
+    "code": "002681",
+    "name": "奋达科技",
+    "chg": -9.98
+   },
+   {
+    "code": "600376",
+    "name": "首开股份",
+    "chg": -9.94
+   },
+   {
+    "code": "002724",
+    "name": "海洋王",
+    "chg": -9.6
+   },
+   {
+    "code": "002172",
+    "name": "澳洋健康",
+    "chg": -9.36
+   },
+   {
+    "code": "600571",
+    "name": "信雅达",
+    "chg": -9.06
+   },
+   {
+    "code": "003033",
+    "name": "征和工业",
+    "chg": -7.75
+   },
+   {
+    "code": "603580",
+    "name": "艾艾精工",
+    "chg": -7.28
    }
   ]
  },
  "skyFloor": {
-  "n": 3,
+  "n": 1,
   "list": [
    {
-    "code": "300056",
-    "name": "中创环保",
-    "chg": -19.97,
-    "amplitude": 19
-   },
-   {
-    "code": "002918",
-    "name": "蒙娜丽莎",
-    "chg": -3.79,
-    "amplitude": 18.2
-   },
-   {
-    "code": "603696",
-    "name": "安记食品",
-    "chg": -1.85,
-    "amplitude": 15.1
+    "code": "603626",
+    "name": "科森科技",
+    "chg": -5.46,
+    "amplitude": 15.6
    }
   ]
  },
- "scanned": 32,
+ "scanned": 62,
  "verdict": {
-  "level": "normal",
-  "label": "多空拉锯",
-  "reason": "昨涨停今日翻绿 41%、高位板晋级失败 80%，追高盈亏各半"
+  "level": "severe",
+  "label": "亏钱效应显著",
+  "reason": "昨涨停今日翻绿 66%、高位板晋级失败 63%，追高者整体受损"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -145,6 +192,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-24T13:06:40.444Z",
- "curDate": "2026-12-24"
+ "generatedAt": "2026-12-25T10:36:38.837Z",
+ "curDate": "2026-12-25"
 }

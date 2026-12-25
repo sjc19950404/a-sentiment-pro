@@ -1,979 +1,878 @@
 {
  "kind": "macro-sector-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-24",
- "newsDate": "2026-12-24",
- "generatedAt": "2026-12-24T21:10:37.420+08:00",
+ "asOfDate": "2026-12-25",
+ "newsDate": "2026-12-25",
+ "generatedAt": "2026-12-25T18:40:28.796+08:00",
  "cachedFrom": null,
- "model": "glm-4-flash",
+ "model": null,
  "macro": {
-  "sentiment": 0.07,
-  "score100": 53,
+  "sentiment": -0.1,
+  "score100": 45,
   "label": "中性",
-  "confidence": 0.48,
-  "reason": "利好板块：军工(+0.7)、低空经济(+0.7)、商业航天(+0.7)、固态电池(+0.7)、储能(+0.7)；利空板块：地产(-0.7)"
+  "confidence": 0.41,
+  "reason": "利好板块：汽车(+0.23)、电力(+0.23)、火电(+0.23)、水电(+0.23)；利空板块：无"
  },
  "sectors": [
   {
-   "sector": "军工",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 2,
+   "sector": "汽车",
+   "score": 0.23,
+   "score100": 62,
+   "newsCount": 3,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 0,
+   "neutral": 1,
    "headlines": [
-    "俄罗斯与乌克兰开始实施节日停火",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": -0.7,
-   "score100": 15,
-   "newsCount": 2,
-   "bullish": 0,
-   "bearish": 2,
-   "neutral": 0,
-   "headlines": [
-    "实控人千万增持也救不住！昔日千亿房企荣盛发展5连跌停，提前锁定退市",
-    "金科股份之后，荣盛发展、*ST发展两只房企股锁定退市"
-   ]
-  },
-  {
-   "sector": "低空经济",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "商业航天",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "固态电池",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "储能",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "光伏",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "风电",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "氢能源",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "新能源汽车",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "智能驾驶",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "航发",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "船舶",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "化工",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "化肥",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "农药",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "钢铁",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "煤炭",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "铜",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "铝",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "稀土",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "石油",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "石化",
-   "score": 0.7,
-   "score100": 85,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "芯片",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "301611，拟并购半导体公司！明天复牌，此前股价大涨",
-    "刚刚，暴涨54%！一则收购公告，突然引爆！"
-   ]
-  },
-  {
-   "sector": "锂电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”"
-   ]
-  },
-  {
-   "sector": "有色",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”"
-   ]
-  },
-  {
-   "sector": "燃气",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "92号汽油重回“7元时代”：加满一箱省11元，燃油车销量会反弹吗？"
    ]
   },
   {
    "sector": "电力",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
+   "score": 0.23,
+   "score100": 62,
+   "newsCount": 3,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 0,
+   "neutral": 1,
    "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "国电电力24亿收购控股股东6项资产 奔子栏水电站首台机组2034年底投产并网"
    ]
   },
   {
    "sector": "火电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
+   "score": 0.23,
+   "score100": 62,
+   "newsCount": 3,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 0,
+   "neutral": 1,
    "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "国电电力24亿收购控股股东6项资产 奔子栏水电站首台机组2034年底投产并网"
    ]
   },
   {
    "sector": "水电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "核电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "绿电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "种业",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "信创",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "运营商",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "6G",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "快递",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "旅游",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "免税",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "零售",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "美容护理",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "医药",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
-   ]
-  },
-  {
-   "sector": "CXO",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
-   ]
-  },
-  {
-   "sector": "创新药",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易"
-   ]
-  },
-  {
-   "sector": "工业母机",
-   "score": 0.55,
-   "score100": 78,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "家电",
-   "score": 0.53,
-   "score100": 77,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
-    "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务"
-   ]
-  },
-  {
-   "sector": "机器人",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 3,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务"
-   ]
-  },
-  {
-   "sector": "传媒",
-   "score": 0.4,
-   "score100": 70,
+   "score": 0.23,
+   "score100": 62,
    "newsCount": 3,
    "bullish": 2,
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "国电电力24亿收购控股股东6项资产 奔子栏水电站首台机组2034年底投产并网"
    ]
   },
   {
-   "sector": "游戏",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
+   "sector": "化工",
+   "score": 0.2,
+   "score100": 60,
+   "newsCount": 4,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 2,
    "headlines": [
-    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "出版",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "教育",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "策略师看好三只网络安全概念股 提醒板块估值偏高",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元"
-   ]
-  },
-  {
-   "sector": "通信",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
-    "SpaceX称曾限制乌克兰的星链网络服务"
-   ]
-  },
-  {
-   "sector": "卫星互联网",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "SpaceX称曾限制乌克兰的星链网络服务"
-   ]
-  },
-  {
-   "sector": "汽车",
-   "score": 0.35,
-   "score100": 68,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "女子称贷款买二手车签下“融资租赁”合同，逾期未还款被强行拖车"
-   ]
-  },
-  {
-   "sector": "半导体",
-   "score": 0.28,
-   "score100": 64,
-   "newsCount": 6,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 3,
-   "headlines": [
-    "301611，拟并购半导体公司！明天复牌，此前股价大涨",
-    "刚刚，暴涨54%！一则收购公告，突然引爆！",
-    "最新的AI减速方案：“脉冲式推进”",
-    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "神马股份立案调查落地 会计差错已于4月更正",
+    "华泰期货：供应偏紧格局未变，顺丁橡胶再度上涨"
    ]
   },
   {
    "sector": "保险",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 3,
-   "bearish": 1,
-   "neutral": 2,
+   "score": -0.19,
+   "score100": 40,
+   "newsCount": 13,
+   "bullish": 0,
+   "bearish": 6,
+   "neutral": 7,
    "headlines": [
-    "中国人保：完成向特定对象发行A股股票，募资150亿元",
-    "招商仁和人寿拟发行7亿元资本补充债券",
-    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
-    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "华安财险辽宁分公司沈阳中心支公司被罚50万元：虚构保险中介业务等",
+    "中国人寿寿险康平县支公司被罚20万元：业务财务数据不真实",
+    "中国人寿寿险新民市支公司被罚10万元：虚构中介业务套取费用"
    ]
   },
   {
-   "sector": "消费电子",
-   "score": 0.23,
-   "score100": 62,
-   "newsCount": 6,
-   "bullish": 3,
+   "sector": "食品饮料",
+   "score": -0.17,
+   "score100": 41,
+   "newsCount": 4,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 2,
+   "headlines": [
+    "一纸承诺追回1.8亿：妙可蓝多与创始人柴琇的八年旧账如何走到对簿公堂",
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "比格餐饮客单价高于披萨同行、自助获得感遭质疑，家族控股叠加 93% 负债率，千店扩张承压",
+    "A股“零食大王”好想来母公司拟被罚230万元，董事长、副总经理因“个人原因”双双辞任"
+   ]
+  },
+  {
+   "sector": "基建",
+   "score": 0.16,
+   "score100": 58,
+   "newsCount": 5,
+   "bullish": 2,
    "bearish": 0,
    "neutral": 3,
    "headlines": [
-    "刚刚，暴涨54%！一则收购公告，突然引爆！",
-    "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
-    "最新的AI减速方案：“脉冲式推进”",
-    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "中国人民银行货币政策委员会召开2026年第四季度例会",
+    "中国人民银行：继续实施适度宽松的货币政策",
+    "中国人民银行货币政策委员会召开2026年第四季度例会"
    ]
   },
   {
-   "sector": "银行",
-   "score": 0.19,
-   "score100": 59,
-   "newsCount": 9,
-   "bullish": 3,
-   "bearish": 0,
-   "neutral": 6,
-   "headlines": [
-    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
-    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
-    "浦发银行：提名田轩为独立董事候选人",
-    "首批5年期养老理财今天全部到期，仅一只年化收益超过3%"
-   ]
-  },
-  {
-   "sector": "券商",
-   "score": 0.18,
-   "score100": 59,
-   "newsCount": 5,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 2,
-   "headlines": [
-    "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
-    "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
-    "刚刚，暴涨54%！一则收购公告，突然引爆！",
-    "首批5年期养老理财今天全部到期，仅一只年化收益超过3%"
-   ]
-  },
-  {
-   "sector": "黄金",
+   "sector": "苹果产业链",
    "score": 0.15,
    "score100": 57,
    "newsCount": 2,
    "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "黄力晨:黄金短线探底回升 反弹高度仍受限制",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席"
-   ]
-  },
-  {
-   "sector": "AI",
-   "score": 0.13,
-   "score100": 56,
-   "newsCount": 4,
-   "bullish": 1,
    "bearish": 0,
-   "neutral": 3,
+   "neutral": 1,
    "headlines": [
-    "最新的AI减速方案：“脉冲式推进”",
-    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
-    "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
-    "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
    ]
   },
   {
    "sector": "算力",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "CPO",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "光模块",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "PCB",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "数据中心",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "服务器",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "机器人",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "工业母机",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "低空经济",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "商业航天",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "卫星互联网",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "氢能源",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "军工",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "航发",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "船舶",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "化肥",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "农药",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "钢铁",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "煤炭",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "有色",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "铜",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "铝",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "稀土",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "石油",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "石化",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "燃气",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "核电",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "绿电",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "建材",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "水泥",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "工程机械",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "农业",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "种业",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "猪周期",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "传媒",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "游戏",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "出版",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "教育",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "计算机",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "软件",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "信创",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "网络安全",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "通信",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "运营商",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "6G",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "快递",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "港口",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "航空",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "航运",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "旅游",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "免税",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "零售",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "美容护理",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成"
+   ]
+  },
+  {
+   "sector": "地产",
    "score": 0.13,
    "score100": 56,
    "newsCount": 4,
@@ -981,263 +880,473 @@
    "bearish": 0,
    "neutral": 3,
    "headlines": [
-    "最新的AI减速方案：“脉冲式推进”",
-    "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
-    "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
-    "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "中国人民银行货币政策委员会召开2026年第四季度例会",
+    "中国人民银行：继续实施适度宽松的货币政策",
+    "中国人民银行货币政策委员会召开2026年第四季度例会"
+   ]
+  },
+  {
+   "sector": "芯片",
+   "score": -0.13,
+   "score100": 43,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "中际旭创暴跌七成背后的基金经理“众生相”"
+   ]
+  },
+  {
+   "sector": "半导体",
+   "score": -0.1,
+   "score100": 45,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "中际旭创暴跌七成背后的基金经理“众生相”",
+    "和而泰三季度净利润骤降9成、经营现金流净额转负 实控人刘建伟业绩变脸前“精准”套现5.31亿元？"
+   ]
+  },
+  {
+   "sector": "消费电子",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "和而泰三季度净利润骤降9成、经营现金流净额转负 实控人刘建伟业绩变脸前“精准”套现5.31亿元？"
+   ]
+  },
+  {
+   "sector": "AI",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 2,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "和而泰三季度净利润骤降9成、经营现金流净额转负 实控人刘建伟业绩变脸前“精准”套现5.31亿元？"
+   ]
+  },
+  {
+   "sector": "银行",
+   "score": -0.08,
+   "score100": 46,
+   "newsCount": 18,
+   "bullish": 2,
+   "bearish": 7,
+   "neutral": 9,
+   "headlines": [
+    "一日四张罚单落地！银行基金代销合规承压，年内多家机构遭监管问责",
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "央行：引导大型银行发挥金融服务实体经济主力军作用，增强银行资本实力",
+    "中国人民银行货币政策委员会召开2026年第四季度例会"
+   ]
+  },
+  {
+   "sector": "固态电池",
+   "score": -0.07,
+   "score100": 47,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期"
+   ]
+  },
+  {
+   "sector": "锂电",
+   "score": -0.07,
+   "score100": 47,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期"
+   ]
+  },
+  {
+   "sector": "储能",
+   "score": -0.07,
+   "score100": 47,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期"
+   ]
+  },
+  {
+   "sector": "黄金",
+   "score": 0.03,
+   "score100": 51,
+   "newsCount": 11,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 10,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "ZFX山海证券:年度金属调查黄金获相对多数",
+    "Vatee万腾:白银上行仍面对多层价格边界"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.03,
+   "score100": 52,
+   "newsCount": 10,
+   "bullish": 2,
+   "bearish": 2,
+   "neutral": 6,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "中国人民银行货币政策委员会召开2026年第四季度例会",
+    "中国人民银行：继续实施适度宽松的货币政策",
+    "中国人民银行货币政策委员会召开2026年第四季度例会"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": -0.03,
+   "score100": 48,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "车链资金流出！智能电动车ETF华宝（516380）标的指数收跌3.27%"
+   ]
+  },
+  {
+   "sector": "智能驾驶",
+   "score": -0.03,
+   "score100": 48,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "车链资金流出！智能电动车ETF华宝（516380）标的指数收跌3.27%"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "“家电连锁大王”挣扎求生！63岁前江苏首富“中国沃尔玛”之梦碎了"
    ]
   },
   {
    "sector": "纺织服装",
-   "score": 0.06,
-   "score100": 53,
-   "newsCount": 5,
-   "bullish": 2,
-   "bearish": 3,
-   "neutral": 0,
+   "score": 0,
+   "score100": 50,
+   "newsCount": 3,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 1,
    "headlines": [
-    "朗源股份控股股东“内讧”：俞敏洪参股平台被要求除名，并遭索赔逾2562万元",
-    "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
-    "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-    "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产"
+    "源达策略周报：LPR维持稳定，持续关注红利板块",
+    "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+    "“家电连锁大王”挣扎求生！63岁前江苏首富“中国沃尔玛”之梦碎了"
+   ]
+  },
+  {
+   "sector": "白酒",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
+   ]
+  },
+  {
+   "sector": "医药",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
+   ]
+  },
+  {
+   "sector": "CXO",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
+   ]
+  },
+  {
+   "sector": "创新药",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
+   ]
+  },
+  {
+   "sector": "中药",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
+   ]
+  },
+  {
+   "sector": "医疗器械",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "源达策略周报：LPR维持稳定，持续关注红利板块"
    ]
   }
  ],
  "events": [
   {
-   "headline": "中国人保：完成向特定对象发行A股股票，募资150亿元",
-   "date": "2026-12-24",
-   "sectors": [
-    "保险"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "募资增加公司资本实力"
-  },
-  {
-   "headline": "招商仁和人寿拟发行7亿元资本补充债券",
-   "date": "2026-12-24",
-   "sectors": [
-    "保险"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "资本补充增强公司抗风险能力"
-  },
-  {
-   "headline": "金融法草案三审稿将提请审议，加强金融消费者、投资者权益保护",
-   "date": "2026-12-24",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "加强监管有利于金融行业稳定发展"
-  },
-  {
-   "headline": "ST云网“1元线”失守：股价报0.91元 退市警报拉响",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "单一公司事件对市场影响有限"
-  },
-  {
-   "headline": "美股期指微升，标普500有望迎9月来首次两周连涨",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "美股表现对A股影响有限"
-  },
-  {
-   "headline": "301611，拟并购半导体公司！明天复牌，此前股价大涨",
-   "date": "2026-12-24",
-   "sectors": [
-    "半导体",
-    "芯片"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "并购预期提升板块关注度"
-  },
-  {
-   "headline": "资管信托新规施行在即，11月标品信托发行量环增四成，12月单周成立规模突破200亿",
-   "date": "2026-12-24",
-   "sectors": [
-    "券商",
-    "银行",
-    "保险"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "信托新规对金融板块影响有限"
-  },
-  {
-   "headline": "俄罗斯与乌克兰开始实施节日停火",
-   "date": "2026-12-24",
-   "sectors": [
-    "军工"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "地缘紧张局势缓解，相关板块受益"
-  },
-  {
-   "headline": "浦发银行：提名田轩为独立董事候选人",
-   "date": "2026-12-24",
+   "headline": "一日四张罚单落地！银行基金代销合规承压，年内多家机构遭监管问责",
+   "date": "2026-12-25",
    "sectors": [
     "银行"
    ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "独立董事提名对银行板块影响有限"
-  },
-  {
-   "headline": "刚刚，暴涨54%！一则收购公告，突然引爆！",
-   "date": "2026-12-24",
-   "sectors": [
-    "券商",
-    "消费电子",
-    "芯片",
-    "半导体"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "收购公告利好相关板块"
-  },
-  {
-   "headline": "“追觅概念股”连续两个一字板，俞浩旗下嘉美包装最新回应！",
-   "date": "2026-12-24",
-   "sectors": [
-    "消费电子",
-    "机器人",
-    "工业母机"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "概念股上涨，相关板块受益"
-  },
-  {
-   "headline": "002306，股价跌停！公司紧急公告",
-   "date": "2026-12-24",
-   "sectors": [],
    "direction": "negative",
-   "intensity": 0.3,
-   "reason": "个股跌停，对板块影响不确定"
+   "intensity": 0.5,
+   "reason": "监管问责影响银行行业形象和业务"
   },
   {
-   "headline": "首批5年期养老理财今天全部到期，仅一只年化收益超过3%",
-   "date": "2026-12-24",
+   "headline": "一纸承诺追回1.8亿：妙可蓝多与创始人柴琇的八年旧账如何走到对簿公堂",
+   "date": "2026-12-25",
    "sectors": [
-    "保险",
-    "银行",
-    "券商"
+    "食品饮料"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "养老理财到期对金融板块影响有限"
+   "reason": "公司内部纠纷，对行业影响有限"
   },
   {
-   "headline": "中国银行牵头推动落地年度境内医药领域最大现金交割并购交易",
-   "date": "2026-12-24",
+   "headline": "源达策略周报：LPR维持稳定，持续关注红利板块",
+   "date": "2026-12-25",
    "sectors": [
+    "券商",
+    "保险",
+    "银行",
+    "地产",
+    "白酒",
+    "食品饮料",
     "医药",
     "CXO",
-    "创新药"
-   ],
-   "direction": "positive",
-   "intensity": 0.6,
-   "reason": "医药并购交易利好相关板块"
-  },
-  {
-   "headline": "兰州银行：选举贾正晞为董事长",
-   "date": "2026-12-24",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "银行董事长变动对板块影响有限"
-  },
-  {
-   "headline": "黄力晨:黄金短线探底回升 反弹高度仍受限制",
-   "date": "2026-12-24",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "金价反弹高度受限，利空黄金板块"
-  },
-  {
-   "headline": "朗源股份控股股东“内讧”：俞敏洪参股平台被要求除名，并遭索赔逾2562万元",
-   "date": "2026-12-24",
-   "sectors": [
-    "纺织服装"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "公司内讧影响公司经营，对纺织服装板块产生负面影响"
-  },
-  {
-   "headline": "美股今晚提前3小时收盘 12月25日休市",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "美股休市对A股影响有限，尚不确定"
-  },
-  {
-   "headline": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
-   "date": "2026-12-24",
-   "sectors": [
-    "纺织服装"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "破产事件对纺织服装板块产生负面影响"
-  },
-  {
-   "headline": "12位匿名高管预测2027年将撼动体育与媒体行业的事件",
-   "date": "2026-12-24",
-   "sectors": [
+    "创新药",
+    "中药",
+    "医疗器械",
+    "半导体",
+    "芯片",
+    "消费电子",
+    "苹果产业链",
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB",
+    "数据中心",
+    "服务器",
+    "机器人",
+    "工业母机",
+    "低空经济",
+    "商业航天",
+    "卫星互联网",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
     "传媒",
     "游戏",
     "出版",
-    "教育"
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "预测事件对相关板块影响尚不确定"
+   "reason": "策略周报，对具体板块影响不确定"
   },
   {
-   "headline": "紫金银行：1.09亿股限售股2027年1月4日解禁，占总股本2.99%",
-   "date": "2026-12-24",
+   "headline": "央行：引导大型银行发挥金融服务实体经济主力军作用，增强银行资本实力",
+   "date": "2026-12-25",
    "sectors": [
     "银行"
    ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "政策支持增强银行行业信心"
+  },
+  {
+   "headline": "中国人民银行货币政策委员会召开2026年第四季度例会",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行",
+    "券商",
+    "地产",
+    "基建"
+   ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "限售股解禁对银行板块影响有限"
+   "reason": "货币政策例会对市场影响尚不确定"
   },
   {
-   "headline": "昔日百亿私募陷兑付危机",
-   "date": "2026-12-24",
+   "headline": "杨呈发:黄金周内下探构筑双底 下周重点看反弹持续性",
+   "date": "2026-12-25",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "市场分析，对具体板块影响不确定"
+  },
+  {
+   "headline": "中国人民银行：继续实施适度宽松的货币政策",
+   "date": "2026-12-25",
    "sectors": [
+    "银行",
     "券商",
-    "保险"
+    "地产",
+    "基建"
    ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "兑付危机影响相关板块投资者信心"
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "宽松货币政策利好相关板块"
   },
   {
-   "headline": "机器人主题ETF走强！包揽ETF涨幅榜前十中的九席",
-   "date": "2026-12-24",
+   "headline": "中国人民银行货币政策委员会召开2026年第四季度例会",
+   "date": "2026-12-25",
    "sectors": [
+    "银行",
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "货币政策例会对市场影响尚不确定"
+  },
+  {
+   "headline": "银行理财盯上硅光芯片新股！77只产品获配羲禾科技，光大理财独揽近六成",
+   "date": "2026-12-25",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "消费电子",
+    "苹果产业链",
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB",
+    "数据中心",
+    "服务器",
     "机器人",
     "工业母机",
     "低空经济",
@@ -1304,351 +1413,509 @@
     "美容护理"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "机器人主题ETF走强，带动相关板块上涨"
+   "intensity": 0.3,
+   "reason": "银行理财关注硅光芯片，利好相关板块"
   },
   {
-   "headline": "策略师看好三只网络安全概念股 提醒板块估值偏高",
-   "date": "2026-12-24",
+   "headline": "浙商银行沈阳分行被罚80万元：违规发放个人贷款、违规办理银行承兑汇票贴现业务",
+   "date": "2026-12-25",
    "sectors": [
-    "网络安全"
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "银行违规操作，影响银行板块形象和业务"
+  },
+  {
+   "headline": "华安财险辽宁分公司沈阳中心支公司被罚50万元：虚构保险中介业务等",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "保险业违规操作，影响保险板块形象和业务"
+  },
+  {
+   "headline": "中国人寿寿险康平县支公司被罚20万元：业务财务数据不真实",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "保险业违规操作，影响保险板块形象和业务"
+  },
+  {
+   "headline": "中国人寿寿险新民市支公司被罚10万元：虚构中介业务套取费用",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "保险业违规操作，影响保险板块形象和业务"
+  },
+  {
+   "headline": "中国人寿寿险沈阳市分公司被罚35万元：违规使用保险条款等",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "保险业违规操作，影响保险板块形象和业务"
+  },
+  {
+   "headline": "金祥国际:稳定币追回案例展示处置边界",
+   "date": "2026-12-25",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "稳定币案例，对相关板块影响尚不确定"
+  },
+  {
+   "headline": "神马股份立案调查落地 会计差错已于4月更正",
+   "date": "2026-12-25",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "公司会计差错已更正，对板块影响有限"
+  },
+  {
+   "headline": "比格餐饮客单价高于披萨同行、自助获得感遭质疑，家族控股叠加 93% 负债率，千店扩张承压",
+   "date": "2026-12-25",
+   "sectors": [
+    "食品饮料"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "餐饮业经营问题，影响食品饮料板块"
+  },
+  {
+   "headline": "ZFX山海证券:年度金属调查黄金获相对多数",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "金属调查结果，对黄金板块影响尚不确定"
+  },
+  {
+   "headline": "中际旭创暴跌七成背后的基金经理“众生相”",
+   "date": "2026-12-25",
+   "sectors": [
+    "半导体",
+    "芯片"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "公司股价暴跌，影响半导体板块"
+  },
+  {
+   "headline": "WeTrade:机构稳定币合作意向仍待落地",
+   "date": "2026-12-25",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "稳定币合作意向尚不确定，影响有限"
+  },
+  {
+   "headline": "Vatee万腾:白银上行仍面对多层价格边界",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "看好网络安全概念股，但估值偏高提醒风险"
+   "reason": "白银价格波动，影响有限"
   },
   {
-   "headline": "辽宁省委书记许昆林、省长王新伟会见中国银行董事长葛海蛟",
-   "date": "2026-12-24",
+   "headline": "OEXN:白银午后领涨仍须检验延续性",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "白银价格波动，影响有限"
+  },
+  {
+   "headline": "郑州银行：11亿元金融借款纠纷案二审维持原判",
+   "date": "2026-12-25",
    "sectors": [
     "银行"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "会见事件对银行板块影响有限"
+   "reason": "银行案件，影响有限"
   },
   {
-   "headline": "提醒：今日美股提前收盘，明日休市一日",
-   "date": "2026-12-24",
+   "headline": "A股“零食大王”好想来母公司拟被罚230万元，董事长、副总经理因“个人原因”双双辞任",
+   "date": "2026-12-25",
+   "sectors": [
+    "食品饮料"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "公司管理层变动，负面影响"
+  },
+  {
+   "headline": "NCE平台:年末交易清淡或放大黄金波动",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "年末交易清淡，黄金波动，影响有限"
+  },
+  {
+   "headline": "Mega安汇:就业韧性影响黄金利率预期",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "就业韧性影响黄金利率预期，影响有限"
+  },
+  {
+   "headline": "M4Markets:黄金等待年末纪要释放新线索",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "年末纪要，黄金市场等待新线索，影响有限"
+  },
+  {
+   "headline": "GO Markets:白银年度预期紧随黄金之后",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "白银预期紧随黄金，影响有限"
+  },
+  {
+   "headline": "人保财险旬阳支公司被罚8万元：对投保人隐瞒与保险合同有关的重要情况等",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.2,
+   "reason": "保险行业监管处罚，负面影响"
+  },
+  {
+   "headline": "江苏银行徐州分行被罚75万元：固定资产贷款管理不到位等",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，影响行业形象和投资者信心"
+  },
+  {
+   "headline": "平安产险西双版纳中心支公司被罚45万元：编制虚假财务资料等",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险行业负面事件，影响行业整体形象"
+  },
+  {
+   "headline": "GLG Markets:金银价格比提供另一种比较",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "金银价格比较，对黄金板块影响有限"
+  },
+  {
+   "headline": "FPG财盛国际:铂金调查票数偏低反映分歧",
+   "date": "2026-12-25",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "铂金市场分歧，对黄金板块影响有限"
+  },
+  {
+   "headline": "10019.28亿元！宽基指数ETF净流入正式突破万亿元",
+   "date": "2026-12-25",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "ETF净流入增加，利好券商和基金行业"
+  },
+  {
+   "headline": "东方海洋大涨300%之后，谁还在涨？这些正在创历史新高！",
+   "date": "2026-12-25",
    "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "美股休市对A股影响中性"
+   "reason": "个别股票大涨，对整体市场影响有限"
   },
   {
-   "headline": "负债60亿无人接盘，前东莞首富掌舵的服饰巨头破产",
-   "date": "2026-12-24",
+   "headline": "降本增效出实招！上期所及上期能源、郑商所、大商所、中金所，同日发布通知",
+   "date": "2026-12-25",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "金融市场监管政策调整，影响有限"
+  },
+  {
+   "headline": "000153，公司及控股股东被证监会立案",
+   "date": "2026-12-25",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公司被立案，影响相关个股和板块"
+  },
+  {
+   "headline": "建设银行发行400亿元浮息金融债券",
+   "date": "2026-12-25",
    "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行发行债券，对行业影响有限"
+  },
+  {
+   "headline": "贵阳银行：拟授予子公司贵银金租同业授信72.77亿元",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "银行授信业务，对行业影响有限"
+  },
+  {
+   "headline": "央行公布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行",
+    "券商",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "新规实施对银行、券商、保险业务模式有一定影响，但尚不确定具体影响方向。"
+  },
+  {
+   "headline": "和而泰三季度净利润骤降9成、经营现金流净额转负 实控人刘建伟业绩变脸前“精准”套现5.31亿元？",
+   "date": "2026-12-25",
+   "sectors": [
+    "消费电子",
+    "AI",
+    "半导体"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公司业绩变动，对相关板块影响有限。"
+  },
+  {
+   "headline": "宁波慈溪农村商业银行被罚60万元：贷款“三查”不尽职等",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，对银行板块整体形象和业务可能产生负面影响。"
+  },
+  {
+   "headline": "烟台银行威海分行被罚35万元：信用证及福费廷贸易背景审核不严",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，对银行板块整体形象和业务可能产生负面影响。"
+  },
+  {
+   "headline": "中国银行常州分行被罚45万元：员工行为管理不到位",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，对银行板块整体形象和业务可能产生负面影响。"
+  },
+  {
+   "headline": "从全额连带至30%：中山证券“空壳债”案为何反复？",
+   "date": "2026-12-25",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "券商案件反复，对券商板块整体信心产生负面影响。"
+  },
+  {
+   "headline": "中国人民银行有关部门负责人就《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》答记者问",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行",
+    "券商",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "央行负责人答记者问，对银行、券商、保险业务有一定影响，但尚不确定具体影响方向。"
+  },
+  {
+   "headline": "十余家信托公司告别个人微信，展业渠道大迁徙，集体转向企业微信",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "信托公司业务渠道变化，对相关板块影响有限。"
+  },
+  {
+   "headline": "华泰期货：供应偏紧格局未变，顺丁橡胶再度上涨",
+   "date": "2026-12-25",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "顺丁橡胶价格上涨，利好相关化工板块。"
+  },
+  {
+   "headline": "这家券商，补缴税款及滞纳金超4100万元！",
+   "date": "2026-12-25",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "券商补缴税款，对券商板块整体形象和业务可能产生负面影响。"
+  },
+  {
+   "headline": "天原股份再投万吨钠电项目：应收款飙升270%回款快速恶化 此前锂电募投项目延期后效益仍远不及预期",
+   "date": "2026-12-25",
+   "sectors": [
+    "固态电池",
+    "锂电",
+    "储能"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "钠电项目投资增加，但锂电项目效益不及预期，影响相关板块情绪"
+  },
+  {
+   "headline": "92号汽油重回“7元时代”：加满一箱省11元，燃油车销量会反弹吗？",
+   "date": "2026-12-25",
+   "sectors": [
+    "汽车"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "油价下跌，燃油车成本降低，可能刺激销量"
+  },
+  {
+   "headline": "中国保险行业协会召开第六届理事会第六次会议",
+   "date": "2026-12-25",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "行业会议，对板块影响有限"
+  },
+  {
+   "headline": "金融监管总局发布《国家金融监督管理总局行政复议办法》",
+   "date": "2026-12-25",
+   "sectors": [
+    "券商",
+    "银行",
+    "保险"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新政策发布，对板块影响尚不确定"
+  },
+  {
+   "headline": "工商银行又又又被罚！5人被警告",
+   "date": "2026-12-25",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行被罚，影响板块信心"
+  },
+  {
+   "headline": "国电电力24亿收购控股股东6项资产 奔子栏水电站首台机组2034年底投产并网",
+   "date": "2026-12-25",
+   "sectors": [
+    "电力",
+    "火电",
+    "水电"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "电力公司收购资产，扩大业务规模，利好相关板块"
+  },
+  {
+   "headline": "车链资金流出！智能电动车ETF华宝（516380）标的指数收跌3.27%",
+   "date": "2026-12-25",
+   "sectors": [
+    "新能源汽车",
+    "智能驾驶"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "智能电动车ETF下跌，影响板块情绪"
+  },
+  {
+   "headline": "“家电连锁大王”挣扎求生！63岁前江苏首富“中国沃尔玛”之梦碎了",
+   "date": "2026-12-25",
+   "sectors": [
+    "家电",
     "纺织服装"
    ],
    "direction": "negative",
    "intensity": 0.3,
-   "reason": "破产事件对纺织服装板块利空"
+   "reason": "家电连锁企业困境，影响板块情绪"
   },
   {
-   "headline": "最新的AI减速方案：“脉冲式推进”",
-   "date": "2026-12-24",
+   "headline": "交银保险资管：张秦华不再担任总经理 高军为任临时负责人",
+   "date": "2026-12-25",
    "sectors": [
-    "AI",
-    "算力",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "AI技术进步利好相关板块"
-  },
-  {
-   "headline": "实控人千万增持也救不住！昔日千亿房企荣盛发展5连跌停，提前锁定退市",
-   "date": "2026-12-24",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "negative",
-   "intensity": 0.7,
-   "reason": "房企退市对地产板块利空"
-  },
-  {
-   "headline": "美股AI龙头，创出新高！英伟达等科技股，盘前普跌",
-   "date": "2026-12-24",
-   "sectors": [
-    "AI",
-    "算力",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "美股AI龙头涨跌对A股影响中性"
-  },
-  {
-   "headline": "美股今晚提前3小时休市",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "美股休市对A股影响中性"
-  },
-  {
-   "headline": "ETF日报：近期市场整体缩量震荡，热点轮动速度较快，单一行业主题的波动和择时难度均有所上升",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "市场缩量震荡对A股影响中性"
-  },
-  {
-   "headline": "万辰集团：王丽卿辞任董事长 李博接任",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司人事变动对A股影响中性"
-  },
-  {
-   "headline": "欧洲天然气价格下跌幅度高达5.1%，至每兆瓦时63.12欧元",
-   "date": "2026-12-24",
-   "sectors": [
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "天然气价格下跌利好相关板块"
-  },
-  {
-   "headline": "金科股份之后，荣盛发展、*ST发展两只房企股锁定退市",
-   "date": "2026-12-24",
-   "sectors": [
-    "地产"
-   ],
-   "direction": "negative",
-   "intensity": 0.7,
-   "reason": "房企退市对地产板块利空"
-  },
-  {
-   "headline": "ETF日报：近期市场整体缩量震荡，热点轮动速度较快，单一行业主题的波动和择时难度均有所上升",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "市场整体缩量震荡，热点轮动快，影响不确定"
-  },
-  {
-   "headline": "A股龙头拟收购伦敦上市公司！华友钴业拟3.22亿美元大手笔溢价出手，股价年内已“腰斩”",
-   "date": "2026-12-24",
-   "sectors": [
-    "锂电",
-    "有色"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "收购动作可能提升公司业绩和市场地位"
-  },
-  {
-   "headline": "“好想来”母公司被罚230万元：1.31亿元超额关联交易及7000万元额外收益信批“迟到”",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司违规操作，影响市场信心"
-  },
-  {
-   "headline": "*ST春兴：股票交易异常波动 提示终止上市等风险",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "股票交易异常波动，存在退市风险"
-  },
-  {
-   "headline": "ST易购：股价首次低于1元 存面值退市风险",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.5,
-   "reason": "股价低于1元，存在退市风险"
-  },
-  {
-   "headline": "*ST国中：董事刘国虎完成30万元增持计划",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "增持计划显示对公司信心"
-  },
-  {
-   "headline": "提醒：今日美股提前收盘，明日休市一日",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "美股休市，对A股影响有限"
-  },
-  {
-   "headline": "斩获两连板！嘉美包装称不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务",
-   "date": "2026-12-24",
-   "sectors": [
-    "机器人",
-    "家电"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "公司业务表现良好，提升板块关注度"
-  },
-  {
-   "headline": "万辰集团收行政处罚事先告知书，公司董事长、财务总监双双辞任",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司高层变动，影响市场信心"
-  },
-  {
-   "headline": "美股期指涨幅扩大，道琼斯指数期货涨0.25%",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "美股期指上涨，可能提振A股市场"
-  },
-  {
-   "headline": "工商银行、农业银行同日宣布！向特定对象发行A股股票完成",
-   "date": "2026-12-24",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "银行股融资增加，提振市场信心"
-  },
-  {
-   "headline": "中国老基会声明：所谓“知青文化基金”未满足设立条件，即刻终止商洽",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "基金设立终止，对市场影响有限"
-  },
-  {
-   "headline": "明天复牌！002382，控制权拟变更",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "个股控制权变更，对板块影响有限"
-  },
-  {
-   "headline": "再申请债务豁免，金额拟不超过2.97亿元！*ST中岩净资产能转正吗？",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "债务豁免申请，对个股影响较大，板块影响有限"
-  },
-  {
-   "headline": "曝Anthropic狂扫亚洲850吨书 扫描后全部销毁",
-   "date": "2026-12-24",
-   "sectors": [
-    "AI",
-    "算力",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "AI领域动态，对相关板块影响有限"
-  },
-  {
-   "headline": "女子称贷款买二手车签下“融资租赁”合同，逾期未还款被强行拖车",
-   "date": "2026-12-24",
-   "sectors": [
-    "汽车"
+    "保险"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "个人金融事件，对板块影响有限"
-  },
-  {
-   "headline": "萨姆・奥特曼提议设立联邦机构，为AI智能水平设定上限",
-   "date": "2026-12-24",
-   "sectors": [
-    "AI",
-    "算力",
-    "半导体",
-    "消费电子"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "AI监管政策讨论，对相关板块影响有限"
-  },
-  {
-   "headline": "工商银行成功向特定对象发行A股股票",
-   "date": "2026-12-24",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "银行股融资增加，提振市场信心"
-  },
-  {
-   "headline": "投诉平台哪个处理效率最高？先搞清自己要的是“快”还是“管用”",
-   "date": "2026-12-24",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "投诉处理效率问题，对市场影响有限"
-  },
-  {
-   "headline": "SpaceX称曾限制乌克兰的星链网络服务",
-   "date": "2026-12-24",
-   "sectors": [
-    "通信",
-    "卫星互联网"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "SpaceX政策调整，对相关板块影响有限"
+   "reason": "保险资管公司人事变动，对板块影响有限"
   }
  ],
  "scanned": 60,
- "scannedOk": 55,
+ "scannedOk": 58,
  "source": "sina-roll",
- "degraded": false,
- "blackTalk": "军工、光伏这些板块火得一批，别上头，明天分化是常事，悠着点，别满仓！",
- "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
+ "degraded": true,
+ "blackTalk": null,
+ "note": "⚠ 0 个分类批次整批失败、1 个批次部分损坏后抢救：板块情绪基于残缺样本（成功 58/60 条），不可作完整结论；已按 degraded 标记。"
 }

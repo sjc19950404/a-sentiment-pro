@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-24",
- "generatedAt": "2026-12-24T21:07:48.212+08:00",
+ "asOfDate": "2026-12-25",
+ "generatedAt": "2026-12-25T18:37:55.954+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.5,
+ "sentiment": -0.5,
  "confidence": 0.8,
- "reason": "市场情绪多空拉锯，涨停与跌停家数接近，强势股涉及多个题材，市场整体情绪偏中性。",
+ "reason": "市场涨停家数远少于跌停家数，炸板率较高，亏钱效应显著，显示市场情绪偏负面。",
  "events": [
   {
-   "type": "增持",
-   "target": "控股股东增持",
-   "tone": "positive",
-   "note": "新晋题材之一，可能带动相关板块活跃。"
-  },
-  {
-   "type": "行业催化",
-   "target": "小家电",
-   "tone": "positive",
-   "note": "新晋题材，可能因行业基本面改善而受到关注。"
-  },
-  {
-   "type": "行业催化",
-   "target": "太空算力",
-   "tone": "positive",
-   "note": "新晋题材，可能因技术进步和市场需求增长而受到关注。"
-  },
-  {
-   "type": "行业催化",
-   "target": "海南自贸区",
-   "tone": "positive",
-   "note": "新晋题材，可能因政策支持而受到关注。"
-  },
-  {
-   "type": "行业催化",
-   "target": "外销",
-   "tone": "positive",
-   "note": "新晋题材，可能因国际市场需求增长而受到关注。"
-  },
-  {
    "type": "业绩预告",
-   "target": "东方海洋",
+   "target": "格尔软件",
    "tone": "positive",
-   "note": "公司业绩增长，带动股价上涨。"
+   "note": "抗量子密码和AI安全概念带动股价上涨。"
+  },
+  {
+   "type": "高管变动",
+   "target": "*ST开元",
+   "tone": "negative",
+   "note": "职业教育和退市风险叠加，股价大幅上涨。"
   },
   {
    "type": "行业催化",
-   "target": "汽车零部件",
+   "target": "机器人",
    "tone": "positive",
-   "note": "延续题材，汽车行业复苏可能带动相关板块。"
+   "note": "机器人概念股表现活跃，中化装备等股价上涨。"
   },
   {
-   "type": "行业催化",
-   "target": "回购",
+   "type": "政策",
+   "target": "金融科技",
    "tone": "positive",
-   "note": "回购题材延续，可能反映公司对未来发展的信心。"
+   "note": "金融科技题材新晋市场，部分个股如科恒股份表现强势。"
+  },
+  {
+   "type": "并购重组",
+   "target": "中化装备",
+   "tone": "positive",
+   "note": "并购重组预期推动股价上涨。"
+  },
+  {
+   "type": "司法拍卖",
+   "target": "*ST宝馨",
+   "tone": "negative",
+   "note": "司法拍卖流拍和退市风险警示影响股价。"
+  },
+  {
+   "type": "资金占用",
+   "target": "ST海王",
+   "tone": "positive",
+   "note": "资金占用偿付消息提振股价。"
+  },
+  {
+   "type": "合作",
+   "target": "榕基软件",
+   "tone": "positive",
+   "note": "华为合作消息带动股价上涨。"
   }
  ],
  "inputDigest": {
-  "themes": 78,
+  "themes": 36,
   "hotListed": 15,
-  "ztCount": 62,
-  "emotionValue": 51.3,
-  "painVerdict": "多空拉锯（昨涨停今日翻绿 41%、高位板晋级失败 80%，追高盈亏各半）"
+  "ztCount": 24,
+  "emotionValue": 26.7,
+  "painVerdict": "亏钱效应显著（昨涨停今日翻绿 66%、高位板晋级失败 63%，追高者整体受损）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }
