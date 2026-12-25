@@ -2,12 +2,12 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-25",
- "generatedAt": "2026-12-25T18:37:55.954+08:00",
+ "generatedAt": "2026-12-25T21:07:59.876+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "sentiment": -0.5,
  "confidence": 0.8,
- "reason": "市场涨停家数远少于跌停家数，炸板率较高，亏钱效应显著，显示市场情绪偏负面。",
+ "reason": "市场涨停数量远低于跌停数量，炸板率较高，亏钱效应显著，显示市场情绪偏负面。",
  "events": [
   {
    "type": "业绩预告",
@@ -31,38 +31,38 @@
    "type": "政策",
    "target": "金融科技",
    "tone": "positive",
-   "note": "金融科技题材新晋市场，部分个股如科恒股份表现强势。"
+   "note": "金融科技题材新晋市场，维科技术等股价上涨。"
   },
   {
-   "type": "并购重组",
-   "target": "中化装备",
+   "type": "行业催化",
+   "target": "AI智能体",
    "tone": "positive",
-   "note": "并购重组预期推动股价上涨。"
+   "note": "AI智能体题材新晋市场，龙蟠科技等股价上涨。"
   },
   {
-   "type": "司法拍卖",
-   "target": "*ST宝馨",
-   "tone": "negative",
-   "note": "司法拍卖流拍和退市风险警示影响股价。"
-  },
-  {
-   "type": "资金占用",
-   "target": "ST海王",
+   "type": "行业催化",
+   "target": "预重整",
    "tone": "positive",
-   "note": "资金占用偿付消息提振股价。"
+   "note": "*ST宝馨因预重整终止而股价上涨。"
   },
   {
-   "type": "合作",
-   "target": "榕基软件",
+   "type": "行业催化",
+   "target": "网络安全",
    "tone": "positive",
-   "note": "华为合作消息带动股价上涨。"
+   "note": "网络安全题材延续，安妮股份等股价上涨。"
+  },
+  {
+   "type": "行业催化",
+   "target": "量子科技",
+   "tone": "positive",
+   "note": "浙江东方因量子科技概念股价上涨。"
   }
  ],
  "inputDigest": {
   "themes": 36,
   "hotListed": 15,
   "ztCount": 24,
-  "emotionValue": 26.7,
+  "emotionValue": 24.4,
   "painVerdict": "亏钱效应显著（昨涨停今日翻绿 66%、高位板晋级失败 63%，追高者整体受损）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

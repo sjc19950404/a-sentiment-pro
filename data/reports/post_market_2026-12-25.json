@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-25",
- "generated_at": "2026-12-25T10:52:46.542Z",
+ "generated_at": "2026-12-25T13:22:30.754Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -131,7 +131,7 @@
   "regime": {
    "key": "ice",
    "label": "冰点",
-   "score": 25.41,
+   "score": 26.2,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 25.41
+   "score_adjusted": 26.2
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,7 +179,7 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 25.4,
+   "emotion": 26.2,
    "pct_rank": 0,
    "indexes": {
     "上证指数": -0.72,
@@ -189,7 +189,7 @@
    "up_down": null,
    "amount_yi": 12265,
    "zt_dt": "24/66",
-   "breadth": "站上20日线仅 18.9%",
+   "breadth": "站上20日线仅 19.0%",
    "pain": "亏钱效应显著",
    "seats": "游资/其他（营业部·分公司·自营）主导"
   },
