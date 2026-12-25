@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-25T06:00:06.238Z",
+    "generatedAt": "2026-12-25T06:05:06.124Z",
     "source": "sina",
     "sourceUrl": "https://hq.sinajs.cn/list=",
     "usSessionDate": "2026-12-24",
@@ -11,8 +11,8 @@
     "usReadiness": {
       "ready": false,
       "prevSessionClose": true,
-      "etText": "01:00 ET",
-      "reason": "美东 01:00 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+      "etText": "01:05 ET",
+      "reason": "美东 01:05 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
       "readyAfterEt": "16:30 ET（收盘 + 30 分钟结算缓冲）= 北京次日 04:30（夏令时）/ 05:30（冬令时）"
     },
     "usNoSession": [],
@@ -22,7 +22,7 @@
     "usSessionDates": [],
     "usSessionsBeforeOpen": 0,
     "lastAttempt": {
-      "at": "2026-12-25T06:00:06.238Z",
+      "at": "2026-12-25T06:05:06.124Z",
       "outcome": "ok",
       "reason": null
     }
@@ -38,22 +38,22 @@
       "ok": true,
       "state": "ok",
       "stateText": "",
-      "last": 12690.69,
+      "last": 12685.06,
       "prevClose": 12690,
-      "chg": 0.69,
-      "chgPct": 0.0054,
+      "chg": -4.94,
+      "chgPct": -0.0389,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": null,
       "lo52": null,
-      "quoteTime": "14:00:06",
+      "quoteTime": "14:05:03",
       "sessionDate": "2026-12-25",
       "open": 12688,
       "high": 12786,
       "low": 12637,
       "dp": 1,
-      "lastText": "12690.7",
-      "chgPctText": "+0.01%"
+      "lastText": "12685.1",
+      "chgPctText": "-0.04%"
     },
     {
       "key": "dji",
@@ -308,22 +308,22 @@
       "ok": true,
       "state": "ok",
       "stateText": "",
-      "last": 106.157,
+      "last": 106.1412,
       "prevClose": 106.1171,
-      "chg": 0.0399,
-      "chgPct": 0.0376,
+      "chg": 0.0241,
+      "chgPct": 0.0227,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": null,
       "lo52": null,
-      "quoteTime": "14:00:02",
+      "quoteTime": "14:05:03",
       "sessionDate": "2026-12-25",
       "open": 106.1335,
       "high": 106.1946,
       "low": 106.0901,
       "dp": 3,
-      "lastText": "106.157",
-      "chgPctText": "+0.04%"
+      "lastText": "106.141",
+      "chgPctText": "+0.02%"
     },
     {
       "key": "cnh",
@@ -335,21 +335,21 @@
       "ok": true,
       "state": "ok",
       "stateText": "",
-      "last": 6.6879,
+      "last": 6.6883,
       "prevClose": 6.6794,
-      "chg": 0.0085,
-      "chgPct": 0.1273,
+      "chg": 0.0089,
+      "chgPct": 0.1332,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": 6.9957,
       "lo52": 6.6427,
-      "quoteTime": "13:59:57",
+      "quoteTime": "14:03:43",
       "sessionDate": "2026-12-25",
       "open": 6.6787,
       "high": 6.6887,
       "low": 6.6787,
       "dp": 4,
-      "lastText": "6.6879",
+      "lastText": "6.6883",
       "chgPctText": "+0.13%"
     },
     {
@@ -362,22 +362,22 @@
       "ok": true,
       "state": "ok",
       "stateText": "",
-      "last": 6.6861,
+      "last": 6.6855,
       "prevClose": 6.6785,
-      "chg": 0.0076,
-      "chgPct": 0.1138,
+      "chg": 0.007,
+      "chgPct": 0.1048,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": 0,
       "lo52": 0,
-      "quoteTime": "13:59:02",
+      "quoteTime": "14:04:03",
       "sessionDate": "2026-12-25",
       "open": 6.677,
       "high": 6.6874,
       "low": 6.677,
       "dp": 4,
-      "lastText": "6.6861",
-      "chgPctText": "+0.11%"
+      "lastText": "6.6855",
+      "chgPctText": "+0.10%"
     },
     {
       "key": "gold",
@@ -462,10 +462,10 @@
     }
   ],
   "rmb": {
-    "usdcnh_last": 6.6879,
-    "usdcnh_chg_pct": 0.1273,
-    "rmb_up_pct": -0.1273,
-    "usdcny_last": 6.6861
+    "usdcnh_last": 6.6883,
+    "usdcnh_chg_pct": 0.1332,
+    "rmb_up_pct": -0.1332,
+    "usdcny_last": 6.6855
   },
   "anchors": [
     {
@@ -593,7 +593,7 @@
       {
         "level": "info",
         "key": "a50",
-        "text": "A50 期货 +0.01% → 假期定价基本持平，无明确方向"
+        "text": "A50 期货 -0.04% → 假期定价基本持平，无明确方向"
       },
       {
         "level": "info",
