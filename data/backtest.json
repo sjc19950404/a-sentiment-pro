@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generatedAt": "2026-12-25T13:17:08.645Z",
+  "generatedAt": "2026-12-28T10:50:18.132Z",
   "formulaVersion": "v5.2-pro",
-  "tradeDate": "2026-12-25",
+  "tradeDate": "2026-12-28",
   "days": 295,
   "assets": [
    "上证指数",
@@ -11,11 +11,11 @@
   ],
   "signal": "七因子加权情绪分（权重取 src/config.js weights，与页面 emotion.value 同口径）",
   "costNote": "佣金 0.0003（双边）· 印花税 0.0005（卖出）· 滑点 0.0002；按仓位变动幅度计提",
-  "caveat": "样本仅 295 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。",
+  "caveat": "样本仅 295 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。 已排除 1 个历史回填天（只有 s_net、无六因子，不可用于回测）。",
   "sampleNote": {
-   "archiveDays": 295,
+   "archiveDays": 296,
    "backtestDays": 295,
-   "excludedBackfillDays": 0,
+   "excludedBackfillDays": 1,
    "klineRebuildDays": 223
   },
   "weightDrift": 0.075,
@@ -4607,14 +4607,14 @@
   ],
   "threshold": {
    "up_count_threshold": 20.210514748172532,
-   "density_threshold": 0.12093190880953161,
+   "density_threshold": 0.12080387521204411,
    "mode": "dynamic",
    "samples": 60,
    "window": {
     "up_mean": 13.683333333333334,
     "up_std": 13.054362829678398,
-    "dn_mean": 0.1007690853846665,
-    "dn_std": 0.04032564684973024
+    "dn_mean": 0.10065968820941745,
+    "dn_std": 0.040288374005253313
    }
   },
   "gating": {
@@ -4622,7 +4622,7 @@
    "sentiment_state": "stable",
    "max_output": 2,
    "base_up_count_threshold": 20.210514748172532,
-   "base_density_threshold": 0.12093190880953161
+   "base_density_threshold": 0.12080387521204411
   }
  }
 }

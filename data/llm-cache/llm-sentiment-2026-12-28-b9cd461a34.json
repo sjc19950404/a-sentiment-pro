@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-28",
+ "hash": "b9cd461a34",
+ "cachedAt": "2026-12-28T10:38:17.719Z",
+ "parsed": {
+  "sentiment": -0.3,
+  "confidence": 0.7,
+  "reason": "市场整体情绪偏弱，涨停数量少于跌停，炸板率较高，亏钱效应明显。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "欣贺股份",
+    "tone": "positive",
+    "note": "业绩增长带动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "ST如意",
+    "tone": "negative",
+    "note": "控股股东破产申请对股价产生负面影响"
+   },
+   {
+    "type": "政策",
+    "target": "华为昇腾",
+    "tone": "positive",
+    "note": "华为昇腾相关概念股表现活跃"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁行业新晋题材带动相关股票上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "复合调味品",
+    "tone": "positive",
+    "note": "复合调味品行业新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "工程机械",
+    "tone": "positive",
+    "note": "工程机械行业新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "休闲食品",
+    "tone": "positive",
+    "note": "休闲食品行业新晋题材受到市场关注"
+   },
+   {
+    "type": "行业催化",
+    "target": "智能网",
+    "tone": "positive",
+    "note": "智能网行业延续题材受到市场关注"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

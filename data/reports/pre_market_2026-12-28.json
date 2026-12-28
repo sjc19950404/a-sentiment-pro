@@ -4,13 +4,13 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-28",
- "generated_at": "2026-12-28T00:55:05.725Z",
+ "generated_at": "2026-12-28T10:55:38.186Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
  "data_health": {
   "sources": {
-   "dual_track": "fresh",
+   "dual_track": "stale",
    "signals": "fresh",
    "global": "fresh",
    "backtest": "fresh",
@@ -61,8 +61,8 @@
    "confidence": "measured"
   },
   "regime": {
-   "source": "archived",
-   "confidence": "measured"
+   "source": "missing",
+   "confidence": "missing"
   },
   "circuit_breaker": {
    "source": "archived",
@@ -81,12 +81,12 @@
    "confidence": "measured"
   },
   "prev_nav": {
-   "source": "derived",
-   "confidence": "measured"
+   "source": "missing",
+   "confidence": "missing"
   },
   "positions": {
-   "source": "archived",
-   "confidence": "measured"
+   "source": "missing",
+   "confidence": "missing"
   },
   "overnight_exposure": {
    "source": "archived",
@@ -122,7 +122,7 @@
   }
  },
  "payload": {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
@@ -132,33 +132,20 @@
   "cost_ratio": null,
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
-  "regime": {
-   "key": "ice",
-   "label": "冰点",
-   "score": 26.2,
-   "cap": null,
-   "position_range": null,
-   "positionReconcile": null,
-   "marketTierVersion": "marketTier/v5.3-alert_only",
-   "alertOnly": true,
-   "clustering_bubble": false,
-   "sentiment_penalty": 0,
-   "score_adjusted": 26.2
-  },
+  "regime": null,
   "circuit_breaker": {
    "dd_tier": 0,
    "hard_stop_triggered": false,
-   "risk_events": 7,
+   "risk_events": 9,
    "note": "即时轨：运行回撤 0.00%，距档位边界见 drawdown_vs_threshold；单笔止损/风控拦截当日 无"
   },
   "overseas": [
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": -0.000501,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,31 +157,21 @@
    }
   ],
   "externalStale": [
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空",
    "外围「道琼斯」已陈旧 3 天（未刷新），已置空",
    "外围「标普500」已陈旧 3 天（未刷新），已置空",
    "外围「纳斯达克」已陈旧 3 天（未刷新），已置空",
    "外围「纳斯达克100」已陈旧 3 天（未刷新），已置空",
    "外围「费城半导体指数」已陈旧 3 天（未刷新），已置空",
-   "外围「纳斯达克中国金龙指数」已陈旧 3 天（未刷新），已置空",
-   "外围「富时中国ETF（FXI）」已陈旧 3 天（未刷新），已置空",
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「纳斯达克中国金龙指数」已陈旧 3 天（未刷新），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.930554663669931,
-  "positions": {
-   "targetPos": {
-    "上证指数": 0.35,
-    "深证成指": 0.2,
-    "创业板指": 0.2
-   },
-   "poolPos": 0.25,
-   "executed": true
-  },
+  "prev_nav": null,
+  "positions": null,
   "overnight_exposure": {
-   "a50_chgPct": -0.000501,
-   "a50NightOpen": false,
-   "posGap": 0.15,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
+   "posGap": null,
    "us_close": {
     "dji": null,
     "spx": null,
@@ -202,12 +179,12 @@
    },
    "cn_overnight": {
     "hxc": null,
-    "fxi": null
+    "fxi": 0.007931
    },
-   "cnh_chgPct": -0.000613,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": 0.00017999999999999998,
+   "usReady": false,
+   "usReason": "美东 05:50 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -219,71 +196,63 @@
     {
      "code": "002101",
      "name": "广东鸿图",
-     "lb": 3,
-     "kept": true,
-     "chg": 10.01,
-     "appearances": 4
-    },
-    {
-     "code": "002086",
-     "name": "东方海洋",
-     "lb": 2,
+     "lb": 4,
      "kept": false,
-     "chg": -7.23,
-     "appearances": 44
-    },
-    {
-     "code": "603122",
-     "name": "合富中国",
-     "lb": 2,
-     "kept": false,
-     "chg": -0.5,
-     "appearances": 33
-    },
-    {
-     "code": "002017",
-     "name": "东信和平",
-     "lb": 2,
-     "kept": false,
-     "chg": 0.57,
-     "appearances": 15
-    },
-    {
-     "code": "002005",
-     "name": "德豪润达",
-     "lb": 2,
-     "kept": false,
-     "chg": 2.5,
+     "chg": -2.91,
      "appearances": 5
-    },
-    {
-     "code": "002969",
-     "name": "嘉美包装",
-     "lb": 2,
-     "kept": false,
-     "chg": 6.29,
-     "appearances": 27
-    },
-    {
-     "code": "002104",
-     "name": "恒宝股份",
-     "lb": 2,
-     "kept": true,
-     "chg": 9.99,
-     "appearances": 18
     },
     {
      "code": "603221",
      "name": "爱丽家居",
+     "lb": 3,
+     "kept": false,
+     "chg": -10.02,
+     "appearances": 16
+    },
+    {
+     "code": "002104",
+     "name": "恒宝股份",
+     "lb": 3,
+     "kept": false,
+     "chg": -7.3,
+     "appearances": 19
+    },
+    {
+     "code": "000985",
+     "name": "大庆华科",
+     "lb": 2,
+     "kept": false,
+     "chg": -9.97,
+     "appearances": 5
+    },
+    {
+     "code": "600579",
+     "name": "中化装备",
+     "lb": 2,
+     "kept": false,
+     "chg": -3.57,
+     "appearances": 5
+    },
+    {
+     "code": "600293",
+     "name": "三峡新材",
+     "lb": 2,
+     "kept": false,
+     "chg": 1.5,
+     "appearances": 21
+    },
+    {
+     "code": "002212",
+     "name": "天融信",
      "lb": 2,
      "kept": true,
-     "chg": 10.02,
-     "appearances": 16
+     "chg": 10.04,
+     "appearances": 13
     }
    ],
    "overnight_sectors": null,
-   "max_lb": 3,
-   "broken_limit_ratio": 0.38461538461538464
+   "max_lb": 4,
+   "broken_limit_ratio": 0.26666666666666666
   },
   "simulation_stock": null,
   "ma20_degraded": false,

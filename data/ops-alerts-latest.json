@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T13:17:09.994Z",
-  "count": 7,
+  "updatedAt": "2026-12-28T10:50:19.519Z",
+  "count": 9,
   "events": [
     {
       "at": "2026-11-04T02:27:12.844Z",
@@ -50,6 +50,20 @@
       "kind": "fetch-failed",
       "source": "pipeline",
       "detail": "本跑抓取失败，写入回退档：行业日K 成功过少: 49/90（页面数据非最新，见 meta.lastAttempt）"
+    },
+    {
+      "at": "2026-12-28T10:37:04.092Z",
+      "severity": "info",
+      "kind": "factors-missing",
+      "source": "sentiment",
+      "detail": "最新交易日（2026-12-28）缺失因子：s_brd20（已按缺失策略处理并留痕）"
+    },
+    {
+      "at": "2026-12-28T10:50:19.519Z",
+      "severity": "info",
+      "kind": "factors-missing",
+      "source": "sentiment",
+      "detail": "最新交易日（2026-12-28）缺失因子：s_brd20（已按缺失策略处理并留痕）"
     }
   ]
 }

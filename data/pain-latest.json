@@ -1,168 +1,130 @@
 {
- "date": "2026-12-24",
- "prevZtCount": 62,
+ "date": "2026-12-25",
+ "prevZtCount": 24,
  "perf": {
-  "n": 62,
-  "universe": 62,
+  "n": 24,
+  "universe": 24,
   "missing": 0,
   "reliable": true,
-  "avg": -1.43,
-  "median": -2.09,
-  "lossRatio": 0.66,
+  "avg": 1.89,
+  "median": 1.78,
+  "lossRatio": 0.33,
   "worst": -10.02,
-  "best": 10.02,
-  "limitUpAgain": 7,
-  "limitDown": 5,
-  "bigLoss": 11,
+  "best": 10.06,
+  "limitUpAgain": 6,
+  "limitDown": 3,
+  "bigLoss": 4,
   "note": null
  },
  "advance": {
-  "n": 8,
-  "kept": 3,
-  "failed": 5,
-  "failRate": 0.63,
+  "n": 7,
+  "kept": 1,
+  "failed": 6,
+  "failRate": 0.86,
   "byTier": {
    "2": {
-    "n": 7,
-    "kept": 2,
-    "failed": 5,
-    "failRate": 0.71
+    "n": 4,
+    "kept": 1,
+    "failed": 3,
+    "failRate": 0.75
    },
    "3": {
-    "n": 1,
-    "kept": 1,
-    "failed": 0,
-    "failRate": 0
+    "n": 2,
+    "kept": 0,
+    "failed": 2,
+    "failRate": 1
    },
    "4+": {
-    "n": 0,
+    "n": 1,
     "kept": 0,
-    "failed": 0,
-    "failRate": null
+    "failed": 1,
+    "failRate": 1
    }
   },
   "reliable": true,
-  "maxLb": 3,
+  "maxLb": 4,
   "detail": [
    {
     "code": "002101",
-    "lb": 3,
-    "chg": 10.01,
-    "kept": true,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002086",
-    "lb": 2,
-    "chg": -7.23,
+    "lb": 4,
+    "chg": -2.91,
     "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603122",
-    "lb": 2,
-    "chg": -0.5,
-    "kept": false,
-    "board": "shb",
-    "boardLabel": "沪市主板"
-   },
-   {
-    "code": "002017",
-    "lb": 2,
-    "chg": 0.57,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002005",
-    "lb": 2,
-    "chg": 2.5,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002969",
-    "lb": 2,
-    "chg": 6.29,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002104",
-    "lb": 2,
-    "chg": 9.99,
-    "kept": true,
     "board": "szb",
     "boardLabel": "深市主板"
    },
    {
     "code": "603221",
-    "lb": 2,
-    "chg": 10.02,
-    "kept": true,
+    "lb": 3,
+    "chg": -10.02,
+    "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
+   },
+   {
+    "code": "002104",
+    "lb": 3,
+    "chg": -7.3,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "000985",
+    "lb": 2,
+    "chg": -9.97,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "600579",
+    "lb": 2,
+    "chg": -3.57,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "600293",
+    "lb": 2,
+    "chg": 1.5,
+    "kept": false,
+    "board": "shb",
+    "boardLabel": "沪市主板"
+   },
+   {
+    "code": "002212",
+    "lb": 2,
+    "chg": 10.04,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
    }
   ],
   "note": null
  },
  "bigLoss": {
-  "n": 11,
+  "n": 4,
   "list": [
    {
-    "code": "603135",
-    "name": "中重科技",
+    "code": "603221",
+    "name": "爱丽家居",
     "chg": -10.02
    },
    {
-    "code": "002870",
-    "name": "香山股份",
-    "chg": -10.01
-   },
-   {
-    "code": "605288",
-    "name": "凯迪股份",
-    "chg": -9.99
-   },
-   {
-    "code": "002681",
-    "name": "奋达科技",
+    "code": "002889",
+    "name": "东方嘉盛",
     "chg": -9.98
    },
    {
-    "code": "600376",
-    "name": "首开股份",
-    "chg": -9.94
+    "code": "000985",
+    "name": "大庆华科",
+    "chg": -9.97
    },
    {
-    "code": "002724",
-    "name": "海洋王",
-    "chg": -9.6
-   },
-   {
-    "code": "002172",
-    "name": "澳洋健康",
-    "chg": -9.36
-   },
-   {
-    "code": "600571",
-    "name": "信雅达",
-    "chg": -9.06
-   },
-   {
-    "code": "003033",
-    "name": "征和工业",
-    "chg": -7.75
-   },
-   {
-    "code": "603580",
-    "name": "艾艾精工",
-    "chg": -7.28
+    "code": "002104",
+    "name": "恒宝股份",
+    "chg": -7.3
    }
   ]
  },
@@ -170,18 +132,18 @@
   "n": 1,
   "list": [
    {
-    "code": "603626",
-    "name": "科森科技",
-    "chg": -5.46,
-    "amplitude": 15.6
+    "code": "002101",
+    "name": "广东鸿图",
+    "chg": -2.91,
+    "amplitude": 17.7
    }
   ]
  },
- "scanned": 62,
+ "scanned": 24,
  "verdict": {
-  "level": "severe",
-  "label": "亏钱效应显著",
-  "reason": "昨涨停今日翻绿 66%、高位板晋级失败 63%，追高者整体受损"
+  "level": "strong",
+  "label": "接力顺畅",
+  "reason": "昨涨停今日翻绿仅 33%、高位板晋级失败 86%，赚钱效应占优"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -192,6 +154,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-25T13:06:46.642Z",
- "curDate": "2026-12-25"
+ "generatedAt": "2026-12-28T10:37:05.159Z",
+ "curDate": "2026-12-28"
 }
