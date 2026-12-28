@@ -1,180 +1,180 @@
 {
- "at": "2026-12-28T01:00:01.623Z",
- "bj": "09:00",
- "session": "offhours",
- "dataDate": "2026-12-25",
+ "at": "2026-12-28T01:30:02.357Z",
+ "bj": "09:30",
+ "session": "trading",
+ "dataDate": "2026-12-28",
  "prevDate": "20261225",
  "pool": 16,
  "counts": {
   "sealed": 0,
   "broken": 0,
-  "approaching": 0,
-  "idle": 0,
-  "pending": 16
+  "approaching": 1,
+  "idle": 15,
+  "pending": 0
  },
  "approachPct": 5,
  "quoteSource": "tencent-gtimg",
  "rows": [
   {
-   "code": "600868",
-   "name": "梅雁吉祥",
-   "chg": 10.04,
-   "last": 2.63,
-   "high": 2.63,
-   "limitPrice": 2.63,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002012",
-   "name": "凯恩股份",
-   "chg": 10.04,
-   "last": 5.7,
-   "high": 5.7,
-   "limitPrice": 5.7,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "603906",
-   "name": "龙蟠科技",
-   "chg": 10.04,
-   "last": 14.91,
-   "high": 14.91,
-   "limitPrice": 14.91,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002889",
-   "name": "东方嘉盛",
-   "chg": 10.02,
-   "last": 18.33,
-   "high": 18.33,
-   "limitPrice": 18.33,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "603232",
-   "name": "格尔软件",
-   "chg": 10.01,
-   "last": 24.62,
-   "high": 24.62,
-   "limitPrice": 24.62,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "600058",
-   "name": "五矿发展",
-   "chg": 10,
-   "last": 8.36,
-   "high": 8.36,
-   "limitPrice": 8.36,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002702",
-   "name": "海欣食品",
-   "chg": 10,
-   "last": 5.17,
-   "high": 5.17,
-   "limitPrice": 5.17,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002235",
-   "name": "安妮股份",
-   "chg": 10,
-   "last": 7.26,
-   "high": 7.26,
-   "limitPrice": 7.26,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002645",
-   "name": "华宏科技",
-   "chg": 9.99,
-   "last": 13.54,
-   "high": 13.54,
-   "limitPrice": 13.54,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "002882",
-   "name": "金龙羽",
-   "chg": 9.99,
-   "last": 21.02,
-   "high": 21.02,
-   "limitPrice": 21.02,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "600392",
-   "name": "盛和资源",
-   "chg": 9.98,
-   "last": 15.65,
-   "high": 15.65,
-   "limitPrice": 15.65,
-   "status": "pending",
-   "qDate": "2026-12-25"
-  },
-  {
-   "code": "603138",
-   "name": "海量数据",
-   "chg": 9.98,
-   "last": 14.33,
-   "high": 14.33,
-   "limitPrice": 14.33,
-   "status": "pending",
-   "qDate": "2026-12-25"
+   "code": "600120",
+   "name": "浙江东方",
+   "chg": 7.55,
+   "last": 5.13,
+   "high": 5.13,
+   "limitPrice": 5.25,
+   "status": "approaching",
+   "qDate": "2026-12-28"
   },
   {
    "code": "002439",
    "name": "启明星辰",
-   "chg": 9.98,
-   "last": 17.41,
-   "high": 17.41,
-   "limitPrice": 17.41,
-   "status": "pending",
-   "qDate": "2026-12-25"
+   "chg": 4.65,
+   "last": 18.22,
+   "high": 18.22,
+   "limitPrice": 19.15,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "603138",
+   "name": "海量数据",
+   "chg": 4.19,
+   "last": 14.93,
+   "high": 14.93,
+   "limitPrice": 15.76,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "603906",
+   "name": "龙蟠科技",
+   "chg": 4.09,
+   "last": 15.52,
+   "high": 15.52,
+   "limitPrice": 16.4,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "600868",
+   "name": "梅雁吉祥",
+   "chg": 3.42,
+   "last": 2.72,
+   "high": 2.72,
+   "limitPrice": 2.89,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002012",
+   "name": "凯恩股份",
+   "chg": 3.33,
+   "last": 5.89,
+   "high": 5.89,
+   "limitPrice": 6.27,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "chg": 3.13,
+   "last": 25.39,
+   "high": 25.39,
+   "limitPrice": 27.08,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002235",
+   "name": "安妮股份",
+   "chg": 2.07,
+   "last": 7.41,
+   "high": 7.41,
+   "limitPrice": 7.99,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002882",
+   "name": "金龙羽",
+   "chg": 0.71,
+   "last": 21.17,
+   "high": 21.17,
+   "limitPrice": 23.12,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "600058",
+   "name": "五矿发展",
+   "chg": 0,
+   "last": 8.36,
+   "high": 8.36,
+   "limitPrice": 9.2,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002645",
+   "name": "华宏科技",
+   "chg": -0.07,
+   "last": 13.53,
+   "high": 13.53,
+   "limitPrice": 14.89,
+   "status": "idle",
+   "qDate": "2026-12-28"
   },
   {
    "code": "600152",
    "name": "维科技术",
-   "chg": 9.95,
-   "last": 7.07,
-   "high": 7.07,
-   "limitPrice": 7.07,
-   "status": "pending",
-   "qDate": "2026-12-25"
+   "chg": -1.27,
+   "last": 6.98,
+   "high": 6.98,
+   "limitPrice": 7.78,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002702",
+   "name": "海欣食品",
+   "chg": -1.35,
+   "last": 5.1,
+   "high": 5.1,
+   "limitPrice": 5.69,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "600392",
+   "name": "盛和资源",
+   "chg": -2.24,
+   "last": 15.3,
+   "high": 15.3,
+   "limitPrice": 17.22,
+   "status": "idle",
+   "qDate": "2026-12-28"
   },
   {
    "code": "002474",
    "name": "榕基软件",
-   "chg": 9.93,
-   "last": 6.31,
-   "high": 6.31,
-   "limitPrice": 6.31,
-   "status": "pending",
-   "qDate": "2026-12-25"
+   "chg": -3.96,
+   "last": 6.06,
+   "high": 6.06,
+   "limitPrice": 6.94,
+   "status": "idle",
+   "qDate": "2026-12-28"
   },
   {
-   "code": "600120",
-   "name": "浙江东方",
-   "chg": 9.91,
-   "last": 4.77,
-   "high": 4.77,
-   "limitPrice": 4.77,
-   "status": "pending",
-   "qDate": "2026-12-25"
+   "code": "002889",
+   "name": "东方嘉盛",
+   "chg": -9.98,
+   "last": 16.5,
+   "high": 16.5,
+   "limitPrice": 20.16,
+   "status": "idle",
+   "qDate": "2026-12-28"
   }
  ],
- "note": "今日尚未开盘（行情日期非今日）——昨日首板今日进程待开盘后更新"
+ "note": "昨日首板池今日进程：sealed=已晋级 broken=触板炸板 approaching=逼近（未晋级但可能）"
 }
