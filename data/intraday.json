@@ -1313,9 +1313,9 @@
     ]
   },
   "pools": {
-    "zt": 37,
-    "zb": 12,
-    "dt": 29,
+    "zt": 41,
+    "zb": 10,
+    "dt": 26,
     "max_lb": 3,
     "lb2": 4,
     "zt_codes": [
@@ -1354,12 +1354,17 @@
       "603690",
       "603115",
       "688257",
+      "600105",
+      "688635",
       "002730",
-      "002633"
+      "002633",
+      "603270",
+      "603826"
     ],
     "zt_lb": {
       "301053": 1,
       "301560": 1,
+      "600105": 1,
       "600120": 2,
       "600135": 1,
       "600234": 1,
@@ -1372,12 +1377,15 @@
       "603169": 1,
       "603256": 1,
       "603261": 1,
+      "603270": 1,
       "603595": 1,
       "603690": 1,
+      "603826": 1,
       "605006": 1,
       "605011": 1,
       "605566": 1,
       "688257": 1,
+      "688635": 1,
       "002212": 3,
       "000837": 1,
       "002520": 1,
@@ -1399,6 +1407,7 @@
     "zt_lbw": {
       "301053": 1,
       "301560": 1,
+      "600105": 1,
       "600120": 2,
       "600135": 1,
       "600234": 1,
@@ -1411,12 +1420,15 @@
       "603169": 1,
       "603256": 1,
       "603261": 1,
+      "603270": 2,
       "603595": 1,
       "603690": 1,
+      "603826": 1,
       "605006": 1,
       "605011": 1,
       "605566": 1,
       "688257": 1,
+      "688635": 1,
       "002212": 3,
       "000837": 2,
       "002520": 1,
@@ -1435,7 +1447,7 @@
       "002730": 1,
       "002633": 1
     },
-    "lbw2": 6,
+    "lbw2": 7,
     "max_lbw": 3,
     "zt_dtd": null,
     "dtd_count": 0,
@@ -1447,7 +1459,7 @@
         "zbc": 3,
         "hybk": "软件开发",
         "fbt": "092500",
-        "fund": 392581355
+        "fund": 359087139
       },
       {
         "c": "600135",
@@ -1456,7 +1468,7 @@
         "zbc": 0,
         "hybk": "塑料",
         "fbt": "092500",
-        "fund": 115533846
+        "fund": 114382878
       },
       {
         "c": "600120",
@@ -1465,7 +1477,7 @@
         "zbc": 0,
         "hybk": "多元金融",
         "fbt": "093005",
-        "fund": 287783144
+        "fund": 268983666
       },
       {
         "c": "000837",
@@ -1474,7 +1486,7 @@
         "zbc": 9,
         "hybk": "通用设备",
         "fbt": "093012",
-        "fund": 159493966
+        "fund": 178261645
       },
       {
         "c": "600665",
@@ -1483,7 +1495,7 @@
         "zbc": 1,
         "hybk": "房地产开",
         "fbt": "093014",
-        "fund": 10304780
+        "fund": 10424922
       },
       {
         "c": "605566",
@@ -1492,7 +1504,7 @@
         "zbc": 1,
         "hybk": "化学制品",
         "fbt": "093040",
-        "fund": 53678412
+        "fund": 52174971
       },
       {
         "c": "600241",
@@ -1501,7 +1513,7 @@
         "zbc": 2,
         "hybk": "电池",
         "fbt": "093118",
-        "fund": 68436545
+        "fund": 53544184
       },
       {
         "c": "002520",
@@ -1510,7 +1522,7 @@
         "zbc": 0,
         "hybk": "通用设备",
         "fbt": "093121",
-        "fund": 160172376
+        "fund": 153964375
       },
       {
         "c": "000695",
@@ -1519,7 +1531,7 @@
         "zbc": 0,
         "hybk": "电池",
         "fbt": "093142",
-        "fund": 69522208
+        "fund": 69019482
       },
       {
         "c": "603595",
@@ -1528,7 +1540,7 @@
         "zbc": 1,
         "hybk": "消费电子",
         "fbt": "093238",
-        "fund": 119011017
+        "fund": 115789762
       },
       {
         "c": "002645",
@@ -1537,7 +1549,7 @@
         "zbc": 0,
         "hybk": "环境治理",
         "fbt": "093339",
-        "fund": 259323837
+        "fund": 255303537
       },
       {
         "c": "000908",
@@ -1546,7 +1558,7 @@
         "zbc": 3,
         "hybk": "化学制药",
         "fbt": "093418",
-        "fund": 92044312
+        "fund": 84252046
       },
       {
         "c": "603026",
@@ -1555,7 +1567,7 @@
         "zbc": 2,
         "hybk": "电池",
         "fbt": "093453",
-        "fund": 124198776
+        "fund": 79650584
       },
       {
         "c": "000890",
@@ -1564,7 +1576,7 @@
         "zbc": 0,
         "hybk": "环保设备",
         "fbt": "093503",
-        "fund": 93096104
+        "fund": 88908820
       },
       {
         "c": "002045",
@@ -1573,7 +1585,7 @@
         "zbc": 5,
         "hybk": "消费电子",
         "fbt": "093506",
-        "fund": 170182252
+        "fund": 160918992
       },
       {
         "c": "301053",
@@ -1582,7 +1594,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "093509",
-        "fund": 69581146
+        "fund": 35804127
       },
       {
         "c": "002522",
@@ -1591,7 +1603,7 @@
         "zbc": 0,
         "hybk": "塑料",
         "fbt": "093815",
-        "fund": 99356924
+        "fund": 91279426
       },
       {
         "c": "301560",
@@ -1600,7 +1612,7 @@
         "zbc": 1,
         "hybk": "汽车零部",
         "fbt": "093930",
-        "fund": 62040963
+        "fund": 59647803
       },
       {
         "c": "603169",
@@ -1609,7 +1621,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "094918",
-        "fund": 330522793
+        "fund": 279422433
       },
       {
         "c": "605006",
@@ -1618,7 +1630,7 @@
         "zbc": 0,
         "hybk": "玻璃玻纤",
         "fbt": "095100",
-        "fund": 184052966
+        "fund": 192511425
       },
       {
         "c": "605011",
@@ -1627,7 +1639,7 @@
         "zbc": 0,
         "hybk": "电力",
         "fbt": "095106",
-        "fund": 95183960
+        "fund": 85265240
       },
       {
         "c": "600868",
@@ -1636,7 +1648,7 @@
         "zbc": 0,
         "hybk": "电力",
         "fbt": "095327",
-        "fund": 163748209
+        "fund": 154080870
       },
       {
         "c": "001332",
@@ -1645,7 +1657,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "100012",
-        "fund": 71714605
+        "fund": 67720782
       },
       {
         "c": "002255",
@@ -1654,7 +1666,7 @@
         "zbc": 0,
         "hybk": "其他电源",
         "fbt": "100130",
-        "fund": 185160194
+        "fund": 175402028
       },
       {
         "c": "600371",
@@ -1663,7 +1675,7 @@
         "zbc": 0,
         "hybk": "种植业",
         "fbt": "100222",
-        "fund": 162756066
+        "fund": 147780138
       },
       {
         "c": "002403",
@@ -1672,7 +1684,7 @@
         "zbc": 0,
         "hybk": "小家电",
         "fbt": "100533",
-        "fund": 83220760
+        "fund": 79822344
       },
       {
         "c": "003036",
@@ -1681,7 +1693,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "100927",
-        "fund": 129167140
+        "fund": 127407482
       },
       {
         "c": "002579",
@@ -1690,7 +1702,7 @@
         "zbc": 0,
         "hybk": "元件",
         "fbt": "100933",
-        "fund": 633788540
+        "fund": 501318114
       },
       {
         "c": "600234",
@@ -1699,7 +1711,7 @@
         "zbc": 0,
         "hybk": "装修装饰",
         "fbt": "101406",
-        "fund": 76834835
+        "fund": 76508971
       },
       {
         "c": "603261",
@@ -1708,7 +1720,7 @@
         "zbc": 0,
         "hybk": "航空装备",
         "fbt": "101407",
-        "fund": 15723752
+        "fund": 16040134
       },
       {
         "c": "603256",
@@ -1717,7 +1729,7 @@
         "zbc": 0,
         "hybk": "电子化学",
         "fbt": "101812",
-        "fund": 329766800
+        "fund": 294613528
       },
       {
         "c": "002491",
@@ -1726,7 +1738,7 @@
         "zbc": 0,
         "hybk": "通信设备",
         "fbt": "101924",
-        "fund": 638604171
+        "fund": 618330832
       },
       {
         "c": "603690",
@@ -1735,7 +1747,7 @@
         "zbc": 1,
         "hybk": "半导体",
         "fbt": "102102",
-        "fund": 138124582
+        "fund": 120187800
       },
       {
         "c": "603115",
@@ -1744,7 +1756,7 @@
         "zbc": 1,
         "hybk": "电子化学",
         "fbt": "102133",
-        "fund": 76261064
+        "fund": 43824000
       },
       {
         "c": "688257",
@@ -1753,7 +1765,25 @@
         "zbc": 1,
         "hybk": "通用设备",
         "fbt": "102508",
-        "fund": 176631939
+        "fund": 158931287
+      },
+      {
+        "c": "600105",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "通信设备",
+        "fbt": "103051",
+        "fund": 542909952
+      },
+      {
+        "c": "688635",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 1,
+        "hybk": "通信设备",
+        "fbt": "103100",
+        "fund": 216939338
       },
       {
         "c": "002730",
@@ -1762,7 +1792,7 @@
         "zbc": 0,
         "hybk": "专用设备",
         "fbt": "104403",
-        "fund": 155186664
+        "fund": 115821100
       },
       {
         "c": "002633",
@@ -1771,7 +1801,25 @@
         "zbc": 0,
         "hybk": "通用设备",
         "fbt": "105836",
-        "fund": 157593105
+        "fund": 36513900
+      },
+      {
+        "c": "603270",
+        "lbc": 1,
+        "lbw": 2,
+        "zbc": 1,
+        "hybk": "通用设备",
+        "fbt": "112003",
+        "fund": 112186944
+      },
+      {
+        "c": "603826",
+        "lbc": 1,
+        "lbw": 1,
+        "zbc": 0,
+        "hybk": "非金属材",
+        "fbt": "112551",
+        "fund": 120878687
       }
     ],
     "prev_zt_codes": [
@@ -1800,7 +1848,7 @@
       "600579",
       "603232"
     ],
-    "seal_pct": 75.5
+    "seal_pct": 80.4
   },
   "screener": {
     "count": 100,
@@ -3015,21 +3063,32 @@
   "breadthCross": null,
   "ztDerived": null,
   "dataHealth": {
-    "snapshotSource": "node-eastmoney",
-    "snapshotRows": 100,
-    "errors": [],
-    "degradations": []
+    "snapshotSource": "node-gtimg-backup",
+    "snapshotRows": 0,
+    "errors": [
+      "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+      "universe(hot/quotes)[gtimg]: 返回空"
+    ],
+    "degradations": [],
+    "fallbackUsed": [
+      "hot",
+      "screener",
+      "breadth"
+    ]
   },
-  "sourcesFailed": [],
-  "prevCapturedAtBJ": "2026-12-28 10:30",
+  "sourcesFailed": [
+    "universe(hot/quotes)[em]: universe 全主机失败: push2.eastmoney.com#0: fetch failed | push2.eastmoney.com#1: fetch failed | 1.push2.eastmoney.com#0: fetch failed | 1.push2.eastmoney.com#1: fetch failed | 2.push2.eastmoney.com#0: fetch failed | 2.push2.eastmoney.com#1: fetch failed | 7.push2.eastmoney.com#0: fetch failed | 7.push2.eastmoney.com#1: fetch failed | 82.push2.eastmoney.com#0: fetch failed | 82.push2.eastmoney.com#1: fetch failed | 84.push2.eastmoney.com#0: fetch failed | 84.push2.eastmoney.com#1: fetch failed | push2delay.eastmoney.com#0: fetch failed | push2delay.eastmoney.com#1: fetch failed | hqdigi2.eastmoney.com#0: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON | hqdigi2.eastmoney.com#1: Unexpected token '<', \"\r\n\r\n<!DOCTYPE \"... is not valid JSON",
+    "universe(hot/quotes)[gtimg]: 返回空"
+  ],
+  "prevCapturedAtBJ": "2026-12-28 11:00",
   "prevPools": {
-    "zt": 35,
+    "zt": 37,
     "zb": 12,
-    "seal_pct": 74.5
+    "seal_pct": 75.5
   },
   "rolling": {
-    "generatedAtBJ": "2026-12-28 11:00",
-    "minutes_to_close": 240,
+    "generatedAtBJ": "2026-12-28 11:30",
+    "minutes_to_close": 210,
     "trend_pool_mode": "trend",
     "streak_pool": [
       {
@@ -3039,7 +3098,7 @@
         "boardLabel": "沪市主板",
         "score": null,
         "streak_score": 1,
-        "seal_amount": 287783144,
+        "seal_amount": 268983666,
         "themes": [
           "多元金融"
         ],
@@ -3101,7 +3160,7 @@
         "boardLabel": "深市主板",
         "score": null,
         "streak_score": 0.94,
-        "seal_amount": 259323837,
+        "seal_amount": 255303537,
         "themes": [
           "环境治理"
         ],
@@ -3752,20 +3811,20 @@
         ]
       }
     ],
-    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 24 只黑名单；扫 100 只，剔除——带外 50 / 量比不足 11 / 已涨停 20 / 跌停 1 / 昨日涨停 1 / 净流出或无源 0 / 字段缺失 0；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
+    "basis": "全市场筛选榜（东财 clist 主力净流入降序前 100） 实时现算（每轮全量重算，不沿用上轮）：涨幅 3-7% · 量比 >2 · 未涨停未一字（pools.zt_codes）· 主力净流入为正（缺失视为通过） · 已滤昨日涨停 24 只黑名单；扫 100 只，剔除——带外 49 / 量比不足 11 / 已涨停 21 / 跌停 1 / 昨日涨停 1 / 净流出或无源 0 / 字段缺失 0；得分=涨幅位置0.3+量比0.3+主力0.2+板块热度0.2（缺席重归一）",
     "streak_basis": "连板池实时现算（全市场筛选榜（东财 clist 主力净流入降序前 100） ∩ zt_lb 连板≥2，白名单=昨日涨停且今日非一字）：连板≥2（昨日涨停蕴含）· 今日非一字（fbt>09:25）· 量比 >2 · 主力净流入为正——不套涨幅带、不剔已涨停（连板池语义，2026-10-10 用户指令）；zt_lb 连板≥2 共 4 只，宇宙在榜 3 只，剔除——一字 1 / 量比不足 0 / 净流出或无源 0 / 字段缺失 0；梯队分=连板高度0.6+主力净流入0.4（缺席重归一，与趋势池量价评分物理独立）；封单质量=seal_amount（东财 fund）",
     "emotion": {
       "date": "20261228",
       "emotion": "复苏",
-      "score": 34,
+      "score": 32,
       "metrics": {
-        "limit_up_count": 37,
+        "limit_up_count": 41,
         "continuous_count": 4,
-        "broken_rate": 0.3514,
+        "broken_rate": 0.3902,
         "max_board": 3,
-        "theme_concentration": 0.1351,
-        "theme_top": "专用设备",
-        "hard_board_rate": 0.6486,
+        "theme_concentration": 0.122,
+        "theme_top": "通用设备",
+        "hard_board_rate": 0.6098,
         "zbc_unknown": 0
       }
     }
