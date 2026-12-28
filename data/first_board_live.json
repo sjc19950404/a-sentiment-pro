@@ -1,15 +1,15 @@
 {
- "at": "2026-12-28T05:00:01.872Z",
- "bj": "13:00",
+ "at": "2026-12-28T05:30:02.520Z",
+ "bj": "13:30",
  "session": "trading",
  "dataDate": "2026-12-28",
  "prevDate": "20261225",
  "pool": 16,
  "counts": {
-  "sealed": 3,
+  "sealed": 4,
   "broken": 1,
-  "approaching": 0,
-  "idle": 12,
+  "approaching": 1,
+  "idle": 10,
   "pending": 0
  },
  "approachPct": 5,
@@ -18,11 +18,31 @@
   {
    "code": "603906",
    "name": "龙蟠科技",
-   "chg": 8.38,
-   "last": 16.16,
+   "chg": 9.39,
+   "last": 16.31,
    "high": 16.4,
    "limitPrice": 16.4,
    "status": "broken",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "chg": 5.05,
+   "last": 18.29,
+   "high": 19,
+   "limitPrice": 19.15,
+   "status": "approaching",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002235",
+   "name": "安妮股份",
+   "chg": 10.06,
+   "last": 7.99,
+   "high": 7.99,
+   "limitPrice": 7.99,
+   "status": "sealed",
    "qDate": "2026-12-28"
   },
   {
@@ -58,8 +78,8 @@
   {
    "code": "603232",
    "name": "格尔软件",
-   "chg": 3.98,
-   "last": 25.6,
+   "chg": 4.83,
+   "last": 25.81,
    "high": 26.84,
    "limitPrice": 27.08,
    "status": "idle",
@@ -68,18 +88,28 @@
   {
    "code": "600392",
    "name": "盛和资源",
-   "chg": 3.64,
-   "last": 16.22,
+   "chg": 4.22,
+   "last": 16.31,
    "high": 16.85,
    "limitPrice": 17.22,
    "status": "idle",
    "qDate": "2026-12-28"
   },
   {
+   "code": "600152",
+   "name": "维科技术",
+   "chg": 3.96,
+   "last": 7.35,
+   "high": 7.61,
+   "limitPrice": 7.78,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
    "code": "002012",
    "name": "凯恩股份",
-   "chg": 1.05,
-   "last": 5.76,
+   "chg": 2.11,
+   "last": 5.82,
    "high": 6.25,
    "limitPrice": 6.27,
    "status": "idle",
@@ -88,10 +118,30 @@
   {
    "code": "002882",
    "name": "金龙羽",
-   "chg": 0.57,
-   "last": 21.14,
+   "chg": 1.9,
+   "last": 21.42,
    "high": 22.18,
    "limitPrice": 23.12,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "603138",
+   "name": "海量数据",
+   "chg": 1.74,
+   "last": 14.58,
+   "high": 15.28,
+   "limitPrice": 15.76,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002474",
+   "name": "榕基软件",
+   "chg": 1.74,
+   "last": 6.42,
+   "high": 6.54,
+   "limitPrice": 6.94,
    "status": "idle",
    "qDate": "2026-12-28"
   },
@@ -106,60 +156,10 @@
    "qDate": "2026-12-28"
   },
   {
-   "code": "002439",
-   "name": "启明星辰",
-   "chg": -0.17,
-   "last": 17.38,
-   "high": 18.36,
-   "limitPrice": 19.15,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "600152",
-   "name": "维科技术",
-   "chg": -0.57,
-   "last": 7.03,
-   "high": 7.61,
-   "limitPrice": 7.78,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "002235",
-   "name": "安妮股份",
-   "chg": -0.83,
-   "last": 7.2,
-   "high": 7.68,
-   "limitPrice": 7.99,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "002474",
-   "name": "榕基软件",
-   "chg": -1.43,
-   "last": 6.22,
-   "high": 6.54,
-   "limitPrice": 6.94,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "603138",
-   "name": "海量数据",
-   "chg": -1.47,
-   "last": 14.12,
-   "high": 15.28,
-   "limitPrice": 15.76,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
    "code": "002702",
    "name": "海欣食品",
-   "chg": -3.87,
-   "last": 4.97,
+   "chg": -3.68,
+   "last": 4.98,
    "high": 5.35,
    "limitPrice": 5.69,
    "status": "idle",
