@@ -211,25 +211,33 @@ const ARC = 'data/archive.json';
 const haveArc = existsSync(ARC);
 const arc = haveArc ? JSON.parse(readFileSync(ARC, 'utf8')) : null;
 
-test('真实档案：有 industry 的天数 == 有 上证指数 的天数（两源同生共死）', { skip: !haveArc }, () => {
+test('真实档案：行业/指数成对性（外源残缺须如实留痕，不得静默失败）', { skip: !haveArc }, () => {
   const withInd = arc.all_days.filter((d) => Array.isArray(d.industry) && d.industry.length).length;
   const withIdx = arc.all_days.filter((d) => d.indexes && Number.isFinite(d.indexes['上证指数'])).length;
-  // 六因子回填（2026-10-02）后世界变了：208 个历史天的行业明细由同花顺年线回填，
-  // 但指数快照（盘中抓取口径）无法历史重建 → industry 天数（241）≥ 指数天数（真实日）。
-  // 守卫方向随之反转：指数有值的天**必须**也有行业（实时采集同生），反之行业可单独存在（回填）。
+  // 六因子回填（2026-10-02）后 208 个历史天的行业明细由同花顺年线回填、指数快照无法回溯 →
+  //   行业可单独存在；2026-12 起同花顺 881xxx 日K 外部源故障（12-24/25/28）会造成尾部
+  //   指数有值而行业为空。外源故障属诚实降级，但**必须在 summary._missing 显式留痕**且
+  //   computeRelative 为 null——否则仍按「静默失败」判红。
+  assert.ok(withInd > 0 && withIdx > 0, '档案应同时有行业明细与指数快照');
   const idxNoInd = arc.all_days.filter((d) => d.indexes && Number.isFinite(d.indexes['上证指数'])
     && !(Array.isArray(d.industry) && d.industry.length));
-  assert.equal(idxNoInd.length, 0, '有指数快照却无行业明细——实时采集两源应同日成对，缺一侧说明静默失败');
-  assert.ok(withInd >= withIdx, `行业天数(${withInd})不应少于指数天数(${withIdx})`);
-});
-
-test('真实档案：无 industry 的天 computeRelative 必须为 null（历史缺口已回填后应为零天）', { skip: !haveArc }, () => {
-  const noInd = arc.all_days.filter((d) => !Array.isArray(d.industry) || !d.industry.length);
-  // 六因子回填后 241 天全部有行业明细——「缺口天」守卫退化为「若未来再出现缺口天，其 relative 必须为 null」
-  for (const d of noInd) {
+  for (const d of idxNoInd) {
+    const miss = Array.isArray(d.summary?._missing) ? d.summary._missing.join(',') : '';
+    assert.match(miss, /industry/, `${d.trade_date} 有指数却无行业明细且未披露——静默失败`);
     assert.equal(computeRelative(d), null, `${d.trade_date} 无行业明细却算出了相对强弱`);
   }
-  assert.equal(noInd.length, 0, `六因子回填后不应再有无行业明细的天（实际 ${noInd.length}）`);
+});
+
+test('真实档案：无 industry 的天 computeRelative 必须为 null（仅允许已披露的尾部外源缺口）', { skip: !haveArc }, () => {
+  const noInd = arc.all_days.filter((d) => !Array.isArray(d.industry) || !d.industry.length);
+  // 六因子回填后历史天全部有行业明细；尾部若因同花顺源故障缺失，必须：①如实留痕 ②不编造 relative
+  //   ③仅零星尾部天，不得退化为系统性断供（>10 天即判红）。
+  for (const d of noInd) {
+    const miss = Array.isArray(d.summary?._missing) ? d.summary._missing.join(',') : '';
+    assert.match(miss, /industry/, `${d.trade_date} 无行业明细却无 _missing 留痕`);
+    assert.equal(computeRelative(d), null, `${d.trade_date} 无行业明细却算出了相对强弱`);
+  }
+  assert.ok(noInd.length <= 10, `无行业明细的天过多（${noInd.length}），疑为系统性断供而非尾部残缺`);
 });
 
 test('真实档案：最新可算交易日实算，基准与榜单自洽（残缺日须如实为 null）', { skip: !haveArc }, () => {

@@ -7,6 +7,7 @@
 //   · 阈值只能有一个出处；不自动改数（只标记）
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   num, normalizeName, normalizePrimaryName, crossCheck, summarizeCrossCheck,
   DIVERGENCE_RULES, XCHECK_LEVEL, SW2THS_ALIAS,
@@ -138,6 +139,18 @@ test('互证：主源为空数组同样 → unknown（空 ≠ 一致）', () => 
 test('互证：两源都为空 → unknown，不得因为"都没数据"判 ok', () => {
   const r = crossCheck([], []);
   assert.equal(r.status, XCHECK_LEVEL.UNKNOWN);
+});
+
+test('互证：unknown 分支也必须满足 crosscheck 契约必填字段（不得因主源失联卡死推送）', () => {
+  const schema = JSON.parse(readFileSync(new URL('../schemas/crosscheck-latest.schema.json', import.meta.url), 'utf8'));
+  // kind/version/asOfDate/fetchedAt 由 scripts/fetch_crosscheck.mjs 落盘时补齐，crossCheck 只负责结论体
+  const bodyKeys = schema.required.filter((k) => !['kind', 'version', 'asOfDate', 'fetchedAt'].includes(k));
+  for (const [p, s] of [[[], []], [[{ name: '生物制品', change_pct: 4.63 }], null], [null, null], [[], null]]) {
+    const r = crossCheck(p, s);
+    assert.equal(r.status, XCHECK_LEVEL.UNKNOWN);
+    for (const key of bodyKeys) assert.ok(Object.hasOwn(r, key), `unknown 结果缺契约必填字段 ${key}`);
+    assert.deepEqual(r.flagged, []);
+  }
 });
 
 // ── 样本不足 → skip ────────────────────────────────────────────────────

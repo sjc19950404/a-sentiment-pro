@@ -27,11 +27,24 @@ const P = resolve(ai >= 0 ? argv[ai + 1] : join(ROOT, 'data', 'archive.json'));
 const nowArg = argv.indexOf('--at'); // 测试用：按指定时刻评估
 const now = nowArg >= 0 ? new Date(argv[nowArg + 1]) : new Date();
 
-if (!existsSync(P)) {
-  console.error('[freshness] 未找到存档:', P);
-  process.exit(2);
+// data/archive.json 是 .gitignore 本地主档，CI 检出里没有；已入库的 signals-latest.json
+//   带有同款 meta.tradeDate / meta.freshness，可供只读新鲜度判定回退（绝不写回伪造主档）。
+//   否则 daily-data-health 的「数据新鲜度判定」在当班时段会因 exit=2 崩溃，误发 guard 告警。
+let FALLBACK = false;
+let a;
+if (existsSync(P)) {
+  a = decodeArchive(JSON.parse(readFileSync(P, 'utf8')));
+} else {
+  const SIG = join(dirname(P), 'signals-latest.json');
+  if (!existsSync(SIG)) {
+    console.error('[freshness] 未找到存档:', P, '且无回退档:', SIG);
+    process.exit(2);
+  }
+  const sig = JSON.parse(readFileSync(SIG, 'utf8'));
+  a = { meta: sig.meta || {}, signals: sig };
+  FALLBACK = true;
+  console.log(`[freshness] 存档 ${P} 不存在（.gitignore 不入库）→ 只读回退到 ${SIG} 的 meta.tradeDate 判定`);
 }
-const a = decodeArchive(JSON.parse(readFileSync(P, 'utf8')));
 const meta = a.meta || {};
 const tradeDate = meta.tradeDate
   || a.signals?.tradeDate
@@ -69,7 +82,10 @@ if (meta.lastAttempt) console.log('  最近一次尝试      ', `${meta.lastAtte
 if (meta.note) console.log('  数据说明(note)    ', meta.note);
 console.log('  判定依据          ', `日历 ${calendarLine(resolveHolidays())}；收盘 15:00；预期更新 19:30`);
 
-if (WRITE) {
+if (WRITE && FALLBACK) {
+  console.log('[freshness] 回退档只读：跳过 --write（不为 CI 写回伪造 archive.json）');
+}
+if (WRITE && !FALLBACK) {
   const before = freshnessKey(meta);
   const nf = applyFreshnessMeta(meta, tradeDate, now, resolveHolidays(), {
     outcome: 'freshness-cli',

@@ -181,8 +181,11 @@ export function crossCheck(primary, secondary, opts = {}) {
       primaryCount: pList ? pList.length : 0,
       secondaryCount: sList ? sList.length : 0,
       comparable: 0, coverage: null,
+      offset: null, offsetRaw: null, debiased: opts.debias !== false,
       divergeCount: 0, conflictCount: 0, maxAbsDiff: null, medianAbsDiff: null,
-      rows: [],
+      // 保持与正常分支同一形状：schemas/crosscheck-latest 与 signals-latest 都把 flagged 列为必填
+      //   （前端渲染消费面）。未知态也必须显式给空数组，否则主源失联那天会连带契约红、卡死推送。
+      flagged: [], rows: [], staleReason: null,
       note: '未取到可比的两源数据（至少一源为空/缺失）——这是"没检查"，不等于"两源一致"',
     };
   }
