@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T11:02:43.014Z",
+  "updatedAt": "2026-12-28T13:24:39.256Z",
   "status": "healthy",
-  "headline": "✅ 健康：超额正向、胜率 63% ≥52%、无连续负超额",
+  "headline": "✅ 健康：超额正向、胜率 75% ≥52%、无连续负超额",
   "attribution": {
     "type": "none",
     "label": "无衰减归因",
     "note": "本轮为健康/观察态，未触发衰减归因标签"
   },
   "metrics": {
-    "alphaWinRate8": 0.625,
+    "alphaWinRate8": 0.75,
     "negStreak": 0,
-    "ma4Pct": 0.8166666666666667,
-    "sharpe8": -0.397,
+    "ma4Pct": 0.7868852459016393,
+    "sharpe8": -0.384,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -47,9 +47,9 @@
     {
       "regime": "recover",
       "label": "recover",
-      "weeks": 4,
-      "avgAlpha": 0.005428,
-      "winRate": 0.5
+      "weeks": 5,
+      "avgAlpha": 0.004449,
+      "winRate": 0.6
     },
     {
       "regime": "unknown",
@@ -1326,6 +1326,19 @@
         "rateBase": 0
       },
       "divergRate": 0.2
+    },
+    {
+      "week": "2026-12-28",
+      "end": "2026-12-28",
+      "days": 1,
+      "strat": -0.000202,
+      "mkt": -0.000733,
+      "alpha": 0.000532,
+      "regime": "recover",
+      "exposure": 0.25,
+      "seatAlpha": null,
+      "seatPool": null,
+      "divergRate": 0
     }
   ]
 }
