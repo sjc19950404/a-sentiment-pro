@@ -232,11 +232,14 @@ test('真实档案：无 industry 的天 computeRelative 必须为 null（历史
   assert.equal(noInd.length, 0, `六因子回填后不应再有无行业明细的天（实际 ${noInd.length}）`);
 });
 
-test('真实档案：最新交易日实算，基准与榜单自洽', { skip: !haveArc }, () => {
-  const withInd = arc.all_days.filter((d) => Array.isArray(d.industry) && d.industry.length);
-  const d = withInd[withInd.length - 1];
+test('真实档案：最新可算交易日实算，基准与榜单自洽（残缺日须如实为 null）', { skip: !haveArc }, () => {
+  // 2026-12-24/25 同花顺行业日K 发布不全（14/23 条 < 30 可信下限）→ computeRelative 如实返回 null。
+  // 源残缺是诚实降级而非代码故障；故取最新**可算**日做自洽校验，并单独钉死尾部残缺日不得编造榜单。
+  const validDays = arc.all_days.filter((d) => computeRelative(d));
+  assert.ok(validDays.length, '档案中应至少有一个可算相对强弱的交易日');
+  const d = validDays[validDays.length - 1];
   const rel = computeRelative(d);
-  assert.ok(rel, '最新一天应有行业明细');
+  assert.ok(rel, `${d.trade_date} 应有行业明细`);
   assert.equal(rel.vsIndex.basePct, d.indexes['上证指数']);
   assert.equal(rel.total, d.industry.length);
   assert.equal(rel.vsIndex.attack.length, REL_TOP_N);
@@ -244,6 +247,10 @@ test('真实档案：最新交易日实算，基准与榜单自洽', { skip: !ha
   assert.ok(rel.vsIndex.attack[0].excess >= rel.vsIndex.attack[REL_TOP_N - 1].excess);
   // 真实数据下两基准都应算出（上证在同日采集中）
   assert.ok(rel.vsMedian && rel.vsIndex);
+  const lastIdx = arc.all_days.indexOf(d);
+  for (const bad of arc.all_days.slice(lastIdx + 1)) {
+    assert.equal(computeRelative(bad), null, `${bad.trade_date} 行业不足 30 条却算出了相对强弱`);
+  }
 });
 
 test('真实档案：口径可重现（同入参两次调用结果一致）', { skip: !haveArc }, () => {

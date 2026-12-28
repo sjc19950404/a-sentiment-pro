@@ -556,8 +556,35 @@ runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板�
     ],
     blackTalk: '夹具：别光顾着上头，仓位要适度',
   };
+  // 2026-12-24/25 同花顺行业日K 残缺（<30 条）→ 引擎 industry_relative 如实为 {}。
+  // 与上方 SS 夹具同理：测终端渲染路径而非上游源当日是否健康；残缺降级由 relative.test.mjs 守卫覆盖。
+  const IR = {
+    upCount: 41, total: 88, medianPct: 0.12, topN: 5, degraded: false, degradedReason: null,
+    vsIndex: {
+      base: 'index', baseLabel: '上证指数', basePct: -0.68,
+      attack: [
+        { name: '银行', change_pct: 1.18, excess: 1.86 },
+        { name: '保险', change_pct: 1.12, excess: 1.8 },
+      ],
+      defense: [
+        { name: '元件', change_pct: -4.22, excess: -3.54 },
+        { name: '教育', change_pct: -4.06, excess: -3.38 },
+      ],
+    },
+    vsMedian: {
+      base: 'median', baseLabel: '行业中位数', basePct: -1.99,
+      attack: [
+        { name: '银行', change_pct: 1.18, excess: 3.17 },
+        { name: '保险', change_pct: 1.12, excess: 3.11 },
+      ],
+      defense: [
+        { name: '元件', change_pct: -4.22, excess: -2.23 },
+        { name: '教育', change_pct: -4.06, excess: -2.07 },
+      ],
+    },
+  };
   const base = readJsonSafe('data/signals-latest.json') || {};
-  const sig = { ...base, sectorSentiment: SS };
+  const sig = { ...base, latest: { ...(base.latest || {}), industry_relative: IR }, sectorSentiment: SS };
   const { w, errors } = makeDom();
   const realFetch = w.fetch;
   w.fetch = (url) => {
@@ -586,7 +613,7 @@ runTest('terminal：板块视图增强 —— 宽度 / 双基准切换 / AI 板�
   for (const k of ['上涨板块', '上涨占比', '行业中位数', '降级状态']) {
     assert.ok(wd.textContent.includes(k), `板块宽度含：${k}`);
   }
-  const ir = ((sig.latest || {}).industry_relative) || {};
+  const ir = IR;
   assert.ok(wd.textContent.includes(String(ir.upCount)), '上涨板块家数取引擎原值 upCount');
 
   // ② 双基准切换：默认对比指数 → 切到行业中位数（换一组引擎原值重画，不重算）

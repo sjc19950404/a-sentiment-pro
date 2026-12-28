@@ -41,6 +41,8 @@ classify() {
     echo "网络波动"
   elif printf '%s' "$err" | grep -qiE 'non-fast-forward|fetch first|rejected|conflict|autostash|could not apply|already exists'; then
     echo "代码冲突"
+  elif printf '%s' "$err" | grep -qiE 'pre-push|测试未全过|pre-commit'; then
+    echo "测试门禁未过"
   else
     echo "原因待查"
   fi
@@ -94,7 +96,7 @@ while [ "$try" -lt "$MAX_TRY" ]; do
     exit 0
   else
     reason=$(classify "$PUSHOUT")
-    log "push 第 ${try}/${MAX_TRY} 次失败（${reason}）：$(printf '%s' "$PUSHOUT" | tail -1)"
+    log "push 第 ${try}/${MAX_TRY} 次失败（${reason}）：$(printf '%s' "$PUSHOUT" | tr '\n' ' ' | cut -c1-300)"
     [ "$try" -lt "$MAX_TRY" ] && { sleep 10; continue; }
     break
   fi
