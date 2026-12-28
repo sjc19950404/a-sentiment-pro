@@ -58,6 +58,52 @@ test('场景③ 板块列表拉取不全（<50）→ 返回空明细，不抛', 
   assert.deepEqual(rows, []);
 });
 
+// 2026-12-28：列表页表格直取（日K域名 403 被封时的主路径）
+function installListMock(pageSizes) {
+  let k = 0;
+  globalThis.fetch = async (url) => {
+    const u = String(url);
+    if (u.includes('d.10jqka.com.cn/v6/line/')) throw new Error('日K接口已被封，主路径不得访问');
+    if (!u.includes('q.10jqka.com.cn/thshy/')) return realFetch(url);
+    const p = Number(u.match(/\/page\/(\d+)\//)?.[1] || 1);
+    const n = pageSizes[p - 1] || 0;
+    const rows = [];
+    for (let i = 0; i < n; i++) {
+      const code = 881001 + k++;
+      const zdf = (i + 1) * 0.1;
+      rows.push(`<tr><td>${i + 1}</td><td><a href="http://q.10jqka.com.cn/thshy/detail/code/${code}/" target="_blank">行业${code}</a></td>`
+        + `<td class="c-rise">${zdf.toFixed(2)}</td></tr>`);
+    }
+    const html = `<table><tbody>${rows.join('')}</tbody></table><span class="page_info">${p}/${pageSizes.length}</span>`;
+    return { ok: true, arrayBuffer: async () => Buffer.from(html, 'utf8') };
+  };
+}
+
+test('场景④ 列表页两页带当日涨跌幅 → 直取全量，不碰被封的日K接口', async () => {
+  installListMock([50, 40]);
+  const rows = await fetchBoards('2026-12-28');
+  assert.equal(rows.length, 90);
+  assert.ok(rows.every((r) => typeof r.name === 'string' && Number.isFinite(r.change_pct)));
+  for (let i = 1; i < rows.length; i++) assert.ok(rows[i - 1].change_pct >= rows[i].change_pct, '按涨幅降序');
+});
+
+test('场景⑤ 列表页表格不足 50 行 → 回退日K路径（兼容页面改版/旧形态）', async () => {
+  installMock({ totalBoards: 90, withDate: 49 });
+  // installMock 的列表页无表格行，属于回退场景；补一个 <50 行的表格场景
+  const real = globalThis.fetch;
+  globalThis.fetch = async (url) => {
+    if (String(url).includes('q.10jqka.com.cn/thshy/') && !String(url).includes('/page/')) {
+      const links = Array.from({ length: 90 }, (_, i) =>
+        `<a href="http://q.10jqka.com.cn/thshy/detail/code/${881001 + i}/" target="_blank">B${i}</a>`).join('');
+      const html = links + '<table><tr><td>1</td><td><a href="http://q.10jqka.com.cn/thshy/detail/code/881001/" target="_blank">B0</a></td><td class="c-rise">1.00</td></tr></table><span class="page_info">1/1</span>';
+      return { ok: true, arrayBuffer: async () => Buffer.from(html, 'utf8') };
+    }
+    return real(url);
+  };
+  const rows = await fetchBoards('2026-12-14');
+  assert.equal(rows.length, 49, '表格不足 50 行时回退日K，仍按原口径取到 49 条');
+});
+
 test('源码守卫：致命 throw 已移除，部分覆盖披露仍在', () => {
   const src = readFileSync(new URL('../src/sources.js', import.meta.url), 'utf8');
   assert.ok(!src.includes('行业日K 成功过少'), '旧致命 throw 文案不得复现');

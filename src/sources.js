@@ -227,9 +227,55 @@ export async function fetchLhb(date) {
   return out;
 }
 
-// 源4: 881xxx 行业日K
+// 同花顺行业列表页表格解析：每行含板块代码、名称、当日涨跌幅(%)（GBK）。
+// 与日K同源同口径（实测 881101 种植业与林业：列表页 +0.86% = 详情页 +0.86%）。
+function parseBoardTableRows(html) {
+  const out = []; const seen = new Set();
+  for (const m of html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+    const row = m[1];
+    const c = row.match(/thshy\/detail\/code\/(88\d{4})\/"[^>]*>([^<]+)</);
+    if (!c) continue;
+    // cells[0]=序号, [1]=板块, [2]=涨跌幅(%)
+    const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)]
+      .map((x) => x[1].replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim());
+    const zdf = Number(cells[2]);
+    if (!Number.isFinite(zdf) || seen.has(c[1])) continue;
+    seen.add(c[1]);
+    out.push({ code: c[1], name: c[2].trim(), change_pct: zdf });
+  }
+  return out;
+}
+
+// 列表页直取（含分页）：两页即覆盖全部 90 个行业，约 0.8s。
+async function fetchBoardListRows(firstHtml) {
+  const rows = parseBoardTableRows(firstHtml);
+  const pi = firstHtml.match(/page_info">\s*\d+\s*\/\s*(\d+)/);
+  const maxPage = pi ? Math.min(Number(pi[1]), 10) : 1;
+  for (let p = 2; p <= maxPage; p++) {
+    try {
+      // 注意：不要用 /ajax/1/ 形态——先请求首页后再打 ajax 分页会触发同花顺 401 反爬；
+      //   普通 HTML 分页路径稳定返回 200（两页共 90 行业）。
+      const url = `https://q.10jqka.com.cn/thshy/index/field/199112/order/desc/page/${p}/`;
+      for (const r of parseBoardTableRows(await fetchGBK(url, { headers: {} }))) {
+        if (!rows.some((x) => x.code === r.code)) rows.push(r);
+      }
+    } catch (e) { console.warn(`[industry] 列表页第 ${p} 页读取失败：${e.message}`); }
+  }
+  return rows;
+}
+
+// 源4: 881xxx 行业当日涨跌幅
 export async function fetchBoards(date) {
   const html = await fetchGBK('https://q.10jqka.com.cn/thshy/', { headers: {} });
+  // 2026-12-28 根治：d.10jqka.com.cn 日K 域名对生产 IP 返回 403 Nginx forbidden，
+  //   逐板块 90 次请求耗时 6 分钟且仅得 1/90。列表页本身已带当日涨跌幅（两页 90 行业、
+  //   同源同口径），作为主路径；列表页解析不足 50 行（页面改版/旧形态）时回退日K路径。
+  const listRows = await fetchBoardListRows(html);
+  if (listRows.length >= 50) {
+    console.log(`[industry] 列表页直取 ${listRows.length} 个行业当日涨跌幅（同源同口径）`);
+    return listRows.map(({ name, change_pct }) => ({ name, change_pct }))
+      .sort((a, b) => b.change_pct - a.change_pct);
+  }
   const re = /thshy\/detail\/code\/(88\d{4})\/" target="_blank">([^<]+)</g;
   let m; const boards = []; const seen = new Set();
   while ((m = re.exec(html))) if (!seen.has(m[1])) { seen.add(m[1]); boards.push({ code: m[1], name: m[2].trim() }); }
