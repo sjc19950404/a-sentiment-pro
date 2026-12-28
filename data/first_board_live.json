@@ -1,25 +1,25 @@
 {
- "at": "2026-12-28T06:00:01.948Z",
- "bj": "14:00",
+ "at": "2026-12-28T06:30:01.677Z",
+ "bj": "14:30",
  "session": "trading",
  "dataDate": "2026-12-28",
  "prevDate": "20261225",
  "pool": 16,
  "counts": {
-  "sealed": 4,
+  "sealed": 5,
   "broken": 1,
   "approaching": 1,
-  "idle": 10,
+  "idle": 9,
   "pending": 0
  },
  "approachPct": 5,
- "quoteSource": "eastmoney",
+ "quoteSource": "tencent-gtimg",
  "rows": [
   {
    "code": "603906",
    "name": "龙蟠科技",
-   "chg": 7.98,
-   "last": 16.1,
+   "chg": 6.77,
+   "last": 15.92,
    "high": 16.4,
    "limitPrice": 16.4,
    "status": "broken",
@@ -28,8 +28,8 @@
   {
    "code": "603232",
    "name": "格尔软件",
-   "chg": 5.24,
-   "last": 25.91,
+   "chg": 5.52,
+   "last": 25.98,
    "high": 26.84,
    "limitPrice": 27.08,
    "status": "approaching",
@@ -56,6 +56,16 @@
    "qDate": "2026-12-28"
   },
   {
+   "code": "002474",
+   "name": "榕基软件",
+   "chg": 9.98,
+   "last": 6.94,
+   "high": 6.94,
+   "limitPrice": 6.94,
+   "status": "sealed",
+   "qDate": "2026-12-28"
+  },
+  {
    "code": "002645",
    "name": "华宏科技",
    "chg": 9.97,
@@ -78,78 +88,68 @@
   {
    "code": "600392",
    "name": "盛和资源",
-   "chg": 3.58,
-   "last": 16.21,
+   "chg": 3.64,
+   "last": 16.22,
    "high": 16.85,
    "limitPrice": 17.22,
    "status": "idle",
    "qDate": "2026-12-28"
   },
   {
-   "code": "002439",
-   "name": "启明星辰",
-   "chg": 2.87,
-   "last": 17.91,
-   "high": 19,
-   "limitPrice": 19.15,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "002012",
-   "name": "凯恩股份",
-   "chg": 1.58,
-   "last": 5.79,
-   "high": 6.25,
-   "limitPrice": 6.27,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "002474",
-   "name": "榕基软件",
-   "chg": 1.58,
-   "last": 6.41,
-   "high": 6.54,
-   "limitPrice": 6.94,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "600152",
-   "name": "维科技术",
-   "chg": 1.56,
-   "last": 7.18,
-   "high": 7.61,
-   "limitPrice": 7.78,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
-   "code": "002882",
-   "name": "金龙羽",
-   "chg": 1.43,
-   "last": 21.32,
-   "high": 22.18,
-   "limitPrice": 23.12,
-   "status": "idle",
-   "qDate": "2026-12-28"
-  },
-  {
    "code": "603138",
    "name": "海量数据",
-   "chg": 1.33,
-   "last": 14.52,
+   "chg": 2.44,
+   "last": 14.68,
    "high": 15.28,
    "limitPrice": 15.76,
    "status": "idle",
    "qDate": "2026-12-28"
   },
   {
+   "code": "002439",
+   "name": "启明星辰",
+   "chg": 2.24,
+   "last": 17.8,
+   "high": 19,
+   "limitPrice": 19.15,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002882",
+   "name": "金龙羽",
+   "chg": 1.38,
+   "last": 21.31,
+   "high": 22.18,
+   "limitPrice": 23.12,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "002012",
+   "name": "凯恩股份",
+   "chg": 0.7,
+   "last": 5.74,
+   "high": 6.25,
+   "limitPrice": 6.27,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
+   "code": "600152",
+   "name": "维科技术",
+   "chg": 0.57,
+   "last": 7.11,
+   "high": 7.61,
+   "limitPrice": 7.78,
+   "status": "idle",
+   "qDate": "2026-12-28"
+  },
+  {
    "code": "600058",
    "name": "五矿发展",
-   "chg": -0.36,
-   "last": 8.33,
+   "chg": 0.12,
+   "last": 8.37,
    "high": 8.72,
    "limitPrice": 9.2,
    "status": "idle",
@@ -158,8 +158,8 @@
   {
    "code": "002702",
    "name": "海欣食品",
-   "chg": -2.32,
-   "last": 5.05,
+   "chg": -0.39,
+   "last": 5.15,
    "high": 5.35,
    "limitPrice": 5.69,
    "status": "idle",
