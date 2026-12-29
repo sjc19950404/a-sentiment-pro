@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T13:24:39.256Z",
-  "status": "healthy",
-  "headline": "✅ 健康：超额正向、胜率 75% ≥52%、无连续负超额",
+  "updatedAt": "2026-12-29T10:48:33.964Z",
+  "status": "watch",
+  "headline": "⚠️ 观察：单周超额转负",
   "attribution": {
-    "type": "none",
-    "label": "无衰减归因",
-    "note": "本轮为健康/观察态，未触发衰减归因标签"
+    "type": "beta",
+    "label": "beta 下行（非因子衰减）",
+    "note": "最近 4 周市场基准均值 -0.97% 为负、策略超额均值仍为正（0.53%）——劣化主要是市场 beta 下行，非因子衰减（避险价值仍在工作）。"
   },
   "metrics": {
-    "alphaWinRate8": 0.75,
-    "negStreak": 0,
-    "ma4Pct": 0.7868852459016393,
-    "sharpe8": -0.384,
+    "alphaWinRate8": 0.625,
+    "negStreak": 1,
+    "ma4Pct": 0.7540983606557377,
+    "sharpe8": -0.359,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -40,16 +40,16 @@
     {
       "regime": "neutral",
       "label": "neutral",
-      "weeks": 5,
-      "avgAlpha": 0.001188,
-      "winRate": 0.4
+      "weeks": 6,
+      "avgAlpha": 0.0007,
+      "winRate": 0.333
     },
     {
       "regime": "recover",
       "label": "recover",
-      "weeks": 5,
-      "avgAlpha": 0.004449,
-      "winRate": 0.6
+      "weeks": 4,
+      "avgAlpha": 0.005428,
+      "winRate": 0.5
     },
     {
       "regime": "unknown",
@@ -1329,12 +1329,12 @@
     },
     {
       "week": "2026-12-28",
-      "end": "2026-12-28",
-      "days": 1,
-      "strat": -0.000202,
-      "mkt": -0.000733,
-      "alpha": 0.000532,
-      "regime": "recover",
+      "end": "2026-12-29",
+      "days": 2,
+      "strat": 0.000523,
+      "mkt": 0.002264,
+      "alpha": -0.001741,
+      "regime": "neutral",
       "exposure": 0.25,
       "seatAlpha": null,
       "seatPool": null,

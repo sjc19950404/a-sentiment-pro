@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-29",
- "generated_at": "2026-12-29T10:46:52.005Z",
+ "generated_at": "2026-12-29T13:13:34.656Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -129,9 +129,9 @@
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "recover",
-   "label": "回暖",
-   "score": 71.88,
+   "key": "shift",
+   "label": "高潮",
+   "score": 73.66,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -139,7 +139,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 71.88
+   "score_adjusted": 73.66
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -179,17 +179,17 @@
    "note": "执行轨 vs 回测 v52 锚点（零偏差为设计约束）"
   },
   "market_context": {
-   "emotion": 71.9,
-   "pct_rank": 67.8,
+   "emotion": 73.7,
+   "pct_rank": 72.9,
    "indexes": {
     "上证指数": 0.25,
     "深证成指": 0.42,
     "创业板指": 0.23
    },
-   "up_down": null,
+   "up_down": "3345/1796/152",
    "amount_yi": 11645.6,
    "zt_dt": "60/15",
-   "breadth": "站上20日线仅 19.3%",
+   "breadth": "站上20日线仅 19.4%",
    "pain": "接力顺畅",
    "seats": "沪深股通（北向）主导"
   },

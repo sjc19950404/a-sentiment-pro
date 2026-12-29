@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-29",
+ "hash": "bba68becd8",
+ "cachedAt": "2026-12-29T13:01:52.410Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远超跌停，强势股表现活跃，题材动量中多个新晋题材表现强劲。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "清研环境",
+    "tone": "positive",
+    "note": "业绩增长带动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "*ST利达",
+    "tone": "positive",
+    "note": "内控否定意见消除和会计差错更正提升公司形象"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁行业需求旺盛，相关股票表现活跃"
+   },
+   {
+    "type": "政策",
+    "target": "商业航天",
+    "tone": "positive",
+    "note": "商业航天政策支持，相关股票受益"
+   },
+   {
+    "type": "并购重组",
+    "target": "征和工业",
+    "tone": "positive",
+    "note": "并购重组预期提升股价"
+   },
+   {
+    "type": "新晋题材",
+    "target": "水产加工",
+    "tone": "positive",
+    "note": "新题材受到市场关注，相关股票表现活跃"
+   },
+   {
+    "type": "新晋题材",
+    "target": "小家电",
+    "tone": "positive",
+    "note": "新题材受到市场关注，相关股票表现活跃"
+   },
+   {
+    "type": "新晋题材",
+    "target": "外销",
+    "tone": "positive",
+    "note": "新题材受到市场关注，相关股票表现活跃"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}
