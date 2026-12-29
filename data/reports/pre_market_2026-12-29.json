@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-29",
- "generated_at": "2026-12-29T00:55:05.436Z",
+ "generated_at": "2026-12-29T10:46:52.194Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -122,7 +122,7 @@
   }
  },
  "payload": {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
@@ -135,7 +135,7 @@
   "regime": {
    "key": "recover",
    "label": "回暖",
-   "score": 57.96,
+   "score": 71.88,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,7 +143,7 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 57.96
+   "score_adjusted": 71.88
   },
   "circuit_breaker": {
    "dd_tier": 0,
@@ -155,10 +155,9 @@
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": 0.0051270000000000005,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,11 +169,10 @@
    }
   ],
   "externalStale": [
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.9274283405247861,
+  "prev_nav": 0.9272407504559194,
   "positions": {
    "targetPos": {
     "上证指数": 0.35,
@@ -185,9 +183,9 @@
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": 0.0051270000000000005,
-   "a50NightOpen": false,
-   "posGap": 0.15,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
+   "posGap": 0.0333,
    "us_close": {
     "dji": -0.001132,
     "spx": -0.001609,
@@ -197,10 +195,10 @@
     "hxc": -0.02767,
     "fxi": -0.011016999999999999
    },
-   "cnh_chgPct": -0.00008999999999999999,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": -0.001003,
+   "usReady": false,
+   "usReason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -210,65 +208,57 @@
    "basis": "pain.advance.detail 昨收口径连板梯队（封板质量以晋级结果+近期上榜频次代理，个股级封单额无档案）；不含操作建议",
    "ladder": [
     {
-     "code": "002101",
-     "name": "广东鸿图",
-     "lb": 4,
-     "kept": false,
-     "chg": -2.91,
-     "appearances": 5
+     "code": "002212",
+     "name": "天融信",
+     "lb": 3,
+     "kept": true,
+     "chg": 9.98,
+     "appearances": 14
     },
     {
-     "code": "603221",
-     "name": "爱丽家居",
-     "lb": 3,
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "lb": 2,
      "kept": false,
-     "chg": -10.02,
-     "appearances": 16
+     "chg": -3.46,
+     "appearances": 17
     },
     {
-     "code": "002104",
-     "name": "恒宝股份",
-     "lb": 3,
+     "code": "002474",
+     "name": "榕基软件",
+     "lb": 2,
      "kept": false,
-     "chg": -7.3,
+     "chg": -0.43,
      "appearances": 19
     },
     {
-     "code": "000985",
-     "name": "大庆华科",
+     "code": "600120",
+     "name": "浙江东方",
      "lb": 2,
      "kept": false,
-     "chg": -9.97,
+     "chg": 0.38,
      "appearances": 5
     },
     {
-     "code": "600579",
-     "name": "中化装备",
+     "code": "002235",
+     "name": "安妮股份",
      "lb": 2,
      "kept": false,
-     "chg": -3.57,
-     "appearances": 5
+     "chg": 0.63,
+     "appearances": 14
     },
     {
-     "code": "600293",
-     "name": "三峡新材",
+     "code": "002645",
+     "name": "华宏科技",
      "lb": 2,
      "kept": false,
-     "chg": 1.5,
-     "appearances": 21
-    },
-    {
-     "code": "002212",
-     "name": "天融信",
-     "lb": 2,
-     "kept": true,
-     "chg": 10.04,
-     "appearances": 13
+     "chg": 2.08,
+     "appearances": 4
     }
    ],
    "overnight_sectors": null,
-   "max_lb": 4,
-   "broken_limit_ratio": 0.26666666666666666
+   "max_lb": 3,
+   "broken_limit_ratio": 0.2
   },
   "simulation_stock": null,
   "ma20_degraded": false,

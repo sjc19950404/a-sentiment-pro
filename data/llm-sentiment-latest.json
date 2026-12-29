@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-28",
- "generatedAt": "2026-12-28T21:07:59.447+08:00",
- "cachedFrom": "2026-12-28T10:38:17.719Z",
+ "asOfDate": "2026-12-29",
+ "generatedAt": "2026-12-29T18:33:50.377+08:00",
+ "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": -0.3,
- "confidence": 0.7,
- "reason": "市场整体情绪偏弱，涨停数量少于跌停，炸板率较高，亏钱效应明显。",
+ "sentiment": 0.6,
+ "confidence": 0.8,
+ "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应较低，强势股表现活跃。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "欣贺股份",
+   "target": "清研环境",
    "tone": "positive",
    "note": "业绩增长带动股价上涨"
   },
   {
    "type": "高管变动",
-   "target": "ST如意",
-   "tone": "negative",
-   "note": "控股股东破产申请对股价产生负面影响"
-  },
-  {
-   "type": "政策",
-   "target": "华为昇腾",
+   "target": "*ST利达",
    "tone": "positive",
-   "note": "华为昇腾相关概念股表现活跃"
+   "note": "内控否定意见消除和会计差错更正提升投资者信心"
   },
   {
    "type": "行业催化",
    "target": "稀土永磁",
    "tone": "positive",
-   "note": "稀土永磁行业新晋题材带动相关股票上涨"
+   "note": "稀土永磁行业需求旺盛，相关股票表现强劲"
+  },
+  {
+   "type": "政策",
+   "target": "卫星互联网安全",
+   "tone": "positive",
+   "note": "政策支持推动卫星互联网安全概念股上涨"
+  },
+  {
+   "type": "退市博弈",
+   "target": "*ST航图",
+   "tone": "positive",
+   "note": "退市预期下的博弈推动股价上涨"
   },
   {
    "type": "行业催化",
-   "target": "复合调味品",
+   "target": "中高端黄酒",
    "tone": "positive",
-   "note": "复合调味品行业新晋题材受到市场关注"
+   "note": "中高端黄酒市场增长，相关股票受益"
   },
   {
    "type": "行业催化",
-   "target": "工程机械",
+   "target": "房地产",
    "tone": "positive",
-   "note": "工程机械行业新晋题材受到市场关注"
+   "note": "房地产政策预期改善，相关股票上涨"
   },
   {
    "type": "行业催化",
-   "target": "休闲食品",
+   "target": "人形机器人",
    "tone": "positive",
-   "note": "休闲食品行业新晋题材受到市场关注"
-  },
-  {
-   "type": "行业催化",
-   "target": "智能网",
-   "tone": "positive",
-   "note": "智能网行业延续题材受到市场关注"
+   "note": "人形机器人技术进步，相关股票受到市场追捧"
   }
  ],
  "inputDigest": {
-  "themes": 68,
+  "themes": 82,
   "hotListed": 15,
-  "ztCount": 44,
-  "emotionValue": 59.4,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 33%、高位板晋级失败 86%，赚钱效应占优）"
+  "ztCount": 60,
+  "emotionValue": 71.9,
+  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 34%、高位板晋级失败 83%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

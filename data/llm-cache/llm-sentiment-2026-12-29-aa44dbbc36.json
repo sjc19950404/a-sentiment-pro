@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-29",
+ "hash": "aa44dbbc36",
+ "cachedAt": "2026-12-29T10:33:50.376Z",
+ "parsed": {
+  "sentiment": 0.6,
+  "confidence": 0.8,
+  "reason": "市场整体情绪积极，涨停家数远超跌停，成交额放大，亏钱效应较低，强势股表现活跃。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "清研环境",
+    "tone": "positive",
+    "note": "业绩增长带动股价上涨"
+   },
+   {
+    "type": "高管变动",
+    "target": "*ST利达",
+    "tone": "positive",
+    "note": "内控否定意见消除和会计差错更正提升投资者信心"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁行业需求旺盛，相关股票表现强劲"
+   },
+   {
+    "type": "政策",
+    "target": "卫星互联网安全",
+    "tone": "positive",
+    "note": "政策支持推动卫星互联网安全概念股上涨"
+   },
+   {
+    "type": "退市博弈",
+    "target": "*ST航图",
+    "tone": "positive",
+    "note": "退市预期下的博弈推动股价上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "中高端黄酒",
+    "tone": "positive",
+    "note": "中高端黄酒市场增长，相关股票受益"
+   },
+   {
+    "type": "行业催化",
+    "target": "房地产",
+    "tone": "positive",
+    "note": "房地产政策预期改善，相关股票上涨"
+   },
+   {
+    "type": "行业催化",
+    "target": "人形机器人",
+    "tone": "positive",
+    "note": "人形机器人技术进步，相关股票受到市场追捧"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

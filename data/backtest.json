@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generatedAt": "2026-12-28T13:17:43.317Z",
+  "generatedAt": "2026-12-29T10:41:25.070Z",
   "formulaVersion": "v5.2-pro",
-  "tradeDate": "2026-12-28",
-  "days": 296,
+  "tradeDate": "2026-12-29",
+  "days": 297,
   "assets": [
    "上证指数",
    "深证成指",
@@ -11,17 +11,17 @@
   ],
   "signal": "七因子加权情绪分（权重取 src/config.js weights，与页面 emotion.value 同口径）",
   "costNote": "佣金 0.0003（双边）· 印花税 0.0005（卖出）· 滑点 0.0002；按仓位变动幅度计提",
-  "caveat": "样本仅 296 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。",
+  "caveat": "样本仅 297 个交易日，年化/夏普等指标的统计意义有限，仅用于管线自检与参数对比，不构成投资建议。",
   "sampleNote": {
-   "archiveDays": 296,
-   "backtestDays": 296,
+   "archiveDays": 297,
+   "backtestDays": 297,
    "excludedBackfillDays": 0,
    "klineRebuildDays": 223
   },
   "weightDrift": 0.075,
   "indexCoverage": {
-   "coveredDays": 296,
-   "totalDays": 296,
+   "coveredDays": 297,
+   "totalDays": 297,
    "ratio": 1
   }
  },
@@ -380,7 +380,8 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-29"
   ],
   "emotion": [
    75.5,
@@ -678,7 +679,8 @@
    47.7,
    49.4,
    26.2,
-   58
+   54.3,
+   71.9
   ],
   "navBase": [
    1,
@@ -976,7 +978,8 @@
    0.8201,
    0.8214,
    0.8153,
-   0.815
+   0.815,
+   0.8162
   ],
   "navV52": [
    1,
@@ -1274,7 +1277,8 @@
    0.9299,
    0.9306,
    0.9274,
-   0.9272
+   0.9272,
+   0.9279
   ],
   "navV53": [
    1,
@@ -1572,7 +1576,8 @@
    0.903,
    0.9032,
    0.9019,
-   0.9018
+   0.9018,
+   0.9023
   ],
   "navHold": [
    1.0117,
@@ -1870,7 +1875,8 @@
    0.8297,
    0.8325,
    0.82,
-   0.8194
+   0.8194,
+   0.8219
   ],
   "posV52": [
    0,
@@ -2165,6 +2171,7 @@
    0.45,
    0.25,
    0.45,
+   0.25,
    0.25,
    0.25,
    0.25,
@@ -2466,7 +2473,8 @@
    0.23,
    0.1,
    0.1,
-   0.1
+   0.1,
+   0.22
   ]
  },
  "base": {
@@ -2479,15 +2487,15 @@
    "s_zbl": 0.1,
    "s_amt": 0.15
   },
-  "sharpe": -0.771,
+  "sharpe": -0.764,
   "maxDd": 0.2954,
-  "calmar": -0.541,
-  "annual": -0.1598,
-  "total": -0.185,
-  "winRate": 0.4759,
-  "profitRatio": 0.871,
-  "sortino": -1.137,
-  "emptyRatio": 0.0203
+  "calmar": -0.536,
+  "annual": -0.1583,
+  "total": -0.1838,
+  "winRate": 0.4777,
+  "profitRatio": 0.872,
+  "sortino": -1.124,
+  "emptyRatio": 0.0202
  },
  "v52": {
   "w": {
@@ -2499,14 +2507,14 @@
    "s_zbl": 0.1,
    "s_amt": 0.15
   },
-  "sharpe": -0.371,
+  "sharpe": -0.366,
   "maxDd": 0.1917,
-  "calmar": -0.325,
-  "annual": -0.0623,
-  "total": -0.0728,
-  "winRate": 0.4915,
+  "calmar": -0.321,
+  "annual": -0.0615,
+  "total": -0.0721,
+  "winRate": 0.4932,
   "profitRatio": 0.94,
-  "sortino": -0.565,
+  "sortino": -0.557,
   "emptyRatio": 0.0034
  },
  "v53": {
@@ -2519,14 +2527,14 @@
    "s_zbl": 0.1,
    "s_amt": 0.15
   },
-  "sharpe": -1.116,
+  "sharpe": -1.107,
   "maxDd": 0.1421,
-  "calmar": -0.593,
-  "annual": -0.0842,
-  "total": -0.0982,
-  "winRate": 0.4573,
-  "profitRatio": 0.817,
-  "sortino": -1.494,
+  "calmar": -0.588,
+  "annual": -0.0835,
+  "total": -0.0977,
+  "winRate": 0.4592,
+  "profitRatio": 0.818,
+  "sortino": -1.48,
   "emptyRatio": 0.0101,
   "params": {
    "confirmDays": 1,
@@ -2535,7 +2543,7 @@
   "regimeCounts": {
    "unknown": 2,
    "climax": 67,
-   "neutral": 31,
+   "neutral": 32,
    "ice": 85,
    "recover": 40,
    "ebb": 50,
@@ -2554,14 +2562,14 @@
    "s_zbl": 0.1,
    "s_amt": 0.15
   },
-  "sharpe": -1.157,
+  "sharpe": -1.148,
   "maxDd": 0.1432,
-  "calmar": -0.601,
-  "annual": -0.0861,
-  "total": -0.1003,
-  "winRate": 0.4608,
-  "profitRatio": 0.809,
-  "sortino": -1.53,
+  "calmar": -0.596,
+  "annual": -0.0854,
+  "total": -0.0998,
+  "winRate": 0.4626,
+  "profitRatio": 0.81,
+  "sortino": -1.516,
   "emptyRatio": 0.0101,
   "params": {
    "mode": "partial",
@@ -2590,14 +2598,14 @@
    "s_zbl": 0.1,
    "s_amt": 0.15
   },
-  "sharpe": -1.125,
+  "sharpe": -1.116,
   "maxDd": 0.143,
-  "calmar": -0.595,
-  "annual": -0.0851,
-  "total": -0.0992,
-  "winRate": 0.4573,
-  "profitRatio": 0.815,
-  "sortino": -1.498,
+  "calmar": -0.59,
+  "annual": -0.0844,
+  "total": -0.0987,
+  "winRate": 0.4592,
+  "profitRatio": 0.816,
+  "sortino": -1.484,
   "emptyRatio": 0.0101,
   "params": {
    "mode": "trailing",
@@ -2618,14 +2626,14 @@
    "s_zbl": 0.0706,
    "s_amt": 0.2471
   },
-  "sharpe": -0.259,
+  "sharpe": -0.254,
   "maxDd": 0.189,
-  "calmar": -0.261,
-  "annual": -0.0493,
-  "total": -0.0577,
-  "winRate": 0.4915,
-  "profitRatio": 0.957,
-  "sortino": -0.388,
+  "calmar": -0.257,
+  "annual": -0.0486,
+  "total": -0.057,
+  "winRate": 0.4932,
+  "profitRatio": 0.958,
+  "sortino": -0.381,
   "emptyRatio": 0.0034
  },
  "pareto": {
@@ -2644,14 +2652,14 @@
      "s_zbl": 0.1304,
      "s_amt": 0.163
     },
-    "sharpe": -0.111,
+    "sharpe": -0.107,
     "maxDd": 0.1966,
-    "calmar": -0.14,
-    "annual": -0.0275,
-    "total": -0.0322,
-    "winRate": 0.4881,
-    "profitRatio": 0.981,
-    "sortino": -0.173,
+    "calmar": -0.136,
+    "annual": -0.0268,
+    "total": -0.0315,
+    "winRate": 0.4899,
+    "profitRatio": 0.982,
+    "sortino": -0.166,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2665,14 +2673,14 @@
      "s_zbl": 0.1319,
      "s_amt": 0.2308
     },
-    "sharpe": -0.15,
+    "sharpe": -0.146,
     "maxDd": 0.1954,
-    "calmar": -0.171,
-    "annual": -0.0335,
-    "total": -0.0392,
-    "winRate": 0.4847,
-    "profitRatio": 0.975,
-    "sortino": -0.233,
+    "calmar": -0.168,
+    "annual": -0.0328,
+    "total": -0.0385,
+    "winRate": 0.4865,
+    "profitRatio": 0.976,
+    "sortino": -0.226,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2686,14 +2694,14 @@
      "s_zbl": 0.1212,
      "s_amt": 0.2121
     },
-    "sharpe": -0.153,
+    "sharpe": -0.149,
     "maxDd": 0.1952,
-    "calmar": -0.172,
-    "annual": -0.0335,
-    "total": -0.0392,
-    "winRate": 0.4847,
-    "profitRatio": 0.974,
-    "sortino": -0.236,
+    "calmar": -0.168,
+    "annual": -0.0328,
+    "total": -0.0385,
+    "winRate": 0.4865,
+    "profitRatio": 0.975,
+    "sortino": -0.229,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2707,14 +2715,14 @@
      "s_zbl": 0.1505,
      "s_amt": 0.2258
     },
-    "sharpe": -0.159,
+    "sharpe": -0.155,
     "maxDd": 0.195,
-    "calmar": -0.179,
-    "annual": -0.035,
-    "total": -0.041,
-    "winRate": 0.4915,
+    "calmar": -0.176,
+    "annual": -0.0343,
+    "total": -0.0403,
+    "winRate": 0.4932,
     "profitRatio": 0.974,
-    "sortino": -0.245,
+    "sortino": -0.238,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2728,14 +2736,14 @@
      "s_zbl": 0.14,
      "s_amt": 0.21
     },
-    "sharpe": -0.171,
+    "sharpe": -0.166,
     "maxDd": 0.1946,
-    "calmar": -0.185,
-    "annual": -0.0361,
-    "total": -0.0422,
-    "winRate": 0.4847,
+    "calmar": -0.182,
+    "annual": -0.0353,
+    "total": -0.0415,
+    "winRate": 0.4865,
     "profitRatio": 0.972,
-    "sortino": -0.262,
+    "sortino": -0.255,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2749,14 +2757,14 @@
      "s_zbl": 0.0667,
      "s_amt": 0.1667
     },
-    "sharpe": -0.202,
+    "sharpe": -0.197,
     "maxDd": 0.1943,
-    "calmar": -0.202,
-    "annual": -0.0393,
-    "total": -0.046,
-    "winRate": 0.4881,
+    "calmar": -0.199,
+    "annual": -0.0386,
+    "total": -0.0453,
+    "winRate": 0.4899,
     "profitRatio": 0.967,
-    "sortino": -0.308,
+    "sortino": -0.301,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2770,14 +2778,14 @@
      "s_zbl": 0.0674,
      "s_amt": 0.2022
     },
-    "sharpe": -0.213,
+    "sharpe": -0.208,
     "maxDd": 0.1926,
-    "calmar": -0.217,
-    "annual": -0.0418,
-    "total": -0.049,
-    "winRate": 0.4881,
-    "profitRatio": 0.965,
-    "sortino": -0.327,
+    "calmar": -0.213,
+    "annual": -0.0411,
+    "total": -0.0483,
+    "winRate": 0.4899,
+    "profitRatio": 0.966,
+    "sortino": -0.32,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2791,14 +2799,14 @@
      "s_zbl": 0.0851,
      "s_amt": 0.1915
     },
-    "sharpe": -0.22,
+    "sharpe": -0.215,
     "maxDd": 0.1926,
-    "calmar": -0.222,
-    "annual": -0.0428,
-    "total": -0.0501,
-    "winRate": 0.4881,
+    "calmar": -0.219,
+    "annual": -0.0421,
+    "total": -0.0494,
+    "winRate": 0.4899,
     "profitRatio": 0.964,
-    "sortino": -0.338,
+    "sortino": -0.33,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2812,14 +2820,14 @@
      "s_zbl": 0.0682,
      "s_amt": 0.2386
     },
-    "sharpe": -0.241,
+    "sharpe": -0.236,
     "maxDd": 0.1908,
-    "calmar": -0.243,
-    "annual": -0.0464,
-    "total": -0.0543,
-    "winRate": 0.4915,
-    "profitRatio": 0.96,
-    "sortino": -0.359,
+    "calmar": -0.239,
+    "annual": -0.0457,
+    "total": -0.0536,
+    "winRate": 0.4932,
+    "profitRatio": 0.961,
+    "sortino": -0.352,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2833,14 +2841,14 @@
      "s_zbl": 0.0706,
      "s_amt": 0.2471
     },
-    "sharpe": -0.259,
+    "sharpe": -0.254,
     "maxDd": 0.189,
-    "calmar": -0.261,
-    "annual": -0.0493,
-    "total": -0.0577,
-    "winRate": 0.4915,
-    "profitRatio": 0.957,
-    "sortino": -0.388,
+    "calmar": -0.257,
+    "annual": -0.0486,
+    "total": -0.057,
+    "winRate": 0.4932,
+    "profitRatio": 0.958,
+    "sortino": -0.381,
     "emptyRatio": 0.0034,
     "np": true
    },
@@ -2854,14 +2862,14 @@
      "s_zbl": 0.1064,
      "s_amt": 0.1596
     },
-    "sharpe": -0.124,
+    "sharpe": -0.12,
     "maxDd": 0.1967,
-    "calmar": -0.149,
-    "annual": -0.0292,
-    "total": -0.0343,
-    "winRate": 0.4881,
-    "profitRatio": 0.979,
-    "sortino": -0.192,
+    "calmar": -0.145,
+    "annual": -0.0286,
+    "total": -0.0336,
+    "winRate": 0.4899,
+    "profitRatio": 0.98,
+    "sortino": -0.185,
     "emptyRatio": 0.0034,
     "np": false
    },
@@ -2875,14 +2883,14 @@
      "s_zbl": 0.1373,
      "s_amt": 0.1765
     },
-    "sharpe": -0.133,
+    "sharpe": -0.129,
     "maxDd": 0.1966,
-    "calmar": -0.156,
-    "annual": -0.0306,
-    "total": -0.0358,
-    "winRate": 0.4881,
+    "calmar": -0.152,
+    "annual": -0.0299,
+    "total": -0.0351,
+    "winRate": 0.4899,
     "profitRatio": 0.978,
-    "sortino": -0.206,
+    "sortino": -0.199,
     "emptyRatio": 0.0034,
     "np": false
    },
@@ -2896,14 +2904,14 @@
      "s_zbl": 0.12,
      "s_amt": 0.18
     },
-    "sharpe": -0.134,
+    "sharpe": -0.13,
     "maxDd": 0.1967,
-    "calmar": -0.156,
-    "annual": -0.0307,
-    "total": -0.0359,
-    "winRate": 0.4881,
+    "calmar": -0.152,
+    "annual": -0.03,
+    "total": -0.0352,
+    "winRate": 0.4899,
     "profitRatio": 0.978,
-    "sortino": -0.207,
+    "sortino": -0.2,
     "emptyRatio": 0.0034,
     "np": false
    },
@@ -2917,14 +2925,14 @@
      "s_zbl": 0.0976,
      "s_amt": 0.1829
     },
-    "sharpe": -0.134,
+    "sharpe": -0.13,
     "maxDd": 0.1984,
-    "calmar": -0.156,
-    "annual": -0.031,
-    "total": -0.0363,
-    "winRate": 0.4881,
+    "calmar": -0.153,
+    "annual": -0.0303,
+    "total": -0.0356,
+    "winRate": 0.4899,
     "profitRatio": 0.978,
-    "sortino": -0.204,
+    "sortino": -0.197,
     "emptyRatio": 0.0034,
     "np": false
    },
@@ -2938,14 +2946,14 @@
      "s_zbl": 0.1429,
      "s_amt": 0.1786
     },
-    "sharpe": -0.142,
+    "sharpe": -0.138,
     "maxDd": 0.1971,
-    "calmar": -0.163,
-    "annual": -0.0322,
-    "total": -0.0377,
-    "winRate": 0.4881,
-    "profitRatio": 0.976,
-    "sortino": -0.219,
+    "calmar": -0.16,
+    "annual": -0.0315,
+    "total": -0.037,
+    "winRate": 0.4899,
+    "profitRatio": 0.977,
+    "sortino": -0.212,
     "emptyRatio": 0.0034,
     "np": false
    }
@@ -4625,48 +4633,48 @@
   }
  },
  "mainLine": {
-  "tradeDate": "2026-12-28",
+  "tradeDate": "2026-12-29",
   "mains": [],
   "topIndustries": [
    {
-    "name": "电池",
-    "change_pct": 1.11
+    "name": "软件开发",
+    "change_pct": 4.14
    },
    {
-    "name": "电力",
-    "change_pct": 0.82
+    "name": "计算机设备",
+    "change_pct": 3.47
    },
    {
-    "name": "港口航运",
-    "change_pct": 0.59
+    "name": "旅游及酒店",
+    "change_pct": 3.26
    },
    {
-    "name": "光伏设备",
-    "change_pct": 0.33
+    "name": "IT服务",
+    "change_pct": 2.87
    },
    {
-    "name": "轨交设备",
-    "change_pct": 0.17
+    "name": "军工电子",
+    "change_pct": 2.8
    }
   ],
   "threshold": {
-   "up_count_threshold": 20.01931668190647,
-   "density_threshold": 0.12066913568317073,
+   "up_count_threshold": 19.939950135037368,
+   "density_threshold": 0.1200461272957023,
    "mode": "dynamic",
    "samples": 60,
    "window": {
-    "up_mean": 13.466666666666667,
-    "up_std": 13.10530003047961,
-    "dn_mean": 0.10050030751724988,
-    "dn_std": 0.040337656331841706
+    "up_mean": 13.366666666666667,
+    "up_std": 13.146566936741403,
+    "dn_mean": 0.09970734974359874,
+    "dn_std": 0.04067755510420711
    }
   },
   "gating": {
    "market_state": "normal",
    "sentiment_state": "stable",
    "max_output": 2,
-   "base_up_count_threshold": 20.01931668190647,
-   "base_density_threshold": 0.12066913568317073
+   "base_up_count_threshold": 19.939950135037368,
+   "base_density_threshold": 0.1200461272957023
   }
  }
 }
