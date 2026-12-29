@@ -3,7 +3,7 @@
     "created": "2026-11-07T13:53:17.263Z",
     "note": "妖股纯情绪标记历史（每日 EOD 留存，同日覆盖幂等）；验证脚本 scripts/dragon_purity_validation.mjs（T+1 续板率对照）",
     "source": "llm-dragon-logic-latest.json::dragons（连续连板口径 zt_lb）",
-    "updated": "2026-12-29T10:48:32.734Z",
+    "updated": "2026-12-29T13:15:19.732Z",
     "days": 38
   },
   "days": [
@@ -9917,284 +9917,284 @@
           "code": "002212",
           "name": "天融信",
           "lb": 4,
-          "is_pure": true,
-          "reason": "高位爆量分歧，情绪退潮"
+          "is_pure": false,
+          "reason": "硬板加速，机构锁仓"
         },
         {
           "code": "600665",
           "name": "天地源",
           "lb": 2,
-          "is_pure": true,
-          "reason": "缩量硬板，但板块无利好，谨慎"
+          "is_pure": false,
+          "reason": "缩量硬板，地产利好"
         },
         {
           "code": "603169",
           "name": "兰石重装",
           "lb": 2,
           "is_pure": true,
-          "reason": "缩量加速，但炸板次数少，谨慎"
+          "reason": "炸板多，情绪退潮"
         },
         {
           "code": "003016",
           "name": "欣贺股份",
           "lb": 2,
-          "is_pure": true,
-          "reason": "缩量加速，但炸板次数少，谨慎"
+          "is_pure": false,
+          "reason": "服装家纺，题材炒作"
         },
         {
           "code": "002520",
           "name": "日发精机",
           "lb": 2,
-          "is_pure": true,
-          "reason": "缩量加速，但炸板次数少，谨慎"
+          "is_pure": false,
+          "reason": "通用设备，题材加速"
         },
         {
           "code": "002491",
           "name": "通鼎互联",
           "lb": 2,
-          "is_pure": true,
-          "reason": "缩量加速，但炸板次数少，谨慎"
+          "is_pure": false,
+          "reason": "通信设备，题材加速"
         },
         {
           "code": "000837",
           "name": "秦川机床",
           "lb": 2,
           "is_pure": true,
-          "reason": "高位爆量分歧，明日大概率核按钮"
+          "reason": "炸板重，筹码松动"
         },
         {
           "code": "300521",
-          "name": "300521",
+          "name": "爱司凯",
           "lb": 1,
-          "is_pure": true,
-          "reason": "信息不足，无法判断"
+          "is_pure": false,
+          "reason": "专用设备，题材加速"
         },
         {
           "code": "300779",
           "name": "惠城环保",
           "lb": 1,
-          "is_pure": true,
-          "reason": "信息不足，无法判断"
+          "is_pure": false,
+          "reason": "环境治理，题材加速"
         },
         {
           "code": "300996",
           "name": "普联软件",
           "lb": 1,
-          "is_pure": true,
-          "reason": "信息不足，无法判断"
+          "is_pure": false,
+          "reason": "软件开发，题材加速"
         },
         {
           "code": "301288",
           "name": "清研环境",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "reason": "首板无量，情绪炒作，谨慎追高"
         },
         {
           "code": "600271",
           "name": "航天信息",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "is_pure": false,
+          "reason": "IT服务题材，缩量加速，关注接力"
         },
         {
           "code": "600444",
           "name": "国机通用",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "is_pure": false,
+          "reason": "专用设备题材，缩量硬板，预期冲高"
         },
         {
           "code": "600706",
           "name": "曲江文旅",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "reason": "旅游题材，炸板多次，谨慎参与"
         },
         {
           "code": "601579",
           "name": "会稽山",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "is_pure": false,
+          "reason": "非白酒题材，缩量加速，关注接力"
         },
         {
           "code": "601858",
           "name": "中国科传",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "is_pure": false,
+          "reason": "出版题材，缩量加速，关注接力"
         },
         {
           "code": "603052",
           "name": "可川科技",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "reason": "消费电子题材，缩量加速，谨慎追高"
         },
         {
           "code": "603065",
           "name": "宿迁联盛",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "reason": "化学制品题材，缩量加速，谨慎追高"
         },
         {
           "code": "603166",
           "name": "福达股份",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "is_pure": false,
+          "reason": "汽车零部件题材，缩量加速，关注接力"
         },
         {
           "code": "603270",
           "name": "金帝股份",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板无题材，纯情绪博弈，小心冲高回落"
+          "reason": "通用设备题材，缩量加速，谨慎追高"
         },
         {
           "code": "603370",
           "name": "华新精科",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作"
+          "reason": "高位爆量，筹码松动，明日或跌"
         },
         {
           "code": "603496",
           "name": "恒为科技",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "缩量硬板，预期加速，但需防炸板"
         },
         {
           "code": "603897",
           "name": "长城科技",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "炸板次数多，抛压重，谨慎追高"
         },
         {
           "code": "603926",
           "name": "铁流股份",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "炸板频繁，筹码不稳，明日或跌"
         },
         {
           "code": "605179",
           "name": "一鸣食品",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "饮料乳品板块无利好，纯情绪炒作，风险高"
         },
         {
           "code": "605188",
           "name": "国光连锁",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "无炸板，但板块无利好，谨慎参与"
         },
         {
           "code": "605255",
           "name": "天普股份",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "炸板多，筹码松动，明日或跌"
         },
         {
           "code": "605288",
           "name": "凯迪股份",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "无炸板，板块无利好，谨慎参与"
         },
         {
           "code": "605398",
           "name": "新炬网络",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "炸板，筹码松动，明日或跌"
         },
         {
           "code": "688060",
-          "name": "688060",
+          "name": "云涌科技",
           "lb": 1,
           "is_pure": true,
-          "reason": "无题材，高位连板，情绪炒作风险高"
+          "reason": "缩量硬板，但板块无利好，谨慎追高"
         },
         {
           "code": "688244",
           "name": "永信至诚",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板缩量加速，情绪板，明日冲高回落"
         },
         {
           "code": "688561",
-          "name": "688561",
+          "name": "奇安信",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "炸板多次，筹码松动，明日恐跌"
         },
         {
           "code": "688651",
           "name": "盛邦安全",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板无分歧，情绪板，明日冲高"
         },
         {
           "code": "002912",
           "name": "中新赛克",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板缩量，情绪板，明日冲高回落"
         },
         {
           "code": "002593",
           "name": "日上集团",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "炸板频繁，筹码松动，明日跌停"
         },
         {
           "code": "002583",
           "name": "海能达",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板无分歧，情绪板，明日冲高"
         },
         {
           "code": "000721",
           "name": "西安饮食",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "炸板多次，筹码松动，明日跌停"
         },
         {
           "code": "002819",
           "name": "东方中科",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板缩量，情绪板，明日冲高回落"
         },
         {
           "code": "002439",
           "name": "启明星辰",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板无分歧，情绪板，明日冲高"
         },
         {
           "code": "000032",
           "name": "深桑达A",
           "lb": 1,
           "is_pure": true,
-          "reason": "新面孔，无题材，纯情绪炒作，小心追高"
+          "reason": "首板缩量，情绪板，明日冲高回落"
         }
       ],
-      "savedAt": "2026-12-29T10:48:32.720Z"
+      "savedAt": "2026-12-29T13:15:19.719Z"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T18:30:03.022Z",
- "days": 296,
- "seats": 8368,
+ "generatedAt": "2026-12-29T18:30:03.196Z",
+ "days": 297,
+ "seats": 8394,
  "clusters": [
   {
    "id": 0,
@@ -9,34 +9,34 @@
    "size": 2210,
    "centroid": {
     "activeDays": 2.19,
-    "buyWan": 1584.2,
+    "buyWan": 1577.21,
     "instShare": 0,
     "northShare": 0,
-    "avgBuyWan": 999.59
+    "avgBuyWan": 995.73
    }
   },
   {
    "id": 1,
    "label": "偶发席位",
-   "size": 2756,
+   "size": 2761,
    "centroid": {
-    "activeDays": 1.84,
-    "buyWan": 0.72,
+    "activeDays": 1.83,
+    "buyWan": 0.68,
     "instShare": 0,
     "northShare": 0,
-    "avgBuyWan": 0.55
+    "avgBuyWan": 0.52
    }
   },
   {
    "id": 2,
    "label": "高频活跃席位",
-   "size": 3397,
+   "size": 3418,
    "centroid": {
-    "activeDays": 18.35,
-    "buyWan": 164328.05,
+    "activeDays": 18.34,
+    "buyWan": 163649.12,
     "instShare": 0,
     "northShare": 0,
-    "avgBuyWan": 2114.73
+    "avgBuyWan": 2101.59
    }
   },
   {
@@ -44,11 +44,11 @@
    "label": "北向通道",
    "size": 4,
    "centroid": {
-    "activeDays": 166.5,
-    "buyWan": 50585953.25,
+    "activeDays": 167.25,
+    "buyWan": 50667645,
     "instShare": 0,
     "northShare": 1,
-    "avgBuyWan": 104018.32
+    "avgBuyWan": 103237.88
    }
   },
   {
@@ -68,8 +68,8 @@
   "广发证券股份有限公司广州农林下路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 18,
-   "buyWan": 14707,
+   "activeDays": 19,
+   "buyWan": 20022,
    "sellWan": 23280,
    "broker": "广发证券"
   },
@@ -140,8 +140,8 @@
   "中国中金财富证券有限公司上海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 48,
-   "buyWan": 62667,
+   "activeDays": 49,
+   "buyWan": 66270,
    "sellWan": 84716,
    "broker": "中国中金财富证券"
   },
@@ -188,9 +188,9 @@
   "国投证券股份有限公司广州体育西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
+   "activeDays": 14,
    "buyWan": 6799,
-   "sellWan": 3128,
+   "sellWan": 3181,
    "broker": "国投证券"
   },
   "国泰海通证券股份有限公司绍兴劳动路证券营业部": {
@@ -228,9 +228,9 @@
   "机构专用": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 148525631,
-   "sellWan": 146170483,
+   "activeDays": 297,
+   "buyWan": 148807609,
+   "sellWan": 146434606,
    "broker": ""
   },
   "英大证券有限责任公司深圳华侨城证券营业部": {
@@ -252,41 +252,41 @@
   "东方财富证券股份有限公司拉萨团结路第二证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 293,
-   "buyWan": 1536980,
-   "sellWan": 1327983,
+   "activeDays": 294,
+   "buyWan": 1538214,
+   "sellWan": 1330111,
    "broker": "东方财富证券"
   },
   "东方财富证券股份有限公司拉萨团结路第一证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 3885517,
-   "sellWan": 3141212,
+   "activeDays": 297,
+   "buyWan": 3887709,
+   "sellWan": 3145916,
    "broker": "东方财富证券"
   },
   "东方财富证券股份有限公司拉萨东环路第二证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 4153572,
-   "sellWan": 3342369,
+   "activeDays": 297,
+   "buyWan": 4154651,
+   "sellWan": 3345285,
    "broker": "东方财富证券"
   },
   "东方财富证券股份有限公司拉萨东环路第一证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 291,
-   "buyWan": 1823962,
-   "sellWan": 1381629,
+   "activeDays": 292,
+   "buyWan": 1824733,
+   "sellWan": 1383216,
    "broker": "东方财富证券"
   },
   "东方财富证券股份有限公司拉萨金融城南环路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 6135566,
-   "sellWan": 4233990,
+   "activeDays": 297,
+   "buyWan": 6145873,
+   "sellWan": 4243568,
    "broker": "东方财富证券"
   },
   "平安证券股份有限公司重庆分公司": {
@@ -356,9 +356,9 @@
   "平安证券股份有限公司浙江分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 192,
-   "buyWan": 1220167,
-   "sellWan": 514835,
+   "activeDays": 193,
+   "buyWan": 1227782,
+   "sellWan": 519026,
    "broker": "平安证券"
   },
   "国金证券股份有限公司上海互联网证券分公司": {
@@ -396,9 +396,9 @@
   "开源证券股份有限公司西安西大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 237,
-   "buyWan": 9096845,
-   "sellWan": 5468445,
+   "activeDays": 238,
+   "buyWan": 9141079,
+   "sellWan": 5488748,
    "broker": "开源证券"
   },
   "国新证券股份有限公司北京中关村大街证券营业部": {
@@ -420,9 +420,9 @@
   "国新证券股份有限公司长沙韶山路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 58,
-   "buyWan": 45622,
-   "sellWan": 34269,
+   "activeDays": 59,
+   "buyWan": 45870,
+   "sellWan": 34443,
    "broker": "国新证券"
   },
   "中航证券有限公司广州天河北路证券营业部": {
@@ -476,8 +476,8 @@
   "中信证券股份有限公司浙江分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 244,
-   "buyWan": 1143690,
+   "activeDays": 245,
+   "buyWan": 1144249,
    "sellWan": 1027081,
    "broker": "中信证券"
   },
@@ -492,32 +492,32 @@
   "国金证券股份有限公司深圳分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 284,
-   "buyWan": 1486482,
+   "activeDays": 285,
+   "buyWan": 1487428,
    "sellWan": 1365763,
    "broker": "国金证券"
   },
   "深股通专用": {
    "cluster": 3,
    "label": "北向通道",
-   "activeDays": 296,
-   "buyWan": 115867694,
-   "sellWan": 103077628,
+   "activeDays": 297,
+   "buyWan": 116167910,
+   "sellWan": 103240875,
    "broker": ""
   },
   "浙商证券股份有限公司杭州杭大路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 41,
+   "activeDays": 42,
    "buyWan": 90436,
-   "sellWan": 75141,
+   "sellWan": 91073,
    "broker": "浙商证券"
   },
   "国泰海通证券股份有限公司上海静安区新闸路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 146,
-   "buyWan": 2581442,
+   "activeDays": 147,
+   "buyWan": 2581672,
    "sellWan": 1719202,
    "broker": "国泰海通证券"
   },
@@ -540,8 +540,8 @@
   "招商证券股份有限公司深圳前海大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 49,
-   "buyWan": 40978,
+   "activeDays": 50,
+   "buyWan": 40992,
    "sellWan": 158173,
    "broker": "招商证券"
   },
@@ -628,9 +628,9 @@
   "国泰海通证券股份有限公司上海长宁区江苏路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 286,
-   "buyWan": 5939518,
-   "sellWan": 3575996,
+   "activeDays": 287,
+   "buyWan": 5981570,
+   "sellWan": 3580639,
    "broker": "国泰海通证券"
   },
   "光大证券股份有限公司北京总部基地证券营业部": {
@@ -692,9 +692,9 @@
   "中信证券股份有限公司深圳深南中路中信大厦证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 202,
-   "buyWan": 1588023,
-   "sellWan": 1446109,
+   "activeDays": 203,
+   "buyWan": 1589020,
+   "sellWan": 1446176,
    "broker": "中信证券"
   },
   "国信证券股份有限公司上海分公司": {
@@ -724,33 +724,33 @@
   "沪股通专用": {
    "cluster": 3,
    "label": "北向通道",
-   "activeDays": 294,
-   "buyWan": 70142731,
-   "sellWan": 65241060,
+   "activeDays": 295,
+   "buyWan": 70167717,
+   "sellWan": 65261284,
    "broker": ""
   },
   "国泰海通证券股份有限公司总部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 25658878,
-   "sellWan": 22931190,
+   "activeDays": 297,
+   "buyWan": 25694451,
+   "sellWan": 22972204,
    "broker": "国泰海通证券"
   },
   "国泰海通证券股份有限公司北京中关村南大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 38,
-   "buyWan": 66409,
+   "activeDays": 39,
+   "buyWan": 67068,
    "sellWan": 71982,
    "broker": "国泰海通证券"
   },
   "华鑫证券有限责任公司上海宛平南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 151,
+   "activeDays": 152,
    "buyWan": 601377,
-   "sellWan": 236202,
+   "sellWan": 240108,
    "broker": "华鑫证券"
   },
   "平安证券股份有限公司深圳蛇口招商路招商大厦证券营业部": {
@@ -772,17 +772,17 @@
   "国信证券股份有限公司广州东风中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 57,
-   "buyWan": 33114,
+   "activeDays": 58,
+   "buyWan": 33120,
    "sellWan": 58143,
    "broker": "国信证券"
   },
   "浙商证券股份有限公司义乌江滨北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 30,
+   "activeDays": 31,
    "buyWan": 5031,
-   "sellWan": 28722,
+   "sellWan": 28736,
    "broker": "浙商证券"
   },
   "中国银河证券股份有限公司无锡梁溪路证券营业部": {
@@ -796,17 +796,17 @@
   "中信证券股份有限公司上海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 295,
-   "buyWan": 14876006,
-   "sellWan": 14659737,
+   "activeDays": 296,
+   "buyWan": 14889110,
+   "sellWan": 14664340,
    "broker": "中信证券"
   },
   "招商证券股份有限公司上海世纪大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 86,
+   "activeDays": 87,
    "buyWan": 91206,
-   "sellWan": 132062,
+   "sellWan": 132486,
    "broker": "招商证券"
   },
   "中国银河证券股份有限公司上海闵行区漕宝路证券营业部": {
@@ -852,9 +852,9 @@
   "瑞银证券有限责任公司上海花园石桥路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 13422724,
-   "sellWan": 12732914,
+   "activeDays": 297,
+   "buyWan": 13433241,
+   "sellWan": 12737846,
    "broker": "瑞银证券"
   },
   "国投证券股份有限公司西安曲江池南路证券营业部": {
@@ -876,17 +876,17 @@
   "中国国际金融股份有限公司上海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 294,
-   "buyWan": 7661607,
-   "sellWan": 7753357,
+   "activeDays": 295,
+   "buyWan": 7673370,
+   "sellWan": 7762000,
    "broker": "中国国际金融"
   },
   "高盛(中国)证券有限责任公司上海浦东新区世纪大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 20517989,
-   "sellWan": 17218713,
+   "activeDays": 297,
+   "buyWan": 20538953,
+   "sellWan": 17233876,
    "broker": "高盛(中国)证券"
   },
   "招商证券股份有限公司深圳新湖路壹方中心证券营业部": {
@@ -900,9 +900,9 @@
   "摩根大通证券(中国)有限公司上海银城中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 294,
-   "buyWan": 9157544,
-   "sellWan": 7401589,
+   "activeDays": 295,
+   "buyWan": 9161549,
+   "sellWan": 7410179,
    "broker": "摩根大通证券"
   },
   "中国银河证券股份有限公司绍兴证券营业部": {
@@ -948,8 +948,8 @@
   "招商证券股份有限公司深圳建安路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 47,
-   "buyWan": 39509,
+   "activeDays": 48,
+   "buyWan": 39549,
    "sellWan": 97986,
    "broker": "招商证券"
   },
@@ -1004,9 +1004,9 @@
   "国信证券股份有限公司深圳泰然九路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 169,
+   "activeDays": 170,
    "buyWan": 217981,
-   "sellWan": 199807,
+   "sellWan": 199828,
    "broker": "国信证券"
   },
   "华鑫证券有限责任公司上海光复路证券营业部": {
@@ -1020,8 +1020,8 @@
   "浙商证券股份有限公司永康望春西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 39,
-   "buyWan": 10759,
+   "activeDays": 40,
+   "buyWan": 10906,
    "sellWan": 74909,
    "broker": "浙商证券"
   },
@@ -1076,9 +1076,9 @@
   "中信证券股份有限公司东阳吴宁西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 125,
+   "activeDays": 126,
    "buyWan": 368865,
-   "sellWan": 363622,
+   "sellWan": 366399,
    "broker": "中信证券"
   },
   "国泰海通证券股份有限公司泉州丰泽街证券营业部": {
@@ -1172,9 +1172,9 @@
   "国信证券股份有限公司深圳互联网分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 276,
-   "buyWan": 1037238,
-   "sellWan": 991504,
+   "activeDays": 277,
+   "buyWan": 1053249,
+   "sellWan": 1011982,
    "broker": "国信证券"
   },
   "国金证券股份有限公司上海奉贤区金碧路证券营业部": {
@@ -1204,9 +1204,9 @@
   "中信证券股份有限公司北京紫竹院路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 55,
+   "activeDays": 56,
    "buyWan": 93338,
-   "sellWan": 129712,
+   "sellWan": 132668,
    "broker": "中信证券"
   },
   "国泰海通证券股份有限公司哈尔滨比乐街证券营业部": {
@@ -1220,9 +1220,9 @@
   "国信证券股份有限公司浙江互联网分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 296,
-   "buyWan": 11052611,
-   "sellWan": 7918263,
+   "activeDays": 297,
+   "buyWan": 11094638,
+   "sellWan": 7964644,
    "broker": "国信证券"
   },
   "平安证券股份有限公司深圳金田路证券营业部": {
@@ -1396,8 +1396,8 @@
   "华泰证券股份有限公司总部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 279,
-   "buyWan": 2286964,
+   "activeDays": 280,
+   "buyWan": 2289373,
    "sellWan": 1402712,
    "broker": "华泰证券"
   },
@@ -1476,17 +1476,17 @@
   "华宝证券股份有限公司上海东大名路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 219,
-   "buyWan": 10674493,
+   "activeDays": 220,
+   "buyWan": 10680008,
    "sellWan": 10539448,
    "broker": "华宝证券"
   },
   "沪股通": {
    "cluster": 3,
    "label": "北向通道",
-   "activeDays": 36,
-   "buyWan": 5870700,
-   "sellWan": 5654003,
+   "activeDays": 37,
+   "buyWan": 5872265,
+   "sellWan": 5655307,
    "broker": ""
   },
   "浙商证券股份有限公司绍兴解放北路证券营业部": {
@@ -1500,8 +1500,8 @@
   "国泰海通证券股份有限公司上海黄浦区福州路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
-   "buyWan": 5994,
+   "activeDays": 14,
+   "buyWan": 6989,
    "sellWan": 23347,
    "broker": "国泰海通证券"
   },
@@ -1564,8 +1564,8 @@
   "国泰海通证券股份有限公司北京通州新华西街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
-   "buyWan": 1389,
+   "activeDays": 8,
+   "buyWan": 1488,
    "sellWan": 5671,
    "broker": "国泰海通证券"
   },
@@ -1668,9 +1668,9 @@
   "申万宏源证券有限公司上海普陀区武宁路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 45,
-   "sellWan": 582,
+   "sellWan": 609,
    "broker": "申万宏源证券"
   },
   "申万宏源证券有限公司南通分公司": {
@@ -1732,9 +1732,9 @@
   "国信证券股份有限公司深圳红岭中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 278,
+   "activeDays": 279,
    "buyWan": 421182,
-   "sellWan": 410953,
+   "sellWan": 411681,
    "broker": "国信证券"
   },
   "华泰证券股份有限公司北京月坛南街证券营业部": {
@@ -2020,9 +2020,9 @@
   "东方证券股份有限公司杭州龙井路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 90,
+   "activeDays": 91,
    "buyWan": 515900,
-   "sellWan": 371777,
+   "sellWan": 376463,
    "broker": "东方证券"
   },
   "中信建投证券股份有限公司杭州庆春路证券营业部": {
@@ -2276,9 +2276,9 @@
   "东方财富证券股份有限公司昌都两江大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 285,
+   "activeDays": 286,
    "buyWan": 1991233,
-   "sellWan": 1352182,
+   "sellWan": 1355927,
    "broker": "东方财富证券"
   },
   "招商证券股份有限公司深圳益田路免税商务大厦证券营业部": {
@@ -2346,10 +2346,10 @@
    "broker": "招商证券"
   },
   "中泰证券股份有限公司深圳吉祥路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 6,
-   "buyWan": 14524,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 7,
+   "buyWan": 14539,
    "sellWan": 3268,
    "broker": "中泰证券"
   },
@@ -2428,9 +2428,9 @@
   "国泰海通证券股份有限公司北京知春路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 229,
+   "activeDays": 230,
    "buyWan": 5281085,
-   "sellWan": 3430900,
+   "sellWan": 3434786,
    "broker": "国泰海通证券"
   },
   "长城证券股份有限公司杭州文一西路证券营业部": {
@@ -2444,8 +2444,8 @@
   "东吴证券股份有限公司上海西藏南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 118,
-   "buyWan": 214634,
+   "activeDays": 119,
+   "buyWan": 215458,
    "sellWan": 259389,
    "broker": "东吴证券"
   },
@@ -2524,17 +2524,17 @@
   "东方证券股份有限公司上海松江区沪亭北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 140,
-   "buyWan": 2681808,
-   "sellWan": 2651706,
+   "activeDays": 141,
+   "buyWan": 2705598,
+   "sellWan": 2675123,
    "broker": "东方证券"
   },
   "华鑫证券有限责任公司上海陆家嘴证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 216,
-   "buyWan": 3859688,
-   "sellWan": 3490082,
+   "activeDays": 217,
+   "buyWan": 3898342,
+   "sellWan": 3529118,
    "broker": "华鑫证券"
   },
   "国泰海通证券股份有限公司成都双庆路证券营业部": {
@@ -2556,9 +2556,9 @@
   "中信建投证券股份有限公司南昌桃苑大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 43,
+   "activeDays": 44,
    "buyWan": 47596,
-   "sellWan": 58091,
+   "sellWan": 58109,
    "broker": "中信建投证券"
   },
   "申港证券股份有限公司浙江分公司": {
@@ -2620,9 +2620,9 @@
   "广发证券股份有限公司广州黄埔大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 35,
+   "activeDays": 36,
    "buyWan": 18920,
-   "sellWan": 68536,
+   "sellWan": 70162,
    "broker": "广发证券"
   },
   "国信证券股份有限公司无锡观山路证券营业部": {
@@ -2668,9 +2668,9 @@
   "国泰海通证券股份有限公司上海松江区中山东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 223,
-   "buyWan": 3494440,
-   "sellWan": 1804811,
+   "activeDays": 224,
+   "buyWan": 3522464,
+   "sellWan": 1816645,
    "broker": "国泰海通证券"
   },
   "中国中金财富证券有限公司广州科学大道证券营业部": {
@@ -2708,9 +2708,9 @@
   "平安证券股份有限公司深圳深南东路罗湖商务中心证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 124,
-   "buyWan": 97341,
-   "sellWan": 117163,
+   "activeDays": 125,
+   "buyWan": 97781,
+   "sellWan": 117226,
    "broker": "平安证券"
   },
   "兴业证券股份有限公司武汉解放大道证券营业部": {
@@ -2740,17 +2740,17 @@
   "国泰海通证券股份有限公司重庆解放碑证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 33,
-   "buyWan": 275449,
+   "activeDays": 34,
+   "buyWan": 275553,
    "sellWan": 261793,
    "broker": "国泰海通证券"
   },
   "华泰证券股份有限公司江阴福泰路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 83,
-   "buyWan": 29538,
-   "sellWan": 209425,
+   "activeDays": 84,
+   "buyWan": 29564,
+   "sellWan": 209440,
    "broker": "华泰证券"
   },
   "光大证券股份有限公司宁波湾头路证券营业部": {
@@ -2820,8 +2820,8 @@
   "中信证券股份有限公司杭州延安路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 70,
-   "buyWan": 528511,
+   "activeDays": 71,
+   "buyWan": 534460,
    "sellWan": 262577,
    "broker": "中信证券"
   },
@@ -2836,9 +2836,9 @@
   "中国银河证券股份有限公司北京学院南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 170,
-   "buyWan": 749297,
-   "sellWan": 517633,
+   "activeDays": 171,
+   "buyWan": 751866,
+   "sellWan": 522528,
    "broker": "中国银河证券"
   },
   "华金证券股份有限公司浙江分公司": {
@@ -2988,8 +2988,8 @@
   "国泰海通证券股份有限公司上海普陀区铜川路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
-   "buyWan": 1268,
+   "activeDays": 13,
+   "buyWan": 1936,
    "sellWan": 21126,
    "broker": "国泰海通证券"
   },
@@ -3060,9 +3060,9 @@
   "平安证券股份有限公司江西分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 3605,
-   "sellWan": 12086,
+   "sellWan": 12095,
    "broker": "平安证券"
   },
   "国盛证券有限责任公司上海徐汇区虹桥路证券营业部": {
@@ -3356,9 +3356,9 @@
   "东方财富证券股份有限公司山南香曲东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 283,
-   "buyWan": 2718346,
-   "sellWan": 1853547,
+   "activeDays": 284,
+   "buyWan": 2738240,
+   "sellWan": 1862940,
    "broker": "东方财富证券"
   },
   "山西证券股份有限公司浙江分公司": {
@@ -3450,8 +3450,8 @@
    "broker": "华泰证券"
   },
   "山西证券股份有限公司介休北坛中路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
+   "cluster": 2,
+   "label": "高频活跃席位",
    "activeDays": 3,
    "buyWan": 192,
    "sellWan": 13724,
@@ -3508,8 +3508,8 @@
   "中国中金财富证券有限公司宿迁洪泽湖路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
-   "buyWan": 294,
+   "activeDays": 8,
+   "buyWan": 490,
    "sellWan": 803,
    "broker": "中国中金财富证券"
   },
@@ -3564,9 +3564,9 @@
   "国泰海通证券股份有限公司深圳分公司华富路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 33,
+   "activeDays": 34,
    "buyWan": 54349,
-   "sellWan": 35453,
+   "sellWan": 39358,
    "broker": "国泰海通证券"
   },
   "国投证券股份有限公司重庆两江证券营业部": {
@@ -3580,9 +3580,9 @@
   "财通证券股份有限公司温岭中华路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 40,
+   "activeDays": 41,
    "buyWan": 37311,
-   "sellWan": 43545,
+   "sellWan": 44393,
    "broker": "财通证券"
   },
   "华林证券股份有限公司厦门东港北路证券营业部": {
@@ -3828,9 +3828,9 @@
   "中信建投证券股份有限公司上海营口路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 261,
-   "buyWan": 708017,
-   "sellWan": 670632,
+   "activeDays": 262,
+   "buyWan": 710517,
+   "sellWan": 672894,
    "broker": "中信建投证券"
   },
   "东方财富证券股份有限公司拉萨江苏东路证券营业部": {
@@ -3908,9 +3908,9 @@
   "方正证券股份有限公司长沙芙蓉中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 14,
+   "activeDays": 15,
    "buyWan": 11197,
-   "sellWan": 62476,
+   "sellWan": 62509,
    "broker": "方正证券"
   },
   "国泰海通证券股份有限公司常州健身路证券营业部": {
@@ -3964,9 +3964,9 @@
   "中泰证券股份有限公司浙江分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 32,
-   "buyWan": 287952,
-   "sellWan": 304694,
+   "activeDays": 33,
+   "buyWan": 299970,
+   "sellWan": 316734,
    "broker": "中泰证券"
   },
   "中信证券股份有限公司深圳前海分公司": {
@@ -4020,9 +4020,9 @@
   "中信证券股份有限公司杭州玉皇山南基金小镇证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 49420,
-   "sellWan": 21694,
+   "sellWan": 22426,
    "broker": "中信证券"
   },
   "华安证券股份有限公司深圳深南西路证券营业部": {
@@ -4108,17 +4108,17 @@
   "长城证券股份有限公司青岛台东一路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 2894,
-   "sellWan": 16250,
+   "sellWan": 18381,
    "broker": "长城证券"
   },
   "华鑫证券有限责任公司上海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 203,
-   "buyWan": 3451392,
-   "sellWan": 3394236,
+   "activeDays": 204,
+   "buyWan": 3452729,
+   "sellWan": 3396681,
    "broker": "华鑫证券"
   },
   "德邦证券股份有限公司嘉兴分公司": {
@@ -4292,8 +4292,8 @@
   "国泰海通证券股份有限公司广州东风中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 95,
-   "buyWan": 140111,
+   "activeDays": 96,
+   "buyWan": 140123,
    "sellWan": 96215,
    "broker": "国泰海通证券"
   },
@@ -4348,16 +4348,16 @@
   "财通证券股份有限公司普陀山证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
+   "activeDays": 14,
    "buyWan": 2651,
-   "sellWan": 8806,
+   "sellWan": 9772,
    "broker": "财通证券"
   },
   "华泰证券股份有限公司深圳深南大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 67,
-   "buyWan": 47808,
+   "activeDays": 68,
+   "buyWan": 47815,
    "sellWan": 87744,
    "broker": "华泰证券"
   },
@@ -4428,9 +4428,9 @@
   "方正证券股份有限公司广州兴盛路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 1575,
-   "sellWan": 1090,
+   "sellWan": 1261,
    "broker": "方正证券"
   },
   "中国银河证券股份有限公司晋城黄华街证券营业部": {
@@ -4580,8 +4580,8 @@
   "国信证券股份有限公司佛山南海大沥证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
-   "buyWan": 56,
+   "activeDays": 13,
+   "buyWan": 103,
    "sellWan": 8320,
    "broker": "国信证券"
   },
@@ -4668,8 +4668,8 @@
   "湘财证券股份有限公司合肥长江中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 10,
-   "buyWan": 11362,
+   "activeDays": 11,
+   "buyWan": 11486,
    "sellWan": 3360,
    "broker": "湘财证券"
   },
@@ -4820,8 +4820,8 @@
   "申万宏源证券有限公司上海浦东新区陆家嘴环路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 26,
-   "buyWan": 1076,
+   "activeDays": 27,
+   "buyWan": 3464,
    "sellWan": 51257,
    "broker": "申万宏源证券"
   },
@@ -4836,8 +4836,8 @@
   "招商证券股份有限公司上海牡丹江路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 96,
-   "buyWan": 45684,
+   "activeDays": 97,
+   "buyWan": 45780,
    "sellWan": 28846,
    "broker": "招商证券"
   },
@@ -4852,8 +4852,8 @@
   "东莞证券股份有限公司四川分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 160,
-   "buyWan": 212265,
+   "activeDays": 161,
+   "buyWan": 212495,
    "sellWan": 198469,
    "broker": "东莞证券"
   },
@@ -4884,8 +4884,8 @@
   "国泰海通证券股份有限公司苏州狮山路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 3,
-   "buyWan": 1712,
+   "activeDays": 4,
+   "buyWan": 1862,
    "sellWan": 4088,
    "broker": "国泰海通证券"
   },
@@ -4908,8 +4908,8 @@
   "国信证券股份有限公司深圳科技园分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
-   "buyWan": 4085,
+   "activeDays": 18,
+   "buyWan": 4098,
    "sellWan": 15265,
    "broker": "国信证券"
   },
@@ -5116,8 +5116,8 @@
   "东莞证券股份有限公司东莞分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 20,
-   "buyWan": 3340,
+   "activeDays": 21,
+   "buyWan": 3409,
    "sellWan": 26403,
    "broker": "东莞证券"
   },
@@ -5140,8 +5140,8 @@
   "东莞证券股份有限公司常熟东南大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 108,
-   "buyWan": 257677,
+   "activeDays": 109,
+   "buyWan": 259353,
    "sellWan": 185371,
    "broker": "东莞证券"
   },
@@ -5428,9 +5428,9 @@
   "中信建投证券股份有限公司北京鸿翼分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 57,
+   "activeDays": 58,
    "buyWan": 57547,
-   "sellWan": 60504,
+   "sellWan": 60509,
    "broker": "中信建投证券"
   },
   "财通证券股份有限公司杭州市心南路证券营业部": {
@@ -5444,9 +5444,9 @@
   "平安证券股份有限公司深圳香蜜湖证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 114,
-   "buyWan": 425118,
-   "sellWan": 317541,
+   "activeDays": 115,
+   "buyWan": 437814,
+   "sellWan": 332036,
    "broker": "平安证券"
   },
   "中银国际证券股份有限公司沈阳和平南大街证券营业部": {
@@ -5540,8 +5540,8 @@
   "平安证券股份有限公司江苏分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 52,
-   "buyWan": 27049,
+   "activeDays": 53,
+   "buyWan": 27575,
    "sellWan": 68910,
    "broker": "平安证券"
   },
@@ -5636,9 +5636,9 @@
   "山西证券股份有限公司运城河东街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 10563,
-   "sellWan": 998,
+   "sellWan": 1005,
    "broker": "山西证券"
   },
   "中国银河证券股份有限公司荆门证券营业部": {
@@ -5804,9 +5804,9 @@
   "中信证券股份有限公司宁波天童北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 17894,
-   "sellWan": 26230,
+   "sellWan": 28508,
    "broker": "中信证券"
   },
   "华鑫证券有限责任公司西安分公司": {
@@ -5900,9 +5900,9 @@
   "中国银河证券股份有限公司青岛即墨区墨城路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 21,
+   "activeDays": 22,
    "buyWan": 5705,
-   "sellWan": 14548,
+   "sellWan": 15869,
    "broker": "中国银河证券"
   },
   "西南证券股份有限公司广东分公司": {
@@ -5948,8 +5948,8 @@
   "兴业证券股份有限公司上海天钥桥路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 6323,
+   "activeDays": 12,
+   "buyWan": 6343,
    "sellWan": 23951,
    "broker": "兴业证券"
   },
@@ -6036,8 +6036,8 @@
   "国泰海通证券股份有限公司宜宾金沙江大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 1170,
+   "activeDays": 6,
+   "buyWan": 1322,
    "sellWan": 320,
    "broker": "国泰海通证券"
   },
@@ -6244,9 +6244,9 @@
   "东方证券股份有限公司上海浦东新区银城中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 38,
-   "buyWan": 508232,
-   "sellWan": 502889,
+   "activeDays": 39,
+   "buyWan": 571175,
+   "sellWan": 565863,
    "broker": "东方证券"
   },
   "西南证券股份有限公司湖南分公司": {
@@ -6540,8 +6540,8 @@
   "中信证券股份有限公司杭州凤起路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 116,
-   "buyWan": 242357,
+   "activeDays": 117,
+   "buyWan": 244432,
    "sellWan": 230346,
    "broker": "中信证券"
   },
@@ -6580,9 +6580,9 @@
   "华泰证券股份有限公司北京分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
+   "activeDays": 16,
    "buyWan": 4496,
-   "sellWan": 96067,
+   "sellWan": 101759,
    "broker": "华泰证券"
   },
   "中信证券股份有限公司北京北三环中路证券营业部": {
@@ -6660,9 +6660,9 @@
   "中信建投证券股份有限公司天津解放南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 54,
+   "activeDays": 55,
    "buyWan": 10729,
-   "sellWan": 23287,
+   "sellWan": 23767,
    "broker": "中信建投证券"
   },
   "华泰证券股份有限公司上海杨浦区国宾路证券营业部": {
@@ -6876,8 +6876,8 @@
   "开源证券股份有限公司西安高新成章路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 126,
-   "buyWan": 1368859,
+   "activeDays": 127,
+   "buyWan": 1379211,
    "sellWan": 571834,
    "broker": "开源证券"
   },
@@ -6946,11 +6946,11 @@
    "broker": "广发证券"
   },
   "华泰证券股份有限公司哈尔滨西十六道街证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
    "buyWan": 262,
-   "sellWan": 609,
+   "sellWan": 2570,
    "broker": "华泰证券"
   },
   "国盛证券有限责任公司上饶鄱阳鄱阳湖大道证券营业部": {
@@ -7108,9 +7108,9 @@
   "长江证券股份有限公司武汉光谷大道证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 0,
-   "sellWan": 15600,
+   "sellWan": 15738,
    "broker": "长江证券"
   },
   "东北证券股份有限公司佛山分公司": {
@@ -7540,8 +7540,8 @@
   "东方财富证券股份有限公司拉萨东城区江苏大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 210,
-   "buyWan": 416910,
+   "activeDays": 211,
+   "buyWan": 417108,
    "sellWan": 248199,
    "broker": "东方财富证券"
   },
@@ -7562,11 +7562,11 @@
    "broker": "东吴证券"
   },
   "中信建投证券股份有限公司北京亦庄荣华中路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 9,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 10,
    "buyWan": 0,
-   "sellWan": 61297,
+   "sellWan": 61481,
    "broker": "中信建投证券"
   },
   "兴业证券股份有限公司新疆分公司": {
@@ -7692,9 +7692,9 @@
   "浙商证券股份有限公司宁波分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 86,
+   "activeDays": 87,
    "buyWan": 354003,
-   "sellWan": 282487,
+   "sellWan": 296795,
    "broker": "浙商证券"
   },
   "华泰证券股份有限公司包头钢铁大街证券营业部": {
@@ -7748,9 +7748,9 @@
   "中国中金财富证券有限公司北京北三环东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 26,
+   "activeDays": 27,
    "buyWan": 224,
-   "sellWan": 92215,
+   "sellWan": 92676,
    "broker": "中国中金财富证券"
   },
   "中信证券(山东)有限责任公司青岛总部证券营业部": {
@@ -7772,9 +7772,9 @@
   "东方财富证券股份有限公司惠州惠州大道证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 1386,
+   "sellWan": 1404,
    "broker": "东方财富证券"
   },
   "华鑫证券有限责任公司成都交子大道证券营业部": {
@@ -7794,10 +7794,10 @@
    "broker": "方正证券"
   },
   "长江证券股份有限公司慈溪新城大道证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 6,
-   "buyWan": 0,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 7,
+   "buyWan": 334,
    "sellWan": 19171,
    "broker": "长江证券"
   },
@@ -8012,9 +8012,9 @@
   "兴业证券股份有限公司福州工业路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 35,
+   "activeDays": 36,
    "buyWan": 82781,
-   "sellWan": 47562,
+   "sellWan": 49752,
    "broker": "兴业证券"
   },
   "中信建投证券股份有限公司武汉香港路证券营业部": {
@@ -8244,8 +8244,8 @@
   "国泰海通证券股份有限公司成都龙腾东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 78,
-   "buyWan": 260229,
+   "activeDays": 79,
+   "buyWan": 261479,
    "sellWan": 128559,
    "broker": "国泰海通证券"
   },
@@ -8428,17 +8428,17 @@
   "国泰海通证券股份有限公司郑州黄河路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
-   "buyWan": 14653,
+   "activeDays": 25,
+   "buyWan": 14751,
    "sellWan": 29299,
    "broker": "国泰海通证券"
   },
   "国信证券股份有限公司上海浦东分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 19,
+   "activeDays": 20,
    "buyWan": 4020,
-   "sellWan": 24623,
+   "sellWan": 24717,
    "broker": "国信证券"
   },
   "中信建投证券股份有限公司北京朝外大街证券营业部": {
@@ -9034,10 +9034,10 @@
    "broker": "东方证券"
   },
   "中信证券股份有限公司上海世博馆路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 9,
-   "buyWan": 0,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 10,
+   "buyWan": 22,
    "sellWan": 19517,
    "broker": "中信证券"
   },
@@ -9220,9 +9220,9 @@
   "国泰海通证券股份有限公司三亚迎宾路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 123,
-   "buyWan": 1203867,
-   "sellWan": 911345,
+   "activeDays": 124,
+   "buyWan": 1204400,
+   "sellWan": 912149,
    "broker": "国泰海通证券"
   },
   "东兴证券股份有限公司石狮濠江路证券营业部": {
@@ -9316,9 +9316,9 @@
   "兴业证券股份有限公司厦门建业路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
+   "activeDays": 16,
    "buyWan": 1370,
-   "sellWan": 6191,
+   "sellWan": 6559,
    "broker": "兴业证券"
   },
   "国融证券股份有限公司青岛分公司": {
@@ -9356,9 +9356,9 @@
   "招商证券股份有限公司北京北三环东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 19,
+   "activeDays": 20,
    "buyWan": 8363,
-   "sellWan": 20256,
+   "sellWan": 20262,
    "broker": "招商证券"
   },
   "联储证券股份有限公司烟台分公司": {
@@ -9404,9 +9404,9 @@
   "兴业证券股份有限公司深圳分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 64,
-   "buyWan": 194550,
-   "sellWan": 129619,
+   "activeDays": 65,
+   "buyWan": 203421,
+   "sellWan": 132353,
    "broker": "兴业证券"
   },
   "国投证券股份有限公司广州琶洲大道证券营业部": {
@@ -9620,8 +9620,8 @@
   "兴业证券股份有限公司福州湖东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
-   "buyWan": 3597,
+   "activeDays": 16,
+   "buyWan": 3604,
    "sellWan": 26272,
    "broker": "兴业证券"
   },
@@ -9636,9 +9636,9 @@
   "广发证券股份有限公司广州寺右新马路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 106,
-   "buyWan": 266739,
-   "sellWan": 185217,
+   "activeDays": 107,
+   "buyWan": 266751,
+   "sellWan": 194589,
    "broker": "广发证券"
   },
   "中信证券股份有限公司宁波北仑新碶证券营业部": {
@@ -9676,9 +9676,9 @@
   "申万宏源证券有限公司上海普陀区大渡河路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 18,
+   "activeDays": 19,
    "buyWan": 12449,
-   "sellWan": 14448,
+   "sellWan": 14718,
    "broker": "申万宏源证券"
   },
   "东北证券股份有限公司广东分公司": {
@@ -9716,8 +9716,8 @@
   "华泰证券股份有限公司江西分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 85,
-   "buyWan": 162758,
+   "activeDays": 86,
+   "buyWan": 162864,
    "sellWan": 118574,
    "broker": "华泰证券"
   },
@@ -9818,8 +9818,8 @@
    "broker": "广发证券"
   },
   "东吴证券股份有限公司苏州吴江区中山北路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
+   "cluster": 2,
+   "label": "高频活跃席位",
    "activeDays": 3,
    "buyWan": 2015,
    "sellWan": 2969,
@@ -9980,9 +9980,9 @@
   "开源证券股份有限公司西安太华路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 187,
-   "buyWan": 9441909,
-   "sellWan": 5613840,
+   "activeDays": 188,
+   "buyWan": 9469630,
+   "sellWan": 5615983,
    "broker": "开源证券"
   },
   "华创证券有限责任公司贵阳喀斯特广场证券营业部": {
@@ -10100,9 +10100,9 @@
   "方正证券股份有限公司上海静安区延平路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 1206,
-   "sellWan": 2426,
+   "sellWan": 3016,
    "broker": "方正证券"
   },
   "信达证券股份有限公司广州番禺富华东路证券营业部": {
@@ -10188,9 +10188,9 @@
   "东方证券股份有限公司深圳金田路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 80,
-   "buyWan": 796680,
-   "sellWan": 343636,
+   "activeDays": 81,
+   "buyWan": 797936,
+   "sellWan": 345629,
    "broker": "东方证券"
   },
   "华安证券股份有限公司无为北大街证券营业部": {
@@ -10258,10 +10258,10 @@
    "broker": "东北证券"
   },
   "华鑫证券有限责任公司洛阳体育场路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 3,
-   "buyWan": 807,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 4,
+   "buyWan": 1652,
    "sellWan": 4279,
    "broker": "华鑫证券"
   },
@@ -10450,8 +10450,8 @@
    "broker": "华林证券"
   },
   "甬兴证券有限公司深圳分公司": {
-   "cluster": 0,
-   "label": "偶发席位",
+   "cluster": 2,
+   "label": "高频活跃席位",
    "activeDays": 2,
    "buyWan": 1751,
    "sellWan": 8685,
@@ -10628,9 +10628,9 @@
   "华泰证券股份有限公司武汉新华路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 28,
+   "activeDays": 29,
    "buyWan": 29814,
-   "sellWan": 22504,
+   "sellWan": 23754,
    "broker": "华泰证券"
   },
   "渤海证券股份有限公司苏州景德路证券营业部": {
@@ -10644,8 +10644,8 @@
   "联储证券股份有限公司杭州西湖桃源岭证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 48,
-   "buyWan": 213711,
+   "activeDays": 49,
+   "buyWan": 214572,
    "sellWan": 143812,
    "broker": "联储证券"
   },
@@ -10732,9 +10732,9 @@
   "华西证券股份有限公司深圳民田路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 26,
+   "activeDays": 27,
    "buyWan": 3981,
-   "sellWan": 15638,
+   "sellWan": 15683,
    "broker": "华西证券"
   },
   "华鑫证券有限责任公司上海嘉定棋盘路证券营业部": {
@@ -10796,9 +10796,9 @@
   "华泰证券股份有限公司深圳平安金融中心证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
+   "activeDays": 25,
    "buyWan": 12205,
-   "sellWan": 62811,
+   "sellWan": 63390,
    "broker": "华泰证券"
   },
   "世纪证券有限责任公司厦门分公司": {
@@ -10876,9 +10876,9 @@
   "东方财富证券股份有限公司杭州城星路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 18,
+   "activeDays": 19,
    "buyWan": 23377,
-   "sellWan": 24071,
+   "sellWan": 24181,
    "broker": "东方财富证券"
   },
   "华鑫证券有限责任公司常州吊桥路证券营业部": {
@@ -11012,9 +11012,9 @@
   "东方证券股份有限公司常熟李闸路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 49,
-   "buyWan": 62491,
-   "sellWan": 28370,
+   "activeDays": 50,
+   "buyWan": 63475,
+   "sellWan": 29466,
    "broker": "东方证券"
   },
   "招商证券股份有限公司上海娄山关路证券营业部": {
@@ -11148,8 +11148,8 @@
   "申万宏源证券有限公司上海闵行区莘松路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 34,
-   "buyWan": 36226,
+   "activeDays": 35,
+   "buyWan": 36894,
    "sellWan": 39118,
    "broker": "申万宏源证券"
   },
@@ -11476,9 +11476,9 @@
   "中信证券股份有限公司湖南分公司": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 0,
-   "sellWan": 15264,
+   "sellWan": 17672,
    "broker": "中信证券"
   },
   "方正证券股份有限公司深圳新区大道证券营业部": {
@@ -11588,9 +11588,9 @@
   "中国中金财富证券有限公司深圳宝安中心路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 18,
+   "activeDays": 19,
    "buyWan": 19065,
-   "sellWan": 42699,
+   "sellWan": 42944,
    "broker": "中国中金财富证券"
   },
   "国泰海通证券股份有限公司汕头中山中路证券营业部": {
@@ -11612,9 +11612,9 @@
   "湘财证券股份有限公司北京朝外大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
+   "activeDays": 25,
    "buyWan": 1203,
-   "sellWan": 69385,
+   "sellWan": 69729,
    "broker": "湘财证券"
   },
   "中信建投证券股份有限公司济南龙奥北路证券营业部": {
@@ -11860,8 +11860,8 @@
   "广发证券股份有限公司广州中山三路中华广场证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 35,
-   "buyWan": 2943,
+   "activeDays": 36,
+   "buyWan": 3072,
    "sellWan": 26380,
    "broker": "广发证券"
   },
@@ -12340,9 +12340,9 @@
   "中国银河证券股份有限公司三亚迎宾路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 60,
+   "activeDays": 61,
    "buyWan": 243144,
-   "sellWan": 64580,
+   "sellWan": 68386,
    "broker": "中国银河证券"
   },
   "国泰海通证券股份有限公司客户资产管理部": {
@@ -12420,9 +12420,9 @@
   "国泰海通证券股份有限公司扬州汶河南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
+   "activeDays": 12,
    "buyWan": 763,
-   "sellWan": 2284,
+   "sellWan": 2316,
    "broker": "国泰海通证券"
   },
   "国投证券股份有限公司佛山季华六路证券营业部": {
@@ -12780,8 +12780,8 @@
   "广发证券股份有限公司东莞虎门证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
-   "buyWan": 739,
+   "activeDays": 10,
+   "buyWan": 1733,
    "sellWan": 2933,
    "broker": "广发证券"
   },
@@ -12820,9 +12820,9 @@
   "国泰海通证券股份有限公司上海浦东新区浦东南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
+   "activeDays": 16,
    "buyWan": 6676,
-   "sellWan": 12202,
+   "sellWan": 12285,
    "broker": "国泰海通证券"
   },
   "华安证券股份有限公司黄山分公司": {
@@ -13156,8 +13156,8 @@
   "东方财富证券股份有限公司上海徐汇区云锦路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 28,
-   "buyWan": 25601,
+   "activeDays": 29,
+   "buyWan": 26775,
    "sellWan": 21621,
    "broker": "东方财富证券"
   },
@@ -13316,8 +13316,8 @@
   "广发证券股份有限公司普宁流沙证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 23,
-   "buyWan": 23512,
+   "activeDays": 24,
+   "buyWan": 23566,
    "sellWan": 90096,
    "broker": "广发证券"
   },
@@ -13396,17 +13396,17 @@
   "财通证券股份有限公司杭州东湖南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 27,
-   "buyWan": 31218,
+   "activeDays": 28,
+   "buyWan": 31433,
    "sellWan": 15531,
    "broker": "财通证券"
   },
   "国新证券股份有限公司北京分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 238,
-   "buyWan": 4157341,
-   "sellWan": 2873942,
+   "activeDays": 239,
+   "buyWan": 4197303,
+   "sellWan": 2896474,
    "broker": "国新证券"
   },
   "南京证券股份有限公司江西分公司": {
@@ -13420,8 +13420,8 @@
   "国信证券股份有限公司绵阳临园路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 1196,
+   "activeDays": 9,
+   "buyWan": 1399,
    "sellWan": 319,
    "broker": "国信证券"
   },
@@ -13708,9 +13708,9 @@
   "世纪证券有限责任公司杭州钱江路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 0,
-   "sellWan": 167,
+   "sellWan": 207,
    "broker": "世纪证券"
   },
   "国海证券股份有限公司北京第一分公司": {
@@ -13724,8 +13724,8 @@
   "国泰海通证券股份有限公司北京知春里证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
-   "buyWan": 1833,
+   "activeDays": 14,
+   "buyWan": 1966,
    "sellWan": 49455,
    "broker": "国泰海通证券"
   },
@@ -13820,9 +13820,9 @@
   "华泰证券股份有限公司天津勤俭道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 8285,
-   "sellWan": 7782,
+   "sellWan": 8334,
    "broker": "华泰证券"
   },
   "中邮证券有限责任公司上海东大名路证券营业部": {
@@ -13980,9 +13980,9 @@
   "广发证券股份有限公司上海西藏南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 2726,
-   "sellWan": 29537,
+   "sellWan": 30222,
    "broker": "广发证券"
   },
   "国泰海通证券股份有限公司北京金融街证券营业部": {
@@ -14052,8 +14052,8 @@
   "国泰海通证券股份有限公司徐州中山北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
-   "buyWan": 1397,
+   "activeDays": 14,
+   "buyWan": 2628,
    "sellWan": 12645,
    "broker": "国泰海通证券"
   },
@@ -14076,9 +14076,9 @@
   "中国中金财富证券有限公司海南分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
+   "activeDays": 8,
    "buyWan": 823,
-   "sellWan": 5639,
+   "sellWan": 5836,
    "broker": "中国中金财富证券"
   },
   "光大证券股份有限公司福州五一北路证券营业部": {
@@ -14116,8 +14116,8 @@
   "万联证券股份有限公司广州农林下路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 916,
+   "activeDays": 6,
+   "buyWan": 1450,
    "sellWan": 4665,
    "broker": "万联证券"
   },
@@ -14380,8 +14380,8 @@
   "大通证券股份有限公司抚顺新华大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 1923,
+   "activeDays": 6,
+   "buyWan": 2116,
    "sellWan": 1633,
    "broker": "大通证券"
   },
@@ -15124,9 +15124,9 @@
   "华西证券股份有限公司成都南一环路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
+   "activeDays": 8,
    "buyWan": 750,
-   "sellWan": 6290,
+   "sellWan": 6436,
    "broker": "华西证券"
   },
   "长江证券股份有限公司枣庄青檀中路证券营业部": {
@@ -15212,9 +15212,9 @@
   "华泰证券股份有限公司南京中山东路华泰证券大厦证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
+   "activeDays": 12,
    "buyWan": 10,
-   "sellWan": 24757,
+   "sellWan": 30048,
    "broker": "华泰证券"
   },
   "广发证券股份有限公司广州洛溪新城证券营业部": {
@@ -15388,8 +15388,8 @@
   "浙商证券股份有限公司温州分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
-   "buyWan": 8043,
+   "activeDays": 18,
+   "buyWan": 8407,
    "sellWan": 5614,
    "broker": "浙商证券"
   },
@@ -15700,9 +15700,9 @@
   "中泰证券股份有限公司烟台正阳路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 850,
-   "sellWan": 7136,
+   "sellWan": 7159,
    "broker": "中泰证券"
   },
   "光大证券股份有限公司宁波镇海城关证券营业部": {
@@ -15820,9 +15820,9 @@
   "财信证券股份有限公司怀化平安路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 0,
-   "sellWan": 3341,
+   "sellWan": 3504,
    "broker": "财信证券"
   },
   "国盛证券有限责任公司上饶赣东北大道证券营业部": {
@@ -15972,9 +15972,9 @@
   "广发证券股份有限公司广州马场路广发证券大厦证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 64,
+   "activeDays": 65,
    "buyWan": 106171,
-   "sellWan": 113454,
+   "sellWan": 115764,
    "broker": "广发证券"
   },
   "大通证券股份有限公司上海尚博路证券营业部": {
@@ -16044,9 +16044,9 @@
   "华泰证券股份有限公司天津白堤路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 22,
+   "activeDays": 23,
    "buyWan": 8981,
-   "sellWan": 9787,
+   "sellWan": 10553,
    "broker": "华泰证券"
   },
   "华泰证券股份有限公司姜堰东大街证券营业部": {
@@ -16076,8 +16076,8 @@
   "国泰海通证券股份有限公司深圳红荔西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 37,
-   "buyWan": 113714,
+   "activeDays": 38,
+   "buyWan": 113833,
    "sellWan": 114989,
    "broker": "国泰海通证券"
   },
@@ -16196,8 +16196,8 @@
   "中银国际证券股份有限公司北京宣外大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
-   "buyWan": 2777,
+   "activeDays": 18,
+   "buyWan": 2831,
    "sellWan": 59520,
    "broker": "中银国际证券"
   },
@@ -16300,8 +16300,8 @@
   "中信证券股份有限公司北京天通苑证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 33,
-   "buyWan": 22801,
+   "activeDays": 34,
+   "buyWan": 22808,
    "sellWan": 26621,
    "broker": "中信证券"
   },
@@ -16636,9 +16636,9 @@
   "财信证券股份有限公司娄底湘中大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 4927,
-   "sellWan": 1849,
+   "activeDays": 9,
+   "buyWan": 5315,
+   "sellWan": 1891,
    "broker": "财信证券"
   },
   "东方证券股份有限公司北京安立路证券营业部": {
@@ -17052,9 +17052,9 @@
   "华鑫证券有限责任公司泉州杏秀路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 12734,
-   "sellWan": 17353,
+   "activeDays": 12,
+   "buyWan": 14251,
+   "sellWan": 19024,
    "broker": "华鑫证券"
   },
   "东北证券股份有限公司珲春证券营业部": {
@@ -17180,9 +17180,9 @@
   "中信证券股份有限公司义乌城中中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 11460,
-   "sellWan": 10620,
+   "sellWan": 11102,
    "broker": "中信证券"
   },
   "兴业证券股份有限公司西安未央路证券营业部": {
@@ -17620,9 +17620,9 @@
   "国都证券股份有限公司北京北三环中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 8035,
-   "sellWan": 8445,
+   "sellWan": 9036,
    "broker": "国都证券"
   },
   "华福证券有限责任公司上海长宁区遵义路证券营业部": {
@@ -17890,8 +17890,8 @@
    "broker": "山西证券"
   },
   "中泰证券股份有限公司苏州分公司": {
-   "cluster": 0,
-   "label": "偶发席位",
+   "cluster": 2,
+   "label": "高频活跃席位",
    "activeDays": 8,
    "buyWan": 3715,
    "sellWan": 4320,
@@ -17916,9 +17916,9 @@
   "华泰证券股份有限公司南京长江路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 21,
-   "buyWan": 11073,
-   "sellWan": 19641,
+   "activeDays": 22,
+   "buyWan": 13849,
+   "sellWan": 24964,
    "broker": "华泰证券"
   },
   "湘财证券股份有限公司株洲泰山路证券营业部": {
@@ -17932,9 +17932,9 @@
   "东吴证券股份有限公司苏州吴中区木渎镇证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
+   "activeDays": 13,
    "buyWan": 11015,
-   "sellWan": 10336,
+   "sellWan": 10372,
    "broker": "东吴证券"
   },
   "万联证券股份有限公司内江兰桂大道证券营业部": {
@@ -18260,8 +18260,8 @@
   "中国银河证券股份有限公司深圳龙华证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 1443,
+   "activeDays": 12,
+   "buyWan": 1547,
    "sellWan": 34262,
    "broker": "中国银河证券"
   },
@@ -18682,10 +18682,10 @@
    "broker": "广发证券"
   },
   "国泰海通证券股份有限公司九江十里大道证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 7,
-   "buyWan": 1331,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 8,
+   "buyWan": 1739,
    "sellWan": 2327,
    "broker": "国泰海通证券"
   },
@@ -18804,9 +18804,9 @@
   "方正证券股份有限公司上海长宁区延安西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 22,
+   "activeDays": 23,
    "buyWan": 10316,
-   "sellWan": 33794,
+   "sellWan": 33866,
    "broker": "方正证券"
   },
   "国新证券股份有限公司北京月坛证券营业部": {
@@ -19092,8 +19092,8 @@
   "招商证券股份有限公司上海黄浦区西藏南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 559,
+   "activeDays": 6,
+   "buyWan": 721,
    "sellWan": 1714,
    "broker": "招商证券"
   },
@@ -19362,11 +19362,11 @@
    "broker": "国投证券"
   },
   "华金证券股份有限公司安徽分公司": {
-   "cluster": 2,
-   "label": "高频活跃席位",
-   "activeDays": 3,
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 4,
    "buyWan": 350,
-   "sellWan": 973,
+   "sellWan": 1165,
    "broker": "华金证券"
   },
   "中银国际证券股份有限公司北京北四环西路证券营业部": {
@@ -19396,9 +19396,9 @@
   "中邮证券有限责任公司云南分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
+   "activeDays": 18,
    "buyWan": 14492,
-   "sellWan": 2719,
+   "sellWan": 3888,
    "broker": "中邮证券"
   },
   "中信建投证券股份有限公司上海中山南二路证券营业部": {
@@ -19668,9 +19668,9 @@
   "平安证券股份有限公司上海巨鹿路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 20,
+   "activeDays": 21,
    "buyWan": 8144,
-   "sellWan": 60512,
+   "sellWan": 60553,
    "broker": "平安证券"
   },
   "招商证券股份有限公司济南经十路证券营业部": {
@@ -19820,9 +19820,9 @@
   "兴业证券股份有限公司济南泺源大街证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 0,
-   "sellWan": 3671,
+   "sellWan": 4101,
    "broker": "兴业证券"
   },
   "国泰海通证券股份有限公司兰州福利西路证券营业部": {
@@ -19836,9 +19836,9 @@
   "华西证券股份有限公司杭州学院路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 18,
+   "activeDays": 19,
    "buyWan": 386,
-   "sellWan": 20415,
+   "sellWan": 21555,
    "broker": "华西证券"
   },
   "光大证券股份有限公司丹阳丹金路证券营业部": {
@@ -19924,9 +19924,9 @@
   "国投证券股份有限公司梅州分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 23,
+   "activeDays": 24,
    "buyWan": 222823,
-   "sellWan": 227380,
+   "sellWan": 227497,
    "broker": "国投证券"
   },
   "中泰证券股份有限公司上海滨江大道证券营业部": {
@@ -20068,8 +20068,8 @@
   "广发证券股份有限公司辽阳民主路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 2,
    "sellWan": 856,
    "broker": "广发证券"
   },
@@ -20084,8 +20084,8 @@
   "平安证券股份有限公司济南解放路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 64,
-   "buyWan": 100042,
+   "activeDays": 65,
+   "buyWan": 103627,
    "sellWan": 54925,
    "broker": "平安证券"
   },
@@ -20364,8 +20364,8 @@
   "国泰海通证券股份有限公司合肥创新大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 14,
-   "buyWan": 9317,
+   "activeDays": 15,
+   "buyWan": 9421,
    "sellWan": 9331,
    "broker": "国泰海通证券"
   },
@@ -20708,9 +20708,9 @@
   "广发证券股份有限公司东莞大朗证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 1144,
-   "sellWan": 1200,
+   "sellWan": 1592,
    "broker": "广发证券"
   },
   "财达证券股份有限公司沧州解放中路证券营业部": {
@@ -20788,9 +20788,9 @@
   "中信建投证券股份有限公司北京京西分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 2643,
-   "sellWan": 34887,
+   "sellWan": 34893,
    "broker": "中信建投证券"
   },
   "中信建投证券股份有限公司泰州海陵南路证券营业部": {
@@ -21148,8 +21148,8 @@
   "招商证券股份有限公司深圳龙岗龙城大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 7924,
+   "activeDays": 12,
+   "buyWan": 8104,
    "sellWan": 7322,
    "broker": "招商证券"
   },
@@ -21194,11 +21194,11 @@
    "broker": "东海证券"
   },
   "第一创业证券股份有限公司深圳车公庙证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
    "buyWan": 407,
-   "sellWan": 310,
+   "sellWan": 369,
    "broker": "第一创业证券"
   },
   "东方证券股份有限公司上海浦东新区川沙路证券营业部": {
@@ -21740,9 +21740,9 @@
   "兴业证券股份有限公司深圳东海国际证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
-   "buyWan": 25604,
-   "sellWan": 62443,
+   "activeDays": 25,
+   "buyWan": 26021,
+   "sellWan": 64375,
    "broker": "兴业证券"
   },
   "华安证券股份有限公司大连解放路证券营业部": {
@@ -21868,9 +21868,9 @@
   "国泰海通证券股份有限公司深圳雅宝路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 13,
+   "activeDays": 14,
    "buyWan": 2936,
-   "sellWan": 2388,
+   "sellWan": 2398,
    "broker": "国泰海通证券"
   },
   "中泰证券股份有限公司菏泽东明五四路证券营业部": {
@@ -21940,8 +21940,8 @@
   "中国银河证券股份有限公司如皋健康路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
-   "buyWan": 11434,
+   "activeDays": 18,
+   "buyWan": 11912,
    "sellWan": 2720,
    "broker": "中国银河证券"
   },
@@ -22092,17 +22092,17 @@
   "国泰海通证券股份有限公司淄博石化证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 0,
-   "sellWan": 1032,
+   "sellWan": 1204,
    "broker": "国泰海通证券"
   },
   "中泰证券股份有限公司淄博临淄大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 14,
+   "activeDays": 15,
    "buyWan": 1454,
-   "sellWan": 2163,
+   "sellWan": 2949,
    "broker": "中泰证券"
   },
   "华泰证券股份有限公司武汉友谊大道证券营业部": {
@@ -22132,8 +22132,8 @@
   "浙商证券股份有限公司杭州江南大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 22,
-   "buyWan": 13534,
+   "activeDays": 23,
+   "buyWan": 13557,
    "sellWan": 33663,
    "broker": "浙商证券"
   },
@@ -22500,9 +22500,9 @@
   "世纪证券有限责任公司江西分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
+   "activeDays": 16,
    "buyWan": 3128,
-   "sellWan": 24190,
+   "sellWan": 24203,
    "broker": "世纪证券"
   },
   "南京证券股份有限公司连云港通灌南路证券营业部": {
@@ -22562,8 +22562,8 @@
    "broker": "兴业证券"
   },
   "中信证券华南股份有限公司广州花都曙光路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
+   "cluster": 2,
+   "label": "高频活跃席位",
    "activeDays": 6,
    "buyWan": 53,
    "sellWan": 8204,
@@ -23396,9 +23396,9 @@
   "国投证券股份有限公司深圳宝安海秀路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 19,
+   "activeDays": 20,
    "buyWan": 7972,
-   "sellWan": 7189,
+   "sellWan": 7263,
    "broker": "国投证券"
   },
   "东莞证券股份有限公司东莞东城分公司": {
@@ -23500,9 +23500,9 @@
   "国泰海通证券股份有限公司福州五一北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
+   "activeDays": 25,
    "buyWan": 15789,
-   "sellWan": 31526,
+   "sellWan": 41130,
    "broker": "国泰海通证券"
   },
   "光大证券股份有限公司金华宾虹路证券营业部": {
@@ -23844,8 +23844,8 @@
   "中信建投证券股份有限公司福清福和路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 37,
-   "buyWan": 122587,
+   "activeDays": 38,
+   "buyWan": 140883,
    "sellWan": 77144,
    "broker": "中信建投证券"
   },
@@ -24068,8 +24068,8 @@
   "华泰证券股份有限公司武汉中北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 5316,
+   "activeDays": 12,
+   "buyWan": 5459,
    "sellWan": 4450,
    "broker": "华泰证券"
   },
@@ -24156,9 +24156,9 @@
   "国泰海通证券股份有限公司泉州云鹿路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 289,
-   "sellWan": 24985,
+   "sellWan": 24996,
    "broker": "国泰海通证券"
   },
   "招商证券股份有限公司乐清旭阳路证券营业部": {
@@ -24212,9 +24212,9 @@
   "长城证券股份有限公司北京崇文门外大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 405,
-   "sellWan": 52883,
+   "activeDays": 9,
+   "buyWan": 1701,
+   "sellWan": 53463,
    "broker": "长城证券"
   },
   "华泰证券股份有限公司吉林市解放东路证券营业部": {
@@ -24372,9 +24372,9 @@
   "中信证券股份有限公司临安万马路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 18,
+   "activeDays": 19,
    "buyWan": 19298,
-   "sellWan": 16960,
+   "sellWan": 17567,
    "broker": "中信证券"
   },
   "中信证券股份有限公司杭州滨盛路证券营业部": {
@@ -24724,9 +24724,9 @@
   "国泰海通证券股份有限公司深圳香蜜湖路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
+   "activeDays": 13,
    "buyWan": 7077,
-   "sellWan": 12618,
+   "sellWan": 12662,
    "broker": "国泰海通证券"
   },
   "华鑫证券有限责任公司西安锦业路证券营业部": {
@@ -24860,8 +24860,8 @@
   "国信证券股份有限公司揭阳建阳路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 1261,
+   "activeDays": 6,
+   "buyWan": 1272,
    "sellWan": 859,
    "broker": "国信证券"
   },
@@ -24948,9 +24948,9 @@
   "东方证券股份有限公司青岛延吉路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 3065,
-   "sellWan": 1783,
+   "sellWan": 2521,
    "broker": "东方证券"
   },
   "中信证券股份有限公司泉州丰泽街证券营业部": {
@@ -25156,8 +25156,8 @@
   "天府证券有限责任公司德阳凉山路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 162,
+   "activeDays": 3,
+   "buyWan": 222,
    "sellWan": 0,
    "broker": "天府证券"
   },
@@ -25500,9 +25500,9 @@
   "国泰海通证券股份有限公司宁波和济街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 14474,
-   "sellWan": 5720,
+   "sellWan": 8501,
    "broker": "国泰海通证券"
   },
   "广发证券股份有限公司沈阳小西路证券营业部": {
@@ -25948,9 +25948,9 @@
   "方正证券股份有限公司浙江分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 16,
+   "activeDays": 17,
    "buyWan": 2334,
-   "sellWan": 23668,
+   "sellWan": 24204,
    "broker": "方正证券"
   },
   "中信证券华南股份有限公司广东分公司": {
@@ -26796,9 +26796,9 @@
   "中国中金财富证券有限公司南京中央路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 2991,
-   "sellWan": 2502,
+   "sellWan": 2719,
    "broker": "中国中金财富证券"
   },
   "南京证券股份有限公司石嘴山富强西路证券营业部": {
@@ -26812,9 +26812,9 @@
   "中国银河证券股份有限公司上海黄浦区蒙自路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
+   "activeDays": 7,
    "buyWan": 1382,
-   "sellWan": 4848,
+   "sellWan": 12364,
    "broker": "中国银河证券"
   },
   "爱建证券有限责任公司海南澄迈分公司": {
@@ -26892,8 +26892,8 @@
   "华泰证券股份有限公司成都天府广场证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 1822,
+   "activeDays": 6,
+   "buyWan": 1827,
    "sellWan": 30030,
    "broker": "华泰证券"
   },
@@ -27892,9 +27892,9 @@
   "国金证券股份有限公司泉州云鹿路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 3372,
-   "sellWan": 5907,
+   "activeDays": 9,
+   "buyWan": 3851,
+   "sellWan": 6440,
    "broker": "国金证券"
   },
   "中邮证券有限责任公司成都高新区证券营业部": {
@@ -27948,9 +27948,9 @@
   "湘财证券股份有限公司北京北四环东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 9972,
-   "sellWan": 12006,
+   "sellWan": 13448,
    "broker": "湘财证券"
   },
   "华创证券有限责任公司北京裕民路证券营业部": {
@@ -27980,8 +27980,8 @@
   "中山证券有限责任公司上海徐汇分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 2318,
+   "activeDays": 9,
+   "buyWan": 3884,
    "sellWan": 8871,
    "broker": "中山证券"
   },
@@ -28516,9 +28516,9 @@
   "兴业证券股份有限公司绍兴分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
+   "activeDays": 8,
    "buyWan": 6964,
-   "sellWan": 3300,
+   "sellWan": 3949,
    "broker": "兴业证券"
   },
   "财通证券股份有限公司诸暨滨江北路证券营业部": {
@@ -28612,8 +28612,8 @@
   "国泰海通证券股份有限公司宜昌沿江大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 36,
-   "buyWan": 1570769,
+   "activeDays": 37,
+   "buyWan": 1571067,
    "sellWan": 1113614,
    "broker": "国泰海通证券"
   },
@@ -28916,9 +28916,9 @@
   "国泰海通证券股份有限公司上海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 178,
-   "buyWan": 3352603,
-   "sellWan": 1907115,
+   "activeDays": 179,
+   "buyWan": 3385694,
+   "sellWan": 1938744,
    "broker": "国泰海通证券"
   },
   "德邦证券股份有限公司丹东锦山大街证券营业部": {
@@ -29052,8 +29052,8 @@
   "东方证券股份有限公司成都万象南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 43,
-   "buyWan": 139578,
+   "activeDays": 44,
+   "buyWan": 141354,
    "sellWan": 47334,
    "broker": "东方证券"
   },
@@ -29292,9 +29292,9 @@
   "广发证券股份有限公司潮州潮州大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
-   "buyWan": 6188,
-   "sellWan": 2808,
+   "activeDays": 10,
+   "buyWan": 10217,
+   "sellWan": 5863,
    "broker": "广发证券"
   },
   "中国中金财富证券有限公司成都一环路北三段万达广场证券营业部": {
@@ -29434,11 +29434,11 @@
    "broker": "中国银河证券"
   },
   "广发证券股份有限公司青岛香港东路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
    "buyWan": 762,
-   "sellWan": 638,
+   "sellWan": 1443,
    "broker": "广发证券"
   },
   "国信证券股份有限公司蓬莱南关路证券营业部": {
@@ -29628,8 +29628,8 @@
   "东亚前海证券有限责任公司浙江第二分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 23,
-   "buyWan": 76881,
+   "activeDays": 24,
+   "buyWan": 81957,
    "sellWan": 71742,
    "broker": "东亚前海证券"
   },
@@ -29652,9 +29652,9 @@
   "长城证券股份有限公司昆明西昌路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 1105,
-   "sellWan": 4083,
+   "sellWan": 4467,
    "broker": "长城证券"
   },
   "中泰证券股份有限公司诸城人民东路证券营业部": {
@@ -29668,9 +29668,9 @@
   "国泰海通证券股份有限公司无锡湖滨路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 38,
-   "buyWan": 188863,
-   "sellWan": 227015,
+   "activeDays": 39,
+   "buyWan": 193904,
+   "sellWan": 231012,
    "broker": "国泰海通证券"
   },
   "华安证券股份有限公司浦江江滨中路证券营业部": {
@@ -29748,8 +29748,8 @@
   "山西证券股份有限公司太原文兴路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
-   "buyWan": 2452,
+   "activeDays": 7,
+   "buyWan": 7866,
    "sellWan": 5101,
    "broker": "山西证券"
   },
@@ -29916,9 +29916,9 @@
   "广发证券股份有限公司上海新松江路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 26,
-   "sellWan": 1778,
+   "sellWan": 1792,
    "broker": "广发证券"
   },
   "平安证券股份有限公司安徽分公司": {
@@ -30418,10 +30418,10 @@
    "broker": "东吴证券"
   },
   "国泰海通证券股份有限公司济南舜耕路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 1461,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
+   "buyWan": 1497,
    "sellWan": 1958,
    "broker": "国泰海通证券"
   },
@@ -30644,9 +30644,9 @@
   "国泰海通证券股份有限公司上海虹口区大连路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 37,
-   "buyWan": 116211,
-   "sellWan": 99352,
+   "activeDays": 38,
+   "buyWan": 142136,
+   "sellWan": 125572,
    "broker": "国泰海通证券"
   },
   "第一创业证券股份有限公司上海浦东新区滨江大道证券营业部": {
@@ -30828,9 +30828,9 @@
   "东北证券股份有限公司四川分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 6069,
-   "sellWan": 3361,
+   "sellWan": 3583,
    "broker": "东北证券"
   },
   "国泰海通证券股份有限公司保定东风东路证券营业部": {
@@ -31052,8 +31052,8 @@
   "财通证券股份有限公司绍兴解放大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 10,
-   "buyWan": 46072,
+   "activeDays": 11,
+   "buyWan": 46340,
    "sellWan": 66816,
    "broker": "财通证券"
   },
@@ -31202,11 +31202,11 @@
    "broker": "财通证券"
   },
   "湘财证券股份有限公司杭州文二西路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 7,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 8,
    "buyWan": 38,
-   "sellWan": 5020,
+   "sellWan": 6490,
    "broker": "湘财证券"
   },
   "广发证券股份有限公司深圳福华一路营业部": {
@@ -32516,9 +32516,9 @@
   "东北证券股份有限公司济南经十东路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 349,
+   "sellWan": 409,
    "broker": "东北证券"
   },
   "兴业证券股份有限公司福州新权路香格里拉证券营业部": {
@@ -32628,9 +32628,9 @@
   "信达证券股份有限公司北京分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
+   "activeDays": 7,
    "buyWan": 4085,
-   "sellWan": 7993,
+   "sellWan": 8169,
    "broker": "信达证券"
   },
   "广发证券股份有限公司深圳金田路证券营业部": {
@@ -32828,8 +32828,8 @@
   "浙商证券股份有限公司深圳前海证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
-   "buyWan": 2601,
+   "activeDays": 8,
+   "buyWan": 3490,
    "sellWan": 5241,
    "broker": "浙商证券"
   },
@@ -33132,9 +33132,9 @@
   "华鑫证券有限责任公司上海徐汇区瑞平路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 165,
-   "buyWan": 802169,
-   "sellWan": 610168,
+   "activeDays": 166,
+   "buyWan": 806195,
+   "sellWan": 610359,
    "broker": "华鑫证券"
   },
   "中信建投证券股份有限公司宁波分公司": {
@@ -33164,9 +33164,9 @@
   "广发证券股份有限公司临沂孝河路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 23,
-   "sellWan": 1124,
+   "sellWan": 1524,
    "broker": "广发证券"
   },
   "天风证券股份有限公司武汉天地证券营业部": {
@@ -33268,9 +33268,9 @@
   "广发证券股份有限公司中山三乡证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 0,
-   "sellWan": 10620,
+   "sellWan": 10658,
    "broker": "广发证券"
   },
   "国泰海通证券股份有限公司北京光华路证券营业部": {
@@ -33332,8 +33332,8 @@
   "中国银河证券股份有限公司上海长宁区定西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 21,
-   "buyWan": 29491,
+   "activeDays": 22,
+   "buyWan": 32460,
    "sellWan": 77178,
    "broker": "中国银河证券"
   },
@@ -33364,8 +33364,8 @@
   "中国银河证券股份有限公司漳州水仙大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
-   "buyWan": 50,
+   "activeDays": 5,
+   "buyWan": 322,
    "sellWan": 5726,
    "broker": "中国银河证券"
   },
@@ -33388,8 +33388,8 @@
   "中泰证券股份有限公司济南纬二路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 15,
-   "buyWan": 2061,
+   "activeDays": 16,
+   "buyWan": 3612,
    "sellWan": 55633,
    "broker": "中泰证券"
   },
@@ -33404,8 +33404,8 @@
   "中国银河证券股份有限公司佛山顺德大良证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 10,
-   "buyWan": 2605,
+   "activeDays": 11,
+   "buyWan": 2929,
    "sellWan": 8664,
    "broker": "中国银河证券"
   },
@@ -33444,9 +33444,9 @@
   "中信建投证券股份有限公司北京酒仙桥路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
+   "activeDays": 9,
    "buyWan": 1625,
-   "sellWan": 36331,
+   "sellWan": 36404,
    "broker": "中信建投证券"
   },
   "光大证券股份有限公司内江公园街营业部": {
@@ -34036,9 +34036,9 @@
   "华泰证券股份有限公司苏州竹园路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 12225,
-   "sellWan": 12909,
+   "sellWan": 13048,
    "broker": "华泰证券"
   },
   "光大证券股份有限公司重庆大坪正街证券营业部": {
@@ -34164,9 +34164,9 @@
   "申万宏源证券有限公司上海崇明区川心街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
+   "activeDays": 13,
    "buyWan": 0,
-   "sellWan": 22088,
+   "sellWan": 22602,
    "broker": "申万宏源证券"
   },
   "国泰海通证券股份有限公司南昌站前路营业部": {
@@ -34212,9 +34212,9 @@
   "中信证券股份有限公司南京云锦路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 10,
+   "activeDays": 11,
    "buyWan": 7385,
-   "sellWan": 31881,
+   "sellWan": 32795,
    "broker": "中信证券"
   },
   "德邦证券股份有限公司台州玉兰路证券营业部": {
@@ -34604,9 +34604,9 @@
   "东兴证券股份有限公司莆田梅园东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 294,
-   "sellWan": 623,
+   "sellWan": 636,
    "broker": "东兴证券"
   },
   "华泰证券股份有限公司溧阳南大街证券营业部": {
@@ -34652,9 +34652,9 @@
   "申万宏源证券有限公司上海徐汇区凯旋路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 269,
-   "sellWan": 532,
+   "sellWan": 765,
    "broker": "申万宏源证券"
   },
   "方正证券股份有限公司株洲新华西路证券营业部": {
@@ -35404,8 +35404,8 @@
   "方正证券股份有限公司北京丰台西局欣园证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 3,
-   "buyWan": 468,
+   "activeDays": 4,
+   "buyWan": 472,
    "sellWan": 1345,
    "broker": "方正证券"
   },
@@ -35468,8 +35468,8 @@
   "国泰海通证券股份有限公司青岛福州南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 3829,
+   "activeDays": 12,
+   "buyWan": 3901,
    "sellWan": 630,
    "broker": "国泰海通证券"
   },
@@ -35532,9 +35532,9 @@
   "国盛证券股份有限公司宁波桑田路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 154,
+   "activeDays": 155,
    "buyWan": 1136348,
-   "sellWan": 923980,
+   "sellWan": 930120,
    "broker": "国盛证券"
   },
   "中国银河证券股份有限公司深圳分公司": {
@@ -35596,16 +35596,16 @@
   "民生证券股份有限公司南阳仲景南路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 485,
-   "sellWan": 0,
+   "sellWan": 7,
    "broker": "民生证券"
   },
   "华金证券股份有限公司青岛分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 2958,
+   "activeDays": 12,
+   "buyWan": 3534,
    "sellWan": 1805,
    "broker": "华金证券"
   },
@@ -35794,10 +35794,10 @@
    "broker": "国盛证券"
   },
   "广发证券股份有限公司惠州文昌一路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 31,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
+   "buyWan": 69,
    "sellWan": 2060,
    "broker": "广发证券"
   },
@@ -36676,8 +36676,8 @@
   "国投证券股份有限公司南昌阳明东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 3,
-   "buyWan": 99,
+   "activeDays": 4,
+   "buyWan": 186,
    "sellWan": 3287,
    "broker": "国投证券"
   },
@@ -37036,8 +37036,8 @@
   "中信证券华南股份有限公司广州天河北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
-   "buyWan": 1007,
+   "activeDays": 12,
+   "buyWan": 1015,
    "sellWan": 35625,
    "broker": "中信证券华南"
   },
@@ -38236,9 +38236,9 @@
   "开源证券股份有限公司杭州婺江路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
+   "activeDays": 7,
    "buyWan": 15,
-   "sellWan": 158,
+   "sellWan": 246,
    "broker": "开源证券"
   },
   "国元证券股份有限公司江阴滨江东路证券营业部": {
@@ -38836,9 +38836,9 @@
   "国泰海通证券股份有限公司北京安贞门证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 39,
-   "buyWan": 643816,
-   "sellWan": 417445,
+   "activeDays": 40,
+   "buyWan": 691574,
+   "sellWan": 448821,
    "broker": "国泰海通证券"
   },
   "中国中金财富证券有限公司肥东公园路证券营业部": {
@@ -39076,8 +39076,8 @@
   "国泰海通证券股份有限公司重庆民生路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 24,
-   "buyWan": 63467,
+   "activeDays": 25,
+   "buyWan": 66771,
    "sellWan": 27194,
    "broker": "国泰海通证券"
   },
@@ -39540,8 +39540,8 @@
   "国信证券股份有限公司新疆分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 3,
-   "buyWan": 400,
+   "activeDays": 4,
+   "buyWan": 518,
    "sellWan": 926,
    "broker": "国信证券"
   },
@@ -40420,9 +40420,9 @@
   "申万宏源证券有限公司宁波泰康中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 776,
-   "sellWan": 2324,
+   "sellWan": 2376,
    "broker": "申万宏源证券"
   },
   "南京证券股份有限公司上海西藏南路证券营业部": {
@@ -41204,9 +41204,9 @@
   "爱建证券有限责任公司宁波槐树路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 25,
-   "sellWan": 530,
+   "sellWan": 591,
    "broker": "爱建证券"
   },
   "中国中金财富证券有限公司成都滨江东路证券营业部": {
@@ -41292,8 +41292,8 @@
   "中信证券股份有限公司北京中关村证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 44,
-   "buyWan": 92544,
+   "activeDays": 45,
+   "buyWan": 94057,
    "sellWan": 53840,
    "broker": "中信证券"
   },
@@ -41484,9 +41484,9 @@
   "国盛证券股份有限公司南昌金融大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 16,
+   "activeDays": 17,
    "buyWan": 38408,
-   "sellWan": 35946,
+   "sellWan": 37396,
    "broker": "国盛证券"
   },
   "国盛证券股份有限公司萍乡分公司": {
@@ -41588,9 +41588,9 @@
   "兴业证券股份有限公司南京中央路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 656,
-   "sellWan": 47439,
+   "sellWan": 47817,
    "broker": "兴业证券"
   },
   "中信建投证券股份有限公司连云港龙河南路证券营业部": {
@@ -42668,9 +42668,9 @@
   "长城证券股份有限公司广州天河北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
+   "activeDays": 6,
    "buyWan": 1153,
-   "sellWan": 3436,
+   "sellWan": 3896,
    "broker": "长城证券"
   },
   "国联民生证券股份有限公司苏州三香路证券营业部": {
@@ -43204,9 +43204,9 @@
   "东方财富证券股份有限公司日喀则山东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 11,
+   "activeDays": 12,
    "buyWan": 1261,
-   "sellWan": 579,
+   "sellWan": 816,
    "broker": "东方财富证券"
   },
   "长城证券股份有限公司石家庄红旗大街证券营业部": {
@@ -43380,9 +43380,9 @@
   "中国银河证券股份有限公司青田临江东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 54,
+   "activeDays": 55,
    "buyWan": 22147,
-   "sellWan": 45037,
+   "sellWan": 47033,
    "broker": "中国银河证券"
   },
   "中信建投证券股份有限公司北京通州通朝大街证券营业部": {
@@ -43884,8 +43884,8 @@
   "国泰海通证券股份有限公司杭州文一西路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 17,
-   "buyWan": 48824,
+   "activeDays": 18,
+   "buyWan": 52684,
    "sellWan": 21860,
    "broker": "国泰海通证券"
   },
@@ -44162,11 +44162,11 @@
    "broker": "山西证券"
   },
   "金融街证券股份有限公司上海虹口区飞虹路证券营业部": {
-   "cluster": 1,
-   "label": "偶发席位",
-   "activeDays": 5,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 6,
    "buyWan": 11,
-   "sellWan": 8596,
+   "sellWan": 8826,
    "broker": "金融街证券"
   },
   "广发证券股份有限公司东营北一路证券营业部": {
@@ -44364,9 +44364,9 @@
   "中信建投证券股份有限公司杭州萧山市心中路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
+   "activeDays": 7,
    "buyWan": 5860,
-   "sellWan": 28632,
+   "sellWan": 29528,
    "broker": "中信建投证券"
   },
   "中泰证券股份有限公司枣庄林运路证券营业部": {
@@ -44844,9 +44844,9 @@
   "中泰证券股份有限公司济南解放路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 234,
+   "sellWan": 470,
    "broker": "中泰证券"
   },
   "国盛证券股份有限公司南昌阳明东路证券营业部": {
@@ -45140,9 +45140,9 @@
   "长城证券股份有限公司黄石华新路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 310,
-   "sellWan": 1650,
+   "sellWan": 1929,
    "broker": "长城证券"
   },
   "世纪证券有限责任公司吉安吉州大道证券营业部": {
@@ -45316,8 +45316,8 @@
   "兴业证券股份有限公司福州温泉路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 14,
-   "buyWan": 3406,
+   "activeDays": 15,
+   "buyWan": 3598,
    "sellWan": 2746,
    "broker": "兴业证券"
   },
@@ -45964,8 +45964,8 @@
   "中国中金财富证券有限公司宜兴阳羡东路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
-   "buyWan": 302,
+   "activeDays": 5,
+   "buyWan": 746,
    "sellWan": 7341,
    "broker": "中国中金财富证券"
   },
@@ -46484,8 +46484,8 @@
   "中国中金财富证券有限公司湖南分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 39,
-   "buyWan": 122640,
+   "activeDays": 40,
+   "buyWan": 125856,
    "sellWan": 200328,
    "broker": "中国中金财富证券"
   },
@@ -47396,9 +47396,9 @@
   "五矿证券有限公司杭州中山北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 22,
+   "activeDays": 23,
    "buyWan": 8060,
-   "sellWan": 10610,
+   "sellWan": 11932,
    "broker": "五矿证券"
   },
   "东海证券股份有限公司洛阳九都东路证券营业部": {
@@ -47596,8 +47596,8 @@
   "信达证券股份有限公司阜新解放大街证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 34,
+   "activeDays": 2,
+   "buyWan": 68,
    "sellWan": 0,
    "broker": "信达证券"
   },
@@ -47940,9 +47940,9 @@
   "上海证券有限责任公司苏南分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 27,
+   "activeDays": 28,
    "buyWan": 10173,
-   "sellWan": 16521,
+   "sellWan": 16763,
    "broker": "上海证券"
   },
   "长江证券股份有限公司北京国贸证券营业部": {
@@ -49052,9 +49052,9 @@
   "长城证券股份有限公司北京知春路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 7,
+   "activeDays": 8,
    "buyWan": 4496,
-   "sellWan": 5645,
+   "sellWan": 6034,
    "broker": "长城证券"
   },
   "东方证券股份有限公司湖南分公司": {
@@ -49458,10 +49458,10 @@
    "broker": "国泰海通证券"
   },
   "申港证券股份有限公司江苏分公司": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 722,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
+   "buyWan": 776,
    "sellWan": 2511,
    "broker": "申港证券"
   },
@@ -49516,8 +49516,8 @@
   "方正证券股份有限公司温岭阳光大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 8,
-   "buyWan": 2069,
+   "activeDays": 9,
+   "buyWan": 2081,
    "sellWan": 6120,
    "broker": "方正证券"
   },
@@ -49796,8 +49796,8 @@
   "国投证券股份有限公司广州沙太南路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 1439,
+   "activeDays": 3,
+   "buyWan": 1529,
    "sellWan": 8174,
    "broker": "国投证券"
   },
@@ -50308,9 +50308,9 @@
   "中信建投证券股份有限公司锦州解放路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 11,
-   "sellWan": 274,
+   "sellWan": 707,
    "broker": "中信建投证券"
   },
   "中航证券有限公司中原营业部": {
@@ -50620,8 +50620,8 @@
   "中国银河证券股份有限公司上海静安区安业路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
-   "buyWan": 6220,
+   "activeDays": 13,
+   "buyWan": 6260,
    "sellWan": 4103,
    "broker": "中国银河证券"
   },
@@ -50802,10 +50802,10 @@
    "broker": "华泰证券"
   },
   "光大证券股份有限公司东莞石龙裕兴路证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 4,
-   "buyWan": 1160,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 5,
+   "buyWan": 1162,
    "sellWan": 1998,
    "broker": "光大证券"
   },
@@ -51210,10 +51210,10 @@
    "broker": "申万宏源证券"
   },
   "广发证券股份有限公司韶关曲江证券营业部": {
-   "cluster": 1,
+   "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 150,
    "sellWan": 1798,
    "broker": "广发证券"
   },
@@ -51436,9 +51436,9 @@
   "国信证券股份有限公司深圳后海分公司": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 9,
+   "activeDays": 10,
    "buyWan": 1936,
-   "sellWan": 11720,
+   "sellWan": 11755,
    "broker": "国信证券"
   },
   "中原证券股份有限公司沁阳建设北路证券营业部": {
@@ -52292,9 +52292,9 @@
   "财达证券股份有限公司保定莲池北大街证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 28,
-   "sellWan": 57,
+   "sellWan": 407,
    "broker": "财达证券"
   },
   "中国银河证券股份有限公司莆田幸福路证券营业部": {
@@ -53348,8 +53348,8 @@
   "华泰证券股份有限公司福州五一北路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
-   "buyWan": 228,
+   "activeDays": 7,
+   "buyWan": 236,
    "sellWan": 34,
    "broker": "华泰证券"
   },
@@ -54226,11 +54226,11 @@
    "broker": "开源证券"
   },
   "西南证券股份有限公司陕西分公司": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
    "buyWan": 610,
-   "sellWan": 149,
+   "sellWan": 2503,
    "broker": "西南证券"
   },
   "金元证券股份有限公司天津分公司": {
@@ -55468,8 +55468,8 @@
   "中泰证券股份有限公司上海分公司": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 2588,
+   "activeDays": 3,
+   "buyWan": 3837,
    "sellWan": 1170,
    "broker": "中泰证券"
   },
@@ -55596,9 +55596,9 @@
   "申万宏源证券有限公司广州解放南路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 379,
+   "sellWan": 393,
    "broker": "申万宏源证券"
   },
   "金融街证券股份有限公司长春解放大路证券营业部": {
@@ -56020,8 +56020,8 @@
   "广发证券股份有限公司廊坊裕华路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 3,
-   "buyWan": 0,
+   "activeDays": 4,
+   "buyWan": 10,
    "sellWan": 830,
    "broker": "广发证券"
   },
@@ -57578,10 +57578,10 @@
    "broker": "中信建投证券"
   },
   "国泰海通证券股份有限公司上海福山路营业部": {
-   "cluster": 1,
+   "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 0,
+   "activeDays": 3,
+   "buyWan": 244,
    "sellWan": 2654,
    "broker": "国泰海通证券"
   },
@@ -57684,8 +57684,8 @@
   "国泰海通证券股份有限公司杭州滨江阡陌路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 7,
    "sellWan": 14366,
    "broker": "国泰海通证券"
   },
@@ -58212,8 +58212,8 @@
   "中信建投证券股份有限公司上海徐汇区中山南二路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 14,
-   "buyWan": 36075,
+   "activeDays": 15,
+   "buyWan": 36201,
    "sellWan": 31149,
    "broker": "中信建投证券"
   },
@@ -58396,8 +58396,8 @@
   "英大证券有限责任公司深圳泰然七路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 321,
+   "activeDays": 2,
+   "buyWan": 326,
    "sellWan": 0,
    "broker": "英大证券"
   },
@@ -58460,8 +58460,8 @@
   "平安证券股份有限公司绍兴解放大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 64,
-   "buyWan": 218912,
+   "activeDays": 65,
+   "buyWan": 222634,
    "sellWan": 114633,
    "broker": "平安证券"
   },
@@ -59012,8 +59012,8 @@
   "华安证券股份有限公司合肥大通路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 5,
    "sellWan": 1041,
    "broker": "华安证券"
   },
@@ -59836,9 +59836,9 @@
   "东北证券股份有限公司长春前进大街证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 1177,
+   "sellWan": 1781,
    "broker": "东北证券"
   },
   "广发证券股份有限公司扬州国展路证券营业部": {
@@ -60148,9 +60148,9 @@
   "中泰证券股份有限公司青岛正阳路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 415,
+   "sellWan": 525,
    "broker": "中泰证券"
   },
   "国泰海通证券股份有限公司浙江宁波解放北路营业部": {
@@ -60164,8 +60164,8 @@
   "国泰海通证券股份有限公司连云港巨龙南路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 51,
-   "buyWan": 402290,
+   "activeDays": 52,
+   "buyWan": 408613,
    "sellWan": 199059,
    "broker": "国泰海通证券"
   },
@@ -60292,9 +60292,9 @@
   "长江证券股份有限公司上海浦东新区东明路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 6,
+   "activeDays": 7,
    "buyWan": 7115,
-   "sellWan": 437,
+   "sellWan": 2767,
    "broker": "长江证券"
   },
   "申万宏源证券有限公司南阳新华西路证券营业部": {
@@ -60804,9 +60804,9 @@
   "中信证券股份有限公司榆林证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 2190,
+   "sellWan": 2213,
    "broker": "中信证券"
   },
   "华福证券有限责任公司天津分公司": {
@@ -61020,9 +61020,9 @@
   "国投证券股份有限公司揭阳临江北路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 4,
+   "activeDays": 5,
    "buyWan": 0,
-   "sellWan": 3387,
+   "sellWan": 6232,
    "broker": "国投证券"
   },
   "南京证券股份有限公司常州太湖东路证券营业部": {
@@ -61132,9 +61132,9 @@
   "国泰海通证券股份有限公司成都天府大道证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 49,
-   "buyWan": 695278,
-   "sellWan": 509952,
+   "activeDays": 50,
+   "buyWan": 715207,
+   "sellWan": 534564,
    "broker": "国泰海通证券"
   },
   "中国银河证券股份有限公司银川北京中路证券营业部": {
@@ -61266,10 +61266,10 @@
    "broker": "国泰海通证券"
   },
   "国泰海通证券股份有限公司金华回溪街证券营业部": {
-   "cluster": 0,
-   "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 1287,
+   "cluster": 2,
+   "label": "高频活跃席位",
+   "activeDays": 3,
+   "buyWan": 2871,
    "sellWan": 1097,
    "broker": "国泰海通证券"
   },
@@ -61308,8 +61308,8 @@
   "方正证券股份有限公司北京平安大街证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 2675,
+   "activeDays": 6,
+   "buyWan": 2784,
    "sellWan": 1805,
    "broker": "方正证券"
   },
@@ -61812,17 +61812,17 @@
   "国泰海通证券股份有限公司长宁区江苏路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 55,
+   "activeDays": 56,
    "buyWan": 883420,
-   "sellWan": 739916,
+   "sellWan": 748509,
    "broker": "国泰海通证券"
   },
   "国投证券股份有限公司韶关分公司": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 0,
-   "sellWan": 626,
+   "sellWan": 674,
    "broker": "国投证券"
   },
   "万和证券股份有限公司江西分公司": {
@@ -62164,8 +62164,8 @@
   "中信证券股份有限公司上海闵行区万源路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 5,
-   "buyWan": 26918,
+   "activeDays": 6,
+   "buyWan": 28307,
    "sellWan": 849,
    "broker": "中信证券"
   },
@@ -62188,9 +62188,9 @@
   "广发证券股份有限公司上海杨浦区国顺东路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 10,
-   "sellWan": 11,
+   "sellWan": 531,
    "broker": "广发证券"
   },
   "财信证券股份有限公司长沙宁乡花明北路证券营业部": {
@@ -63036,8 +63036,8 @@
   "财通证券股份有限公司佛山国泰南路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 2425,
+   "activeDays": 2,
+   "buyWan": 2508,
    "sellWan": 0,
    "broker": "财通证券"
   },
@@ -63404,9 +63404,9 @@
   "万联证券股份有限公司广州增城新耀南路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 0,
-   "sellWan": 386,
+   "sellWan": 1732,
    "broker": "万联证券"
   },
   "天风证券股份有限公司江阴人民东路证券营业部": {
@@ -63588,8 +63588,8 @@
   "西南证券股份有限公司浏阳环府路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
-   "buyWan": 87,
+   "activeDays": 3,
+   "buyWan": 185,
    "sellWan": 362,
    "broker": "西南证券"
   },
@@ -63884,9 +63884,9 @@
   "华泰证券股份有限公司苏州东太湖大道证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 3,
+   "activeDays": 4,
    "buyWan": 61,
-   "sellWan": 2790,
+   "sellWan": 3680,
    "broker": "华泰证券"
   },
   "国信证券股份有限公司南京天印大道证券营业部": {
@@ -65660,17 +65660,17 @@
   "华泰证券股份有限公司上海静安区武定路证券营业部": {
    "cluster": 2,
    "label": "高频活跃席位",
-   "activeDays": 12,
-   "buyWan": 6101,
+   "activeDays": 13,
+   "buyWan": 6576,
    "sellWan": 8505,
    "broker": "华泰证券"
   },
   "民生证券股份有限公司杭州文晖路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 299,
+   "sellWan": 586,
    "broker": "民生证券"
   },
   "中信建投证券股份有限公司孝感乾坤大道证券营业部": {
@@ -66028,9 +66028,9 @@
   "国泰海通证券股份有限公司大庆建设路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 36,
-   "sellWan": 0,
+   "sellWan": 300,
    "broker": "国泰海通证券"
   },
   "国泰海通证券股份有限公司宣城敬亭路证券营业部": {
@@ -66676,9 +66676,9 @@
   "财通证券股份有限公司舟山分公司": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 2,
+   "activeDays": 3,
    "buyWan": 1234,
-   "sellWan": 520,
+   "sellWan": 1348,
    "broker": "财通证券"
   },
   "东方证券股份有限公司江门迎宾大道中证券营业部": {
@@ -66804,9 +66804,9 @@
   "国元证券股份有限公司福建分公司": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 113,
+   "sellWan": 218,
    "broker": "国元证券"
   },
   "华西证券股份有限公司资阳安岳县柠都大道证券营业部": {
@@ -66890,10 +66890,10 @@
    "broker": "广发证券"
   },
   "国泰海通证券股份有限公司湛江人民大道证券营业部": {
-   "cluster": 1,
+   "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 4685,
    "sellWan": 4082,
    "broker": "国泰海通证券"
   },
@@ -66916,17 +66916,17 @@
   "国元证券股份有限公司南京建邺路证券营业部": {
    "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 47,
+   "activeDays": 2,
+   "buyWan": 94,
    "sellWan": 0,
    "broker": "国元证券"
   },
   "长江证券股份有限公司淄博联通路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 20,
+   "sellWan": 40,
    "broker": "长江证券"
   },
   "中原证券股份有限公司张家港建农路证券营业部": {
@@ -66938,19 +66938,19 @@
    "broker": "中原证券"
   },
   "光大证券股份有限公司上海市长宁区凯旋路证券营业部": {
-   "cluster": 1,
+   "cluster": 0,
    "label": "偶发席位",
-   "activeDays": 1,
-   "buyWan": 0,
+   "activeDays": 2,
+   "buyWan": 165,
    "sellWan": 439,
    "broker": "光大证券"
   },
   "方正证券股份有限公司贵阳金阳北路证券营业部": {
    "cluster": 1,
    "label": "偶发席位",
-   "activeDays": 1,
+   "activeDays": 2,
    "buyWan": 0,
-   "sellWan": 3108,
+   "sellWan": 7866,
    "broker": "方正证券"
   },
   "民生证券股份有限公司苏州苏绣路证券营业部": {
@@ -67008,6 +67008,214 @@
    "buyWan": 75,
    "sellWan": 0,
    "broker": "东吴证券"
+  },
+  "江海证券有限公司哈尔滨珠江路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 6,
+   "broker": "江海证券"
+  },
+  "南京证券股份有限公司上海浦东新区灵山路证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 158,
+   "sellWan": 0,
+   "broker": "南京证券"
+  },
+  "国融证券股份有限公司霍林郭勒中心路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 185,
+   "broker": "国融证券"
+  },
+  "东方财富证券股份有限公司西藏分公司": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 338,
+   "broker": "东方财富证券"
+  },
+  "大通证券股份有限公司大连昆明街证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 430,
+   "sellWan": 0,
+   "broker": "大通证券"
+  },
+  "金融街证券股份有限公司绍兴胜利路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 78,
+   "broker": "金融街证券"
+  },
+  "国泰海通证券股份有限公司重庆江北嘴证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 17,
+   "sellWan": 0,
+   "broker": "国泰海通证券"
+  },
+  "光大证券股份有限公司上海长宁区仙霞路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 10,
+   "broker": "光大证券"
+  },
+  "国投证券股份有限公司枣庄青檀中路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 5,
+   "broker": "国投证券"
+  },
+  "南京证券股份有限公司中卫证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 7,
+   "broker": "南京证券"
+  },
+  "诚通证券股份有限公司开封西门大街证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 228,
+   "broker": "诚通证券"
+  },
+  "国泰海通证券股份有限公司龙岩龙岩大道证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 293,
+   "broker": "国泰海通证券"
+  },
+  "华福证券股份有限公司绍兴上虞市民大道证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 295,
+   "sellWan": 0,
+   "broker": "华福证券"
+  },
+  "中国银河证券股份有限公司厦门滨海西大道证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 251,
+   "sellWan": 0,
+   "broker": "中国银河证券"
+  },
+  "华龙证券股份有限公司平凉西大街证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 62,
+   "broker": "华龙证券"
+  },
+  "万联证券股份有限公司韶关群康路证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 978,
+   "sellWan": 0,
+   "broker": "万联证券"
+  },
+  "天风证券股份有限公司杭州环城北路营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 1000,
+   "broker": "天风证券"
+  },
+  "东兴证券股份有限公司厦门鹭江道证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 30,
+   "sellWan": 0,
+   "broker": "东兴证券"
+  },
+  "国泰海通证券股份有限公司北京密云鼓楼东大街证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 55,
+   "sellWan": 0,
+   "broker": "国泰海通证券"
+  },
+  "东吴证券股份有限公司苏州通园路证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 48,
+   "sellWan": 0,
+   "broker": "东吴证券"
+  },
+  "国泰海通证券股份有限公司凯里北京西路证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 43,
+   "broker": "国泰海通证券"
+  },
+  "申万宏源证券有限公司内蒙古分公司": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 86,
+   "broker": "申万宏源证券"
+  },
+  "国盛证券股份有限公司湖北分公司": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 50,
+   "broker": "国盛证券"
+  },
+  "申万宏源证券有限公司云南分公司": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 388,
+   "broker": "申万宏源证券"
+  },
+  "国泰海通证券股份有限公司昆明东风西路证券营业部": {
+   "cluster": 0,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 730,
+   "sellWan": 0,
+   "broker": "国泰海通证券"
+  },
+  "华鑫证券有限责任公司榆林榆溪大道证券营业部": {
+   "cluster": 1,
+   "label": "偶发席位",
+   "activeDays": 1,
+   "buyWan": 0,
+   "sellWan": 883,
+   "broker": "华鑫证券"
   }
  }
 }
