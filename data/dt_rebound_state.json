@@ -10,7 +10,7 @@
    }
   },
   "600467": {
-   "pos": "red",
+   "pos": "lifted",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -64,12 +64,12 @@
    }
   },
   "603370": {
-   "pos": "sealed",
+   "pos": "red",
    "counts": {
     "lift": 0,
     "red": 1,
     "seal": 1,
-    "dtBreak": 0
+    "dtBreak": 1
    }
   },
   "603458": {
@@ -91,7 +91,7 @@
    }
   },
   "603955": {
-   "pos": "red",
+   "pos": "lifted",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -118,10 +118,10 @@
    }
   },
   "605255": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 1,
-    "red": 0,
+    "red": 1,
     "seal": 0,
     "dtBreak": 0
    }
@@ -226,7 +226,7 @@
    }
   },
   "002119": {
-   "pos": "red",
+   "pos": "lifted",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -316,7 +316,7 @@
    }
   },
   "002969": {
-   "pos": "lifted",
+   "pos": "dt",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -325,7 +325,7 @@
    }
   },
   "002889": {
-   "pos": "lifted",
+   "pos": "dt",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -406,6 +406,6 @@
    }
   }
  },
- "notified": 21,
+ "notified": 23,
  "date": "2026-12-29"
 }
