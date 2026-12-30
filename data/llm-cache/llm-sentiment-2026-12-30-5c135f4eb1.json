@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-30",
+ "hash": "5c135f4eb1",
+ "cachedAt": "2026-12-30T13:03:30.313Z",
+ "parsed": {
+  "sentiment": -0.5,
+  "confidence": 0.8,
+  "reason": "市场涨停家数少于跌停家数，炸板率较高，亏钱效应显著，强势股多为超跌修复或重组概念，整体市场情绪偏负面。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "多家公司",
+    "tone": "negative",
+    "note": "亏钱效应显著，追高者受损，业绩预告可能为市场带来不确定性"
+   },
+   {
+    "type": "高管变动",
+    "target": "多家公司",
+    "tone": "neutral",
+    "note": "高管变动对市场情绪影响有限"
+   },
+   {
+    "type": "减持",
+    "target": "多家公司",
+    "tone": "negative",
+    "note": "减持可能引发市场对股票价值的担忧"
+   },
+   {
+    "type": "政策",
+    "target": "无具体政策",
+    "tone": "neutral",
+    "note": "缺乏具体政策影响，市场情绪受其他因素影响较大"
+   },
+   {
+    "type": "行业催化",
+    "target": "冶金装备，海外拓展等新晋题材",
+    "tone": "positive",
+    "note": "新题材的涌现可能吸引资金关注，但需关注持续性"
+   },
+   {
+    "type": "强势股诱因",
+    "target": "天普股份，ST华谊等",
+    "tone": "positive",
+    "note": "部分强势股的上涨可能带动相关板块，但需注意风险"
+   },
+   {
+    "type": "退潮题材",
+    "target": "液冷，算力服务等退潮题材",
+    "tone": "negative",
+    "note": "退潮题材可能引发市场对相关板块的担忧"
+   },
+   {
+    "type": "连板失败",
+    "target": "高位板晋级失败股",
+    "tone": "negative",
+    "note": "高位板晋级失败可能引发市场对追高行为的担忧"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

@@ -2,67 +2,67 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-30",
- "generatedAt": "2026-12-30T18:33:54.864+08:00",
+ "generatedAt": "2026-12-30T21:03:30.314+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "sentiment": -0.5,
  "confidence": 0.8,
- "reason": "市场整体亏钱效应显著，涨停数量少于跌停，炸板率高，强势股多为超跌修复或重组概念，市场情绪偏负面。",
+ "reason": "市场涨停家数少于跌停家数，炸板率较高，亏钱效应显著，强势股多为超跌修复或重组概念，整体市场情绪偏负面。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "天普股份",
-   "tone": "positive",
-   "note": "超跌修复，澄清无人工智能业务，汽车胶管业务表现良好。"
+   "target": "多家公司",
+   "tone": "negative",
+   "note": "亏钱效应显著，追高者受损，业绩预告可能为市场带来不确定性"
   },
   {
    "type": "高管变动",
-   "target": "ST华谊",
-   "tone": "positive",
-   "note": "财务投资人介入，预重整，AI电影概念助力股价上涨。"
+   "target": "多家公司",
+   "tone": "neutral",
+   "note": "高管变动对市场情绪影响有限"
+  },
+  {
+   "type": "减持",
+   "target": "多家公司",
+   "tone": "negative",
+   "note": "减持可能引发市场对股票价值的担忧"
+  },
+  {
+   "type": "政策",
+   "target": "无具体政策",
+   "tone": "neutral",
+   "note": "缺乏具体政策影响，市场情绪受其他因素影响较大"
   },
   {
    "type": "行业催化",
-   "target": "*ST航图",
+   "target": "冶金装备，海外拓展等新晋题材",
    "tone": "positive",
-   "note": "退市博弈，卫星遥感，华为昇腾概念带动股价。"
+   "note": "新题材的涌现可能吸引资金关注，但需关注持续性"
   },
   {
-   "type": "行业催化",
-   "target": "横店影视",
+   "type": "强势股诱因",
+   "target": "天普股份，ST华谊等",
    "tone": "positive",
-   "note": "AI短剧，IP全链路，影视院线概念推动股价上涨。"
+   "note": "部分强势股的上涨可能带动相关板块，但需注意风险"
   },
   {
-   "type": "行业催化",
-   "target": "国城矿业",
-   "tone": "positive",
-   "note": "收购国城锂业股权，钼矿扩能，碳酸锂价格上涨。"
+   "type": "退潮题材",
+   "target": "液冷，算力服务等退潮题材",
+   "tone": "negative",
+   "note": "退潮题材可能引发市场对相关板块的担忧"
   },
   {
-   "type": "行业催化",
-   "target": "深华发A",
-   "tone": "positive",
-   "note": "深圳旧改，液晶专显，物业租赁概念助力股价。"
-  },
-  {
-   "type": "行业催化",
-   "target": "恩捷股份",
-   "tone": "positive",
-   "note": "锂电池隔膜，固态电池材料，隔膜盈利修复。"
-  },
-  {
-   "type": "行业催化",
-   "target": "章源钨业",
-   "tone": "positive",
-   "note": "钨全产业链，淘锡坑钨矿改扩建，控股股东终止减持。"
+   "type": "连板失败",
+   "target": "高位板晋级失败股",
+   "tone": "negative",
+   "note": "高位板晋级失败可能引发市场对追高行为的担忧"
   }
  ],
  "inputDigest": {
   "themes": 56,
   "hotListed": 15,
   "ztCount": 41,
-  "emotionValue": 51.1,
+  "emotionValue": 49,
   "painVerdict": "亏钱效应显著（昨涨停今日翻绿 65%、高位板晋级失败 86%，追高者整体受损）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

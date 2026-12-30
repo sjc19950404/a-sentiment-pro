@@ -1,0 +1,769 @@
+{
+ "kind": "llm-cache",
+ "name": "macro-sector",
+ "asOfDate": "2026-12-30",
+ "hash": "f03bc4a1a2",
+ "cachedAt": "2026-12-30T13:06:05.210Z",
+ "events": [
+  {
+   "headline": "OpenAI董事会主席：AI可能取代销售开发人员",
+   "date": "2026-12-30",
+   "sectors": [
+    "AI",
+    "算力",
+    "软件"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI技术发展，相关行业受益"
+  },
+  {
+   "headline": "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行",
+    "网络安全"
+   ],
+   "direction": "negative",
+   "intensity": 0.7,
+   "reason": "网络安全事件增加，相关板块受影响"
+  },
+  {
+   "headline": "古驰高管称客户被“宰”、像“奶牛”一样被挤奶",
+   "date": "2026-12-30",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "奢侈品行业内部问题，对A股影响有限"
+  },
+  {
+   "headline": "永信至诚董事长被留置",
+   "date": "2026-12-30",
+   "sectors": [
+    "软件",
+    "网络安全"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公司高管被留置，影响公司声誉和业务"
+  },
+  {
+   "headline": "松炀资源实控人被证监会立案",
+   "date": "2026-12-30",
+   "sectors": [
+    "化工",
+    "化肥",
+    "农药"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "公司实控人被立案，影响公司稳定"
+  },
+  {
+   "headline": "美联储会议纪要将详述通胀争论及长期经济变化",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "neutral",
+   "intensity": 0.5,
+   "reason": "美联储会议纪要，对A股影响尚不确定"
+  },
+  {
+   "headline": "美团：坚决落实《外卖平台补贴行为规范十条》",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "外卖行业规范，对A股影响有限"
+  },
+  {
+   "headline": "突发！000980，公告退市风险，今日超200万手卖单封死跌停！",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.6,
+   "reason": "个股退市风险，对A股无明确板块影响"
+  },
+  {
+   "headline": "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行",
+    "券商",
+    "地产",
+    "基建"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "财政部增持，提振市场信心"
+  },
+  {
+   "headline": "2026年加密货币ETF回顾：华尔街打开更多大门，投资者却选择离场",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "加密货币ETF表现不佳，相关板块受影响"
+  },
+  {
+   "headline": "农业银行披露股东权益变动情况：财政部持股比例提升至37.78%",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "财政部增持，显示对银行业的信心"
+  },
+  {
+   "headline": "明年国会权力格局变化，为美联储独立性提供保护",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "对A股影响尚不确定"
+  },
+  {
+   "headline": "民生信用卡贵阳分中心获批停业 年内19家分中心陆续退出",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "信用卡业务收缩，影响银行业绩"
+  },
+  {
+   "headline": "京东外卖坚决拥护《外卖平台补贴行为规范十条》",
+   "date": "2026-12-30",
+   "sectors": [
+    "零售",
+    "物流",
+    "快递"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "规范补贴行为，对相关行业影响有限"
+  },
+  {
+   "headline": "高德推出“出境游指南”，首批覆盖全球20个热门旅游城市",
+   "date": "2026-12-30",
+   "sectors": [
+    "旅游",
+    "免税",
+    "零售"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "出境游指南推出，利好旅游和零售行业"
+  },
+  {
+   "headline": "经济时势｜美国卡住算力，就能锁定AI的胜负吗？",
+   "date": "2026-12-30",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片",
+    "半导体"
+   ],
+   "direction": "neutral",
+   "intensity": 0.4,
+   "reason": "算力竞争，对相关行业影响尚不确定"
+  },
+  {
+   "headline": "“Q 日”威胁今年成为现实，2027年可能更加真切",
+   "date": "2026-12-30",
+   "sectors": [
+    "网络安全",
+    "通信",
+    "运营商"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "网络安全威胁加剧，影响相关行业"
+  },
+  {
+   "headline": "一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow",
+   "date": "2026-12-30",
+   "sectors": [
+    "软件",
+    "信创"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "SaaS行业面临挑战，影响相关企业"
+  },
+  {
+   "headline": "王秋云、安峰分别获批担任湖南省农村信用社联合社财务总监、首席信息官",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "人事变动，对行业影响有限"
+  },
+  {
+   "headline": "交通银行：聘任方卫星为副行长",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "人事变动，对行业影响有限"
+  },
+  {
+   "headline": "今夜，三大利好来袭！",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "利好消息可能提振市场信心"
+  },
+  {
+   "headline": "湖北银行获批收购通城惠民村镇银行并设立分支机构",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "银行并购活动可能带来业绩增长"
+  },
+  {
+   "headline": "教宗良十四世呼吁美国与古巴展开对话",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "地缘政治事件对A股影响有限"
+  },
+  {
+   "headline": "美团坚决落实《外卖平台补贴行为规范十条》",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "行业规范对具体公司影响较大，但对板块影响有限"
+  },
+  {
+   "headline": "在浙江走访了7个城市后，我们发现“活得不错”的企业不在风口里",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "企业状况对板块影响有限"
+  },
+  {
+   "headline": "2027年货币政策，如何平衡多重目标？",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.5,
+   "reason": "货币政策预期对相关板块有一定影响，但尚不确定"
+  },
+  {
+   "headline": "中国经济“十五五”开局：政策有为、动能向新、投资于人",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产",
+    "基建",
+    "消费电子",
+    "新能源汽车",
+    "智能驾驶",
+    "军工",
+    "传媒",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "宏观经济向好，利好多个板块"
+  },
+  {
+   "headline": "民生银行：董事会同意聘任毛斌为首席信息官",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "高管变动对板块影响有限"
+  },
+  {
+   "headline": "福特任命新任中国区总裁，加速转型",
+   "date": "2026-12-30",
+   "sectors": [
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "汽车行业转型利好相关板块"
+  },
+  {
+   "headline": "跨境理财通汇划突破1500亿元，3.0版本预期升温",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产",
+    "基建",
+    "消费电子",
+    "新能源汽车",
+    "智能驾驶",
+    "军工",
+    "传媒",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "跨境理财通发展利好相关板块"
+  },
+  {
+   "headline": "中国人保披露股东权益变动情况：财政部持股比例提升至62.53%",
+   "date": "2026-12-30",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "财政部增持，显示对保险行业信心"
+  },
+  {
+   "headline": "2027年通胀：哪些欧洲国家物价上涨最快？",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "欧洲通胀情况对A股影响有限"
+  },
+  {
+   "headline": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
+   "date": "2026-12-30",
+   "sectors": [
+    "零售",
+    "物流",
+    "快递"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "政策对相关行业影响有限"
+  },
+  {
+   "headline": "欧股有望录得4月以来最佳月度表现 市场关注美联储会议纪要",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "欧洲股市表现对A股影响有限"
+  },
+  {
+   "headline": "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁",
+   "date": "2026-12-30",
+   "sectors": [
+    "食品饮料"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "消费变迁对相关行业影响有限"
+  },
+  {
+   "headline": "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行",
+    "地产",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "国家队增持，显示对中国资本市场信心"
+  },
+  {
+   "headline": "意大利消费者信心跌至四年低点，企业信心回升",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "意大利经济情况对A股影响有限"
+  },
+  {
+   "headline": "3连20%涨停，存在重大退市风险！这只A股，停牌核查！",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "个股退市风险对市场情绪有负面影响"
+  },
+  {
+   "headline": "威海银行：22亿元无固定期限资本债券发行完毕",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "银行债券发行对行业影响有限"
+  },
+  {
+   "headline": "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
+   "date": "2026-12-30",
+   "sectors": [
+    "商业航天",
+    "卫星互联网",
+    "机器人",
+    "工业母机",
+    "低空经济",
+    "固态电池",
+    "锂电",
+    "储能",
+    "光伏",
+    "风电",
+    "氢能源",
+    "新能源汽车",
+    "汽车",
+    "智能驾驶",
+    "军工",
+    "航发",
+    "船舶",
+    "化工",
+    "化肥",
+    "农药",
+    "钢铁",
+    "煤炭",
+    "有色",
+    "铜",
+    "铝",
+    "黄金",
+    "稀土",
+    "石油",
+    "石化",
+    "燃气",
+    "电力",
+    "火电",
+    "水电",
+    "核电",
+    "绿电",
+    "基建",
+    "建材",
+    "水泥",
+    "工程机械",
+    "家电",
+    "纺织服装",
+    "农业",
+    "种业",
+    "猪周期",
+    "传媒",
+    "游戏",
+    "出版",
+    "教育",
+    "计算机",
+    "软件",
+    "信创",
+    "网络安全",
+    "通信",
+    "运营商",
+    "6G",
+    "物流",
+    "快递",
+    "港口",
+    "航空",
+    "航运",
+    "旅游",
+    "免税",
+    "零售",
+    "美容护理"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "太空经济投资增长，利好相关板块"
+  },
+  {
+   "headline": "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案",
+   "date": "2026-12-30",
+   "sectors": [
+    "网络安全",
+    "AI",
+    "软件"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI 技术应用推动网络安全行业发展"
+  },
+  {
+   "headline": "20CM三连板股，明起停牌核查",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "停牌核查对个股影响较大，但对板块影响有限"
+  },
+  {
+   "headline": "威海银行：变更注册资本获核准，注册资本增至68.69亿元",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "银行注册资本增加，增强资本实力"
+  },
+  {
+   "headline": "上半年狂飙、下半年回撤，公募反思如何应对极端行情考验",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "公募基金业绩波动，对市场影响有限"
+  },
+  {
+   "headline": "对上海商业地产后续如何判断？沪农商行相关负责人回应",
+   "date": "2026-12-30",
+   "sectors": [
+    "地产",
+    "商业航天"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "商业地产政策对地产板块有一定影响"
+  },
+  {
+   "headline": "年内砸下120亿扩产，生益科技“豪赌”覆铜板超级周期",
+   "date": "2026-12-30",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "PCB"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "覆铜板行业扩产，利好相关产业链"
+  },
+  {
+   "headline": "安徽省委书记李乐成在合肥市调研汽车产业发展情况",
+   "date": "2026-12-30",
+   "sectors": [
+    "汽车",
+    "智能驾驶",
+    "工业母机"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "汽车产业发展政策利好相关板块"
+  },
+  {
+   "headline": "试点扩容、T类份额落地，基金投顾从“拿牌”走向“留客”",
+   "date": "2026-12-30",
+   "sectors": [
+    "券商"
+   ],
+   "direction": "positive",
+   "intensity": 0.3,
+   "reason": "基金行业发展，利好相关板块"
+  },
+  {
+   "headline": "年末收官观望浓，A股震荡分化，顺周期红利领涨| 华宝基金3A日报（2026.12.30）",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "市场震荡分化，对板块影响有限"
+  },
+  {
+   "headline": "黄力晨:美联储鹰派紧缩预期 继续压制黄金价格",
+   "date": "2026-12-30",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "美联储紧缩预期压制黄金价格"
+  },
+  {
+   "headline": "2027制冷剂配额发布！化工板块强势拉升，化工ETF华宝（516020）标的指数涨超2%",
+   "date": "2026-12-30",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "制冷剂配额发布，化工板块上涨"
+  },
+  {
+   "headline": "“首购”国补+龙头长协落地，多重共振引爆电池链！创业板电池ETF华宝（158078）标的指数放量收涨1.8%",
+   "date": "2026-12-30",
+   "sectors": [
+    "固态电池",
+    "锂电"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "电池链利好，相关ETF上涨"
+  },
+  {
+   "headline": "沪农商行：后续将以“金融+非金融”为科技企业提供专属价值",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行",
+    "券商"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "银行科技服务，影响有限"
+  },
+  {
+   "headline": "美国空袭古巴 又是以色列在背后拱火？",
+   "date": "2026-12-30",
+   "sectors": [
+    "军工"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "地缘紧张，军工和石油受益"
+  },
+  {
+   "headline": "沪农商行：前三季度利息净收入增长主要来自信贷投放带动的生息资产扩张以及负债成本的持续压降",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "银行业绩增长，影响有限"
+  },
+  {
+   "headline": "2027年，黄金翻身的关键在于什么？",
+   "date": "2026-12-30",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "黄金市场分析，影响不确定"
+  },
+  {
+   "headline": "2027年企业需要重新思考三件事",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "企业思考，无关A股"
+  },
+  {
+   "headline": "香港金管局：越来越多攻击者尝试直接入侵银行系统",
+   "date": "2026-12-30",
+   "sectors": [
+    "银行",
+    "网络安全"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "银行系统安全受威胁，网络安全板块受影响"
+  },
+  {
+   "headline": "上任两个月！海南瑞泽董事长王建锋辞职，曾长期任职佳源系",
+   "date": "2026-12-30",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "公司人事变动，影响有限"
+  },
+  {
+   "headline": "花旗维持中创新航 “买入”评级及目标价33.1港元 指小米入股属正面",
+   "date": "2026-12-30",
+   "sectors": [
+    "新能源汽车",
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.4,
+   "reason": "小米入股，新能源汽车板块受益"
+  }
+ ],
+ "blackTalk": "今儿多头挺热闹，消费电子、军工啥的都嗨了，小心嗨完就分歧，悠着点别上头，仓位得控制好～",
+ "macro": {
+  "sentiment": 0.1,
+  "score100": 55,
+  "label": "中性",
+  "confidence": 0.49,
+  "reason": "利好板块：消费电子(+0.75)、军工(+0.68)、传媒(+0.68)、教育(+0.68)、计算机(+0.68)；利空板块：无"
+ }
+}
