@@ -1,69 +1,69 @@
 {
  "kind": "llm-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-29",
- "generatedAt": "2026-12-29T21:01:52.411+08:00",
+ "asOfDate": "2026-12-30",
+ "generatedAt": "2026-12-30T18:33:54.864+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.8,
- "confidence": 0.9,
- "reason": "市场整体情绪积极，涨停家数远超跌停，强势股表现活跃，题材动量中多个新晋题材表现强劲。",
+ "sentiment": -0.5,
+ "confidence": 0.8,
+ "reason": "市场整体亏钱效应显著，涨停数量少于跌停，炸板率高，强势股多为超跌修复或重组概念，市场情绪偏负面。",
  "events": [
   {
    "type": "业绩预告",
-   "target": "清研环境",
+   "target": "天普股份",
    "tone": "positive",
-   "note": "业绩增长带动股价上涨"
+   "note": "超跌修复，澄清无人工智能业务，汽车胶管业务表现良好。"
   },
   {
    "type": "高管变动",
-   "target": "*ST利达",
+   "target": "ST华谊",
    "tone": "positive",
-   "note": "内控否定意见消除和会计差错更正提升公司形象"
+   "note": "财务投资人介入，预重整，AI电影概念助力股价上涨。"
   },
   {
    "type": "行业催化",
-   "target": "稀土永磁",
+   "target": "*ST航图",
    "tone": "positive",
-   "note": "稀土永磁行业需求旺盛，相关股票表现活跃"
+   "note": "退市博弈，卫星遥感，华为昇腾概念带动股价。"
   },
   {
-   "type": "政策",
-   "target": "商业航天",
+   "type": "行业催化",
+   "target": "横店影视",
    "tone": "positive",
-   "note": "商业航天政策支持，相关股票受益"
+   "note": "AI短剧，IP全链路，影视院线概念推动股价上涨。"
   },
   {
-   "type": "并购重组",
-   "target": "征和工业",
+   "type": "行业催化",
+   "target": "国城矿业",
    "tone": "positive",
-   "note": "并购重组预期提升股价"
+   "note": "收购国城锂业股权，钼矿扩能，碳酸锂价格上涨。"
   },
   {
-   "type": "新晋题材",
-   "target": "水产加工",
+   "type": "行业催化",
+   "target": "深华发A",
    "tone": "positive",
-   "note": "新题材受到市场关注，相关股票表现活跃"
+   "note": "深圳旧改，液晶专显，物业租赁概念助力股价。"
   },
   {
-   "type": "新晋题材",
-   "target": "小家电",
+   "type": "行业催化",
+   "target": "恩捷股份",
    "tone": "positive",
-   "note": "新题材受到市场关注，相关股票表现活跃"
+   "note": "锂电池隔膜，固态电池材料，隔膜盈利修复。"
   },
   {
-   "type": "新晋题材",
-   "target": "外销",
+   "type": "行业催化",
+   "target": "章源钨业",
    "tone": "positive",
-   "note": "新题材受到市场关注，相关股票表现活跃"
+   "note": "钨全产业链，淘锡坑钨矿改扩建，控股股东终止减持。"
   }
  ],
  "inputDigest": {
-  "themes": 82,
+  "themes": 56,
   "hotListed": 15,
-  "ztCount": 60,
-  "emotionValue": 73.7,
-  "painVerdict": "接力顺畅（昨涨停今日翻绿仅 34%、高位板晋级失败 83%，赚钱效应占优）"
+  "ztCount": 41,
+  "emotionValue": 51.1,
+  "painVerdict": "亏钱效应显著（昨涨停今日翻绿 65%、高位板晋级失败 86%，追高者整体受损）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"
 }

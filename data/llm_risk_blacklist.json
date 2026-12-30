@@ -1,26 +1,16 @@
 {
  "kind": "llm-risk-blacklist",
  "version": 1,
- "asOfDate": "2026-12-29",
- "generatedAt": "2026-12-29T21:13:25.734+08:00",
+ "asOfDate": "2026-12-30",
+ "generatedAt": "2026-12-30T18:46:10.921+08:00",
  "model": "glm-4-flash",
  "source": "announcements-latest.json",
- "scanned": 25,
- "scannedOk": 25,
+ "scanned": 24,
+ "scannedOk": 24,
  "failedBatches": 0,
  "universe": "ladder",
  "limit": 40,
- "blacklist": [
-  {
-   "code": "600706",
-   "name": "曲江文旅",
-   "riskLevel": "medium",
-   "reasons": [
-    "重大诉讼(仲裁)事项"
-   ],
-   "evidence": "曲江文旅：第十届董事会第五十三次(临时)会议决议公告；曲江文旅：关于重大诉讼(仲裁)事项的公告；曲江文旅：关于预计2027年1~6月份日常关联交易的公告"
-  }
- ],
+ "blacklist": [],
  "degraded": false,
  "note": "正向封禁黑名单：paper.js 建仓前查此表，命中即拒绝买入；空表 = 不封禁（fail-open，未跑/无源绝不误伤正常交易）。风险等级 high/medium 入列。结构性 ST 强制 high。"
 }

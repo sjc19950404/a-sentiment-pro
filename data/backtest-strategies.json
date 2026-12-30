@@ -1,19 +1,19 @@
 {
   "meta": {
-    "generatedAt": "2026-12-29T13:08:50.259Z",
+    "generatedAt": "2026-12-30T10:41:50.895Z",
     "engine": "scripts/backtest_strategies.mjs + src/strategy_bt.js（逐笔交易模型：T日信号 → T+1开盘成交 → N日收盘出场；时点纪律由 test/backtest_strategies.test.mjs 锁定）",
     "pointInTime": "信号只读 T 日收盘字段（emotion/max_lb/topics）；成交一律 T+1 开盘价；重叠信号不加仓",
     "costs": "与 V5.2 同口径：佣金 0.0003（双边）+ 印花税 0.0005（卖出）+ 滑点 0.0002，单次往返约 0.150%",
     "sample": {
-      "realDays": 297,
+      "realDays": 298,
       "range": [
         "2025-10-09",
-        "2026-12-29"
+        "2026-12-30"
       ],
       "excludedBackfillDays": 0,
       "note": "样本含六因子回填天（K 线重建池口径）。样本期情绪区间 17.9~94.0。"
     },
-    "disclaimer": "历史回测 ≠ 未来收益。样本 297 个交易日（含六因子回填天，池字段为 K 线重建口径——较 EM 采集口径 s_zbl 平均偏低 ~4.5 分），结果仅用于管线自检与口径演示，不构成投资建议，不当选股依据。"
+    "disclaimer": "历史回测 ≠ 未来收益。样本 298 个交易日（含六因子回填天，池字段为 K 线重建口径——较 EM 采集口径 s_zbl 平均偏低 ~4.5 分），结果仅用于管线自检与口径演示，不构成投资建议，不当选股依据。"
   },
   "benchmark": {
     "id": "HS300_buyhold",
@@ -1156,7 +1156,7 @@
       "holdN": 3,
       "entry": "T日 top1 题材（去噪口径）→ T+1 开盘等权买成员股",
       "exit": "持有 3 日收盘卖",
-      "triggered": 43,
+      "triggered": 44,
       "trades": 19,
       "droppedMembersTotal": 3,
       "total": 5.2696,
@@ -2959,7 +2959,7 @@
       "holdN": 5,
       "entry": "T日 top1 题材（去噪口径）→ T+1 开盘等权买成员股",
       "exit": "持有 5 日收盘卖",
-      "triggered": 43,
+      "triggered": 44,
       "trades": 13,
       "droppedMembersTotal": 6,
       "total": 2.5734,
@@ -4474,7 +4474,7 @@
       "holdN": 10,
       "entry": "T日 top1 题材（去噪口径）→ T+1 开盘等权买成员股",
       "exit": "持有 10 日收盘卖",
-      "triggered": 43,
+      "triggered": 44,
       "trades": 7,
       "droppedMembersTotal": 7,
       "total": 0.1975,
