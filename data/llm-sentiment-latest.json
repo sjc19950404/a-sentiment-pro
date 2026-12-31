@@ -2,11 +2,11 @@
  "kind": "llm-sentiment-latest",
  "version": 1,
  "asOfDate": "2026-12-31",
- "generatedAt": "2026-12-31T18:34:15.961+08:00",
+ "generatedAt": "2026-12-31T21:02:42.725+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
- "sentiment": 0.8,
- "confidence": 0.9,
+ "sentiment": 0.9,
+ "confidence": 0.8,
  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，多个题材板块表现突出。",
  "events": [
   {
@@ -19,50 +19,50 @@
    "type": "高管变动",
    "target": "天普股份",
    "tone": "positive",
-   "note": "控股股东借款调整为无息，超跌修复"
+   "note": "控股股东借款调整为无息，减轻财务压力"
   },
   {
    "type": "政策",
    "target": "国网信通",
    "tone": "positive",
-   "note": "算电协同、能源数字化、央企市值管理政策支持"
+   "note": "算电协同、能源数字化政策支持"
   },
   {
    "type": "行业催化",
    "target": "福莱蒽特",
    "tone": "positive",
-   "note": "柔性触觉传感器、机器人灵巧手等新技术应用"
+   "note": "柔性触觉传感器、机器人灵巧手技术突破"
   },
   {
    "type": "并购重组",
-   "target": "新坐标",
-   "tone": "positive",
-   "note": "机器人丝杠、冷精密成形等业务拓展"
-  },
-  {
-   "type": "政策",
    "target": "威派格",
    "tone": "positive",
-   "note": "拟收购臻璟新材，智慧水务业务拓展"
+   "note": "拟收购臻璟新材，拓展业务领域"
   },
   {
-   "type": "行业催化",
+   "type": "网络安全",
    "target": "网宿科技",
    "tone": "positive",
-   "note": "网络安全、边缘AI、MAGI-2开源技术推动"
+   "note": "网络安全、边缘AI技术发展"
   },
   {
-   "type": "行业催化",
+   "type": "AI应用",
    "target": "众诚科技",
    "tone": "positive",
-   "note": "具身智能、人形机器人、AI应用技术突破"
+   "note": "具身智能、人形机器人技术进步"
+  },
+  {
+   "type": "机器人概念",
+   "target": "联域股份",
+   "tone": "positive",
+   "note": "机器人零部件、首次回购，市场关注度提升"
   }
  ],
  "inputDigest": {
   "themes": 72,
   "hotListed": 15,
   "ztCount": 77,
-  "emotionValue": 80.3,
+  "emotionValue": 84.1,
   "painVerdict": "接力顺畅（昨涨停今日翻绿仅 29%、高位板晋级失败 63%，赚钱效应占优）"
  },
  "note": "消费端（src/llm_sentiment.js）执行 ±5 上限/原分不动/观望区与反向不生效；本文件只是证据留痕，sentiment 原始值不经截断。"

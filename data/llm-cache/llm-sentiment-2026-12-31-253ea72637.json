@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-31",
+ "hash": "253ea72637",
+ "cachedAt": "2026-12-31T13:02:42.724Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.8,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，多个题材板块表现突出。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "乐凯胶片",
+    "tone": "positive",
+    "note": "影像材料、TAC膜、锂电隔膜等业务增长"
+   },
+   {
+    "type": "高管变动",
+    "target": "天普股份",
+    "tone": "positive",
+    "note": "控股股东借款调整为无息，减轻财务压力"
+   },
+   {
+    "type": "政策",
+    "target": "国网信通",
+    "tone": "positive",
+    "note": "算电协同、能源数字化政策支持"
+   },
+   {
+    "type": "行业催化",
+    "target": "福莱蒽特",
+    "tone": "positive",
+    "note": "柔性触觉传感器、机器人灵巧手技术突破"
+   },
+   {
+    "type": "并购重组",
+    "target": "威派格",
+    "tone": "positive",
+    "note": "拟收购臻璟新材，拓展业务领域"
+   },
+   {
+    "type": "网络安全",
+    "target": "网宿科技",
+    "tone": "positive",
+    "note": "网络安全、边缘AI技术发展"
+   },
+   {
+    "type": "AI应用",
+    "target": "众诚科技",
+    "tone": "positive",
+    "note": "具身智能、人形机器人技术进步"
+   },
+   {
+    "type": "机器人概念",
+    "target": "联域股份",
+    "tone": "positive",
+    "note": "机器人零部件、首次回购，市场关注度提升"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

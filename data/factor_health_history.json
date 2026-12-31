@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T13:16:47.490Z",
+  "updatedAt": "2026-12-31T10:50:03.000Z",
   "status": "watch",
   "headline": "⚠️ 观察：单周超额转负",
   "attribution": {
     "type": "beta",
     "label": "beta 下行（非因子衰减）",
-    "note": "最近 4 周市场基准均值 -0.94% 为负、策略超额均值仍为正（0.51%）——劣化主要是市场 beta 下行，非因子衰减（避险价值仍在工作）。"
+    "note": "最近 4 周市场基准均值 -0.61% 为负、策略超额均值仍为正（0.25%）——劣化主要是市场 beta 下行，非因子衰减（避险价值仍在工作）。"
   },
   "metrics": {
     "alphaWinRate8": 0.625,
     "negStreak": 1,
-    "ma4Pct": 0.7377049180327869,
-    "sharpe8": -0.332,
+    "ma4Pct": 0.6885245901639344,
+    "sharpe8": -0.254,
     "seatAlarm": false,
     "divAlarm": false
   },
@@ -26,9 +26,9 @@
     {
       "regime": "climax",
       "label": "climax",
-      "weeks": 14,
-      "avgAlpha": -0.006026,
-      "winRate": 0.286
+      "weeks": 15,
+      "avgAlpha": -0.006471,
+      "winRate": 0.267
     },
     {
       "regime": "ebb",
@@ -40,9 +40,9 @@
     {
       "regime": "neutral",
       "label": "neutral",
-      "weeks": 6,
-      "avgAlpha": 0.000579,
-      "winRate": 0.333
+      "weeks": 5,
+      "avgAlpha": 0.001188,
+      "winRate": 0.4
     },
     {
       "regime": "recover",
@@ -1329,18 +1329,18 @@
     },
     {
       "week": "2026-12-28",
-      "end": "2026-12-30",
-      "days": 3,
-      "strat": 0.001332,
-      "mkt": 0.003801,
-      "alpha": -0.002469,
-      "regime": "neutral",
-      "exposure": 0.3167,
+      "end": "2026-12-31",
+      "days": 4,
+      "strat": 0.004109,
+      "mkt": 0.016817,
+      "alpha": -0.012708,
+      "regime": "climax",
+      "exposure": 0.3,
       "seatAlpha": 0,
       "seatPool": {
-        "passSeat": 4,
+        "passSeat": 6,
         "contSeat": 0,
-        "passBase": 5,
+        "passBase": 8,
         "contBase": 0,
         "rateSeat": 0,
         "rateBase": 0
