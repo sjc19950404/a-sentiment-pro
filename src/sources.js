@@ -566,13 +566,23 @@ export async function fetchAmountMap({ anchor } = {}) {
   //   腾讯源自身带两市比值护栏（validMarketPair）+ 合理区间护栏，单市缺/脏拒收。
   const sorted = Object.keys(map).sort();
   const latest = sorted[sorted.length - 1];
-  if (anchor && (!sorted.length || latest < anchor)) {
-    console.warn(`[amount] 同花顺序列未覆盖锚点（最新 ${latest ?? '空'} < 锚点 ${anchor}）→ 腾讯实时两市兜底当日值`);
+  // 2026-12-31 事故：同花顺锚点日 bar 在场但只有半日量（20261231 沪 2965.9 + 深 3734.6 = 6700.5 亿，
+  //   当日真实两市约 13094 亿；收盘价也停在盘中）。旧逻辑只在「最新键 < 锚点」时兜底，锚点键在场
+  //   即信 → 脏值一路到 buildDay 才被 amountCaliberGuard 拦成 missing，s_amt 中性 50 且
+  //   summary.amount_yi=null，下游 merge_ui 契约测试被真实数据缺口堵死，pre-push 拒推。
+  //   修法：锚点值同样过口径守卫（与 buildDay 同一判定），可疑也走腾讯实时两市兜底；兜底失败则
+  //   删掉可疑锚点值交由 missing 留痕（宁缺勿假），不把半日量留给下游。
+  const anchorMissing = anchor && (!sorted.length || latest < anchor || map[anchor] == null);
+  const suspect = anchor && !anchorMissing ? amountCaliberGuard(map[anchor], map, anchor) : null;
+  if (anchor && (anchorMissing || suspect)) {
+    if (suspect) console.warn(`[amount] 同花顺锚点值可疑（${suspect}）→ 腾讯实时两市兜底当日值`);
+    else console.warn(`[amount] 同花顺序列未覆盖锚点（最新 ${latest ?? '空'} < 锚点 ${anchor}）→ 腾讯实时两市兜底当日值`);
     const fb = await fetchAmountTencentFallback(anchor);
     if (fb && fb[anchor] != null) {
       map[anchor] = fb[anchor];
       console.warn(`[amount] 腾讯兜底成功：${anchor} = ${fb[anchor]} 亿`);
     } else {
+      if (suspect) delete map[anchor];
       console.warn('[amount] 腾讯兜底也未取得当日值——当日成交额走 missing 中性（宁缺勿假）');
     }
   }

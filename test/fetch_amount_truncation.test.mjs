@@ -8,6 +8,11 @@
 //   ② 完整序列 → 腾讯不被调（不该有副作用）
 //   ③ 截断 + 腾讯单市脏值 → 兜底拒收，当日键缺失（宁缺勿假，不拦但也不造假值）
 //   ④ 不传 anchor → 完全向后兼容（backfill_factors 等历史调用方行为不变）
+// 2026-12-31 补：同花顺锚点日 bar 在场但只有半日量（沪+深 6700.5 亿，真实约 13094 亿），
+//   旧逻辑锚点键在场即信，脏值到 buildDay 才被口径守卫拦成 missing（amount_yi=null + s_amt 中性 50）。
+//   新增：
+//   ⑤ 锚点值可疑（<0.7×近20日均）+ 腾讯正常 → 腾讯兜底覆盖当日键
+//   ⑥ 锚点值可疑 + 腾讯单市脏值 → 可疑锚点删除（走 missing，宁缺勿假）
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { fetchAmountMap } from '../src/sources.js';
@@ -85,4 +90,41 @@ test('场景④ 不传 anchor → 向后兼容：截断序列原样返回，不�
   assert.ok(m);
   assert.equal(m['20261008'], undefined, '无锚点不兜（backfill_factors 历史行为不变）');
   assert.ok(!calls.some((u) => u.includes('qt.gtimg.cn')));
+});
+
+// 近 20 日均量样本（沪深各 8000 亿/日 → 合计 16000 亿），锚点 20260621 半日脏值 6700.46 亿
+const mkDays = (n, sh, sz) => {
+  const out = { sh: {}, sz: {} };
+  for (let i = 0; i < n; i++) {
+    const d = '202606' + String(i + 1).padStart(2, '0');
+    out.sh[d] = sh; out.sz[d] = sz;
+  }
+  return out;
+};
+const PRIOR = mkDays(20, 8000, 8000);
+const DIRTY_ANCHOR = '20260621';
+
+test('场景⑤ 锚点值可疑（半日量 <0.7×近20日均）+ 腾讯正常 → 腾讯兜底覆盖当日键', async () => {
+  installMock({
+    thsSh: { ...PRIOR.sh, [DIRTY_ANCHOR]: 2965.9 },
+    thsSz: { ...PRIOR.sz, [DIRTY_ANCHOR]: 3734.6 }, // 合计 6700.5，比值 0.42
+    txSh: 60412151, txSz: 70526047, // 万元 → 6041.2151 + 7052.6047 = 13093.8 亿
+  });
+  const m = await fetchAmountMap({ anchor: DIRTY_ANCHOR });
+  assert.equal(m[DIRTY_ANCHOR], 13093.8, '可疑锚点被腾讯真值覆盖');
+  assert.equal(m['20260601'], 16000, '历史值不受影响');
+  assert.ok(calls.some((u) => u.includes('qt.gtimg.cn')), '腾讯兜底被调用');
+});
+
+test('场景⑥ 锚点值可疑 + 腾讯单市脏值 → 可疑锚点删除（走 missing，宁缺勿假）', async () => {
+  installMock({
+    thsSh: { ...PRIOR.sh, [DIRTY_ANCHOR]: 2965.9 },
+    thsSz: { ...PRIOR.sz, [DIRTY_ANCHOR]: 3734.6 },
+    txSh: 60412151, txSz: 0, // 深市缺失 → 兜底拒收
+  });
+  const m = await fetchAmountMap({ anchor: DIRTY_ANCHOR });
+  assert.ok(m, '历史序列仍在');
+  assert.equal(m[DIRTY_ANCHOR], undefined, '半日脏值不得留在 map 里');
+  assert.equal(m['20260601'], 16000);
+  assert.ok(calls.some((u) => u.includes('qt.gtimg.cn')));
 });
