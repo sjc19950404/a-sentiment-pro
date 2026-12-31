@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-31",
- "generated_at": "2026-12-31T00:55:06.102Z",
+ "generated_at": "2026-12-31T10:46:31.651Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -122,7 +122,7 @@
   }
  },
  "payload": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "grid_triggers": null,
   "counter_trend_losses": null,
   "pnl_daily": 0,
@@ -133,9 +133,9 @@
   "slippage_avg": 0.0002,
   "slippage_source": "assumed_constant",
   "regime": {
-   "key": "recover",
-   "label": "回暖",
-   "score": 48.98,
+   "key": "shift",
+   "label": "高潮",
+   "score": 80.3,
    "cap": null,
    "position_range": null,
    "positionReconcile": null,
@@ -143,22 +143,21 @@
    "alertOnly": true,
    "clustering_bubble": false,
    "sentiment_penalty": 0,
-   "score_adjusted": 48.98
+   "score_adjusted": 80.3
   },
   "circuit_breaker": {
    "dd_tier": 0,
    "hard_stop_triggered": false,
-   "risk_events": 10,
+   "risk_events": 12,
    "note": "即时轨：运行回撤 0.00%，距档位边界见 drawdown_vs_threshold；单笔止损/风控拦截当日 无"
   },
   "overseas": [
    {
     "key": "a50",
     "name": "富时中国A50期货",
-    "chgPct": -0.004327,
-    "state": "ok",
-    "stale": false,
-    "cacheNote": null
+    "chgPct": null,
+    "state": "night-open",
+    "nightOpen": true
    },
    {
     "key": "sox",
@@ -170,23 +169,22 @@
    }
   ],
   "externalStale": [
-   "外围「恒生指数」（外围未刷新到最新会话），已置空",
-   "外围「恒生科技」（外围未刷新到最新会话），已置空"
+   "外围「富时中国A50期货」（外围未刷新到最新会话），已置空"
   ],
   "nav_realtime": 1000000,
-  "prev_nav": 0.9279132460971536,
+  "prev_nav": 0.9286628180056704,
   "positions": {
    "targetPos": {
-    "上证指数": 0.55,
-    "深证成指": 0.4,
-    "创业板指": 0.4
+    "上证指数": 0.35,
+    "深证成指": 0.2,
+    "创业板指": 0.2
    },
-   "poolPos": 0.45,
+   "poolPos": 0.25,
    "executed": true
   },
   "overnight_exposure": {
-   "a50_chgPct": -0.004327,
-   "a50NightOpen": false,
+   "a50_chgPct": null,
+   "a50NightOpen": true,
    "posGap": 0.0333,
    "us_close": {
     "dji": -0.009779,
@@ -197,10 +195,10 @@
     "hxc": -0.008874,
     "fxi": 0.00769
    },
-   "cnh_chgPct": -0.0003,
-   "usReady": true,
-   "usReason": "美东 19:55 ET 已收盘（≥16:30 ET），可采信当日收盘",
-   "usPrevSessionClose": false
+   "cnh_chgPct": 0.000931,
+   "usReady": false,
+   "usReason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usPrevSessionClose": true
   },
   "key_levels": null,
   "events_today": null,
@@ -210,65 +208,73 @@
    "basis": "pain.advance.detail 昨收口径连板梯队（封板质量以晋级结果+近期上榜频次代理，个股级封单额无档案）；不含操作建议",
    "ladder": [
     {
-     "code": "002212",
-     "name": "天融信",
-     "lb": 4,
+     "code": "600665",
+     "name": "天地源",
+     "lb": 3,
      "kept": false,
-     "chg": 1.76,
-     "appearances": 15
+     "chg": 7.49,
+     "appearances": 5
     },
     {
-     "code": "003016",
-     "name": "欣贺股份",
+     "code": "000590",
+     "name": "古汉医药",
      "lb": 2,
      "kept": false,
-     "chg": -9.97,
-     "appearances": 6
-    },
-    {
-     "code": "000837",
-     "name": "秦川机床",
-     "lb": 2,
-     "kept": false,
-     "chg": -5.1,
+     "chg": -10.04,
      "appearances": 4
     },
     {
-     "code": "002520",
-     "name": "日发精机",
+     "code": "000402",
+     "name": "金融街",
      "lb": 2,
      "kept": false,
-     "chg": -5.05,
-     "appearances": 5
+     "chg": -9.19,
+     "appearances": 4
     },
     {
-     "code": "002491",
-     "name": "通鼎互联",
+     "code": "300779",
+     "name": "惠城环保",
      "lb": 2,
      "kept": false,
-     "chg": -2.07,
-     "appearances": 34
+     "chg": -5.8,
+     "appearances": 9
     },
     {
-     "code": "603169",
-     "name": "兰石重装",
+     "code": "002439",
+     "name": "启明星辰",
      "lb": 2,
      "kept": false,
-     "chg": 0.72,
-     "appearances": 12
+     "chg": 7.14,
+     "appearances": 9
     },
     {
-     "code": "600665",
-     "name": "天地源",
+     "code": "002912",
+     "name": "中新赛克",
      "lb": 2,
      "kept": true,
-     "chg": 10.04,
-     "appearances": 5
+     "chg": 9.99,
+     "appearances": 16
+    },
+    {
+     "code": "605255",
+     "name": "天普股份",
+     "lb": 2,
+     "kept": true,
+     "chg": 10,
+     "appearances": 36
+    },
+    {
+     "code": "003029",
+     "name": "吉大正元",
+     "lb": 2,
+     "kept": true,
+     "chg": 10.01,
+     "appearances": 18
     }
    ],
    "overnight_sectors": null,
-   "max_lb": 4,
-   "broken_limit_ratio": 0.3050847457627119
+   "max_lb": 3,
+   "broken_limit_ratio": 0.18947368421052632
   },
   "simulation_stock": null,
   "ma20_degraded": false,

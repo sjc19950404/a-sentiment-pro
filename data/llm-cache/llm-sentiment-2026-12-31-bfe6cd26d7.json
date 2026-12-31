@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-31",
+ "hash": "bfe6cd26d7",
+ "cachedAt": "2026-12-31T10:34:15.960Z",
+ "parsed": {
+  "sentiment": 0.8,
+  "confidence": 0.9,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，多个题材板块表现突出。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "乐凯胶片",
+    "tone": "positive",
+    "note": "影像材料、TAC膜、锂电隔膜等业务增长"
+   },
+   {
+    "type": "高管变动",
+    "target": "天普股份",
+    "tone": "positive",
+    "note": "控股股东借款调整为无息，超跌修复"
+   },
+   {
+    "type": "政策",
+    "target": "国网信通",
+    "tone": "positive",
+    "note": "算电协同、能源数字化、央企市值管理政策支持"
+   },
+   {
+    "type": "行业催化",
+    "target": "福莱蒽特",
+    "tone": "positive",
+    "note": "柔性触觉传感器、机器人灵巧手等新技术应用"
+   },
+   {
+    "type": "并购重组",
+    "target": "新坐标",
+    "tone": "positive",
+    "note": "机器人丝杠、冷精密成形等业务拓展"
+   },
+   {
+    "type": "政策",
+    "target": "威派格",
+    "tone": "positive",
+    "note": "拟收购臻璟新材，智慧水务业务拓展"
+   },
+   {
+    "type": "行业催化",
+    "target": "网宿科技",
+    "tone": "positive",
+    "note": "网络安全、边缘AI、MAGI-2开源技术推动"
+   },
+   {
+    "type": "行业催化",
+    "target": "众诚科技",
+    "tone": "positive",
+    "note": "具身智能、人形机器人、AI应用技术突破"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

@@ -1,172 +1,157 @@
 {
- "date": "2026-12-29",
- "prevZtCount": 60,
+ "date": "2026-12-30",
+ "prevZtCount": 41,
  "perf": {
-  "n": 60,
-  "universe": 60,
+  "n": 41,
+  "universe": 41,
   "missing": 0,
   "reliable": true,
-  "avg": -1.25,
-  "median": -2.43,
-  "lossRatio": 0.65,
-  "worst": -16.62,
-  "best": 20.01,
-  "limitUpAgain": 8,
-  "limitDown": 5,
-  "bigLoss": 10,
+  "avg": 2.14,
+  "median": 2.56,
+  "lossRatio": 0.29,
+  "worst": -10.04,
+  "best": 10.03,
+  "limitUpAgain": 7,
+  "limitDown": 1,
+  "bigLoss": 4,
   "note": null
  },
  "advance": {
-  "n": 7,
-  "kept": 1,
-  "failed": 6,
-  "failRate": 0.86,
+  "n": 8,
+  "kept": 3,
+  "failed": 5,
+  "failRate": 0.63,
   "byTier": {
    "2": {
-    "n": 6,
-    "kept": 1,
-    "failed": 5,
-    "failRate": 0.83
+    "n": 7,
+    "kept": 3,
+    "failed": 4,
+    "failRate": 0.57
    },
    "3": {
-    "n": 0,
-    "kept": 0,
-    "failed": 0,
-    "failRate": null
-   },
-   "4+": {
     "n": 1,
     "kept": 0,
     "failed": 1,
     "failRate": 1
+   },
+   "4+": {
+    "n": 0,
+    "kept": 0,
+    "failed": 0,
+    "failRate": null
    }
   },
   "reliable": true,
-  "maxLb": 4,
+  "maxLb": 3,
   "detail": [
    {
-    "code": "002212",
-    "lb": 4,
-    "chg": 1.76,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "003016",
-    "lb": 2,
-    "chg": -9.97,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "000837",
-    "lb": 2,
-    "chg": -5.1,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002520",
-    "lb": 2,
-    "chg": -5.05,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "002491",
-    "lb": 2,
-    "chg": -2.07,
-    "kept": false,
-    "board": "szb",
-    "boardLabel": "深市主板"
-   },
-   {
-    "code": "603169",
-    "lb": 2,
-    "chg": 0.72,
+    "code": "600665",
+    "lb": 3,
+    "chg": 7.49,
     "kept": false,
     "board": "shb",
     "boardLabel": "沪市主板"
    },
    {
-    "code": "600665",
+    "code": "000590",
     "lb": 2,
-    "chg": 10.04,
+    "chg": -10.04,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "000402",
+    "lb": 2,
+    "chg": -9.19,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "300779",
+    "lb": 2,
+    "chg": -5.8,
+    "kept": false,
+    "board": "gem",
+    "boardLabel": "创业板"
+   },
+   {
+    "code": "002439",
+    "lb": 2,
+    "chg": 7.14,
+    "kept": false,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "002912",
+    "lb": 2,
+    "chg": 9.99,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
+   },
+   {
+    "code": "605255",
+    "lb": 2,
+    "chg": 10,
     "kept": true,
     "board": "shb",
     "boardLabel": "沪市主板"
+   },
+   {
+    "code": "003029",
+    "lb": 2,
+    "chg": 10.01,
+    "kept": true,
+    "board": "szb",
+    "boardLabel": "深市主板"
    }
   ],
   "note": null
  },
  "bigLoss": {
-  "n": 10,
+  "n": 4,
   "list": [
    {
-    "code": "688244",
-    "name": "永信至诚",
-    "chg": -16.62
+    "code": "000590",
+    "name": "古汉医药",
+    "chg": -10.04
    },
    {
-    "code": "603270",
-    "name": "金帝股份",
-    "chg": -9.99
+    "code": "000402",
+    "name": "金 融 街",
+    "chg": -9.19
    },
    {
-    "code": "603370",
-    "name": "华新精科",
-    "chg": -9.99
+    "code": "002221",
+    "name": "东华能源",
+    "chg": -8.81
    },
    {
-    "code": "002553",
-    "name": "南方精工",
-    "chg": -9.99
-   },
-   {
-    "code": "003004",
-    "name": "声迅股份",
-    "chg": -9.99
-   },
-   {
-    "code": "003016",
-    "name": "欣贺股份",
-    "chg": -9.97
-   },
-   {
-    "code": "002197",
-    "name": "证通电子",
-    "chg": -8.51
-   },
-   {
-    "code": "000888",
-    "name": "峨眉山Ａ",
-    "chg": -7.91
-   },
-   {
-    "code": "605179",
-    "name": "一鸣食品",
-    "chg": -7.75
-   },
-   {
-    "code": "002583",
-    "name": "海能达",
-    "chg": -7.34
+    "code": "002105",
+    "name": "信隆健康",
+    "chg": -7.33
    }
   ]
  },
  "skyFloor": {
-  "n": 0,
-  "list": []
+  "n": 1,
+  "list": [
+   {
+    "code": "300779",
+    "name": "惠城环保",
+    "chg": -5.8,
+    "amplitude": 25
+   }
+  ]
  },
- "scanned": 60,
+ "scanned": 41,
  "verdict": {
-  "level": "severe",
-  "label": "亏钱效应显著",
-  "reason": "昨涨停今日翻绿 65%、高位板晋级失败 86%，追高者整体受损"
+  "level": "strong",
+  "label": "接力顺畅",
+  "reason": "昨涨停今日翻绿仅 29%、高位板晋级失败 63%，赚钱效应占优"
  },
  "thresholds": {
   "BIG_LOSS_PCT": -7,
@@ -177,6 +162,6 @@
   "NEUTRAL_BAND": 0.1,
   "MIN_SAMPLE": 5
  },
- "generatedAt": "2026-12-30T13:02:20.813Z",
- "curDate": "2026-12-30"
+ "generatedAt": "2026-12-31T10:33:02.842Z",
+ "curDate": "2026-12-31"
 }

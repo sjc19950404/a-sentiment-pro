@@ -1,27 +1,28 @@
 {
  "kind": "version-regression",
  "version": "1.0",
- "generatedAt": "2026-12-30T13:10:32.458Z",
+ "generatedAt": "2026-12-31T10:41:56.817Z",
  "baseline": "v5.2-pro",
  "formulaVersion": "v5.2-pro",
  "sample": {
-  "archiveDays": 298,
+  "archiveDays": 299,
   "mainDays": 298,
-  "withNextRet": 297,
+  "withNextRet": 298,
   "dateRange": [
    "2025-10-09",
    "2026-12-30"
   ],
-  "partialDays": 0,
+  "partialDays": 1,
   "noneDays": 0,
   "breadthProxyDays": 18
  },
  "cautions": [
-  "主样本 297 个交易日（含次日收益），相关系数的 95% 置信区间约 ±0.11——足以暴露量级差异与方向性异常，但版本间小幅差异仍不足以判定优劣，需样本外证据佐证。",
+  "主样本 298 个交易日（含次日收益），相关系数的 95% 置信区间约 ±0.11——足以暴露量级差异与方向性异常，但版本间小幅差异仍不足以判定优劣，需样本外证据佐证。",
   "本样本中有 18/298 天缺少涨跌家数真值（up_count/down_count），s_pos 因子走 posRatio 代理——版本间差异会被代理值稀释，真实差异应大于本表所示。",
   "版本差异可归因于「净买原料口径」（v4.5 全量 / v5.0 当日 / v5.2 当日剔新股）与「s_net 归一方式」（v5.3 分位映射 vs 其余 tanh5）两个维度；其余因子在各版本中完全相同。",
-  "v5.3-pro 的均分相对基线偏移 -3.77 分（63.6 → 59.9），这是**分位归一转 positive 作用的必然结果**：tanh(x/5) 把中位数交易日顶到 97 分以上，分位映射把中位数拉回 50 分——即\"削掉了虚高\"。⚠ 因此切换基线**必须同步重标定档位阈值（24/65/80）**，否则大量原本判\"满仓\"的日子会掉到\"半仓\"档，这是口径变更而非市场变化。",
-  "饱和改善：s_net ≥99.9 的天数 83/297 → 0/297（候选版 vs 基线）。这是 v5.3 存在的**唯一设计目标**，已达成；但它不能被解读为\"预测力更强\"——Pearson 差异在 n=297 下不显著。"
+  "v5.3-pro 的均分相对基线偏移 -3.78 分（63.6 → 59.8），这是**分位归一转 positive 作用的必然结果**：tanh(x/5) 把中位数交易日顶到 97 分以上，分位映射把中位数拉回 50 分——即\"削掉了虚高\"。⚠ 因此切换基线**必须同步重标定档位阈值（24/65/80）**，否则大量原本判\"满仓\"的日子会掉到\"半仓\"档，这是口径变更而非市场变化。",
+  "饱和改善：s_net ≥99.9 的天数 83/298 → 0/298（候选版 vs 基线）。这是 v5.3 存在的**唯一设计目标**，已达成；但它不能被解读为\"预测力更强\"——Pearson 差异在 n=298 下不显著。",
+  "档案共 299 天，其中 1 天因缺 ind_up/amount_yi/indexes 未纳入主样本（partial 档：可算 s_net 差异但无次日收益），故样本集中在 2025-10-09 起。"
  ],
  "versions": [
   {
@@ -63,113 +64,113 @@
    "version": "v4.5",
    "name": "v4.5",
    "desc": "七个因子加权，净买取全量聚合（未滤区间累计榜、未剔新股）",
-   "scoreMean": 65.65690235690239,
-   "scoreStdev": 15.666581789490166,
+   "scoreMean": 65.60335570469802,
+   "scoreStdev": 15.667476515098489,
    "scoreMin": 17.9,
    "scoreMax": 94.4,
    "sNetSaturated": 137,
    "sNetMissing": 0,
-   "sNetOk": 297,
-   "pearson": 0.0016851507871678635,
-   "spearman": -0.012990725132168748,
+   "sNetOk": 298,
+   "pearson": -0.001221792368127657,
+   "spearman": -0.018138466164960274,
    "direction": {
-    "acc": 0.4847457627118644,
+    "acc": 0.4831081081081081,
     "hit": 143,
-    "total": 295,
+    "total": 296,
     "median": 66.9
    },
-   "netPearson": 0.00390632053233569,
-   "n": 297,
+   "netPearson": 0.0032154263250895325,
+   "n": 298,
    "normalizer": "tanh5"
   },
   "v5.0": {
    "version": "v5.0",
    "name": "v5.0",
    "desc": "七个因子加权，净买取当日榜（滤掉区间累计榜），仍含新股",
-   "scoreMean": 63.83939393939392,
-   "scoreStdev": 16.37017817298375,
+   "scoreMean": 63.789597315436225,
+   "scoreStdev": 16.365188247291435,
    "scoreMin": 17.9,
    "scoreMax": 94,
    "sNetSaturated": 84,
    "sNetMissing": 0,
-   "sNetOk": 297,
-   "pearson": 0.01515985601954415,
-   "spearman": 0.000747911893256705,
+   "sNetOk": 298,
+   "pearson": 0.012536922700936991,
+   "spearman": -0.003801348560138825,
    "direction": {
-    "acc": 0.4931972789115646,
+    "acc": 0.4915254237288136,
     "hit": 145,
-    "total": 294,
+    "total": 295,
     "median": 66.1
    },
-   "netPearson": 0.05352227365160315,
-   "n": 297,
+   "netPearson": 0.053081541341720835,
+   "n": 298,
    "normalizer": "tanh5"
   },
   "v5.2-pro": {
    "version": "v5.2-pro",
    "name": "v5.2-pro",
    "desc": "七个因子加权，净买取当日榜并剔除新股/无涨跌幅限制标的（当前基线）",
-   "scoreMean": 63.629629629629605,
-   "scoreStdev": 16.424888339253844,
+   "scoreMean": 63.580536912751654,
+   "scoreStdev": 16.419099405874228,
    "scoreMin": 17.9,
    "scoreMax": 94,
    "sNetSaturated": 83,
    "sNetMissing": 0,
-   "sNetOk": 297,
-   "pearson": 0.017253566389744065,
-   "spearman": 0.003297069500757184,
+   "sNetOk": 298,
+   "pearson": 0.014670917261780155,
+   "spearman": -0.0011884402841388746,
    "direction": {
-    "acc": 0.49324324324324326,
+    "acc": 0.4899328859060403,
     "hit": 146,
-    "total": 296,
-    "median": 65.6
+    "total": 298,
+    "median": 65.44999999999999
    },
-   "netPearson": 0.05352227365160315,
-   "n": 297,
+   "netPearson": 0.053081541341720835,
+   "n": 298,
    "normalizer": "tanh5"
   },
   "v5.3-pro": {
    "version": "v5.3-pro",
    "name": "v5.3-pro",
    "desc": "七个因子加权，净买口径同 v5.2，但 s_net 归一改为滚动分位映射（缓解 tanh 饱和）",
-   "scoreMean": 59.85690235690237,
-   "scoreStdev": 15.089434771506244,
+   "scoreMean": 59.79563758389263,
+   "scoreStdev": 15.10108970234197,
    "scoreMin": 21.5,
    "scoreMax": 89.6,
    "sNetSaturated": 0,
    "sNetMissing": 0,
-   "sNetOk": 297,
-   "pearson": 0.014681340040699603,
-   "spearman": -0.01935717855514941,
+   "sNetOk": 298,
+   "pearson": 0.011182776921712347,
+   "spearman": -0.02449069083425514,
    "direction": {
-    "acc": 0.4831081081081081,
-    "hit": 143,
-    "total": 296,
-    "median": 60.2
+    "acc": 0.48322147651006714,
+    "hit": 144,
+    "total": 298,
+    "median": 60
    },
-   "netPearson": 0.05352227365160315,
-   "n": 297,
+   "netPearson": 0.053081541341720835,
+   "n": 298,
    "normalizer": "percentile"
   }
  },
  "shifts": {
   "v4.5": {
    "vs": "v5.2-pro",
-   "meanDiff": 2.0272727272727273,
+   "meanDiff": 2.022818791946309,
    "maxAbsDiff": 19.500000000000007,
-   "changedDays": 198
+   "changedDays": 199
   },
   "v5.0": {
    "vs": "v5.2-pro",
-   "meanDiff": 0.20976430976430957,
+   "meanDiff": 0.20906040268456355,
    "maxAbsDiff": 9.399999999999991,
    "changedDays": 34
   },
   "v5.3-pro": {
    "vs": "v5.2-pro",
-   "meanDiff": -3.772727272727272,
+   "meanDiff": -3.7848993288590598,
    "maxAbsDiff": 15,
-   "changedDays": 297
+   "changedDays": 298
   }
  },
  "daily": [
@@ -12649,9 +12650,9 @@
   },
   {
    "trade_date": "2026-12-30",
-   "nextDate": null,
-   "nextRet": null,
-   "nextGapDays": null,
+   "nextDate": "2026-12-31",
+   "nextRet": 0.76,
+   "nextGapDays": 1,
    "scores": {
     "v4.5": 49.7,
     "v5.0": 49,

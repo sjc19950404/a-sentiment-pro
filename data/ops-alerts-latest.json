@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T13:09:38.279Z",
-  "count": 10,
+  "updatedAt": "2026-12-31T10:41:01.378Z",
+  "count": 12,
   "events": [
     {
       "at": "2026-11-04T02:27:12.844Z",
@@ -71,6 +71,20 @@
       "kind": "factors-missing",
       "source": "sentiment",
       "detail": "最新交易日（2026-12-28）缺失因子：s_brd20（已按缺失策略处理并留痕）"
+    },
+    {
+      "at": "2026-12-31T10:33:01.785Z",
+      "severity": "info",
+      "kind": "factors-missing",
+      "source": "sentiment",
+      "detail": "最新交易日（2026-12-31）缺失因子：s_amt15（已按缺失策略处理并留痕）"
+    },
+    {
+      "at": "2026-12-31T10:41:01.378Z",
+      "severity": "info",
+      "kind": "factors-missing",
+      "source": "sentiment",
+      "detail": "最新交易日（2026-12-31）缺失因子：s_amt15（已按缺失策略处理并留痕）"
     }
   ]
 }

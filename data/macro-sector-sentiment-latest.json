@@ -1,21 +1,21 @@
 {
  "kind": "macro-sector-sentiment-latest",
  "version": 1,
- "asOfDate": "2026-12-30",
- "newsDate": "2026-12-30",
- "generatedAt": "2026-12-30T21:06:05.209+08:00",
+ "asOfDate": "2026-12-31",
+ "newsDate": "2026-12-31",
+ "generatedAt": "2026-12-31T18:36:56.317+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "macro": {
-  "sentiment": 0.1,
-  "score100": 55,
+  "sentiment": 0.08,
+  "score100": 54,
   "label": "中性",
-  "confidence": 0.49,
-  "reason": "利好板块：消费电子(+0.75)、军工(+0.68)、传媒(+0.68)、教育(+0.68)、计算机(+0.68)；利空板块：无"
+  "confidence": 0.52,
+  "reason": "利好板块：航运(+0.75)、信创(+0.7)、网络安全(+0.68)、光模块(+0.55)、PCB(+0.55)；利空板块：黄金(-0.6)、化工(-0.5)、锂电(-0.5)、储能(-0.5)、光伏(-0.5)"
  },
  "sectors": [
   {
-   "sector": "消费电子",
+   "sector": "航运",
    "score": 0.75,
    "score100": 88,
    "newsCount": 2,
@@ -23,893 +23,432 @@
    "bearish": 0,
    "neutral": 0,
    "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温"
-   ]
-  },
-  {
-   "sector": "军工",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "美国空袭古巴 又是以色列在背后拱火？"
-   ]
-  },
-  {
-   "sector": "传媒",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "教育",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "计算机",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "港口",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "航空",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "航运",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "美容护理",
-   "score": 0.68,
-   "score100": 84,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "旅游",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 5,
-   "bullish": 5,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "高德推出“出境游指南”，首批覆盖全球20个热门旅游城市",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "免税",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 5,
-   "bullish": 5,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "高德推出“出境游指南”，首批覆盖全球20个热门旅游城市",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "新能源汽车",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "花旗维持中创新航 “买入”评级及目标价33.1港元 指小米入股属正面"
-   ]
-  },
-  {
-   "sector": "建材",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "水泥",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "工程机械",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "家电",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "农业",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "种业",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "游戏",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "出版",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "6G",
-   "score": 0.6,
-   "score100": 80,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "智能驾驶",
-   "score": 0.55,
-   "score100": 77,
-   "newsCount": 6,
-   "bullish": 6,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "福特任命新任中国区总裁，加速转型",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "基建",
-   "score": 0.53,
-   "score100": 77,
-   "newsCount": 6,
-   "bullish": 5,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "美联储会议纪要将详述通胀争论及长期经济变化",
-    "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温"
-   ]
-  },
-  {
-   "sector": "固态电池",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "“首购”国补+龙头长协落地，多重共振引爆电池链！创业板电池ETF华宝（158078）标的指数放量收涨1.8%"
-   ]
-  },
-  {
-   "sector": "锂电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "“首购”国补+龙头长协落地，多重共振引爆电池链！创业板电池ETF华宝（158078）标的指数放量收涨1.8%"
-   ]
-  },
-  {
-   "sector": "卫星互联网",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "机器人",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "低空经济",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "储能",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "光伏",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "风电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "氢能源",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "航发",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "船舶",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "钢铁",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "煤炭",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "有色",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "铜",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "铝",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "稀土",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "石油",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "石化",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "燃气",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "电力",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "火电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "水电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "核电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "绿电",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "猪周期",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "PCB",
-   "score": 0.5,
-   "score100": 75,
-   "newsCount": 1,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "年内砸下120亿扩产，生益科技“豪赌”覆铜板超级周期"
+    "美债10年期收益率突破5.1%，伊朗相关报道推动油价上涨",
+    "油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅"
    ]
   },
   {
    "sector": "信创",
-   "score": 0.48,
-   "score100": 74,
+   "score": 0.7,
+   "score100": 85,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "网络安全概念爆发，金融IT热度高企！金融科技ETF华宝（159851）标的指数涨超5%，翘尾收官"
+   ]
+  },
+  {
+   "sector": "网络安全",
+   "score": 0.68,
+   "score100": 84,
    "newsCount": 5,
-   "bullish": 4,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "通信",
-   "score": 0.46,
-   "score100": 73,
-   "newsCount": 5,
-   "bullish": 4,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "“Q 日”威胁今年成为现实，2027年可能更加真切",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "运营商",
-   "score": 0.46,
-   "score100": 73,
-   "newsCount": 5,
-   "bullish": 4,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "“Q 日”威胁今年成为现实，2027年可能更加真切",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "物流",
-   "score": 0.45,
-   "score100": 73,
-   "newsCount": 6,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "京东外卖坚决拥护《外卖平台补贴行为规范十条》",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本"
-   ]
-  },
-  {
-   "sector": "快递",
-   "score": 0.45,
-   "score100": 73,
-   "newsCount": 6,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "京东外卖坚决拥护《外卖平台补贴行为规范十条》",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-    "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本"
-   ]
-  },
-  {
-   "sector": "汽车",
-   "score": 0.45,
-   "score100": 73,
-   "newsCount": 4,
-   "bullish": 4,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "福特任命新任中国区总裁，加速转型",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "安徽省委书记李乐成在合肥市调研汽车产业发展情况",
-    "花旗维持中创新航 “买入”评级及目标价33.1港元 指小米入股属正面"
-   ]
-  },
-  {
-   "sector": "工业母机",
-   "score": 0.45,
-   "score100": 73,
-   "newsCount": 2,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 0,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "安徽省委书记李乐成在合肥市调研汽车产业发展情况"
-   ]
-  },
-  {
-   "sector": "地产",
-   "score": 0.43,
-   "score100": 71,
-   "newsCount": 8,
    "bullish": 5,
    "bearish": 0,
-   "neutral": 3,
-   "headlines": [
-    "美联储会议纪要将详述通胀争论及长期经济变化",
-    "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
-    "今夜，三大利好来袭！",
-    "2027年货币政策，如何平衡多重目标？"
-   ]
-  },
-  {
-   "sector": "零售",
-   "score": 0.43,
-   "score100": 71,
-   "newsCount": 7,
-   "bullish": 5,
-   "bearish": 0,
-   "neutral": 2,
-   "headlines": [
-    "京东外卖坚决拥护《外卖平台补贴行为规范十条》",
-    "高德推出“出境游指南”，首批覆盖全球20个热门旅游城市",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-    "跨境理财通汇划突破1500亿元，3.0版本预期升温"
-   ]
-  },
-  {
-   "sector": "纺织服装",
-   "score": 0.4,
-   "score100": 70,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "古驰高管称客户被“宰”、像“奶牛”一样被挤奶",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "软件",
-   "score": 0.38,
-   "score100": 69,
-   "newsCount": 8,
-   "bullish": 6,
-   "bearish": 2,
    "neutral": 0,
    "headlines": [
-    "OpenAI董事会主席：AI可能取代销售开发人员",
-    "永信至诚董事长被留置",
-    "一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人"
+    "美国国家安全局建议紧急更换最易受AI攻击的加密方式",
+    "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
+    "网络安全概念爆发，金融IT热度高企！金融科技ETF华宝（159851）标的指数涨超5%，翘尾收官",
+    "收官日爆发！网络安全掀涨停潮，516700、562030标的指数飙涨7.5%！AI制药发力，港股通医疗年度大幅跑赢恒指"
    ]
   },
   {
-   "sector": "AI",
-   "score": 0.33,
-   "score100": 67,
-   "newsCount": 3,
+   "sector": "黄金",
+   "score": -0.6,
+   "score100": 20,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "加息与流动性双杀，2026年金价回撤18% 2027年转机看“加息终点”"
+   ]
+  },
+  {
+   "sector": "光模块",
+   "score": 0.55,
+   "score100": 78,
+   "newsCount": 2,
    "bullish": 2,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "OpenAI董事会主席：AI可能取代销售开发人员",
-    "经济时势｜美国卡住算力，就能锁定AI的胜负吗？",
-    "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案"
+    "中际旭创贡献7成以上营收，迈时光电IPO募资补短板",
+    "2027年预测：谷歌将收购Instinct"
    ]
   },
   {
-   "sector": "券商",
-   "score": 0.3,
-   "score100": 65,
-   "newsCount": 10,
-   "bullish": 6,
-   "bearish": 1,
-   "neutral": 3,
-   "headlines": [
-    "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
-    "美联储会议纪要将详述通胀争论及长期经济变化",
-    "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
-    "今夜，三大利好来袭！"
-   ]
-  },
-  {
-   "sector": "算力",
-   "score": 0.25,
-   "score100": 63,
+   "sector": "PCB",
+   "score": 0.55,
+   "score100": 78,
    "newsCount": 2,
+   "bullish": 2,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "中际旭创贡献7成以上营收，迈时光电IPO募资补短板",
+    "2027年预测：谷歌将收购Instinct"
+   ]
+  },
+  {
+   "sector": "军工",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
    "bullish": 1,
    "bearish": 0,
-   "neutral": 1,
+   "neutral": 0,
    "headlines": [
-    "OpenAI董事会主席：AI可能取代销售开发人员",
-    "经济时势｜美国卡住算力，就能锁定AI的胜负吗？"
-   ]
-  },
-  {
-   "sector": "芯片",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "经济时势｜美国卡住算力，就能锁定AI的胜负吗？",
-    "年内砸下120亿扩产，生益科技“豪赌”覆铜板超级周期"
-   ]
-  },
-  {
-   "sector": "半导体",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "经济时势｜美国卡住算力，就能锁定AI的胜负吗？",
-    "年内砸下120亿扩产，生益科技“豪赌”覆铜板超级周期"
-   ]
-  },
-  {
-   "sector": "商业航天",
-   "score": 0.25,
-   "score100": 63,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 0,
-   "neutral": 1,
-   "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "对上海商业地产后续如何判断？沪农商行相关负责人回应"
+    "太赫兹传感器初创公司Teradar拿下军方与制造业订单"
    ]
   },
   {
    "sector": "化工",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "渤海化学及董事长等多人收警示函！什么情况？"
+   ]
+  },
+  {
+   "sector": "苹果产业链",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势"
+   ]
+  },
+  {
+   "sector": "CPO",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "2027年预测：谷歌将收购Instinct"
+   ]
+  },
+  {
+   "sector": "数据中心",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "2027年预测：谷歌将收购Instinct"
+   ]
+  },
+  {
+   "sector": "服务器",
+   "score": 0.5,
+   "score100": 75,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "2027年预测：谷歌将收购Instinct"
+   ]
+  },
+  {
+   "sector": "锂电",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "全球最大镍生产国印尼面临限产艰难抉择"
+   ]
+  },
+  {
+   "sector": "储能",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "全球最大镍生产国印尼面临限产艰难抉择"
+   ]
+  },
+  {
+   "sector": "光伏",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "全球最大镍生产国印尼面临限产艰难抉择"
+   ]
+  },
+  {
+   "sector": "风电",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "全球最大镍生产国印尼面临限产艰难抉择"
+   ]
+  },
+  {
+   "sector": "氢能源",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "全球最大镍生产国印尼面临限产艰难抉择"
+   ]
+  },
+  {
+   "sector": "中药",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖"
+   ]
+  },
+  {
+   "sector": "医疗器械",
+   "score": -0.5,
+   "score100": 25,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖"
+   ]
+  },
+  {
+   "sector": "快递",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "申通集团年揽收量首超300亿件"
+   ]
+  },
+  {
+   "sector": "物流",
+   "score": 0.4,
+   "score100": 70,
+   "newsCount": 1,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 0,
+   "headlines": [
+    "申通集团年揽收量首超300亿件"
+   ]
+  },
+  {
+   "sector": "白酒",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬"
+   ]
+  },
+  {
+   "sector": "食品饮料",
+   "score": -0.4,
+   "score100": 30,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬"
+   ]
+  },
+  {
+   "sector": "新能源汽车",
+   "score": 0.35,
+   "score100": 68,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "蔚来公布NOMI维权进展",
+    "大摩：明年内地汽车刺激重心转向加速新能源车普及 比亚迪、吉利及小鹏或将直接受惠"
+   ]
+  },
+  {
+   "sector": "算力",
+   "score": 0.33,
+   "score100": 66,
+   "newsCount": 7,
+   "bullish": 5,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "OpenAI的Jalapeño芯片正在成为现实",
+    "我试图追踪保险公司的AI债务持仓，但并不容易",
+    "美国国家安全局建议紧急更换最易受AI攻击的加密方式",
+    "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”"
+   ]
+  },
+  {
+   "sector": "半导体",
+   "score": 0.33,
+   "score100": 66,
+   "newsCount": 7,
+   "bullish": 5,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "太赫兹传感器初创公司Teradar拿下军方与制造业订单",
+    "蒸馏事件后，SpaceX切断员工访问Anthropic Claude的权限",
+    "长江存储科创板IPO因财报更新中止审核",
+    "中际旭创贡献7成以上营收，迈时光电IPO募资补短板"
+   ]
+  },
+  {
+   "sector": "芯片",
+   "score": 0.32,
+   "score100": 66,
+   "newsCount": 4,
+   "bullish": 3,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "OpenAI的Jalapeño芯片正在成为现实",
+    "长江存储科创板IPO因财报更新中止审核",
+    "中际旭创贡献7成以上营收，迈时光电IPO募资补短板",
+    "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势"
+   ]
+  },
+  {
+   "sector": "游戏",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "ST欢瑞400万元罚款落地！前一天，公司已进行首次回购，数量超118万股"
+   ]
+  },
+  {
+   "sector": "家电",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "倍轻松扣非连续四年亏损，销售费用率近6成、市值蒸发超9成 马学军资金占用与操纵股价处罚叠加"
+   ]
+  },
+  {
+   "sector": "美容护理",
+   "score": -0.3,
+   "score100": 35,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "倍轻松扣非连续四年亏损，销售费用率近6成、市值蒸发超9成 马学军资金占用与操纵股价处罚叠加"
+   ]
+  },
+  {
+   "sector": "AI",
+   "score": 0.29,
+   "score100": 64,
+   "newsCount": 8,
+   "bullish": 5,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "OpenAI的Jalapeño芯片正在成为现实",
+    "我试图追踪保险公司的AI债务持仓，但并不容易",
+    "美国国家安全局建议紧急更换最易受AI攻击的加密方式",
+    "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”"
+   ]
+  },
+  {
+   "sector": "消费电子",
+   "score": 0.25,
+   "score100": 63,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "蒸馏事件后，SpaceX切断员工访问Anthropic Claude的权限",
+    "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势"
+   ]
+  },
+  {
+   "sector": "纺织服装",
+   "score": -0.23,
+   "score100": 38,
+   "newsCount": 3,
+   "bullish": 0,
+   "bearish": 2,
+   "neutral": 1,
+   "headlines": [
+    "倍轻松扣非连续四年亏损，销售费用率近6成、市值蒸发超9成 马学军资金占用与操纵股价处罚叠加",
+    "鬼冢虎官方旗舰店暂时清空，亚瑟士最赚钱品牌即将单飞",
+    "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬"
+   ]
+  },
+  {
+   "sector": "保险",
+   "score": -0.2,
+   "score100": 40,
+   "newsCount": 8,
+   "bullish": 1,
+   "bearish": 6,
+   "neutral": 1,
+   "headlines": [
+    "我试图追踪保险公司的AI债务持仓，但并不容易",
+    "平安人寿陕西分公司被罚45万元：欺骗投保人等",
+    "深交所：2027年全力维护市场平稳运行",
+    "对冲基金创四年来最差业绩 下半年行情反转拖累走势"
+   ]
+  },
+  {
+   "sector": "基建",
    "score": 0.2,
    "score100": 60,
    "newsCount": 3,
@@ -917,97 +456,153 @@
    "bearish": 1,
    "neutral": 0,
    "headlines": [
-    "松炀资源实控人被证监会立案",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "2027制冷剂配额发布！化工板块强势拉升，化工ETF华宝（516020）标的指数涨超2%"
+    "进出口银行发布新年致辞：全力服务国家外交大局、对外贸易投资发展和高质量共建“一带一路”",
+    "深交所：2027年全力维护市场平稳运行",
+    "对冲基金创四年来最差业绩 下半年行情反转拖累走势"
+   ]
+  },
+  {
+   "sector": "券商",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 4,
+   "bullish": 2,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "深交所：2027年全力维护市场平稳运行",
+    "对冲基金创四年来最差业绩 下半年行情反转拖累走势",
+    "财政部：1-11月，全国国有及国有控股企业营业总收入同比下降3.3%，利润总额同比增长1.4%",
+    "2026股票ETF吸金榜TOP20：创业板ETF易方达年内净申购804亿元，科创半导体ETF华夏净申购764亿元（名单）"
+   ]
+  },
+  {
+   "sector": "传媒",
+   "score": -0.15,
+   "score100": 43,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "ST欢瑞400万元罚款落地！前一天，公司已进行首次回购，数量超118万股",
+    "2026（第六届）数字版权保护与发展论坛在中国人民大学举办 发布年度关键词"
+   ]
+  },
+  {
+   "sector": "出版",
+   "score": -0.15,
+   "score100": 43,
+   "newsCount": 2,
+   "bullish": 0,
+   "bearish": 1,
+   "neutral": 1,
+   "headlines": [
+    "ST欢瑞400万元罚款落地！前一天，公司已进行首次回购，数量超118万股",
+    "2026（第六届）数字版权保护与发展论坛在中国人民大学举办 发布年度关键词"
+   ]
+  },
+  {
+   "sector": "CXO",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！",
+    "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖"
+   ]
+  },
+  {
+   "sector": "创新药",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！",
+    "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖"
+   ]
+  },
+  {
+   "sector": "医药",
+   "score": 0.15,
+   "score100": 57,
+   "newsCount": 2,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 0,
+   "headlines": [
+    "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！",
+    "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖"
+   ]
+  },
+  {
+   "sector": "汽车",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "蔚来公布NOMI维权进展",
+    "蔚来公布NOMI维权进展 多家主体持有NOMI注册商标",
+    "大摩：明年内地汽车刺激重心转向加速新能源车普及 比亚迪、吉利及小鹏或将直接受惠",
+    "股价跌到8毛5存退市风险，众泰汽车发公开信回应"
+   ]
+  },
+  {
+   "sector": "智能驾驶",
+   "score": 0.1,
+   "score100": 55,
+   "newsCount": 4,
+   "bullish": 1,
+   "bearish": 1,
+   "neutral": 2,
+   "headlines": [
+    "蔚来公布NOMI维权进展",
+    "蔚来公布NOMI维权进展 多家主体持有NOMI注册商标",
+    "大摩：明年内地汽车刺激重心转向加速新能源车普及 比亚迪、吉利及小鹏或将直接受惠",
+    "股价跌到8毛5存退市风险，众泰汽车发公开信回应"
    ]
   },
   {
    "sector": "银行",
-   "score": 0.18,
-   "score100": 59,
-   "newsCount": 18,
-   "bullish": 8,
-   "bearish": 3,
-   "neutral": 7,
-   "headlines": [
-    "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
-    "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
-    "农业银行披露股东权益变动情况：财政部持股比例提升至37.78%",
-    "民生信用卡贵阳分中心获批停业 年内19家分中心陆续退出"
-   ]
-  },
-  {
-   "sector": "保险",
-   "score": 0.17,
-   "score100": 58,
-   "newsCount": 3,
-   "bullish": 2,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
-    "中国人保披露股东权益变动情况：财政部持股比例提升至62.53%",
-    "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场"
-   ]
-  },
-  {
-   "sector": "网络安全",
-   "score": 0.14,
-   "score100": 57,
-   "newsCount": 9,
+   "score": 0.06,
+   "score100": 53,
+   "newsCount": 14,
    "bullish": 5,
-   "bearish": 4,
-   "neutral": 0,
+   "bearish": 5,
+   "neutral": 4,
    "headlines": [
-    "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
-    "永信至诚董事长被留置",
-    "“Q 日”威胁今年成为现实，2027年可能更加真切",
-    "中国经济“十五五”开局：政策有为、动能向新、投资于人"
+    "进出口银行发布新年致辞：全力服务国家外交大局、对外贸易投资发展和高质量共建“一带一路”",
+    "浦发银行发布新年致辞：让AI应用扎根业务场景，推动AI向客户需求最集中、一线呼声最强烈的环节集聚",
+    "深交所：2027年全力维护市场平稳运行",
+    "对冲基金创四年来最差业绩 下半年行情反转拖累走势"
    ]
   },
   {
-   "sector": "化肥",
-   "score": 0.05,
-   "score100": 53,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "松炀资源实控人被证监会立案",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "农药",
-   "score": 0.05,
-   "score100": 53,
-   "newsCount": 2,
-   "bullish": 1,
-   "bearish": 1,
-   "neutral": 0,
-   "headlines": [
-    "松炀资源实控人被证监会立案",
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元"
-   ]
-  },
-  {
-   "sector": "黄金",
-   "score": 0,
-   "score100": 50,
-   "newsCount": 3,
-   "bullish": 1,
-   "bearish": 1,
+   "sector": "地产",
+   "score": 0.02,
+   "score100": 51,
+   "newsCount": 5,
+   "bullish": 2,
+   "bearish": 2,
    "neutral": 1,
    "headlines": [
-    "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-    "黄力晨:美联储鹰派紧缩预期 继续压制黄金价格",
-    "2027年，黄金翻身的关键在于什么？"
+    "进出口银行发布新年致辞：全力服务国家外交大局、对外贸易投资发展和高质量共建“一带一路”",
+    "深交所：2027年全力维护市场平稳运行",
+    "对冲基金创四年来最差业绩 下半年行情反转拖累走势",
+    "事关债务，华发集团最新发声"
    ]
   },
   {
-   "sector": "食品饮料",
+   "sector": "教育",
    "score": 0,
    "score100": 50,
    "newsCount": 1,
@@ -1015,768 +610,682 @@
    "bearish": 0,
    "neutral": 1,
    "headlines": [
-    "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁"
+    "2026（第六届）数字版权保护与发展论坛在中国人民大学举办 发布年度关键词"
+   ]
+  },
+  {
+   "sector": "商业航天",
+   "score": 0,
+   "score100": 50,
+   "newsCount": 1,
+   "bullish": 0,
+   "bearish": 0,
+   "neutral": 1,
+   "headlines": [
+    "厦门国贸财务公司被罚30万元：流动资金贷款需求量测算不准确"
    ]
   }
  ],
  "events": [
   {
-   "headline": "OpenAI董事会主席：AI可能取代销售开发人员",
-   "date": "2026-12-30",
+   "headline": "进出口银行发布新年致辞：全力服务国家外交大局、对外贸易投资发展和高质量共建“一带一路”",
+   "date": "2026-12-31",
    "sectors": [
-    "AI",
-    "算力",
-    "软件"
+    "银行",
+    "地产",
+    "基建"
    ],
    "direction": "positive",
    "intensity": 0.5,
-   "reason": "AI技术发展，相关行业受益"
+   "reason": "强调对外贸易投资，利好相关板块"
   },
   {
-   "headline": "香港金管局：越来越多攻击者尝试直接入侵银行系统，十多宗网络安全事故八成针对银行",
-   "date": "2026-12-30",
+   "headline": "OpenAI的Jalapeño芯片正在成为现实",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "算力",
+    "芯片"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "AI芯片进展，利好相关板块"
+  },
+  {
+   "headline": "ST欢瑞400万元罚款落地！前一天，公司已进行首次回购，数量超118万股",
+   "date": "2026-12-31",
+   "sectors": [
+    "传媒",
+    "游戏",
+    "出版"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "公司被罚款，股价可能下跌"
+  },
+  {
+   "headline": "我试图追踪保险公司的AI债务持仓，但并不容易",
+   "date": "2026-12-31",
+   "sectors": [
+    "保险",
+    "AI",
+    "算力"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "追踪难度，影响尚不确定"
+  },
+  {
+   "headline": "美国国家安全局建议紧急更换最易受AI攻击的加密方式",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "算力",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "加密方式更新，利好相关板块"
+  },
+  {
+   "headline": "Anthropic CEO达里奥・阿莫代伊：安全是“最高优先级”",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "算力",
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.6,
+   "reason": "强调安全，利好相关板块"
+  },
+  {
+   "headline": "浦发银行发布新年致辞：让AI应用扎根业务场景，推动AI向客户需求最集中、一线呼声最强烈的环节集聚",
+   "date": "2026-12-31",
+   "sectors": [
+    "银行",
+    "AI",
+    "算力"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "AI应用推广，利好相关板块"
+  },
+  {
+   "headline": "2026（第六届）数字版权保护与发展论坛在中国人民大学举办 发布年度关键词",
+   "date": "2026-12-31",
+   "sectors": [
+    "传媒",
+    "出版",
+    "教育"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "论坛举办，影响尚不确定"
+  },
+  {
+   "headline": "倍轻松扣非连续四年亏损，销售费用率近6成、市值蒸发超9成 马学军资金占用与操纵股价处罚叠加",
+   "date": "2026-12-31",
+   "sectors": [
+    "家电",
+    "纺织服装",
+    "美容护理"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "公司亏损，股价可能下跌"
+  },
+  {
+   "headline": "太赫兹传感器初创公司Teradar拿下军方与制造业订单",
+   "date": "2026-12-31",
+   "sectors": [
+    "军工",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "公司获得订单，利好相关板块"
+  },
+  {
+   "headline": "渤海化学及董事长等多人收警示函！什么情况？",
+   "date": "2026-12-31",
+   "sectors": [
+    "化工"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "警示函可能影响公司业绩和投资者信心"
+  },
+  {
+   "headline": "Coinbase称存款漏洞导致8750万美元公司资金损失",
+   "date": "2026-12-31",
+   "sectors": [],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "资金损失可能影响公司财务状况"
+  },
+  {
+   "headline": "平安人寿陕西分公司被罚45万元：欺骗投保人等",
+   "date": "2026-12-31",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "违规行为可能损害公司声誉和业务"
+  },
+  {
+   "headline": "蒸馏事件后，SpaceX切断员工访问Anthropic Claude的权限",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "半导体",
+    "消费电子"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "事件对公司业务影响尚不确定"
+  },
+  {
+   "headline": "深交所：2027年全力维护市场平稳运行",
+   "date": "2026-12-31",
    "sectors": [
     "券商",
     "保险",
     "银行",
-    "网络安全"
-   ],
-   "direction": "negative",
-   "intensity": 0.7,
-   "reason": "网络安全事件增加，相关板块受影响"
-  },
-  {
-   "headline": "古驰高管称客户被“宰”、像“奶牛”一样被挤奶",
-   "date": "2026-12-30",
-   "sectors": [
-    "纺织服装"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "奢侈品行业内部问题，对A股影响有限"
-  },
-  {
-   "headline": "永信至诚董事长被留置",
-   "date": "2026-12-30",
-   "sectors": [
-    "软件",
-    "网络安全"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司高管被留置，影响公司声誉和业务"
-  },
-  {
-   "headline": "松炀资源实控人被证监会立案",
-   "date": "2026-12-30",
-   "sectors": [
-    "化工",
-    "化肥",
-    "农药"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "公司实控人被立案，影响公司稳定"
-  },
-  {
-   "headline": "美联储会议纪要将详述通胀争论及长期经济变化",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商",
     "地产",
     "基建"
    ],
-   "direction": "neutral",
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "市场稳定有利于相关板块表现"
+  },
+  {
+   "headline": "长江存储科创板IPO因财报更新中止审核",
+   "date": "2026-12-31",
+   "sectors": [
+    "半导体",
+    "芯片"
+   ],
+   "direction": "negative",
    "intensity": 0.5,
-   "reason": "美联储会议纪要，对A股影响尚不确定"
+   "reason": "中止审核可能影响公司融资和行业信心"
   },
   {
-   "headline": "美团：坚决落实《外卖平台补贴行为规范十条》",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "外卖行业规范，对A股影响有限"
-  },
-  {
-   "headline": "突发！000980，公告退市风险，今日超200万手卖单封死跌停！",
-   "date": "2026-12-30",
-   "sectors": [],
+   "headline": "对冲基金创四年来最差业绩 下半年行情反转拖累走势",
+   "date": "2026-12-31",
+   "sectors": [
+    "券商",
+    "保险",
+    "银行",
+    "地产",
+    "基建"
+   ],
    "direction": "negative",
    "intensity": 0.6,
-   "reason": "个股退市风险，对A股无明确板块影响"
+   "reason": "业绩下滑可能影响市场情绪"
   },
   {
-   "headline": "工商银行披露股东权益变动情况：财政部持股比例提升至32.26%",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行",
-    "券商",
-    "地产",
-    "基建"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "财政部增持，提振市场信心"
-  },
-  {
-   "headline": "2026年加密货币ETF回顾：华尔街打开更多大门，投资者却选择离场",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "加密货币ETF表现不佳，相关板块受影响"
-  },
-  {
-   "headline": "农业银行披露股东权益变动情况：财政部持股比例提升至37.78%",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "财政部增持，显示对银行业的信心"
-  },
-  {
-   "headline": "明年国会权力格局变化，为美联储独立性提供保护",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "对A股影响尚不确定"
-  },
-  {
-   "headline": "民生信用卡贵阳分中心获批停业 年内19家分中心陆续退出",
-   "date": "2026-12-30",
+   "headline": "广发银行辽阳分行被罚30万元：贷前调查不尽职发放假按揭贷款",
+   "date": "2026-12-31",
    "sectors": [
     "银行"
    ],
    "direction": "negative",
-   "intensity": 0.3,
-   "reason": "信用卡业务收缩，影响银行业绩"
+   "intensity": 0.5,
+   "reason": "违规行为可能损害公司声誉和业务"
   },
   {
-   "headline": "京东外卖坚决拥护《外卖平台补贴行为规范十条》",
-   "date": "2026-12-30",
+   "headline": "中际旭创贡献7成以上营收，迈时光电IPO募资补短板",
+   "date": "2026-12-31",
    "sectors": [
-    "零售",
-    "物流",
-    "快递"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "规范补贴行为，对相关行业影响有限"
-  },
-  {
-   "headline": "高德推出“出境游指南”，首批覆盖全球20个热门旅游城市",
-   "date": "2026-12-30",
-   "sectors": [
-    "旅游",
-    "免税",
-    "零售"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "出境游指南推出，利好旅游和零售行业"
-  },
-  {
-   "headline": "经济时势｜美国卡住算力，就能锁定AI的胜负吗？",
-   "date": "2026-12-30",
-   "sectors": [
-    "AI",
-    "算力",
+    "半导体",
     "芯片",
-    "半导体"
-   ],
-   "direction": "neutral",
-   "intensity": 0.4,
-   "reason": "算力竞争，对相关行业影响尚不确定"
-  },
-  {
-   "headline": "“Q 日”威胁今年成为现实，2027年可能更加真切",
-   "date": "2026-12-30",
-   "sectors": [
-    "网络安全",
-    "通信",
-    "运营商"
-   ],
-   "direction": "negative",
-   "intensity": 0.4,
-   "reason": "网络安全威胁加剧，影响相关行业"
-  },
-  {
-   "headline": "一场隐蔽的“SaaS 崩盘”正在冲击Salesforce和ServiceNow",
-   "date": "2026-12-30",
-   "sectors": [
-    "软件",
-    "信创"
-   ],
-   "direction": "negative",
-   "intensity": 0.3,
-   "reason": "SaaS行业面临挑战，影响相关企业"
-  },
-  {
-   "headline": "王秋云、安峰分别获批担任湖南省农村信用社联合社财务总监、首席信息官",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "人事变动，对行业影响有限"
-  },
-  {
-   "headline": "交通银行：聘任方卫星为副行长",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "人事变动，对行业影响有限"
-  },
-  {
-   "headline": "今夜，三大利好来袭！",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商",
-    "银行",
-    "地产"
+    "光模块",
+    "PCB"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "利好消息可能提振市场信心"
+   "intensity": 0.6,
+   "reason": "募资可能推动公司发展和行业增长"
   },
   {
-   "headline": "湖北银行获批收购通城惠民村镇银行并设立分支机构",
-   "date": "2026-12-30",
+   "headline": "蔚来公布NOMI维权进展",
+   "date": "2026-12-31",
    "sectors": [
-    "银行"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "银行并购活动可能带来业绩增长"
-  },
-  {
-   "headline": "教宗良十四世呼吁美国与古巴展开对话",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "地缘政治事件对A股影响有限"
-  },
-  {
-   "headline": "美团坚决落实《外卖平台补贴行为规范十条》",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "行业规范对具体公司影响较大，但对板块影响有限"
-  },
-  {
-   "headline": "在浙江走访了7个城市后，我们发现“活得不错”的企业不在风口里",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "企业状况对板块影响有限"
-  },
-  {
-   "headline": "2027年货币政策，如何平衡多重目标？",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商",
-    "银行",
-    "地产"
-   ],
-   "direction": "neutral",
-   "intensity": 0.5,
-   "reason": "货币政策预期对相关板块有一定影响，但尚不确定"
-  },
-  {
-   "headline": "中国经济“十五五”开局：政策有为、动能向新、投资于人",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商",
-    "银行",
-    "地产",
-    "基建",
-    "消费电子",
     "新能源汽车",
-    "智能驾驶",
-    "军工",
-    "传媒",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "positive",
-   "intensity": 0.8,
-   "reason": "宏观经济向好，利好多个板块"
-  },
-  {
-   "headline": "民生银行：董事会同意聘任毛斌为首席信息官",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行"
+    "汽车",
+    "智能驾驶"
    ],
    "direction": "neutral",
    "intensity": 0.3,
-   "reason": "高管变动对板块影响有限"
+   "reason": "维权进展对公司影响尚不确定"
   },
   {
-   "headline": "福特任命新任中国区总裁，加速转型",
-   "date": "2026-12-30",
+   "headline": "蔚来公布NOMI维权进展 多家主体持有NOMI注册商标",
+   "date": "2026-12-31",
    "sectors": [
     "汽车",
     "智能驾驶"
    ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "汽车行业转型利好相关板块"
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "新闻涉及公司维权，对板块影响有限"
   },
   {
-   "headline": "跨境理财通汇划突破1500亿元，3.0版本预期升温",
-   "date": "2026-12-30",
+   "headline": "申通集团年揽收量首超300亿件",
+   "date": "2026-12-31",
    "sectors": [
-    "券商",
-    "银行",
-    "地产",
-    "基建",
-    "消费电子",
-    "新能源汽车",
-    "智能驾驶",
-    "军工",
-    "传媒",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "物流",
     "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "物流"
    ],
    "direction": "positive",
-   "intensity": 0.7,
-   "reason": "跨境理财通发展利好相关板块"
-  },
-  {
-   "headline": "中国人保披露股东权益变动情况：财政部持股比例提升至62.53%",
-   "date": "2026-12-30",
-   "sectors": [
-    "保险"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "财政部增持，显示对保险行业信心"
-  },
-  {
-   "headline": "2027年通胀：哪些欧洲国家物价上涨最快？",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "欧洲通胀情况对A股影响有限"
-  },
-  {
-   "headline": "外卖补贴“十条”落地！平台不得强制商家骑手承担补贴成本",
-   "date": "2026-12-30",
-   "sectors": [
-    "零售",
-    "物流",
-    "快递"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "政策对相关行业影响有限"
-  },
-  {
-   "headline": "欧股有望录得4月以来最佳月度表现 市场关注美联储会议纪要",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "欧洲股市表现对A股影响有限"
-  },
-  {
-   "headline": "从一代人的尝鲜到几代人的日常，肯德基餐厅里的消费变迁",
-   "date": "2026-12-30",
-   "sectors": [
-    "食品饮料"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "消费变迁对相关行业影响有限"
-  },
-  {
-   "headline": "“国家队”出手！中国诚通、中国国新已累计增持约1300亿元，坚定看好中国资本市场",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商",
-    "保险",
-    "银行",
-    "地产",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "国家队增持，显示对中国资本市场信心"
-  },
-  {
-   "headline": "意大利消费者信心跌至四年低点，企业信心回升",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "意大利经济情况对A股影响有限"
-  },
-  {
-   "headline": "3连20%涨停，存在重大退市风险！这只A股，停牌核查！",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "negative",
    "intensity": 0.4,
-   "reason": "个股退市风险对市场情绪有负面影响"
+   "reason": "快递业务量增长，利好相关板块"
   },
   {
-   "headline": "威海银行：22亿元无固定期限资本债券发行完毕",
-   "date": "2026-12-30",
+   "headline": "加息与流动性双杀，2026年金价回撤18% 2027年转机看“加息终点”",
+   "date": "2026-12-31",
+   "sectors": [
+    "黄金"
+   ],
+   "direction": "negative",
+   "intensity": 0.6,
+   "reason": "金价下跌，利空黄金板块"
+  },
+  {
+   "headline": "宁波银行发布新年致辞：2026年总资产首次突破4万亿元，未来将保持定力、稳健前行",
+   "date": "2026-12-31",
    "sectors": [
     "银行"
    ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "银行债券发行对行业影响有限"
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "银行资产规模增长，利好银行板块"
   },
   {
-   "headline": "Space Capital首席执行官预测：2027太空经济民间投资将突破1000亿美元",
-   "date": "2026-12-30",
+   "headline": "工商银行襄阳分行被罚40万元：违规办理同业业务",
+   "date": "2026-12-31",
    "sectors": [
-    "商业航天",
-    "卫星互联网",
-    "机器人",
-    "工业母机",
-    "低空经济",
-    "固态电池",
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行违规被罚，利空银行板块"
+  },
+  {
+   "headline": "网络安全概念爆发，金融IT热度高企！金融科技ETF华宝（159851）标的指数涨超5%，翘尾收官",
+   "date": "2026-12-31",
+   "sectors": [
+    "网络安全",
+    "信创"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "网络安全概念爆发，利好相关板块"
+  },
+  {
+   "headline": "余额宝变得“鸡肋”，天弘基金经理大洗牌",
+   "date": "2026-12-31",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "基金公司调整，对板块影响有限"
+  },
+  {
+   "headline": "工商银行株洲渌口支行被罚30万元：固定资产贷款管理不审慎",
+   "date": "2026-12-31",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行违规被罚，利空银行板块"
+  },
+  {
+   "headline": "收官日爆发！网络安全掀涨停潮，516700、562030标的指数飙涨7.5%！AI制药发力，港股通医疗年度大幅跑赢恒指",
+   "date": "2026-12-31",
+   "sectors": [
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "网络安全和AI制药板块上涨，利好相关板块"
+  },
+  {
+   "headline": "陕西定边农村商业银行被罚69万元：受托支付管理不到位、贷后管理不到位",
+   "date": "2026-12-31",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "银行违规被罚，利空银行板块"
+  },
+  {
+   "headline": "英特尔CEO谈及可能收购一家初创公司，以扭转CPU业务颓势",
+   "date": "2026-12-31",
+   "sectors": [
+    "半导体",
+    "芯片",
+    "消费电子",
+    "苹果产业链"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "收购可能提升英特尔在CPU领域的竞争力"
+  },
+  {
+   "headline": "2026最牛的银行股",
+   "date": "2026-12-31",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "表现优异的银行股可能带动板块整体上涨"
+  },
+  {
+   "headline": "2027年预测：谷歌将收购Instinct",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "算力",
+    "CPO",
+    "光模块",
+    "PCB",
+    "数据中心",
+    "服务器"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "收购可能推动相关技术领域发展"
+  },
+  {
+   "headline": "大摩：明年内地汽车刺激重心转向加速新能源车普及 比亚迪、吉利及小鹏或将直接受惠",
+   "date": "2026-12-31",
+   "sectors": [
+    "新能源汽车",
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "新能源车普及预期利好相关产业链"
+  },
+  {
+   "headline": "全球最大镍生产国印尼面临限产艰难抉择",
+   "date": "2026-12-31",
+   "sectors": [
     "锂电",
     "储能",
     "光伏",
     "风电",
-    "氢能源",
-    "新能源汽车",
-    "汽车",
-    "智能驾驶",
-    "军工",
-    "航发",
-    "船舶",
-    "化工",
-    "化肥",
-    "农药",
-    "钢铁",
-    "煤炭",
-    "有色",
-    "铜",
-    "铝",
-    "黄金",
-    "稀土",
-    "石油",
-    "石化",
-    "燃气",
-    "电力",
-    "火电",
-    "水电",
-    "核电",
-    "绿电",
-    "基建",
-    "建材",
-    "水泥",
-    "工程机械",
-    "家电",
-    "纺织服装",
-    "农业",
-    "种业",
-    "猪周期",
-    "传媒",
-    "游戏",
-    "出版",
-    "教育",
-    "计算机",
-    "软件",
-    "信创",
-    "网络安全",
-    "通信",
-    "运营商",
-    "6G",
-    "物流",
-    "快递",
-    "港口",
-    "航空",
-    "航运",
-    "旅游",
-    "免税",
-    "零售",
-    "美容护理"
+    "氢能源"
    ],
-   "direction": "positive",
+   "direction": "negative",
    "intensity": 0.5,
-   "reason": "太空经济投资增长，利好相关板块"
+   "reason": "镍供应受限可能推高相关材料价格"
   },
   {
-   "headline": "MiniMax 披露内部 AI 攻防实践，推出网络安全解决方案",
-   "date": "2026-12-30",
-   "sectors": [
-    "网络安全",
-    "AI",
-    "软件"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "AI 技术应用推动网络安全行业发展"
-  },
-  {
-   "headline": "20CM三连板股，明起停牌核查",
-   "date": "2026-12-30",
+   "headline": "巴菲特的糖果店在经营45年后关门",
+   "date": "2026-12-31",
    "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "停牌核查对个股影响较大，但对板块影响有限"
+   "reason": "个人企业事件，对A股影响有限"
   },
   {
-   "headline": "威海银行：变更注册资本获核准，注册资本增至68.69亿元",
-   "date": "2026-12-30",
+   "headline": "A股2026年正式收官，三大指数集体收涨，网络安全概念再掀涨停潮| 华宝基金3A日报（2026.12.31）",
+   "date": "2026-12-31",
+   "sectors": [
+    "网络安全"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "指数上涨及概念涨停，利好相关板块"
+  },
+  {
+   "headline": "CXO大年！AI制药点火，高CXO含量“159137”跟踪指数年涨13.4%领跑同类，较恒指超额24.55%！",
+   "date": "2026-12-31",
+   "sectors": [
+    "CXO",
+    "创新药",
+    "医药"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "CXO指数上涨，AI制药推动相关板块增长"
+  },
+  {
+   "headline": "事关债务，华发集团最新发声",
+   "date": "2026-12-31",
+   "sectors": [
+    "地产"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "债务问题可能影响地产板块"
+  },
+  {
+   "headline": "鬼冢虎官方旗舰店暂时清空，亚瑟士最赚钱品牌即将单飞",
+   "date": "2026-12-31",
+   "sectors": [
+    "纺织服装"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "品牌变动，对A股影响有限"
+  },
+  {
+   "headline": "沪农商行：前三季度净息差同比小幅收窄，但收窄幅度边际趋缓",
+   "date": "2026-12-31",
    "sectors": [
     "银行"
    ],
-   "direction": "positive",
+   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "银行注册资本增加，增强资本实力"
+   "reason": "净息差收窄幅度趋缓，对银行板块影响有限"
   },
   {
-   "headline": "上半年狂飙、下半年回撤，公募反思如何应对极端行情考验",
-   "date": "2026-12-30",
+   "headline": "沪农商行：截至9月末个人贷款余额（不含信用卡）1980.27亿元",
+   "date": "2026-12-31",
+   "sectors": [
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个人贷款余额数据，对银行板块影响有限"
+  },
+  {
+   "headline": "财政部：1-11月，全国国有及国有控股企业营业总收入同比下降3.3%，利润总额同比增长1.4%",
+   "date": "2026-12-31",
+   "sectors": [
+    "券商",
+    "银行",
+    "地产"
+   ],
+   "direction": "neutral",
+   "intensity": 0.3,
+   "reason": "国有及国有控股企业数据，对相关板块影响有限"
+  },
+  {
+   "headline": "美债10年期收益率突破5.1%，伊朗相关报道推动油价上涨",
+   "date": "2026-12-31",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "美债收益率上升及地缘政治因素推动油价上涨，利好石油石化及航运板块"
+  },
+  {
+   "headline": "油价因特朗普据称考虑对伊朗发动新一轮大规模打击而跳涨，有望创下五年来最大年度涨幅",
+   "date": "2026-12-31",
+   "sectors": [
+    "航运"
+   ],
+   "direction": "positive",
+   "intensity": 0.8,
+   "reason": "地缘政治紧张推动油价上涨，利好石油石化及航运板块"
+  },
+  {
+   "headline": "2026年A股收官！涨幅前10个股出炉！",
+   "date": "2026-12-31",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "年度涨幅前个股，对整体市场影响有限"
+  },
+  {
+   "headline": "开云CEO称高奢消费者是“疯子”后道歉 分析师：古驰和开云将遭反噬",
+   "date": "2026-12-31",
+   "sectors": [
+    "白酒",
+    "食品饮料",
+    "纺织服装"
+   ],
+   "direction": "negative",
+   "intensity": 0.4,
+   "reason": "奢侈品品牌负面新闻，对相关板块可能产生负面影响"
+  },
+  {
+   "headline": "医药股迎来考验之年：更便宜的GLP‑1、肿瘤临床试验与专利悬崖",
+   "date": "2026-12-31",
+   "sectors": [
+    "医药",
+    "CXO",
+    "创新药",
+    "中药",
+    "医疗器械"
+   ],
+   "direction": "negative",
+   "intensity": 0.5,
+   "reason": "医药行业面临挑战，对相关板块产生负面影响"
+  },
+  {
+   "headline": "股价跌到8毛5存退市风险，众泰汽车发公开信回应",
+   "date": "2026-12-31",
+   "sectors": [
+    "汽车",
+    "智能驾驶"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "汽车公司股价下跌，存在退市风险，对相关板块产生负面影响"
+  },
+  {
+   "headline": "回望2026|中诚信托“十五五”开局高质量发展答卷",
+   "date": "2026-12-31",
+   "sectors": [],
+   "direction": "neutral",
+   "intensity": 0.1,
+   "reason": "信托公司发展情况，对整体市场影响有限"
+  },
+  {
+   "headline": "LVMH与爱马仕家族继承人就股份纠纷达成和解",
+   "date": "2026-12-31",
    "sectors": [],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "公募基金业绩波动，对市场影响有限"
+   "reason": "影响有限，非A股重点板块"
   },
   {
-   "headline": "对上海商业地产后续如何判断？沪农商行相关负责人回应",
-   "date": "2026-12-30",
+   "headline": "工商银行：副行长张伟武因工作变动辞任",
+   "date": "2026-12-31",
    "sectors": [
-    "地产",
+    "银行"
+   ],
+   "direction": "neutral",
+   "intensity": 0.2,
+   "reason": "个别高管变动，影响有限"
+  },
+  {
+   "headline": "2026股票ETF吸金榜TOP20：创业板ETF易方达年内净申购804亿元，科创半导体ETF华夏净申购764亿元（名单）",
+   "date": "2026-12-31",
+   "sectors": [
+    "券商",
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.5,
+   "reason": "ETF申购增加，相关板块受益"
+  },
+  {
+   "headline": "半导体材料走强！新材料ETF华宝（516360）标的指数收涨1.55%，半导体净流入44.61亿元",
+   "date": "2026-12-31",
+   "sectors": [
+    "半导体"
+   ],
+   "direction": "positive",
+   "intensity": 0.7,
+   "reason": "半导体行业资金流入增加，板块受益"
+  },
+  {
+   "headline": "AI交易行情退潮 做空标的平均跌幅创四年最大",
+   "date": "2026-12-31",
+   "sectors": [
+    "AI",
+    "算力"
+   ],
+   "direction": "negative",
+   "intensity": 0.6,
+   "reason": "AI板块行情退潮，板块承压"
+  },
+  {
+   "headline": "阳光产险厦门市分公司被罚49万元：虚挂中介业务套取费用、虚列费用",
+   "date": "2026-12-31",
+   "sectors": [
+    "保险"
+   ],
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险行业监管处罚，板块受影响"
+  },
+  {
+   "headline": "厦门国贸财务公司被罚30万元：流动资金贷款需求量测算不准确",
+   "date": "2026-12-31",
+   "sectors": [
     "商业航天"
    ],
    "direction": "neutral",
    "intensity": 0.2,
-   "reason": "商业地产政策对地产板块有一定影响"
+   "reason": "非重点板块，影响有限"
   },
   {
-   "headline": "年内砸下120亿扩产，生益科技“豪赌”覆铜板超级周期",
-   "date": "2026-12-30",
+   "headline": "平安人寿安溪营销服务部被罚13万元：欺骗投保人",
+   "date": "2026-12-31",
    "sectors": [
-    "半导体",
-    "芯片",
-    "PCB"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "覆铜板行业扩产，利好相关产业链"
-  },
-  {
-   "headline": "安徽省委书记李乐成在合肥市调研汽车产业发展情况",
-   "date": "2026-12-30",
-   "sectors": [
-    "汽车",
-    "智能驾驶",
-    "工业母机"
-   ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "汽车产业发展政策利好相关板块"
-  },
-  {
-   "headline": "试点扩容、T类份额落地，基金投顾从“拿牌”走向“留客”",
-   "date": "2026-12-30",
-   "sectors": [
-    "券商"
-   ],
-   "direction": "positive",
-   "intensity": 0.3,
-   "reason": "基金行业发展，利好相关板块"
-  },
-  {
-   "headline": "年末收官观望浓，A股震荡分化，顺周期红利领涨| 华宝基金3A日报（2026.12.30）",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "市场震荡分化，对板块影响有限"
-  },
-  {
-   "headline": "黄力晨:美联储鹰派紧缩预期 继续压制黄金价格",
-   "date": "2026-12-30",
-   "sectors": [
-    "黄金"
+    "保险"
    ],
    "direction": "negative",
-   "intensity": 0.5,
-   "reason": "美联储紧缩预期压制黄金价格"
-  },
-  {
-   "headline": "2027制冷剂配额发布！化工板块强势拉升，化工ETF华宝（516020）标的指数涨超2%",
-   "date": "2026-12-30",
-   "sectors": [
-    "化工"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "制冷剂配额发布，化工板块上涨"
-  },
-  {
-   "headline": "“首购”国补+龙头长协落地，多重共振引爆电池链！创业板电池ETF华宝（158078）标的指数放量收涨1.8%",
-   "date": "2026-12-30",
-   "sectors": [
-    "固态电池",
-    "锂电"
-   ],
-   "direction": "positive",
-   "intensity": 0.5,
-   "reason": "电池链利好，相关ETF上涨"
-  },
-  {
-   "headline": "沪农商行：后续将以“金融+非金融”为科技企业提供专属价值",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行",
-    "券商"
-   ],
-   "direction": "neutral",
    "intensity": 0.3,
-   "reason": "银行科技服务，影响有限"
+   "reason": "保险行业监管处罚，板块受影响"
   },
   {
-   "headline": "美国空袭古巴 又是以色列在背后拱火？",
-   "date": "2026-12-30",
+   "headline": "平安人寿南安支公司被罚1万元：唆使、诱导代理人进行违背诚信义务的活动",
+   "date": "2026-12-31",
    "sectors": [
-    "军工"
-   ],
-   "direction": "positive",
-   "intensity": 0.7,
-   "reason": "地缘紧张，军工和石油受益"
-  },
-  {
-   "headline": "沪农商行：前三季度利息净收入增长主要来自信贷投放带动的生息资产扩张以及负债成本的持续压降",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行"
-   ],
-   "direction": "neutral",
-   "intensity": 0.3,
-   "reason": "银行业绩增长，影响有限"
-  },
-  {
-   "headline": "2027年，黄金翻身的关键在于什么？",
-   "date": "2026-12-30",
-   "sectors": [
-    "黄金"
-   ],
-   "direction": "neutral",
-   "intensity": 0.2,
-   "reason": "黄金市场分析，影响不确定"
-  },
-  {
-   "headline": "2027年企业需要重新思考三件事",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "企业思考，无关A股"
-  },
-  {
-   "headline": "香港金管局：越来越多攻击者尝试直接入侵银行系统",
-   "date": "2026-12-30",
-   "sectors": [
-    "银行",
-    "网络安全"
+    "保险"
    ],
    "direction": "negative",
-   "intensity": 0.4,
-   "reason": "银行系统安全受威胁，网络安全板块受影响"
+   "intensity": 0.3,
+   "reason": "保险行业监管处罚，板块受影响"
   },
   {
-   "headline": "上任两个月！海南瑞泽董事长王建锋辞职，曾长期任职佳源系",
-   "date": "2026-12-30",
-   "sectors": [],
-   "direction": "neutral",
-   "intensity": 0.1,
-   "reason": "公司人事变动，影响有限"
-  },
-  {
-   "headline": "花旗维持中创新航 “买入”评级及目标价33.1港元 指小米入股属正面",
-   "date": "2026-12-30",
+   "headline": "平安人寿泉州中心支公司被罚24万元：财务数据不真实等",
+   "date": "2026-12-31",
    "sectors": [
-    "新能源汽车",
-    "汽车",
-    "智能驾驶"
+    "保险"
    ],
-   "direction": "positive",
-   "intensity": 0.4,
-   "reason": "小米入股，新能源汽车板块受益"
+   "direction": "negative",
+   "intensity": 0.3,
+   "reason": "保险行业监管处罚，板块受影响"
   }
  ],
  "scanned": 60,
  "scannedOk": 60,
  "source": "sina-roll",
  "degraded": false,
- "blackTalk": "今儿多头挺热闹，消费电子、军工啥的都嗨了，小心嗨完就分歧，悠着点别上头，仓位得控制好～",
+ "blackTalk": "今天多头热闹，航运、信创、网络安全涨得欢，但别上头，白酒、锂电这些空头还藏着，控制仓位，小心分化😨",
  "note": "板块情绪因子：新闻→GLM 映射板块/方向/强度→聚合。消费端按 signals.sectorSentiment 注入；score∈[-1,1]，score100∈[0,100]，仅作参考，不独立生成买卖信号。"
 }
