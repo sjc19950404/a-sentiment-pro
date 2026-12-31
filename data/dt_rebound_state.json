@@ -1,7 +1,7 @@
 {
  "stocks": {
   "600135": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -172,7 +172,7 @@
    }
   },
   "002403": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
     "red": 1,
@@ -208,7 +208,7 @@
    }
   },
   "003016": {
-   "pos": "lifted",
+   "pos": "dt",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -280,10 +280,10 @@
    }
   },
   "002889": {
-   "pos": "lifted",
+   "pos": "red",
    "counts": {
     "lift": 0,
-    "red": 0,
+    "red": 1,
     "seal": 0,
     "dtBreak": 0
    }
@@ -361,7 +361,7 @@
    }
   },
   "002724": {
-   "pos": "dt",
+   "pos": "lifted",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -406,7 +406,7 @@
    }
   },
   "002086": {
-   "pos": "dt",
+   "pos": "lifted",
    "counts": {
     "lift": 1,
     "red": 0,
@@ -424,6 +424,6 @@
    }
   }
  },
- "notified": 21,
+ "notified": 22,
  "date": "2026-12-31"
 }
