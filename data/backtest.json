@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T13:06:51.941Z",
+  "generatedAt": "2026-12-31T13:39:48.139Z",
   "formulaVersion": "v5.2-pro",
   "tradeDate": "2026-12-31",
   "days": 299,
@@ -684,7 +684,7 @@
    54.3,
    73.7,
    49,
-   84.1
+   83
   ],
   "navBase": [
    1,
@@ -4674,7 +4674,7 @@
    }
   ],
   "threshold": {
-   "up_count_threshold": 22.046800193326014,
+   "up_count_threshold": 20.046800193326014,
    "density_threshold": 0.12057537128644569,
    "mode": "dynamic",
    "samples": 60,
@@ -4686,9 +4686,9 @@
    }
   },
   "gating": {
-   "market_state": "weak",
+   "market_state": "normal",
    "sentiment_state": "stable",
-   "max_output": 1,
+   "max_output": 2,
    "base_up_count_threshold": 20.046800193326014,
    "base_density_threshold": 0.12057537128644569
   }

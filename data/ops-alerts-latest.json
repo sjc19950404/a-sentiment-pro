@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T13:06:53.312Z",
-  "count": 14,
+  "updatedAt": "2026-12-31T13:39:49.506Z",
+  "count": 15,
   "events": [
     {
       "at": "2026-11-04T02:27:12.844Z",
@@ -95,6 +95,13 @@
     },
     {
       "at": "2026-12-31T13:06:53.312Z",
+      "severity": "info",
+      "kind": "factors-missing",
+      "source": "sentiment",
+      "detail": "最新交易日（2026-12-31）缺失因子：s_amt15（已按缺失策略处理并留痕）"
+    },
+    {
+      "at": "2026-12-31T13:24:41.558Z",
       "severity": "info",
       "kind": "factors-missing",
       "source": "sentiment",
