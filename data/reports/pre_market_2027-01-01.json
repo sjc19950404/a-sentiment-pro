@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2027-01-01",
- "generated_at": "2027-01-01T10:46:28.702Z",
+ "generated_at": "2027-01-01T13:15:22.507Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -148,7 +148,7 @@
   "circuit_breaker": {
    "dd_tier": 0,
    "hard_stop_triggered": false,
-   "risk_events": 15,
+   "risk_events": 17,
    "note": "即时轨：运行回撤 0.00%，距档位边界见 drawdown_vs_threshold；单笔止损/风控拦截当日 无"
   },
   "overseas": [
@@ -195,9 +195,9 @@
     "hxc": 0.003575,
     "fxi": 0.010492999999999999
    },
-   "cnh_chgPct": -0.000015,
+   "cnh_chgPct": -0.00021,
    "usReady": false,
-   "usReason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+   "usReason": "美东 08:00 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
    "usPrevSessionClose": true
   },
   "key_levels": null,

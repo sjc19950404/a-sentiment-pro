@@ -2,7 +2,7 @@
  "kind": "llm-dragon-logic",
  "version": 1,
  "asOfDate": "2026-12-31",
- "generatedAt": "2027-01-01T18:38:15.651+08:00",
+ "generatedAt": "2027-01-01T21:07:14.819+08:00",
  "cachedFrom": null,
  "model": "glm-4-flash",
  "source": "ztpool+macro-sector-sentiment",
@@ -39,7 +39,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.7,
-   "reason": "炸板一次，筹码紧，预期震荡"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "600850",
@@ -49,7 +49,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "无炸板，筹码紧，预期震荡"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "601068",
@@ -59,7 +59,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "无炸板，筹码紧，预期震荡"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "603458",
@@ -69,7 +69,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "无炸板，筹码紧，预期震荡"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "001257",
@@ -79,7 +79,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.6,
-   "reason": "炸板两次，筹码松动，明日或跌停"
+   "reason": "炸板多次，筹码松动，明日或跌停"
   },
   {
    "code": "300017",
@@ -89,7 +89,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.9,
-   "reason": "一字独食，筹码紧，预期加速"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "300302",
@@ -99,7 +99,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.9,
-   "reason": "一字独食，筹码紧，预期加速"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "300768",
@@ -109,7 +109,7 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.9,
-   "reason": "一字独食，筹码紧，预期加速"
+   "reason": "缩量硬板，预期加速，情绪稳定"
   },
   {
    "code": "301231",
@@ -119,97 +119,97 @@
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
    "confidence": 0.8,
-   "reason": "新题材首板，炸板多，情绪不稳"
+   "reason": "首板炸板多，情绪不稳，明日恐跌"
   },
   {
    "code": "301557",
    "name": "常友科技",
    "lb": 1,
    "hybk": "风电设备",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "风电设备，首板无分歧，题材新"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无分歧，预期次日加速"
   },
   {
    "code": "600131",
    "name": "国网信通",
    "lb": 1,
    "hybk": "IT服务Ⅱ",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "IT服务，首板，量能一般"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板缩量板，预期次日冲高"
   },
   {
    "code": "600135",
    "name": "乐凯胶片",
    "lb": 1,
    "hybk": "塑料",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "塑料行业，首板，量能适中"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无分歧，预期次日冲高"
   },
   {
    "code": "600571",
    "name": "信雅达",
    "lb": 1,
    "hybk": "软件开发",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "软件开发，首板，量能适中"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板缩量板，预期次日冲高"
   },
   {
    "code": "600588",
    "name": "用友网络",
    "lb": 1,
    "hybk": "软件开发",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.5,
-   "reason": "软件开发，首板，炸板多，情绪不稳"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板炸板多，情绪不稳，明日恐跌"
   },
   {
    "code": "600857",
    "name": "宁波中百",
    "lb": 1,
    "hybk": "一般零售",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.6,
-   "reason": "零售行业，首板，量能小"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无分歧，预期次日冲高"
   },
   {
    "code": "601168",
    "name": "西部矿业",
    "lb": 1,
    "hybk": "工业金属",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.4,
-   "reason": "工业金属，首板，炸板多，情绪不稳"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板炸板多，情绪不稳，明日恐跌"
   },
   {
    "code": "601360",
    "name": "三六零",
    "lb": 1,
    "hybk": "软件开发",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "软件开发，首板，量能大，无分歧"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板无分歧，预期次日冲高"
   },
   {
    "code": "603039",
    "name": "泛微网络",
    "lb": 1,
    "hybk": "软件开发",
-   "logic_type": "题材驱动",
-   "is_pure_sentiment": false,
-   "confidence": 0.7,
-   "reason": "软件开发，首板，量能适中"
+   "logic_type": "情绪驱动",
+   "is_pure_sentiment": true,
+   "confidence": 0.8,
+   "reason": "首板缩量板，预期次日冲高"
   },
   {
    "code": "603040",
@@ -219,7 +219,7 @@
    "logic_type": "题材驱动",
    "is_pure_sentiment": false,
    "confidence": 0.8,
-   "reason": "首板新秀，缩量硬板，预期冲高"
+   "reason": "首板新秀，无分歧，预期冲高"
   },
   {
    "code": "603052",
@@ -229,7 +229,7 @@
    "logic_type": "题材驱动",
    "is_pure_sentiment": false,
    "confidence": 0.8,
-   "reason": "首板新秀，缩量硬板，预期冲高"
+   "reason": "首板新秀，无分歧，预期冲高"
   },
   {
    "code": "603063",
@@ -249,7 +249,7 @@
    "logic_type": "题材驱动",
    "is_pure_sentiment": false,
    "confidence": 0.8,
-   "reason": "首板新秀，缩量硬板，预期冲高"
+   "reason": "首板新秀，无分歧，预期冲高"
   },
   {
    "code": "603232",
@@ -309,7 +309,7 @@
    "logic_type": "题材驱动",
    "is_pure_sentiment": false,
    "confidence": 0.8,
-   "reason": "首板新秀，缩量硬板，预期冲高"
+   "reason": "首板新秀，无分歧，预期冲高"
   },
   {
    "code": "603912",
@@ -318,8 +318,8 @@
    "hybk": "通用设备",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "603956",
@@ -328,8 +328,8 @@
    "hybk": "专用设备",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板无分歧，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板硬板，无分歧"
   },
   {
    "code": "603979",
@@ -338,8 +338,8 @@
    "hybk": "工业金属",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板无分歧，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "603993",
@@ -348,8 +348,8 @@
    "hybk": "工业金属",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.6,
-   "reason": "高位炸板，筹码松动，明日大概率核按钮"
+   "confidence": 0.8,
+   "reason": "高位炸板，筹码松动，谨慎"
   },
   {
    "code": "605133",
@@ -358,8 +358,8 @@
    "hybk": "汽车零部",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "605398",
@@ -368,8 +368,8 @@
    "hybk": "IT服务Ⅱ",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "605566",
@@ -378,8 +378,8 @@
    "hybk": "化学制品",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "688030",
@@ -388,8 +388,8 @@
    "hybk": "软件开发",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   },
   {
    "code": "688031",
@@ -398,8 +398,8 @@
    "hybk": "软件开发",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.6,
-   "reason": "高位炸板，筹码松动，明日大概率核按钮"
+   "confidence": 0.8,
+   "reason": "高位炸板，筹码松动，谨慎"
   },
   {
    "code": "688080",
@@ -408,8 +408,8 @@
    "hybk": "通信设备",
    "logic_type": "情绪驱动",
    "is_pure_sentiment": true,
-   "confidence": 0.8,
-   "reason": "首板缩量加速，情绪板，明日冲高回落"
+   "confidence": 1,
+   "reason": "首板缩量加速，情绪溢价明显"
   }
  ],
  "degraded": false,

@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-31",
- "generated_at": "2027-01-01T10:46:28.513Z",
+ "generated_at": "2027-01-01T13:15:22.322Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -144,7 +144,7 @@
   "circuit_breaker": {
    "dd_tier": 0,
    "hard_stop_triggered": false,
-   "risk_events": 15,
+   "risk_events": 17,
    "note": "即时轨：运行回撤 0.00%，距档位边界见 drawdown_vs_threshold；单笔止损/风控拦截当日 无"
   },
   "overseas": [

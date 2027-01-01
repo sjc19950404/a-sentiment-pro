@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:41:11.003Z",
-  "count": 15,
+  "updatedAt": "2027-01-01T13:10:10.573Z",
+  "count": 17,
   "events": [
     {
       "at": "2026-11-04T02:27:12.844Z",
@@ -106,6 +106,20 @@
       "kind": "factors-missing",
       "source": "sentiment",
       "detail": "最新交易日（2026-12-31）缺失因子：s_amt15（已按缺失策略处理并留痕）"
+    },
+    {
+      "at": "2027-01-01T13:03:04.651Z",
+      "severity": "warn",
+      "kind": "data-stale",
+      "source": "freshness",
+      "detail": "存档已滞后（behind，落后 1 个会话）：落后 1 个交易日（最近已收盘交易日 2027-01-01）"
+    },
+    {
+      "at": "2027-01-01T13:10:10.573Z",
+      "severity": "warn",
+      "kind": "data-stale",
+      "source": "freshness",
+      "detail": "存档已滞后（behind，落后 1 个会话）：落后 1 个交易日（最近已收盘交易日 2027-01-01）"
     }
   ]
 }
