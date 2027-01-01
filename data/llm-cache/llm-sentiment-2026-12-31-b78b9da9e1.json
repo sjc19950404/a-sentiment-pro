@@ -1,0 +1,63 @@
+{
+ "kind": "llm-cache",
+ "name": "llm-sentiment",
+ "asOfDate": "2026-12-31",
+ "hash": "b78b9da9e1",
+ "cachedAt": "2027-01-01T10:34:09.313Z",
+ "parsed": {
+  "sentiment": 0.9,
+  "confidence": 0.8,
+  "reason": "市场整体情绪积极，涨停家数远超跌停家数，强势股表现活跃，且多数为行业或政策催化。",
+  "events": [
+   {
+    "type": "业绩预告",
+    "target": "乐凯胶片",
+    "tone": "positive",
+    "note": "影像材料、TAC膜、锂电隔膜等业务增长"
+   },
+   {
+    "type": "高管变动",
+    "target": "天普股份",
+    "tone": "positive",
+    "note": "控股股东借款调整为无息，降低财务成本"
+   },
+   {
+    "type": "政策",
+    "target": "国网信通",
+    "tone": "positive",
+    "note": "算电协同、能源数字化政策支持"
+   },
+   {
+    "type": "行业催化",
+    "target": "稀土永磁",
+    "tone": "positive",
+    "note": "稀土永磁行业需求增长"
+   },
+   {
+    "type": "行业催化",
+    "target": "磷酸铁锂",
+    "tone": "positive",
+    "note": "磷酸铁锂行业需求增长"
+   },
+   {
+    "type": "行业催化",
+    "target": "固态电池材料",
+    "tone": "positive",
+    "note": "固态电池材料技术进步"
+   },
+   {
+    "type": "行业催化",
+    "target": "信息安全",
+    "tone": "positive",
+    "note": "信息安全行业政策支持"
+   },
+   {
+    "type": "行业催化",
+    "target": "机器人概念",
+    "tone": "positive",
+    "note": "机器人概念持续受到市场关注"
+   }
+  ]
+ },
+ "model": "glm-4-flash"
+}

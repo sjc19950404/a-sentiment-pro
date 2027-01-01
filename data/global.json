@@ -1,18 +1,18 @@
 {
   "meta": {
-    "generatedAt": "2027-01-01T07:30:06.332Z",
+    "generatedAt": "2027-01-01T10:41:12.493Z",
     "source": "sina",
     "sourceUrl": "https://hq.sinajs.cn/list=",
     "usSessionDate": "2027-12-31",
     "aShareTradeDate": "2026-12-31",
     "quoteCount": 16,
-    "okCount": 16,
+    "okCount": 15,
     "failed": [],
     "usReadiness": {
       "ready": false,
       "prevSessionClose": true,
-      "etText": "02:30 ET",
-      "reason": "美东 02:30 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
+      "etText": "05:41 ET",
+      "reason": "美东 05:41 ET 盘前（09:30 才开盘）——源给的是上一交易日收盘，可作「上一交易日收盘」用；今日收盘需等 16:30 ET",
       "readyAfterEt": "16:30 ET（收盘 + 30 分钟结算缓冲）= 北京次日 04:30（夏令时）/ 05:30（冬令时）"
     },
     "usNoSession": [],
@@ -22,7 +22,7 @@
     "usSessionDates": [],
     "usSessionsBeforeOpen": 0,
     "lastAttempt": {
-      "at": "2027-01-01T07:30:06.332Z",
+      "at": "2027-01-01T10:41:12.493Z",
       "outcome": "ok",
       "reason": null
     }
@@ -35,13 +35,13 @@
       "kind": "hf",
       "role": "a_share_proxy",
       "note": "新加坡交易所。夜盘 17:00–次日 05:15（北京），05:15 收盘集合竞价、结算价出清。报告口径取「富时A50期货夜盘」——仅在北京 05:15 后的抓取才采信为夜盘收盘，早于此时点显示「夜盘未收」、绝不取盘中瞬时价",
-      "ok": true,
-      "state": "ok",
-      "stateText": "",
+      "ok": false,
+      "state": "night-open",
+      "stateText": "夜盘未收",
       "last": 12824.2,
       "prevClose": 12875,
-      "chg": -50.8,
-      "chgPct": -0.3946,
+      "chg": null,
+      "chgPct": null,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": null,
@@ -53,7 +53,7 @@
       "low": 12808,
       "dp": 1,
       "lastText": "12824.2",
-      "chgPctText": "-0.39%"
+      "chgPctText": "夜盘未收"
     },
     {
       "key": "dji",
@@ -335,22 +335,22 @@
       "ok": true,
       "state": "ok",
       "stateText": "",
-      "last": 6.668,
+      "last": 6.6688,
       "prevClose": 6.6689,
-      "chg": -0.0009,
-      "chgPct": -0.0135,
+      "chg": -0.0001,
+      "chgPct": -0.0015,
       "chgPctReported": null,
       "chgReported": null,
       "hi52": 6.9957,
       "lo52": 6.6427,
-      "quoteTime": "15:12:53",
+      "quoteTime": "18:40:54",
       "sessionDate": "2027-01-01",
       "open": 6.6691,
       "high": 6.6692,
       "low": 6.6672,
       "dp": 4,
-      "lastText": "6.6680",
-      "chgPctText": "-0.01%"
+      "lastText": "6.6688",
+      "chgPctText": "0.00%"
     },
     {
       "key": "cny",
@@ -462,9 +462,9 @@
     }
   ],
   "rmb": {
-    "usdcnh_last": 6.668,
-    "usdcnh_chg_pct": -0.0135,
-    "rmb_up_pct": 0.0135,
+    "usdcnh_last": 6.6688,
+    "usdcnh_chg_pct": -0.0015,
+    "rmb_up_pct": 0.0015,
     "usdcny_last": 6.665
   },
   "anchors": [
@@ -584,16 +584,18 @@
   },
   "watch": {
     "verdict": {
-      "key": "negative",
-      "label": "外围偏空",
-      "hint": "外围构成压制，开盘先执行预案里的「继续观望」，等 A 股自身承接信号再谈进攻"
+      "key": "insufficient",
+      "label": "判据不足",
+      "hint": "主锚（A50 期货 / 费半 / 中国金龙）中有品种未取到数据，外围方向**无法判定**——这不是\"外围中性\"，而是\"没看到\"。节后开盘请认准 A 股自身资金与主线，勿以本栏为方向依据。"
     },
-    "bias": -2,
+    "bias": -1.5,
     "signals": [
       {
-        "level": "info",
+        "level": "unknown",
         "key": "a50",
-        "text": "A50 期货 -0.39% → 假期定价基本持平，无明确方向"
+        "text": "A50 期货（主锚） 数据缺失（夜盘未收（取数时点早于 05:15，源给的是盘中瞬时价））→ 未参与判定",
+        "missing": true,
+        "main": true
       },
       {
         "level": "info",
@@ -613,8 +615,12 @@
     ],
     "biasGate": 2,
     "holiday": false,
-    "missing": [],
-    "mainMissing": [],
-    "missingNote": ""
+    "missing": [
+      "a50"
+    ],
+    "mainMissing": [
+      "a50"
+    ],
+    "missingNote": "1 个品种数据缺失（a50），已按\"未参与判定\"处理，不计入方向分。缺失 ≠ 中性：把没数据读成\"没波动\"会伪造出一个确定结论。"
   }
 }

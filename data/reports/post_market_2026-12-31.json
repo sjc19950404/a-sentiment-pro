@@ -4,7 +4,7 @@
  "trigger": "schedule",
  "urgent": false,
  "date": "2026-12-31",
- "generated_at": "2026-12-31T13:45:29.364Z",
+ "generated_at": "2027-01-01T10:46:28.513Z",
  "generated_by": "ci",
  "status": "degraded",
  "track": "A",
@@ -15,7 +15,7 @@
    "global": "fresh",
    "backtest": "fresh",
    "ops_alerts": "fresh",
-   "intraday": "fresh",
+   "intraday": "stale",
    "paper_account": "live"
   }
  },
@@ -158,7 +158,7 @@
    {
     "key": "sox",
     "name": "费城半导体指数",
-    "chgPct": -0.014887999999999998,
+    "chgPct": -0.015955,
     "state": "ok",
     "stale": false,
     "cacheNote": null
