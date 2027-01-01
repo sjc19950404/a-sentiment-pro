@@ -32759,5 +32759,1335 @@
   "generatedAt": "2026-12-31T01:28:06.415Z",
   "note": "v1 三独立信号（涨跌幅标记/竞价额占比/一字缩量），不合成总分；不注入主情绪引擎",
   "sampleNote": "样本 31 个交易日（采集链 2026-11-10 建立+push2 断链修复后重建），已过 30 日门槛，可作统计参考"
+ },
+ {
+  "trade_date": "2027-01-01",
+  "window": "0928",
+  "params": {
+   "chgThreshold": 0.03,
+   "yiziRatioMax": 0.02
+  },
+  "signals": {
+   "strong": 77,
+   "weak": 0,
+   "neutral": 0,
+   "yiziShrink": 0,
+   "yiziHeavy": 77,
+   "amtRatioMissing": 0
+  },
+  "items": [
+   {
+    "c": "002912",
+    "n": "中新赛克",
+    "lb": 3,
+    "jjPrice": 31.28,
+    "jjVol": 45997,
+    "jjAmt": 143879116.48,
+    "open": 31.28,
+    "prevClose": 28.44,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002987",
+    "n": "京北方",
+    "lb": 1,
+    "jjPrice": 13.99,
+    "jjVol": 176290,
+    "jjAmt": 246630395.51,
+    "open": 13.99,
+    "prevClose": 12.72,
+    "jjPct": 9.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603138",
+    "n": "海量数据",
+    "lb": 1,
+    "jjPrice": 17.41,
+    "jjVol": 132661,
+    "jjAmt": 230962836,
+    "open": 17.41,
+    "prevClose": 15.83,
+    "jjPct": 9.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "601068",
+    "n": "中铝国际",
+    "lb": 2,
+    "jjPrice": 4.32,
+    "jjVol": 102662,
+    "jjAmt": 44350196,
+    "open": 4.32,
+    "prevClose": 3.93,
+    "jjPct": 9.92,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000890",
+    "n": "法尔胜",
+    "lb": 1,
+    "jjPrice": 3.84,
+    "jjVol": 179856,
+    "jjAmt": 68981784.2,
+    "open": 3.79,
+    "prevClose": 3.49,
+    "jjPct": 10.03,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688435",
+    "n": "英方软件",
+    "lb": 1,
+    "jjPrice": 45.6,
+    "jjVol": 73342,
+    "jjAmt": 334436160,
+    "open": 45.6,
+    "prevClose": 38,
+    "jjPct": 20,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600850",
+    "n": "电科数字",
+    "lb": 2,
+    "jjPrice": 18.65,
+    "jjVol": 340503,
+    "jjAmt": 634114556,
+    "open": 18.63,
+    "prevClose": 16.95,
+    "jjPct": 10.03,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600571",
+    "n": "信雅达",
+    "lb": 1,
+    "jjPrice": 12.79,
+    "jjVol": 260484,
+    "jjAmt": 330287077,
+    "open": 11.99,
+    "prevClose": 11.63,
+    "jjPct": 9.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000573",
+    "n": "粤宏远Ａ",
+    "lb": 1,
+    "jjPrice": 7.82,
+    "jjVol": 1947135,
+    "jjAmt": 1356242573.44,
+    "open": 6.66,
+    "prevClose": 7.11,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002197",
+    "n": "证通电子",
+    "lb": 1,
+    "jjPrice": 8.64,
+    "jjVol": 449784,
+    "jjAmt": 384039518.87,
+    "open": 8.01,
+    "prevClose": 7.85,
+    "jjPct": 10.06,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688132",
+    "n": "邦彦技术",
+    "lb": 1,
+    "jjPrice": 12.96,
+    "jjVol": 28962,
+    "jjAmt": 36015782,
+    "open": 11.09,
+    "prevClose": 10.8,
+    "jjPct": 20,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "003029",
+    "n": "吉大正元",
+    "lb": 3,
+    "jjPrice": 31.42,
+    "jjVol": 301506,
+    "jjAmt": 933866138.81,
+    "open": 31.4,
+    "prevClose": 28.56,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000948",
+    "n": "南天信息",
+    "lb": 1,
+    "jjPrice": 16.83,
+    "jjVol": 198958,
+    "jjAmt": 327012477.15,
+    "open": 15.38,
+    "prevClose": 15.3,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000017",
+    "n": "深中华A",
+    "lb": 1,
+    "jjPrice": 5.37,
+    "jjVol": 288007,
+    "jjAmt": 151141759,
+    "open": 5.14,
+    "prevClose": 4.88,
+    "jjPct": 10.04,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "001208",
+    "n": "华菱线缆",
+    "lb": 1,
+    "jjPrice": 11.77,
+    "jjVol": 235141,
+    "jjAmt": 271959544.98,
+    "open": 11.19,
+    "prevClose": 10.7,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603052",
+    "n": "可川科技",
+    "lb": 1,
+    "jjPrice": 31.46,
+    "jjVol": 46831,
+    "jjAmt": 143714670,
+    "open": 28.59,
+    "prevClose": 28.6,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002343",
+    "n": "慈文传媒",
+    "lb": 1,
+    "jjPrice": 5.42,
+    "jjVol": 522020,
+    "jjAmt": 274223336.95,
+    "open": 5.13,
+    "prevClose": 4.93,
+    "jjPct": 9.94,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "605133",
+    "n": "嵘泰股份",
+    "lb": 1,
+    "jjPrice": 25.01,
+    "jjVol": 118275,
+    "jjAmt": 288392337,
+    "open": 22.98,
+    "prevClose": 22.74,
+    "jjPct": 9.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688031",
+    "n": "星环科技-U",
+    "lb": 1,
+    "jjPrice": 66.72,
+    "jjVol": 158472,
+    "jjAmt": 1023183857,
+    "open": 57.84,
+    "prevClose": 55.6,
+    "jjPct": 20,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000938",
+    "n": "紫光股份",
+    "lb": 1,
+    "jjPrice": 27.9,
+    "jjVol": 1489028,
+    "jjAmt": 4079877542.41,
+    "open": 25.71,
+    "prevClose": 25.36,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "301231",
+    "n": "荣信文化",
+    "lb": 1,
+    "jjPrice": 31.3,
+    "jjVol": 104946,
+    "jjAmt": 320643522.73,
+    "open": 26.95,
+    "prevClose": 26.08,
+    "jjPct": 20.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000547",
+    "n": "航天发展",
+    "lb": 1,
+    "jjPrice": 10.66,
+    "jjVol": 1019138,
+    "jjAmt": 1067806448.07,
+    "open": 9.85,
+    "prevClose": 9.69,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603063",
+    "n": "禾望电气",
+    "lb": 1,
+    "jjPrice": 17.89,
+    "jjVol": 196560,
+    "jjAmt": 345999294,
+    "open": 16.38,
+    "prevClose": 16.26,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600857",
+    "n": "宁波中百",
+    "lb": 1,
+    "jjPrice": 12.24,
+    "jjVol": 91437,
+    "jjAmt": 109646615,
+    "open": 11.17,
+    "prevClose": 11.13,
+    "jjPct": 9.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "003040",
+    "n": "楚天龙",
+    "lb": 1,
+    "jjPrice": 14.72,
+    "jjVol": 450481,
+    "jjAmt": 641883477.13,
+    "open": 13.53,
+    "prevClose": 13.38,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000158",
+    "n": "常山北明",
+    "lb": 1,
+    "jjPrice": 16.1,
+    "jjVol": 2080671,
+    "jjAmt": 3278086408.76,
+    "open": 14.75,
+    "prevClose": 14.64,
+    "jjPct": 9.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688262",
+    "n": "国芯科技",
+    "lb": 1,
+    "jjPrice": 37.88,
+    "jjVol": 367583,
+    "jjAmt": 1321420457,
+    "open": 32.46,
+    "prevClose": 31.57,
+    "jjPct": 19.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "601360",
+    "n": "三六零",
+    "lb": 1,
+    "jjPrice": 11.04,
+    "jjVol": 3824651,
+    "jjAmt": 4111385843,
+    "open": 10.23,
+    "prevClose": 10.04,
+    "jjPct": 9.96,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002212",
+    "n": "天融信",
+    "lb": 1,
+    "jjPrice": 11.47,
+    "jjVol": 3936167,
+    "jjAmt": 4393823149.56,
+    "open": 10.8,
+    "prevClose": 10.43,
+    "jjPct": 9.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603626",
+    "n": "科森科技",
+    "lb": 1,
+    "jjPrice": 32.89,
+    "jjVol": 370995,
+    "jjAmt": 1195618634,
+    "open": 29.58,
+    "prevClose": 29.9,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002048",
+    "n": "宁波华翔",
+    "lb": 1,
+    "jjPrice": 22.86,
+    "jjVol": 497039,
+    "jjAmt": 1096976990.5,
+    "open": 20.4,
+    "prevClose": 20.78,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "001311",
+    "n": "多利科技",
+    "lb": 1,
+    "jjPrice": 17.47,
+    "jjVol": 233738,
+    "jjAmt": 391874825.63,
+    "open": 15.77,
+    "prevClose": 15.88,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002338",
+    "n": "奥普光电",
+    "lb": 1,
+    "jjPrice": 48.85,
+    "jjVol": 145252,
+    "jjAmt": 689910994.48,
+    "open": 44.8,
+    "prevClose": 44.41,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603373",
+    "n": "安邦护卫",
+    "lb": 1,
+    "jjPrice": 37.53,
+    "jjVol": 30204,
+    "jjAmt": 111723414,
+    "open": 33.95,
+    "prevClose": 34.12,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600588",
+    "n": "用友网络",
+    "lb": 1,
+    "jjPrice": 10.76,
+    "jjVol": 1243915,
+    "jjAmt": 1307936488,
+    "open": 9.8,
+    "prevClose": 9.78,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603912",
+    "n": "佳力图",
+    "lb": 1,
+    "jjPrice": 6.2,
+    "jjVol": 165779,
+    "jjAmt": 100065413,
+    "open": 5.69,
+    "prevClose": 5.64,
+    "jjPct": 9.93,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002380",
+    "n": "科远智慧",
+    "lb": 1,
+    "jjPrice": 28.31,
+    "jjVol": 121330,
+    "jjAmt": 337381202.65,
+    "open": 25.64,
+    "prevClose": 25.74,
+    "jjPct": 9.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002292",
+    "n": "奥飞娱乐",
+    "lb": 1,
+    "jjPrice": 8.91,
+    "jjVol": 1501530,
+    "jjAmt": 1300641780.88,
+    "open": 8.15,
+    "prevClose": 8.1,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "300302",
+    "n": "同有科技",
+    "lb": 1,
+    "jjPrice": 24.02,
+    "jjVol": 585546,
+    "jjAmt": 1328913057.32,
+    "open": 20.8,
+    "prevClose": 20.02,
+    "jjPct": 19.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688561",
+    "n": "奇安信-U",
+    "lb": 1,
+    "jjPrice": 47.45,
+    "jjVol": 691378,
+    "jjAmt": 3066023809,
+    "open": 39.98,
+    "prevClose": 39.54,
+    "jjPct": 20.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002178",
+    "n": "延华智能",
+    "lb": 1,
+    "jjPrice": 4.27,
+    "jjVol": 366487,
+    "jjAmt": 153134581.72,
+    "open": 3.89,
+    "prevClose": 3.88,
+    "jjPct": 10.05,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603803",
+    "n": "瑞斯康达",
+    "lb": 1,
+    "jjPrice": 8.53,
+    "jjVol": 447374,
+    "jjAmt": 373178644,
+    "open": 7.8,
+    "prevClose": 7.75,
+    "jjPct": 10.06,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "001257",
+    "n": "盛龙股份",
+    "lb": 2,
+    "jjPrice": 20.82,
+    "jjVol": 411883,
+    "jjAmt": 820221593.96,
+    "open": 19.22,
+    "prevClose": 18.93,
+    "jjPct": 9.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603979",
+    "n": "金诚信",
+    "lb": 1,
+    "jjPrice": 49.91,
+    "jjVol": 81666,
+    "jjAmt": 396358693,
+    "open": 45.18,
+    "prevClose": 45.37,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603232",
+    "n": "格尔软件",
+    "lb": 1,
+    "jjPrice": 28.18,
+    "jjVol": 670610,
+    "jjAmt": 1821114549,
+    "open": 26.24,
+    "prevClose": 25.62,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002827",
+    "n": "高争民爆",
+    "lb": 1,
+    "jjPrice": 51.01,
+    "jjVol": 86096,
+    "jjAmt": 428928559.61,
+    "open": 46.32,
+    "prevClose": 46.37,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002869",
+    "n": "金溢科技",
+    "lb": 1,
+    "jjPrice": 14.63,
+    "jjVol": 66946,
+    "jjAmt": 94707421.98,
+    "open": 13.42,
+    "prevClose": 13.3,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "601168",
+    "n": "西部矿业",
+    "lb": 1,
+    "jjPrice": 28.18,
+    "jjVol": 837328,
+    "jjAmt": 2303040464,
+    "open": 25.53,
+    "prevClose": 25.62,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603458",
+    "n": "勘设股份",
+    "lb": 2,
+    "jjPrice": 7.74,
+    "jjVol": 193594,
+    "jjAmt": 145324117,
+    "open": 7.04,
+    "prevClose": 7.04,
+    "jjPct": 9.94,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603993",
+    "n": "洛阳钼业",
+    "lb": 1,
+    "jjPrice": 13.38,
+    "jjVol": 4054611,
+    "jjAmt": 5308856724,
+    "open": 12.06,
+    "prevClose": 12.16,
+    "jjPct": 10.03,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000408",
+    "n": "藏格矿业",
+    "lb": 1,
+    "jjPrice": 70.2,
+    "jjVol": 247108,
+    "jjAmt": 1687479572.58,
+    "open": 64.09,
+    "prevClose": 63.82,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688080",
+    "n": "映翰通",
+    "lb": 1,
+    "jjPrice": 33.73,
+    "jjVol": 35838,
+    "jjAmt": 115285428,
+    "open": 27.96,
+    "prevClose": 28.11,
+    "jjPct": 19.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603496",
+    "n": "恒为科技",
+    "lb": 1,
+    "jjPrice": 23.49,
+    "jjVol": 333519,
+    "jjAmt": 756993260,
+    "open": 21.6,
+    "prevClose": 21.35,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000737",
+    "n": "北方铜业",
+    "lb": 1,
+    "jjPrice": 10.05,
+    "jjVol": 1081047,
+    "jjAmt": 1061827380.54,
+    "open": 9.09,
+    "prevClose": 9.14,
+    "jjPct": 9.96,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002253",
+    "n": "川大智胜",
+    "lb": 1,
+    "jjPrice": 7.43,
+    "jjVol": 117380,
+    "jjAmt": 85105592.21,
+    "open": 6.7,
+    "prevClose": 6.75,
+    "jjPct": 10.07,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002853",
+    "n": "皮阿诺",
+    "lb": 1,
+    "jjPrice": 20.2,
+    "jjVol": 27464,
+    "jjAmt": 54403481.32,
+    "open": 18.76,
+    "prevClose": 18.36,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688651",
+    "n": "盛邦安全",
+    "lb": 1,
+    "jjPrice": 43.08,
+    "jjVol": 174483,
+    "jjAmt": 714567673,
+    "open": 37.45,
+    "prevClose": 35.9,
+    "jjPct": 20,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603859",
+    "n": "能科科技",
+    "lb": 1,
+    "jjPrice": 34.17,
+    "jjVol": 103426,
+    "jjAmt": 343232409,
+    "open": 30.98,
+    "prevClose": 31.06,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "605398",
+    "n": "新炬网络",
+    "lb": 1,
+    "jjPrice": 22.99,
+    "jjVol": 79935,
+    "jjAmt": 176253273,
+    "open": 20.78,
+    "prevClose": 20.9,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "002164",
+    "n": "宁波东力",
+    "lb": 1,
+    "jjPrice": 28.58,
+    "jjVol": 638379,
+    "jjAmt": 1725523363.29,
+    "open": 25.41,
+    "prevClose": 25.98,
+    "jjPct": 10.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "003033",
+    "n": "征和工业",
+    "lb": 1,
+    "jjPrice": 93.4,
+    "jjVol": 48557,
+    "jjAmt": 436560154.52,
+    "open": 83.24,
+    "prevClose": 84.91,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688229",
+    "n": "博睿数据",
+    "lb": 1,
+    "jjPrice": 79.88,
+    "jjVol": 72919,
+    "jjAmt": 542458526,
+    "open": 70,
+    "prevClose": 66.57,
+    "jjPct": 19.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "301557",
+    "n": "常友科技",
+    "lb": 1,
+    "jjPrice": 64.63,
+    "jjVol": 25185,
+    "jjAmt": 150651525.96,
+    "open": 54,
+    "prevClose": 53.86,
+    "jjPct": 20,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688030",
+    "n": "山石网科",
+    "lb": 1,
+    "jjPrice": 28.34,
+    "jjVol": 298920,
+    "jjAmt": 769544907,
+    "open": 23.99,
+    "prevClose": 23.62,
+    "jjPct": 19.98,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "688158",
+    "n": "优刻得-W",
+    "lb": 1,
+    "jjPrice": 29.59,
+    "jjVol": 455841,
+    "jjAmt": 1282172554,
+    "open": 24.71,
+    "prevClose": 24.66,
+    "jjPct": 19.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "000700",
+    "n": "模塑科技",
+    "lb": 1,
+    "jjPrice": 20.35,
+    "jjVol": 1048915,
+    "jjAmt": 2031886403.49,
+    "open": 18.26,
+    "prevClose": 18.5,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "300768",
+    "n": "迪普科技",
+    "lb": 1,
+    "jjPrice": 25.13,
+    "jjVol": 675242,
+    "jjAmt": 1608031900.59,
+    "open": 21.72,
+    "prevClose": 20.94,
+    "jjPct": 20.01,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603039",
+    "n": "泛微网络",
+    "lb": 1,
+    "jjPrice": 35.97,
+    "jjVol": 204390,
+    "jjAmt": 714144375,
+    "open": 32.83,
+    "prevClose": 32.7,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "001326",
+    "n": "联域股份",
+    "lb": 1,
+    "jjPrice": 68.11,
+    "jjVol": 46468,
+    "jjAmt": 296845004.47,
+    "open": 60.89,
+    "prevClose": 61.92,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "920207",
+    "n": "众诚科技",
+    "lb": 1,
+    "jjPrice": 27.58,
+    "jjVol": 154915,
+    "jjAmt": 398011658.97,
+    "open": 21.5,
+    "prevClose": 21.22,
+    "jjPct": 29.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "300017",
+    "n": "网宿科技",
+    "lb": 1,
+    "jjPrice": 23.41,
+    "jjVol": 2675319,
+    "jjAmt": 5803130717.15,
+    "open": 20.23,
+    "prevClose": 19.51,
+    "jjPct": 19.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603956",
+    "n": "威派格",
+    "lb": 1,
+    "jjPrice": 7.32,
+    "jjVol": 317636,
+    "jjAmt": 225594444,
+    "open": 6.67,
+    "prevClose": 6.65,
+    "jjPct": 10.08,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "603040",
+    "n": "新坐标",
+    "lb": 1,
+    "jjPrice": 49.54,
+    "jjVol": 114308,
+    "jjAmt": 538459799,
+    "open": 45.09,
+    "prevClose": 45.04,
+    "jjPct": 9.99,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "605566",
+    "n": "福莱蒽特",
+    "lb": 1,
+    "jjPrice": 28.12,
+    "jjVol": 95951,
+    "jjAmt": 258007999,
+    "open": 25.81,
+    "prevClose": 25.56,
+    "jjPct": 10.02,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600131",
+    "n": "国网信通",
+    "lb": 1,
+    "jjPrice": 15.22,
+    "jjVol": 436652,
+    "jjAmt": 648486280,
+    "open": 13.9,
+    "prevClose": 13.84,
+    "jjPct": 9.97,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "605255",
+    "n": "天普股份",
+    "lb": 3,
+    "jjPrice": 32.79,
+    "jjVol": 70842,
+    "jjAmt": 224244638,
+    "open": 29.31,
+    "prevClose": 29.81,
+    "jjPct": 10,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   },
+   {
+    "c": "600135",
+    "n": "乐凯胶片",
+    "lb": 1,
+    "jjPrice": 7.52,
+    "jjVol": 536189,
+    "jjAmt": 376072353,
+    "open": 6.47,
+    "prevClose": 6.84,
+    "jjPct": 9.94,
+    "chgLevel": "strong",
+    "amtRatio": 1,
+    "yizi": {
+     "is": true,
+     "shrink": false
+    }
+   }
+  ],
+  "generatedAt": "2027-01-01T01:28:05.279Z",
+  "note": "v1 三独立信号（涨跌幅标记/竞价额占比/一字缩量），不合成总分；不注入主情绪引擎",
+  "sampleNote": "样本 32 个交易日（采集链 2026-11-10 建立+push2 断链修复后重建），已过 30 日门槛，可作统计参考"
  }
 ]
