@@ -3,7 +3,7 @@
     "created": "2026-11-07T13:53:17.263Z",
     "note": "妖股纯情绪标记历史（每日 EOD 留存，同日覆盖幂等）；验证脚本 scripts/dragon_purity_validation.mjs（T+1 续板率对照）",
     "source": "llm-dragon-logic-latest.json::dragons（连续连板口径 zt_lb）",
-    "updated": "2026-12-31T13:50:34.125Z",
+    "updated": "2027-01-01T10:48:07.103Z",
     "days": 40
   },
   "days": [
@@ -10483,210 +10483,210 @@
           "name": "天普股份",
           "lb": 3,
           "is_pure": true,
-          "reason": "高位爆量分歧，明日核按钮"
+          "reason": "高位爆量分歧，筹码松动，明日或跌停"
         },
         {
           "code": "002912",
           "name": "中新赛克",
           "lb": 3,
-          "is_pure": false,
-          "reason": "缩量硬板，预期加速"
+          "is_pure": true,
+          "reason": "缩量硬板，预期加速，情绪稳定"
         },
         {
           "code": "003029",
           "name": "吉大正元",
           "lb": 3,
-          "is_pure": false,
-          "reason": "炸板一次，筹码松动"
+          "is_pure": true,
+          "reason": "炸板一次，筹码紧，预期震荡"
         },
         {
           "code": "600850",
           "name": "电科数字",
           "lb": 2,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "无炸板，筹码紧，预期震荡"
         },
         {
           "code": "601068",
           "name": "中铝国际",
           "lb": 2,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "无炸板，筹码紧，预期震荡"
         },
         {
           "code": "603458",
           "name": "勘设股份",
           "lb": 2,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "无炸板，筹码紧，预期震荡"
         },
         {
           "code": "001257",
           "name": "盛龙股份",
           "lb": 2,
           "is_pure": true,
-          "reason": "炸板两次，筹码松动"
+          "reason": "炸板两次，筹码松动，明日或跌停"
         },
         {
           "code": "300017",
           "name": "网宿科技",
           "lb": 1,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "一字独食，筹码紧，预期加速"
         },
         {
           "code": "300302",
           "name": "同有科技",
           "lb": 1,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "一字独食，筹码紧，预期加速"
         },
         {
           "code": "300768",
           "name": "迪普科技",
           "lb": 1,
-          "is_pure": false,
-          "reason": "无炸板，硬板加速"
+          "is_pure": true,
+          "reason": "一字独食，筹码紧，预期加速"
         },
         {
           "code": "301231",
           "name": "荣信文化",
           "lb": 1,
           "is_pure": true,
-          "reason": "炸板多，情绪不稳，明日恐跌"
+          "reason": "新题材首板，炸板多，情绪不稳"
         },
         {
           "code": "301557",
           "name": "常友科技",
           "lb": 1,
-          "is_pure": true,
-          "reason": "首板无分歧，预期看涨"
+          "is_pure": false,
+          "reason": "风电设备，首板无分歧，题材新"
         },
         {
           "code": "600131",
           "name": "国网信通",
           "lb": 1,
-          "is_pure": true,
-          "reason": "炸板少，缩量封板，预期稳定"
+          "is_pure": false,
+          "reason": "IT服务，首板，量能一般"
         },
         {
           "code": "600135",
           "name": "乐凯胶片",
           "lb": 1,
-          "is_pure": true,
-          "reason": "无炸板，情绪稳定，预期看涨"
+          "is_pure": false,
+          "reason": "塑料行业，首板，量能适中"
         },
         {
           "code": "600571",
           "name": "信雅达",
           "lb": 1,
-          "is_pure": true,
-          "reason": "无炸板，情绪稳定，预期看涨"
+          "is_pure": false,
+          "reason": "软件开发，首板，量能适中"
         },
         {
           "code": "600588",
           "name": "用友网络",
           "lb": 1,
-          "is_pure": true,
-          "reason": "炸板多，情绪不稳，明日恐跌"
+          "is_pure": false,
+          "reason": "软件开发，首板，炸板多，情绪不稳"
         },
         {
           "code": "600857",
           "name": "宁波中百",
           "lb": 1,
-          "is_pure": true,
-          "reason": "无炸板，情绪稳定，预期看涨"
+          "is_pure": false,
+          "reason": "零售行业，首板，量能小"
         },
         {
           "code": "601168",
           "name": "西部矿业",
           "lb": 1,
-          "is_pure": true,
-          "reason": "炸板多，筹码松动，明日恐跌"
+          "is_pure": false,
+          "reason": "工业金属，首板，炸板多，情绪不稳"
         },
         {
           "code": "601360",
           "name": "三六零",
           "lb": 1,
-          "is_pure": true,
-          "reason": "无炸板，缩量封板，预期看涨"
+          "is_pure": false,
+          "reason": "软件开发，首板，量能大，无分歧"
         },
         {
           "code": "603039",
           "name": "泛微网络",
           "lb": 1,
-          "is_pure": true,
-          "reason": "无炸板，情绪稳定，预期看涨"
+          "is_pure": false,
+          "reason": "软件开发，首板，量能适中"
         },
         {
           "code": "603040",
           "name": "新坐标",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板新题材，缩量加速，明日冲高"
+          "reason": "首板新秀，缩量硬板，预期冲高"
         },
         {
           "code": "603052",
           "name": "可川科技",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板新题材，缩量加速，明日冲高"
+          "reason": "首板新秀，缩量硬板，预期冲高"
         },
         {
           "code": "603063",
           "name": "禾望电气",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板风电设备，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603138",
           "name": "海量数据",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板软件，缩量加速，明日冲高"
+          "reason": "首板新秀，缩量硬板，预期冲高"
         },
         {
           "code": "603232",
           "name": "格尔软件",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板软件，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603373",
           "name": "安邦护卫",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板专业服务，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603496",
           "name": "恒为科技",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板计算机设，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603626",
           "name": "科森科技",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板消费电子，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603803",
           "name": "瑞斯康达",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板通信设备，炸板一次，谨慎观望"
+          "reason": "首板新秀，炸板一次，预期震荡"
         },
         {
           "code": "603859",
           "name": "能科科技",
           "lb": 1,
           "is_pure": false,
-          "reason": "首板IT服务，缩量加速，明日冲高"
+          "reason": "首板新秀，缩量硬板，预期冲高"
         },
         {
           "code": "603912",
@@ -10700,21 +10700,21 @@
           "name": "威派格",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板缩量加速，情绪板，明日冲高回落"
+          "reason": "首板无分歧，情绪板，明日冲高回落"
         },
         {
           "code": "603979",
           "name": "金诚信",
           "lb": 1,
           "is_pure": true,
-          "reason": "首板缩量加速，情绪板，明日冲高回落"
+          "reason": "首板无分歧，情绪板，明日冲高回落"
         },
         {
           "code": "603993",
           "name": "洛阳钼业",
           "lb": 1,
           "is_pure": true,
-          "reason": "炸板两次，高位分歧，明日恐跌"
+          "reason": "高位炸板，筹码松动，明日大概率核按钮"
         },
         {
           "code": "605133",
@@ -10749,7 +10749,7 @@
           "name": "星环科技",
           "lb": 1,
           "is_pure": true,
-          "reason": "炸板两次，高位分歧，明日恐跌"
+          "reason": "高位炸板，筹码松动，明日大概率核按钮"
         },
         {
           "code": "688080",
@@ -10759,7 +10759,7 @@
           "reason": "首板缩量加速，情绪板，明日冲高回落"
         }
       ],
-      "savedAt": "2026-12-31T13:50:34.111Z"
+      "savedAt": "2027-01-01T10:48:07.090Z"
     }
   ]
 }
